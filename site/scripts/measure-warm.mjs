@@ -2,8 +2,11 @@
 // Enforces the no-warm-colour rule at the pixel level, which token/literal guards cannot see (gradients, shaders, blends).
 import { chromium } from 'playwright'; import { PNG } from 'pngjs';
 import { readFileSync } from 'node:fs';
+import { librarySample } from './library-sample.mjs';
 const PORT = process.env.PORT || 4399; const BASE = `http://localhost:${PORT}`;
 const ROUTES = ['/','/our-story/','/program/','/calendar/','/enroll/','/faqs/','/give/','/contact/'];
+// LIBRARY.md, Gate: a sample of library pages joins the scan.
+ROUTES.push(...librarySample());
 const hsv=(r,g,b)=>{r/=255;g/=255;b/=255;const M=Math.max(r,g,b),m=Math.min(r,g,b),d=M-m;let h=0;
   if(d){h=M===r?((g-b)/d)%6:M===g?(b-r)/d+2:(r-g)/d+4;h=(h*60+360)%360;} return {h,s:M?d/M:0,v:M};};
 const b = await chromium.launch();
