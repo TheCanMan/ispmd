@@ -92,8 +92,17 @@ const rtl = lang === 'ar';
       setCurrent(current?.id ?? null);
     };
 
+    /* A rail taller than the space under the header cannot pin (library.css). */
+    const rail = document.querySelector<HTMLElement>('.lib-reader__rail');
+    const fit = () => {
+      if (!rail) return;
+      const room = window.innerHeight - 76 - 48;
+      rail.classList.toggle('is-long', rail.scrollHeight > room);
+    };
+
+    fit();
     update();
     window.addEventListener('scroll', update, { passive: true });
-    window.addEventListener('resize', update);
+    window.addEventListener('resize', () => { fit(); update(); });
   }
 </script>

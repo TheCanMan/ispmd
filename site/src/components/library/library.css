@@ -142,8 +142,13 @@
     /* The fixed header is 76px at this width (7.1). */
     inset-block-start: calc(76px + var(--s-5));
     align-self: start;
-    max-height: calc(100vh - 76px - var(--s-6));
-    overflow-y: auto;
+  }
+
+  /* A contents list taller than the viewport cannot pin: pinned, its tail
+     would only come into reach at the foot of the page. Contents.astro
+     measures it and a long rail scrolls with the text instead. */
+  .lib-reader__rail.is-long {
+    position: static;
   }
 
   .lib-reader__body {
@@ -185,6 +190,9 @@
    still runs right to left. */
 .lib-contents__list a[dir="rtl"] {
   text-align: left;
+  font-family: var(--font-naskh);
+  font-size: calc(var(--fs-small) * 1.2);
+  line-height: 1.5;
 }
 
 .lib-contents__list li[data-depth="3"] a {
@@ -236,6 +244,12 @@
 
 .lib-contents__fold .lib-contents__list {
   padding-block: var(--s-2) var(--s-4);
+}
+
+/* A closed <details> already hides its list; saying so in CSS as well lets
+   anything that walks the DOM for painted text skip it. */
+.lib-contents__fold:not([open]) .lib-contents__list {
+  display: none;
 }
 
 @media (min-width: 1024px) {
