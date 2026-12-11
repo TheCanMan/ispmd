@@ -1,0 +1,47 @@
+{
+  "id": "theme-of-taqwa",
+  "title": "Theme of Taqwa",
+  "sourceUrl": "https://islamicbooks.info/HomePage/Table-Nahjul Balaaghah.htm",
+  "slides": [
+    {
+      "key": "decks/theme-of-taqwa/001.webp",
+      "width": 1024,
+      "height": 768,
+      "text": "Slide 1 of Theme of Taqwa. Fixture slide text."
+    },
+    {
+      "key": "decks/theme-of-taqwa/002.webp",
+      "width": 1024,
+      "height": 768,
+      "text": "Slide 2 of Theme of Taqwa. Fixture slide text."
+    },
+    {
+      "key": "decks/theme-of-taqwa/003.webp",
+      "width": 1024,
+      "height": 768,
+      "text": "Slide 3 of Theme of Taqwa. Fixture slide text."
+    },
+    {
+      "key": "decks/theme-of-taqwa/004.webp",
+      "width": 1024,
+      "height": 768,
+      "text": "Slide 4 of Theme of Taqwa. Fixture slide text."
+    },
+    {
+      "key": "decks/theme-of-taqwa/005.webp",
+      "width": 1024,
+      "height": 768,
+      "text": "Slide 5 of Theme of Taqwa. Fixture slide text."
+    },
+    {
+      "key": "decks/theme-of-taqwa/006.webp",
+      "width": 1024,
+      "height": 768,
+      "text": "Slide 6 of Theme of Taqwa. Fixture slide text."
+    }
+  ],
+  "pdf": {
+    "key": "decks/theme-of-taqwa/theme-of-taqwa.pdf",
+    "bytes": 1234567
+  }
+}

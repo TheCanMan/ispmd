@@ -1,0 +1,11 @@
+{
+  "collection": "quizzes",
+  "slug": "iman-questions",
+  "title": "Iman: Multiple Choice Questions",
+  "author": "Dr. A. S. Hashim",
+  "lang": "en",
+  "order": 1,
+  "sourceUrl": "https://islamicbooks.info/QUE-Iman.pps",
+  "deck": "que-iman",
+  "quiz": "que-iman"
+}

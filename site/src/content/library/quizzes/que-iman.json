@@ -1,0 +1,74 @@
+{
+  "id": "que-iman",
+  "title": "Iman: Multiple Choice Questions",
+  "deck": "que-iman",
+  "sourceUrl": "https://islamicbooks.info/QUE-Iman.pps",
+  "questions": [
+    {
+      "prompt": "In the Arabic language, the Creator of everything is called:",
+      "choices": [
+        "Allah",
+        "Jibreel",
+        "Adam",
+        "Ibrahim"
+      ],
+      "answer": 0,
+      "slides": [
+        1
+      ]
+    },
+    {
+      "prompt": "Allah created the very first man, whose name was:",
+      "choices": [
+        "Nuh",
+        "Adam",
+        "Musa",
+        "Isa"
+      ],
+      "answer": 1,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "How many elements of the faith does the book Iman describe?",
+      "choices": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "answer": 3,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "The angels were created:",
+      "choices": [
+        "After the earth",
+        "After man",
+        "Before the universe",
+        "Along with the animals"
+      ],
+      "answer": 2,
+      "slides": [
+        2,
+        4
+      ]
+    },
+    {
+      "prompt": "Al-Qadr is about:",
+      "choices": [
+        "Man's freedom to choose",
+        "The Holy Books",
+        "The Day of Judgment",
+        "The angels"
+      ],
+      "answer": 0,
+      "slides": [
+        5
+      ]
+    }
+  ]
+}
