@@ -9,7 +9,7 @@
  * recitations), so they carry the source line and the link alone.
  */
 import Icon from '../Icon.astro';
-import { source, libraryCopy as c } from '../../data/library';
+import { source, isArabic, libraryCopy as c } from '../../data/library';
 
 interface Props {
   author?: string;
@@ -17,11 +17,17 @@ interface Props {
 }
 
 const { author, sourceUrl } = Astro.props;
+const authorArabic = author ? isArabic(author) : false;
 ---
 
 <aside class="lib-attribution" aria-label="Source" data-pagefind-ignore>
   <p class="t-small">
-    {author && <>{c.by} {author}. </>}{c.firstPublished} {source.site}.
+    {author && (
+      <>
+        {c.by} <span lang={authorArabic ? 'ar' : undefined} dir={authorArabic ? 'rtl' : undefined}>{author}</span>.{' '}
+      </>
+    )}
+    {c.firstPublished} {source.site}.
   </p>
   <p class="t-small">
     <a class="link" href={sourceUrl} rel="noopener noreferrer" target="_blank">

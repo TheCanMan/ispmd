@@ -8,7 +8,6 @@
  * feedback through a live region, then the next question; at the end a
  * score and a review of every answer, and a link to the original slides.
  */
-import Button from '../Button.astro';
 import { libraryCopy as c, type LibQuiz } from '../../data/library';
 
 interface Props {
@@ -55,9 +54,10 @@ const payload = JSON.stringify(questions.map((q) => ({ prompt: q.prompt, choices
       <p class="lib-quiz__feedback t-body" role="status" aria-live="polite" data-quiz-feedback></p>
 
       <div class="lib-quiz__actions">
-        <Button type="submit" variant="ghost">
+        {/* Plain buttons: Button.astro passes no data-* attributes through. */}
+        <button class="btn btn-ghost" type="submit">
           <span data-quiz-submit-label>{c.quizCheck}</span>
-        </Button>
+        </button>
       </div>
     </form>
 
@@ -66,7 +66,7 @@ const payload = JSON.stringify(questions.map((q) => ({ prompt: q.prompt, choices
       <h3 class="t-label">{c.quizReview}</h3>
       <ol class="lib-quiz__review" data-quiz-review></ol>
       <div class="lib-quiz__actions">
-        <Button type="button" variant="ghost" data-quiz-again>{c.quizAgain}</Button>
+        <button class="btn btn-ghost" type="button" data-quiz-again><span>{c.quizAgain}</span></button>
       </div>
     </div>
   </div>

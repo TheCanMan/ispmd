@@ -82,7 +82,8 @@ const description = d.summary ?? `${d.title}. ${c.by} ${d.author}. ${c.firstPubl
   {!single && sections.length > 0 && (
     <Section ground="paper" rhythm="sm" container="narrow">
       <h2 class="t-label work__label">{c.contents}</h2>
-      <div class="lib-list" data-stagger-vector>
+      {/* The sections carry their own text; the list of their titles is not a search excerpt. */}
+      <div class="lib-list" data-stagger-vector data-pagefind-ignore>
         {sections.map((s, i) => (
           <ListRow
             href={sectionPath(d.collection, d.slug, s.data.slug)}

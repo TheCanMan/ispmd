@@ -181,6 +181,12 @@
               border-color var(--dur-fast) var(--ease-out);
 }
 
+/* An Arabic contents entry keeps the rail's left edge; the text itself
+   still runs right to left. */
+.lib-contents__list a[dir="rtl"] {
+  text-align: left;
+}
+
 .lib-contents__list li[data-depth="3"] a {
   padding-inline-start: var(--s-6);
   color: var(--text-faint);
@@ -391,6 +397,40 @@
   border-block-end-color: var(--rule-strong);
 }
 
+/* Headerless tables arrive as <table><tbody> with rowspan cells: the book's
+   own device for a chapter's place in its part ("Basics of Faith" spanning
+   its six chapters). The spanning cell is set as a label in the display
+   face with a rule on its inner edge, so the block reads as the author's
+   signpost rather than a grid missing its header. */
+.lib-prose td[rowspan] {
+  font-family: var(--font-display);
+  font-variation-settings: var(--vf-ui-strong);
+  color: var(--text);
+  padding-inline-end: var(--s-5);
+  border-inline-end: var(--border-hair) solid var(--rule);
+  border-block-end: 0;
+}
+
+.lib-prose td + td {
+  padding-inline-start: var(--s-4);
+}
+
+.lib-prose tbody:first-child tr:first-child td {
+  border-block-start: var(--border-hair) solid var(--rule);
+}
+
+/* A headerless table is a device, not data: it takes the width of its
+   contents and sits at the start of the column. */
+.lib-prose table:not(:has(thead)) {
+  width: auto;
+  min-width: 50%;
+}
+
+.lib-prose td[rowspan] + td,
+.lib-prose tr:not(:first-child) td:not([rowspan]) {
+  padding-block: var(--s-2);
+}
+
 /* A source table wider than a phone scrolls inside its own box; the page
    never scrolls sideways (DESIGN.md 10). The wrapper is added by the reader
    script, so a table without JavaScript still renders - it just clips. */
@@ -476,6 +516,31 @@
   font-size: var(--fs-small);
   font-style: italic;
   color: var(--text-faint);
+}
+
+/* A chapter that opens with a pair (the Arabic word and its English
+   heading, capitals from the source) is opening with its epigraph. The
+   Arabic takes the display size, the English the subtitle role, and the
+   pair is ruled off below as a head, not as one more verse. */
+.lib-prose > .lib-pair:first-child {
+  padding-block: 0 var(--s-5);
+  margin-block-end: var(--s-2);
+  border-block-end-color: var(--rule);
+}
+
+.lib-prose > .lib-pair:first-child > p[lang="ar"] {
+  font-size: var(--fs-arabic);
+  line-height: var(--lh-arabic);
+}
+
+.lib-prose > .lib-pair:first-child > p:not([lang="ar"]) {
+  font-family: var(--font-display);
+  font-size: var(--fs-subtitle);
+  font-variation-settings: var(--vf-subtitle);
+  line-height: var(--lh-subtitle);
+  letter-spacing: var(--tr-subtitle);
+  color: var(--text);
+  align-self: end;
 }
 
 @media (min-width: 768px) {
@@ -1334,6 +1399,12 @@
   display: flex;
   flex-direction: column;
   gap: var(--s-4);
+}
+
+/* `hidden` must beat the flex display above, or the score shows at rest. */
+.lib-quiz__score[hidden],
+.lib-quiz__live form[hidden] {
+  display: none;
 }
 
 .lib-quiz__review li {
