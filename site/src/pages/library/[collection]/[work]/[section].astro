@@ -62,11 +62,11 @@ const w = work.data;
 const crumbs = [
   { label: c.title, href: libraryRoot },
   { label: col.data.title, href: collectionPath(w.collection), lang: titleLang(col.data.title) },
-  { label: w.title, href: workPath(w.collection, w.slug), lang: w.lang },
+  { label: w.title, href: workPath(w.collection, w.slug), lang: titleLang(w.title) },
 ];
 
 const link = (s?: typeof section) =>
-  s ? { title: s.data.title, href: sectionPath(w.collection, w.slug, s.data.slug), lang: s.data.lang } : undefined;
+  s ? { title: s.data.title, href: sectionPath(w.collection, w.slug, s.data.slug), lang: titleLang(s.data.title) } : undefined;
 
 const noun = w.collection === 'khutbas' ? 'Khutba' : w.collection === 'books' || w.collection === 'madhhabs' ? 'Chapter' : 'Section';
 const marker = `${noun} ${index + 1} of ${count}`;
@@ -78,7 +78,7 @@ const marker = `${noun} ${index + 1} of ${count}`;
   sourceUrl={d.sourceUrl}
   author={w.author}
 >
-  <LibraryHead slot="head" crumbs={crumbs} title={d.title} role="title" lang={d.lang} marker={marker} />
+  <LibraryHead slot="head" crumbs={crumbs} title={d.title} role="title" lang={titleLang(d.title)} marker={marker} />
 
   <Section ground="paper" rhythm="sm">
     <Reader section={section} prev={link(prev)} next={link(next)} />
