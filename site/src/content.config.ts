@@ -72,7 +72,7 @@ const collectionId = z.enum([
 
 const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'kebab-case ascii slug');
 const mediaKey = z.string().regex(/^[a-z0-9][a-z0-9/._-]*$/, 'R2 key: lowercase, no spaces');
-const sourceUrl = z.string().url().startsWith('https://islamicbooks.info/');
+const sourceUrl = z.url().startsWith('https://islamicbooks.info/');
 
 const audioRef = z.object({
   key: mediaKey,

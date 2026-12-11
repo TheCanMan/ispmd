@@ -1,0 +1,11 @@
+# Cloudflare Pages project config. Deployed from site/ (see
+# .github/workflows/deploy.yml): `wrangler pages deploy dist`.
+name = "ispmd"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-08-03"
+
+# Library media (audio, slide images, PDFs). Served same-origin by
+# functions/library/media/[[path]].ts. See LIBRARY.md "Media (R2)".
+[[r2_buckets]]
+binding = "LIBRARY_MEDIA"
+bucket_name = "ispmd-library"
