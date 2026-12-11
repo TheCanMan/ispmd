@@ -1,0 +1,84 @@
+---
+/**
+ * A collection index. `books` is the series table with filters; every
+ * other collection is a list of its works in the source's own order.
+ */
+import LibraryPage from '../../../components/library/LibraryPage.astro';
+import LibraryHead from '../../../components/library/LibraryHead.astro';
+import Section from '../../../components/Section.astro';
+import BookTable from '../../../components/library/BookTable.astro';
+import ListRow from '../../../components/library/ListRow.astro';
+import {
+  getLibraryCollections,
+  getWorks,
+  getSections,
+  libraryRoot,
+  workPath,
+  pad2,
+  source,
+  libraryCopy as c,
+} from '../../../data/library';
+
+export async function getStaticPaths() {
+  const collections = await getLibraryCollections();
+  return collections.map((col) => ({ params: { collection: col.data.id }, props: { col } }));
+}
+
+const { col } = Astro.props;
+const id = col.data.id;
+const works = await getWorks(id);
+const isBooks = id === 'books';
+const rtlTitle = id === 'articles-ar' || id === 'listen';
+
+/* A work with many sections says so in its meta line. */
+const sectionCounts = new Map<string, number>();
+if (col.data.kind === 'text') {
+  for (const w of works) sectionCounts.set(w.data.slug, (await getSections(id, w.data.slug)).length);
+}
+
+const metaFor = (w: (typeof works)[number]) => {
+  const m: string[] = [];
+  if (w.data.author !== source.author) m.push(w.data.author);
+  const n = sectionCounts.get(w.data.slug) ?? 0;
+  if (n > 1) m.push(`${n} sections`);
+  if (w.data.video?.length) m.push(`${w.data.video.length} ${w.data.video.length === 1 ? 'video' : 'videos'}`);
+  return m;
+};
+---
+
+<LibraryPage
+  title={`${col.data.title} - Library - Islamic School of Potomac`}
+  description={col.data.summary}
+  sourceUrl={col.data.sourceUrl}
+>
+  <LibraryHead
+    slot="head"
+    crumbs={[{ label: c.title, href: libraryRoot }]}
+    title={col.data.title}
+    lang={rtlTitle ? 'ar' : 'en'}
+  >
+    <p class="t-lead lib-head__lead">{col.data.summary}</p>
+  </LibraryHead>
+
+  <Section ground="paper" rhythm="sm" container={isBooks ? 'default' : 'narrow'}>
+    {
+      isBooks ? (
+        <BookTable books={works} />
+      ) : works.length === 0 ? (
+        <p class="t-body">{c.nothingHere}</p>
+      ) : (
+        <div class="lib-list" data-stagger-vector>
+          {works.map((w, i) => (
+            <ListRow
+              href={workPath(id, w.data.slug)}
+              title={w.data.title}
+              num={works.length > 1 ? pad2(i + 1) : undefined}
+              lang={w.data.lang}
+              meta={metaFor(w)}
+            />
+          ))}
+        </div>
+      )
+    }
+  </Section>
+</LibraryPage>

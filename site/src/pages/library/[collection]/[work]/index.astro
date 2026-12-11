@@ -1,0 +1,127 @@
+---
+/**
+ * A work page: title, author, metadata, contents. LIBRARY.md routes:
+ *
+ *   - a text work with several sections lists them;
+ *   - a single-section work renders its reader here directly;
+ *   - a quiz work is the interactive quiz;
+ *   - a slide work (slides, nahjul) is the slide viewer with PDF download;
+ *   - a listen work is its videos.
+ */
+import LibraryPage from '../../../../components/library/LibraryPage.astro';
+import LibraryHead from '../../../../components/library/LibraryHead.astro';
+import Section from '../../../../components/Section.astro';
+import ListRow from '../../../../components/library/ListRow.astro';
+import Reader from '../../../../components/library/Reader.astro';
+import SlideViewer from '../../../../components/library/SlideViewer.astro';
+import Quiz from '../../../../components/library/Quiz.astro';
+import VideoList from '../../../../components/library/VideoList.astro';
+import {
+  getLibraryCollections,
+  getWorks,
+  getSections,
+  getDeck,
+  getQuiz,
+  libraryRoot,
+  collectionPath,
+  sectionPath,
+  quizSlidesPath,
+  pad2,
+  source,
+  libraryCopy as c,
+} from '../../../../data/library';
+
+export async function getStaticPaths() {
+  const collections = await getLibraryCollections();
+  const works = await getWorks();
+  return works.map((work) => ({
+    params: { collection: work.data.collection, work: work.data.slug },
+    props: { work, col: collections.find((k) => k.data.id === work.data.collection)! },
+  }));
+}
+
+const { work, col } = Astro.props;
+const d = work.data;
+const sections = col.data.kind === 'text' ? await getSections(d.collection, d.slug) : [];
+const deck = d.deck ? await getDeck(d.deck) : undefined;
+const quiz = d.quiz ? await getQuiz(d.quiz) : undefined;
+const single = sections.length === 1 ? sections[0] : undefined;
+
+const crumbs = [
+  { label: c.title, href: libraryRoot },
+  { label: col.data.title, href: collectionPath(d.collection), lang: (d.collection === 'articles-ar' || d.collection === 'listen' ? 'ar' : 'en') as 'en' | 'ar' },
+];
+
+const marker = d.number ? `Book ${d.number} of 20` : undefined;
+const description = d.summary ?? `${d.title}. ${c.by} ${d.author}. ${c.firstPublished} ${source.site}.`;
+---
+
+<LibraryPage
+  title={`${d.title} - Library - Islamic School of Potomac`}
+  description={description}
+  sourceUrl={d.sourceUrl}
+  author={d.author}
+>
+  <LibraryHead slot="head" crumbs={crumbs} title={d.title} lang={d.lang} marker={marker}>
+    <dl class="lib-meta">
+      <div><dt>{c.by}</dt><dd>{d.author}</dd></div>
+      {d.level && <div><dt>{c.level}</dt><dd>{d.level}</dd></div>}
+      {d.subject && <div><dt>{c.subject}</dt><dd>{d.subject}</dd></div>}
+      {d.perspective && <div><dt>{c.perspective}</dt><dd>{d.perspective}</dd></div>}
+    </dl>
+    {d.summary && <p class="t-lead lib-head__lead">{d.summary}</p>}
+  </LibraryHead>
+
+  {single && (
+    <Section ground="paper" rhythm="sm">
+      <Reader section={single} />
+    </Section>
+  )}
+
+  {!single && sections.length > 0 && (
+    <Section ground="paper" rhythm="sm" container="narrow">
+      <h2 class="t-label work__label">{c.contents}</h2>
+      <div class="lib-list" data-stagger-vector>
+        {sections.map((s, i) => (
+          <ListRow
+            href={sectionPath(d.collection, d.slug, s.data.slug)}
+            title={s.data.title}
+            num={pad2(i + 1)}
+            lang={s.data.lang}
+            meta={s.data.audio?.length ? [c.listen] : []}
+          />
+        ))}
+      </div>
+    </Section>
+  )}
+
+  {quiz && deck && (
+    <Section ground="paper" rhythm="sm">
+      <Quiz quiz={quiz} slidesHref={quizSlidesPath(d.slug)} />
+    </Section>
+  )}
+
+  {!quiz && deck && (
+    <Section ground="paper" rhythm="sm">
+      <SlideViewer deck={deck} />
+    </Section>
+  )}
+
+  {d.video && d.video.length > 0 && (
+    <Section ground="paper" rhythm="sm" container="narrow">
+      <VideoList videos={d.video} />
+    </Section>
+  )}
+
+  {!single && sections.length === 0 && !deck && !d.video?.length && (
+    <Section ground="paper" rhythm="sm" container="narrow">
+      <p class="t-body">{c.nothingHere}</p>
+    </Section>
+  )}
+</LibraryPage>
+
+<style>
+  .work__label {
+    margin-block-end: var(--s-4);
+  }
+</style>
