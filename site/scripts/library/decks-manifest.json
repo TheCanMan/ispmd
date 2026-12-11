@@ -1,0 +1,1128 @@
+{
+  "generatedAt": "2026-12-11T18:42:14.466Z",
+  "counts": {
+    "quizzes": 39,
+    "slides": 74,
+    "nahjul": 28,
+    "orphans": 10,
+    "missingFile": 2,
+    "crossListed": 6
+  },
+  "quizzes": [
+    {
+      "id": "que-iman-1",
+      "title": "Questions, Iman, Part #1",
+      "order": 1,
+      "sourceUrl": "https://islamicbooks.info/QUE-Iman-1.pps",
+      "file": "QUE-Iman-1.pps"
+    },
+    {
+      "id": "que-iman-2",
+      "title": "Questions, Iman, Part #2",
+      "order": 2,
+      "sourceUrl": "https://islamicbooks.info/QUE-Iman-2.pps",
+      "file": "QUE-Iman-2.pps"
+    },
+    {
+      "id": "que-iman-3",
+      "title": "Questions, Iman, Part #3",
+      "order": 3,
+      "sourceUrl": "https://islamicbooks.info/QUE-Iman-3.pps",
+      "file": "QUE-Iman-3.pps"
+    },
+    {
+      "id": "que-iman-4",
+      "title": "Questions, Iman, Part #4",
+      "order": 4,
+      "sourceUrl": "https://islamicbooks.info/QUE-Iman-4.pps",
+      "file": "QUE-Iman-4.pps"
+    },
+    {
+      "id": "que-iman-5",
+      "title": "Questions, Iman, Part #5",
+      "order": 5,
+      "sourceUrl": "https://islamicbooks.info/QUE-Iman-5.pps",
+      "file": "QUE-Iman-5.pps"
+    },
+    {
+      "id": "que-muhammad-one-1",
+      "title": "Questions, Muhammad, Part #1",
+      "order": 6,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad-One-1.pps",
+      "file": "QUE-Muhammad-One-1.pps"
+    },
+    {
+      "id": "que-muhammad-one-2",
+      "title": "Questions, Muhammad, Part #2",
+      "order": 7,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad-One-2.pps",
+      "file": "QUE-Muhammad-One-2.pps"
+    },
+    {
+      "id": "que-muhammad-one-3",
+      "title": "Questions, Muhammad, Part #3",
+      "order": 8,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad-One-3.pps",
+      "file": "QUE-Muhammad-One-3.pps"
+    },
+    {
+      "id": "que-muhammad-one-4",
+      "title": "Questions, Muhammad, Part #4",
+      "order": 9,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad-One-4.pps",
+      "file": "QUE-Muhammad-One-4.pps"
+    },
+    {
+      "id": "que-muhammad-one-5",
+      "title": "Questions, Muhammad, Part #5",
+      "order": 10,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad-One-5.pps",
+      "file": "QUE-Muhammad-One-5.pps"
+    },
+    {
+      "id": "que-khulafaa-abu-bakr",
+      "title": "Questions, Khulafaa, Abu Bakr (r)",
+      "order": 11,
+      "sourceUrl": "https://islamicbooks.info/QUE-Khulafaa,%20Abu%20Bakr.pps",
+      "file": "QUE-Khulafaa, Abu Bakr.pps"
+    },
+    {
+      "id": "que-khulafaa-omar",
+      "title": "Questions, Khulafaa, Omar (r)",
+      "order": 12,
+      "sourceUrl": "https://islamicbooks.info/QUE-Khulafaa,%20Omar.pps",
+      "file": "QUE-Khulafaa, Omar.pps"
+    },
+    {
+      "id": "que-khulafaa-uthman",
+      "title": "Questions, Khulafaa, Uthman (r)",
+      "order": 13,
+      "sourceUrl": "https://islamicbooks.info/QUE-Khulafaa,%20Uthman.pps",
+      "file": "QUE-Khulafaa, Uthman.pps"
+    },
+    {
+      "id": "que-khulafaa-ali",
+      "title": "Questions, Khulafaa, Ali (a.s.)",
+      "order": 14,
+      "sourceUrl": "https://islamicbooks.info/QUE-Khulafaa,%20Ali.pps",
+      "file": "QUE-Khulafaa, Ali.pps"
+    },
+    {
+      "id": "que-muhammads-teaching-by-ahlul-bayt-part-1",
+      "title": "Muhammad's Teaching by Ahlul Bayt, #1",
+      "order": 15,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad's%20teaching%20by%20Ahlul%20Bayt,%20Part%201.pps",
+      "file": "QUE-Muhammad's teaching by Ahlul Bayt, Part 1.pps"
+    },
+    {
+      "id": "que-muhammads-teaching-by-ahlul-bayt-part-2",
+      "title": "Muhammad's Teaching by Ahlul Bayt, #2",
+      "order": 16,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad's%20teaching%20by%20Ahlul%20Bayt,%20Part%202.pps",
+      "file": "QUE-Muhammad's teaching by Ahlul Bayt, Part 2.pps"
+    },
+    {
+      "id": "que-muhammads-teaching-by-ahlul-bayt-part-3",
+      "title": "Muhammad's Teaching by Ahlul Bayt, #3",
+      "order": 17,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad's%20teaching%20by%20Ahlul%20Bayt,%20Part%203.pps",
+      "file": "QUE-Muhammad's teaching by Ahlul Bayt, Part 3.pps"
+    },
+    {
+      "id": "que-muhammads-teaching-by-ahlul-bayt-part-4",
+      "title": "Muhammad's Teaching by Ahlul Bayt, #4",
+      "order": 18,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad's%20teaching%20by%20Ahlul%20Bayt,%20Part%204.pps",
+      "file": "QUE-Muhammad's teaching by Ahlul Bayt, Part 4.pps"
+    },
+    {
+      "id": "que-muhammads-teaching-by-ahlul-bayt-part-6-10",
+      "title": "Muhammad's Teaching by Ahlul Bayt, #5",
+      "order": 19,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad's%20teaching%20by%20Ahlul%20Bayt,%20Part%206%20(10).pps",
+      "file": "QUE-Muhammad's teaching by Ahlul Bayt, Part 6 (10).pps"
+    },
+    {
+      "id": "que-ibadat-1",
+      "title": "Questions, Ibadat, Part #1",
+      "order": 20,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ibadat-1.pps",
+      "file": "QUE-Ibadat-1.pps"
+    },
+    {
+      "id": "que-ibadat-2",
+      "title": "Questions, Ibadat, Part #2",
+      "order": 21,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ibadat-2.pps",
+      "file": "QUE-Ibadat-2.pps"
+    },
+    {
+      "id": "que-ibadat-3",
+      "title": "Questions, Ibadat, Part #3",
+      "order": 22,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ibadat-3.pps",
+      "file": "QUE-Ibadat-3.pps"
+    },
+    {
+      "id": "que-ibadat-4",
+      "title": "Questions, Ibadat, Part #4",
+      "order": 23,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ibadat-4.pps",
+      "file": "QUE-Ibadat-4.pps"
+    },
+    {
+      "id": "que-ibadat-5",
+      "title": "Questions, Ibadat, Part #5",
+      "order": 24,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ibadat-5.pps",
+      "file": "QUE-Ibadat-5.pps"
+    },
+    {
+      "id": "que-muhammad-two-1",
+      "title": "Questions, Muhammad, Part #6",
+      "order": 25,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad-Two-1.pps",
+      "file": "QUE-Muhammad-Two-1.pps"
+    },
+    {
+      "id": "que-muhammad-two-2",
+      "title": "Questions, Muhammad, Part #7",
+      "order": 26,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad-Two-2.pps",
+      "file": "QUE-Muhammad-Two-2.pps"
+    },
+    {
+      "id": "que-muhammad-two-3",
+      "title": "Questions, Muhammad, Part #8",
+      "order": 27,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad-Two-3.pps",
+      "file": "QUE-Muhammad-Two-3.pps"
+    },
+    {
+      "id": "que-muhammad-two-4",
+      "title": "Questions, Muhammad, Part #9",
+      "order": 28,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad-Two-4.pps",
+      "file": "QUE-Muhammad-Two-4.pps"
+    },
+    {
+      "id": "que-muhammad-two-5",
+      "title": "Questions, Muhammad, Part #10",
+      "order": 29,
+      "sourceUrl": "https://islamicbooks.info/QUE-Muhammad-Two-5.pps",
+      "file": "QUE-Muhammad-Two-5.pps"
+    },
+    {
+      "id": "que-ethics-part-1",
+      "title": "Questions, Ethics and Hadith, Part #1",
+      "order": 30,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ethics-Part%201.pps",
+      "file": "QUE-Ethics-Part 1.pps"
+    },
+    {
+      "id": "que-ethics-part-2",
+      "title": "Questions, Ethics and Hadith, Part #2",
+      "order": 31,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ethics-Part%202.pps",
+      "file": "QUE-Ethics-Part 2.pps"
+    },
+    {
+      "id": "que-ethics-part-3",
+      "title": "Questions, Ethics and Hadith, Part #3",
+      "order": 32,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ethics-Part%203.pps",
+      "file": "QUE-Ethics-Part 3.pps"
+    },
+    {
+      "id": "que-ethics-part-4",
+      "title": "Questions, Ethics and Hadith, Part #4",
+      "order": 33,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ethics-Part%204.pps",
+      "file": "QUE-Ethics-Part 4.pps"
+    },
+    {
+      "id": "que-ali-hasan-husain-part-1",
+      "title": "Ali, Al-Hasan, and Al-Husain, #1",
+      "order": 34,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ali-Hasan-Husain,%20Part%201.pps",
+      "file": "QUE-Ali-Hasan-Husain, Part 1.pps"
+    },
+    {
+      "id": "que-ali-hasan-husain-part-2",
+      "title": "Ali, Al-Hasan, and Al-Husain, #2",
+      "order": 35,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ali-Hasan-Husain,%20Part%202.pps",
+      "file": "QUE-Ali-Hasan-Husain, Part 2.pps"
+    },
+    {
+      "id": "que-ali-hasan-husain-part-3",
+      "title": "Ali, Al-Hasan, and Al-Husain, #3",
+      "order": 36,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ali-Hasan-Husain,%20Part%203.pps",
+      "file": "QUE-Ali-Hasan-Husain, Part 3.pps"
+    },
+    {
+      "id": "que-ali-hasan-husain-part-4",
+      "title": "Ali, Al-Hasan, and Al-Husain, #4",
+      "order": 37,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ali-Hasan-Husain,%20Part%204.pps",
+      "file": "QUE-Ali-Hasan-Husain, Part 4.pps"
+    },
+    {
+      "id": "que-ali-hasan-husain-part-5",
+      "title": "Ali, Al-Hasan, and Al-Husain, #5",
+      "order": 38,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ali-Hasan-Husain,%20Part%205.pps",
+      "file": "QUE-Ali-Hasan-Husain, Part 5.pps"
+    },
+    {
+      "id": "que-ali-hasan-husain-part-6",
+      "title": "Ali, Al-Hasan, and Al-Husain, #6",
+      "order": 39,
+      "sourceUrl": "https://islamicbooks.info/QUE-Ali-Hasan-Husain,%20Part%206.pps",
+      "file": "QUE-Ali-Hasan-Husain, Part 6.pps"
+    }
+  ],
+  "slides": [
+    {
+      "id": "muhammad-internet",
+      "title": "Muhammad-Writers",
+      "order": 1,
+      "sourceUrl": "https://islamicbooks.info/Muhammad-Internet.pps",
+      "file": "Muhammad-Internet.pps"
+    },
+    {
+      "id": "haj-2",
+      "title": "Haj (Pilgrimage)",
+      "order": 2,
+      "sourceUrl": "https://islamicbooks.info/Haj-2.pps",
+      "file": "Haj-2.pps"
+    },
+    {
+      "id": "muhammad-one",
+      "title": "Muhammad Vol. One",
+      "order": 3,
+      "sourceUrl": "https://islamicbooks.info/Muhammad-One.pps",
+      "file": "Muhammad-One.pps"
+    },
+    {
+      "id": "mecca-pictures-old",
+      "title": "Mecca Old pictures",
+      "order": 4,
+      "sourceUrl": "https://islamicbooks.info/Mecca-Pictures-Old.pps",
+      "file": "Mecca-Pictures-Old.pps"
+    },
+    {
+      "id": "muhammad-two",
+      "title": "Muhammad Vol. Two",
+      "order": 5,
+      "sourceUrl": "https://islamicbooks.info/Muhammad-two.pps",
+      "file": "Muhammad-two.pps"
+    },
+    {
+      "id": "muhammad-advent",
+      "title": "Advent of Prophethood",
+      "order": 6,
+      "sourceUrl": "https://islamicbooks.info/Muhammad-Advent.pps",
+      "file": "Muhammad-Advent.pps"
+    },
+    {
+      "id": "muhammadi-anecdotes-and-sayings-1",
+      "title": "Muhammad-Anecdotes and Hadith #1",
+      "order": 7,
+      "sourceUrl": "https://islamicbooks.info/Muhammadi-Anecdotes%20and%20Sayings-1.pps",
+      "file": "Muhammadi-Anecdotes and Sayings-1.pps"
+    },
+    {
+      "id": "dua",
+      "title": "Du'aa",
+      "order": 8,
+      "sourceUrl": "https://islamicbooks.info/Dua......pps",
+      "file": "Dua......pps"
+    },
+    {
+      "id": "nahjul-muhammad",
+      "title": "Ali about Muhammad",
+      "order": 9,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Muhammad.pps",
+      "file": "Nahjul-Muhammad.pps"
+    },
+    {
+      "id": "arabiccaligraphy-part1-december10th2009-blocked",
+      "title": "Arabic Caligraphy",
+      "order": 10,
+      "sourceUrl": "https://islamicbooks.info/ARABICCALIGRAPHY-part1-December10th2009-blocked.pps",
+      "file": "ARABICCALIGRAPHY-part1-December10th2009-blocked.pps"
+    },
+    {
+      "id": "nahjul-muhammad-mission",
+      "title": "Ali about Muhammad's Mission",
+      "order": 11,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Muhammad-Mission.pps",
+      "file": "Nahjul-Muhammad-Mission.pps"
+    },
+    {
+      "id": "identity-shia-version",
+      "title": "Identity-Shi'a Version",
+      "order": 12,
+      "sourceUrl": "https://islamicbooks.info/Identity-Shi'a%20Version.pps",
+      "file": "Identity-Shi'a Version.pps"
+    },
+    {
+      "id": "muhammadi-about-ahlul-bayt",
+      "title": "Muhammad about Ahlul Bayt",
+      "order": 13,
+      "sourceUrl": "https://islamicbooks.info/Muhammadi-About%20Ahlul%20Bayt.pps",
+      "file": "Muhammadi-About Ahlul Bayt.pps"
+    },
+    {
+      "id": "identity-sunni-version",
+      "title": "Identity-Sunni Version",
+      "order": 14,
+      "sourceUrl": "https://islamicbooks.info/Identity-Sunni%20Version.pps",
+      "file": "Identity-Sunni Version.pps"
+    },
+    {
+      "id": "quran-about-ahlul-bayt",
+      "title": "The Quran about Ahlul Bayt",
+      "order": 15,
+      "sourceUrl": "https://islamicbooks.info/Quran%20-About%20Ahlul%20Bayt.pps",
+      "file": "Quran -About Ahlul Bayt.pps"
+    },
+    {
+      "id": "secular-islam-2",
+      "title": "A Man Changes Society",
+      "order": 16,
+      "sourceUrl": "https://islamicbooks.info/Secular-Islam-2.pps",
+      "file": "Secular-Islam-2.pps"
+    },
+    {
+      "id": "nahjul-ahlul-bayt",
+      "title": "Ali about Ahlul Bayt",
+      "order": 17,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Ahlul-Bayt.pps",
+      "file": "Nahjul-Ahlul-Bayt.pps"
+    },
+    {
+      "id": "development-of-islamic-schools-of-thought-one",
+      "title": "Evolution of Madh'habs",
+      "order": 18,
+      "sourceUrl": "https://islamicbooks.info/Development%20of%20%20Islamic%20Schools%20of%20Thought-One.pps",
+      "file": "Development of  Islamic Schools of Thought-One.pps"
+    },
+    {
+      "id": "akram-1-muhammad",
+      "title": "Muhammad and Planning Methodology",
+      "order": 19,
+      "sourceUrl": "https://islamicbooks.info/Akram-1-Muhammad.pps",
+      "file": "Akram-1-Muhammad.pps"
+    },
+    {
+      "id": "ali-1",
+      "title": "Ali Vol. One",
+      "order": 21,
+      "sourceUrl": "https://islamicbooks.info/Ali-1.pps",
+      "file": "Ali-1.pps"
+    },
+    {
+      "id": "hadith-sunni",
+      "title": "Hadith Collection, Sunni",
+      "order": 22,
+      "sourceUrl": "https://islamicbooks.info/Hadith-Sunni.pps",
+      "file": "Hadith-Sunni.pps"
+    },
+    {
+      "id": "ali-2",
+      "title": "Ali Vol. Two",
+      "order": 23,
+      "sourceUrl": "https://islamicbooks.info/Ali-2.pps",
+      "file": "Ali-2.pps"
+    },
+    {
+      "id": "hadith-shia",
+      "title": "Hadith Collection, Shi'a",
+      "order": 24,
+      "sourceUrl": "https://islamicbooks.info/Hadith-Shi'a.pps",
+      "file": "Hadith-Shi'a.pps"
+    },
+    {
+      "id": "ali-anecdotes-and-sayings-1",
+      "title": "Ali-Anecdotes and Sayings #1",
+      "order": 25,
+      "sourceUrl": "https://islamicbooks.info/Ali-Anecdotes%20and%20Sayings-1.pps",
+      "file": "Ali-Anecdotes and Sayings-1.pps"
+    },
+    {
+      "id": "islam",
+      "title": "Basics of Islam",
+      "order": 26,
+      "sourceUrl": "https://islamicbooks.info/Islam.pps",
+      "file": "Islam.pps"
+    },
+    {
+      "id": "read-quran",
+      "title": "Read the Quran",
+      "order": 27,
+      "sourceUrl": "https://islamicbooks.info/Read%20Quran.pps",
+      "file": "Read Quran.pps"
+    },
+    {
+      "id": "what-is-nahjul-balaaghah",
+      "title": "Ali's Nahjul Balaaghah",
+      "order": 28,
+      "sourceUrl": "https://islamicbooks.info/What%20is%20Nahjul%20Balaaghah.pps",
+      "file": "What is Nahjul Balaaghah.pps"
+    },
+    {
+      "id": "quran-miracles",
+      "title": "The Quran and Scientists",
+      "order": 29,
+      "sourceUrl": "https://islamicbooks.info/Quran-Miracles.pps",
+      "file": "Quran-Miracles.pps"
+    },
+    {
+      "id": "nahjul-benu-umayya",
+      "title": "Ali about Benu Umayya",
+      "order": 30,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Benu%20Umayya.pps",
+      "file": "Nahjul-Benu Umayya.pps"
+    },
+    {
+      "id": "wonders-of-micro-macrocosm",
+      "title": "Wonders of Micro-Macrocosm.",
+      "order": 31,
+      "sourceUrl": "https://islamicbooks.info/Wonders%20of%20Micro-Macrocosm.pps",
+      "file": "Wonders of Micro-Macrocosm.pps"
+    },
+    {
+      "id": "nahjul-selections",
+      "title": "Selections from Nahjul Balaaghah",
+      "order": 32,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Selections.pps",
+      "file": "Nahjul-Selections.pps"
+    },
+    {
+      "id": "fascinatingfinal",
+      "title": "Wonders: Fascinating Final",
+      "order": 33,
+      "sourceUrl": "https://islamicbooks.info/fascinatingfinal.pps",
+      "file": "fascinatingfinal.pps"
+    },
+    {
+      "id": "fatima",
+      "title": "Fatima",
+      "order": 34,
+      "sourceUrl": "https://islamicbooks.info/Fatima.pps",
+      "file": "Fatima.pps"
+    },
+    {
+      "id": "burj-dubai-bi-e",
+      "title": "Tallest Building in the World",
+      "order": 35,
+      "sourceUrl": "https://islamicbooks.info/Burj%20Dubai.bi.e.pps",
+      "file": "Burj Dubai.bi.e.pps"
+    },
+    {
+      "id": "fatima-says",
+      "title": "Fatima Speaks out",
+      "order": 36,
+      "sourceUrl": "https://islamicbooks.info/Fatima-Says.pps",
+      "file": "Fatima-Says.pps"
+    },
+    {
+      "id": "statistics-about-muslims",
+      "title": "Statistics: Muslims in USA",
+      "order": 37,
+      "sourceUrl": "https://islamicbooks.info/Statistics%20about%20Muslims.pps",
+      "file": "Statistics about Muslims.pps"
+    },
+    {
+      "id": "fatima-in-focus",
+      "title": "Fatima in Focus",
+      "order": 38,
+      "sourceUrl": "https://islamicbooks.info/Fatima%20in%20Focus.pps",
+      "file": "Fatima in Focus.pps"
+    },
+    {
+      "id": "convert-2",
+      "title": "7,803 Converts to Islam",
+      "order": 39,
+      "sourceUrl": "https://islamicbooks.info/Convert-2.pps",
+      "file": "Convert-2.pps"
+    },
+    {
+      "id": "al-hasan",
+      "title": "Al-Hasan",
+      "order": 40,
+      "sourceUrl": "https://islamicbooks.info/Al-Hasan.pps",
+      "file": "Al-Hasan.pps"
+    },
+    {
+      "id": "iraq-widows-and-orphans",
+      "title": "Iraq: Widows and Orphans",
+      "order": 41,
+      "sourceUrl": "https://islamicbooks.info/Iraq-Widows%20and%20Orphans.pps",
+      "file": "Iraq-Widows and Orphans.pps"
+    },
+    {
+      "id": "al-hasan-anecdotes-and-sayings",
+      "title": "Al-Hasan-Anecdotes and Sayings",
+      "order": 42,
+      "sourceUrl": "https://islamicbooks.info/Al-Hasan-Anecdotes%20and%20Sayings.pps",
+      "file": "Al-Hasan-Anecdotes and Sayings.pps"
+    },
+    {
+      "id": "iec-medical-clinic",
+      "title": "IEC Medical Clinic",
+      "order": 43,
+      "sourceUrl": "https://islamicbooks.info/IEC-Medical%20Clinic.pps",
+      "file": "IEC-Medical Clinic.pps"
+    },
+    {
+      "id": "al-husain",
+      "title": "Al-Husain up to Imamah",
+      "order": 44,
+      "sourceUrl": "https://islamicbooks.info/Al-Husain.pps",
+      "file": "Al-Husain.pps"
+    },
+    {
+      "id": "mcc-clinic-for-asif",
+      "title": "MCC Medical Clinic",
+      "order": 45,
+      "sourceUrl": "https://islamicbooks.info/MCC-Clinic-for%20Asif.pps",
+      "file": "MCC-Clinic-for Asif.pps"
+    },
+    {
+      "id": "al-husain-anecdotes-and-sayings",
+      "title": "Al-Husain-Anecdotes and Sayings",
+      "order": 46,
+      "sourceUrl": "https://islamicbooks.info/Al-Husain-Anecdotes%20and%20Sayings.pps",
+      "file": "Al-Husain-Anecdotes and Sayings.pps"
+    },
+    {
+      "id": "iraq-dilemma",
+      "title": "Iraq-Dilemma",
+      "order": 47,
+      "sourceUrl": "https://islamicbooks.info/Iraq-Dilemma.pps",
+      "file": "Iraq-Dilemma.pps"
+    },
+    {
+      "id": "al-husain-to-karbala",
+      "title": "Al-Husain to Karbala",
+      "order": 48,
+      "sourceUrl": "https://islamicbooks.info/Al-Husain-To-Karbala.pps",
+      "file": "Al-Husain-To-Karbala.pps"
+    },
+    {
+      "id": "islam-karbala-aftermath-lecture",
+      "title": "Karbala Aftermath",
+      "order": 49,
+      "sourceUrl": "https://islamicbooks.info/Islam-Karbala-Aftermath-Lecture.pps",
+      "file": "Islam-Karbala-Aftermath-Lecture.pps"
+    },
+    {
+      "id": "islam-karbala-idara-jafaria-lecture",
+      "title": "Husain's Mission",
+      "order": 50,
+      "sourceUrl": "https://islamicbooks.info/Islam-Karbala-Idara-Jafaria-Lecture.pps",
+      "file": "Islam-Karbala-Idara-Jafaria-Lecture.pps"
+    },
+    {
+      "id": "quizes-about-karbala",
+      "title": "Quizzes about Karbala",
+      "order": 51,
+      "sourceUrl": "https://islamicbooks.info/Quizes%20about%20Karbala.pps",
+      "file": "Quizes about Karbala.pps"
+    },
+    {
+      "id": "husain-and-western-writers",
+      "title": "Husain Du'aa and Western Writers",
+      "order": 52,
+      "sourceUrl": "https://islamicbooks.info/Husain%20and%20Western%20Writers.pps",
+      "file": "Husain and Western Writers.pps"
+    },
+    {
+      "id": "ashura-zayd",
+      "title": "Ashuraa, Slides",
+      "order": 53,
+      "sourceUrl": "https://islamicbooks.info/Ashura-Zayd.pps",
+      "file": "Ashura-Zayd.pps"
+    },
+    {
+      "id": "ashuraa-and-valor",
+      "title": "Ashuraa and Men of Valor",
+      "order": 54,
+      "sourceUrl": "https://islamicbooks.info/Ashuraa%20and%20Valor.pps",
+      "file": "Ashuraa and Valor.pps"
+    },
+    {
+      "id": "ashuraa-and-statistics",
+      "title": "Ashuraa and Statistics",
+      "order": 55,
+      "sourceUrl": "https://islamicbooks.info/Ashuraa%20and%20Statistics.pps",
+      "file": "Ashuraa and Statistics.pps"
+    },
+    {
+      "id": "zainul-abideen-and-ashuraa",
+      "title": "Ashuraa Lives on",
+      "order": 56,
+      "sourceUrl": "https://islamicbooks.info/Zainul%20Abideen%20and%20Ashuraa.pps",
+      "file": "Zainul Abideen and Ashuraa.pps"
+    },
+    {
+      "id": "al-husains-shrine-and-locations",
+      "title": "Ashuraa, Shrine and Sites",
+      "order": 57,
+      "sourceUrl": "https://islamicbooks.info/Al-Husain's%20Shrine%20and%20Locations.pps",
+      "file": "Al-Husain's Shrine and Locations.pps"
+    },
+    {
+      "id": "zainab-sister-of-husain",
+      "title": "Zainab daughter of Ali",
+      "order": 58,
+      "sourceUrl": "https://islamicbooks.info/Zainab-Sister%20of%20Husain.pps",
+      "file": "Zainab-Sister of Husain.pps"
+    },
+    {
+      "id": "zainul-abideen",
+      "title": "Zainul Abideen",
+      "order": 59,
+      "sourceUrl": "https://islamicbooks.info/Zainul%20Abideen.pps",
+      "file": "Zainul Abideen.pps"
+    },
+    {
+      "id": "zainul-abideen-anecdotes-and-sayings",
+      "title": "Zainul Abideen: Anecdotes and Sayings",
+      "order": 60,
+      "sourceUrl": "https://islamicbooks.info/Zainul%20Abideen-Anecdotes%20and%20Sayings.pps",
+      "file": "Zainul Abideen-Anecdotes and Sayings.pps"
+    },
+    {
+      "id": "al-baaqir",
+      "title": "Al-Baaqir",
+      "order": 61,
+      "sourceUrl": "https://islamicbooks.info/Al-Baaqir.pps",
+      "file": "Al-Baaqir.pps"
+    },
+    {
+      "id": "al-baaqir-anecdotes-and-sayings",
+      "title": "Al-Baaqir: Anecdotes and Sayings",
+      "order": 62,
+      "sourceUrl": "https://islamicbooks.info/Al-Baaqir%20Anecdotes%20and%20Sayings.pps",
+      "file": "Al-Baaqir Anecdotes and Sayings.pps"
+    },
+    {
+      "id": "al-saadiq",
+      "title": "Al-Saadiq",
+      "order": 63,
+      "sourceUrl": "https://islamicbooks.info/Al-Saadiq.pps",
+      "file": "Al-Saadiq.pps"
+    },
+    {
+      "id": "al-saadiq-anecdotes-and-sayings",
+      "title": "Al-Saadiq: Anecdotes and Sayings #1",
+      "order": 64,
+      "sourceUrl": "https://islamicbooks.info/Al-Saadiq%20Anecdotes%20and%20Sayings.pps",
+      "file": "Al-Saadiq Anecdotes and Sayings.pps"
+    },
+    {
+      "id": "al-saadiq-anecdotes-and-sayings-2",
+      "title": "Al-Saadiq: Anecdotes and Sayings #2",
+      "order": 65,
+      "sourceUrl": "https://islamicbooks.info/Al-Saadiq%20Anecdotes%20and%20Sayings-2.pps",
+      "file": "Al-Saadiq Anecdotes and Sayings-2.pps"
+    },
+    {
+      "id": "al-kadhim",
+      "title": "Al-Kadhim",
+      "order": 66,
+      "sourceUrl": "https://islamicbooks.info/Al-Kadhim.pps",
+      "file": "Al-Kadhim.pps"
+    },
+    {
+      "id": "al-kadhim-anecdotes-and-sayings",
+      "title": "Al-Kadhim: Anecdotes and Sayings",
+      "order": 67,
+      "sourceUrl": "https://islamicbooks.info/Al-Kadhim-Anecdotes%20and%20Sayings.pps",
+      "file": "Al-Kadhim-Anecdotes and Sayings.pps"
+    },
+    {
+      "id": "al-ridha",
+      "title": "Al-Ridha",
+      "order": 68,
+      "sourceUrl": "https://islamicbooks.info/Al-Ridha.pps",
+      "file": "Al-Ridha.pps"
+    },
+    {
+      "id": "al-ridha-anecdots-and-sayings",
+      "title": "Al-Ridha: Anecdotes and Sayings",
+      "order": 69,
+      "sourceUrl": "https://islamicbooks.info/Al-Ridha%20Anecdots%20and%20Sayings.pps",
+      "file": "Al-Ridha Anecdots and Sayings.pps"
+    },
+    {
+      "id": "al-jawaad",
+      "title": "Al-Jawaad",
+      "order": 70,
+      "sourceUrl": "https://islamicbooks.info/Al-Jawaad.pps",
+      "file": "Al-Jawaad.pps"
+    },
+    {
+      "id": "al-jawaad-anecdotes-and-sayings",
+      "title": "Al-Jawaad: Anecdotes and Sayings",
+      "order": 71,
+      "sourceUrl": "https://islamicbooks.info/Al-Jawaad-Anecdotes%20and%20Sayings.pps",
+      "file": "Al-Jawaad-Anecdotes and Sayings.pps"
+    },
+    {
+      "id": "al-haadi",
+      "title": "Al-Haadi",
+      "order": 72,
+      "sourceUrl": "https://islamicbooks.info/Al-Haadi.pps",
+      "file": "Al-Haadi.pps"
+    },
+    {
+      "id": "al-haadi-anecvdotes-and-sayings",
+      "title": "Al-Haadi: Anecdotes and Sayings",
+      "order": 73,
+      "sourceUrl": "https://islamicbooks.info/Al-Haadi-Anecvdotes%20and%20Sayings.pps",
+      "file": "Al-Haadi-Anecvdotes and Sayings.pps"
+    },
+    {
+      "id": "al-askari-anecdotes-and-sayings",
+      "title": "Al-Askari: Anecdotes and Sayings",
+      "order": 74,
+      "sourceUrl": "https://islamicbooks.info/Al-Askari-Anecdotes%20and%20Sayings.pps",
+      "file": "Al-Askari-Anecdotes and Sayings.pps"
+    },
+    {
+      "id": "al-mahdi",
+      "title": "Al-Mahdi",
+      "order": 75,
+      "sourceUrl": "https://islamicbooks.info/Al-Mahdi.pps",
+      "file": "Al-Mahdi.pps"
+    }
+  ],
+  "nahjul": [
+    {
+      "id": "what-is-nahjul-balaaghah",
+      "title": "What is Nahjul Balaaghah?",
+      "order": 1,
+      "sourceUrl": "https://islamicbooks.info/What%20is%20Nahjul%20Balaaghah.pps",
+      "file": "What is Nahjul Balaaghah.pps"
+    },
+    {
+      "id": "nahjul-quran",
+      "title": "About the Quran",
+      "order": 2,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Quran.pps",
+      "file": "Nahjul-Quran.pps"
+    },
+    {
+      "id": "nahjul-muhammad-mission",
+      "title": "About Muhammad's Mission",
+      "order": 3,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Muhammad-Mission.pps",
+      "file": "Nahjul-Muhammad-Mission.pps"
+    },
+    {
+      "id": "nahjul-life",
+      "title": "About Life",
+      "order": 4,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Life.pps",
+      "file": "Nahjul-Life.pps"
+    },
+    {
+      "id": "nahjul-muhammad",
+      "title": "About Prophet Muhammad (pbuh)",
+      "order": 5,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Muhammad.pps",
+      "file": "Nahjul-Muhammad.pps"
+    },
+    {
+      "id": "nahjul-man",
+      "title": "About Man",
+      "order": 6,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Man.pps",
+      "file": "Nahjul-Man.pps"
+    },
+    {
+      "id": "nahjul-imamah",
+      "title": "About Imamah",
+      "order": 7,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Imamah.pps",
+      "file": "Nahjul-Imamah.pps"
+    },
+    {
+      "id": "nahjul-piety",
+      "title": "About Piety",
+      "order": 8,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Piety.pps",
+      "file": "Nahjul-Piety.pps"
+    },
+    {
+      "id": "nahjul-ahlul-bayt",
+      "title": "About Ahlul Bayt",
+      "order": 9,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Ahlul-Bayt.pps",
+      "file": "Nahjul-Ahlul-Bayt.pps"
+    },
+    {
+      "id": "nahjul-truth-and-rights",
+      "title": "About Truth and Rights",
+      "order": 10,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Truth%20and%20Rights.pps",
+      "file": "Nahjul-Truth and Rights.pps"
+    },
+    {
+      "id": "nahjul-islam",
+      "title": "About Islam",
+      "order": 11,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Islam.pps",
+      "file": "Nahjul-Islam.pps"
+    },
+    {
+      "id": "nahjul-dying",
+      "title": "About Dying and Death",
+      "order": 12,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Dying.pps",
+      "file": "Nahjul-Dying.pps"
+    },
+    {
+      "id": "nahjul-khilaafah",
+      "title": "About Khilaafah",
+      "order": 13,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Khilaafah.pps",
+      "file": "Nahjul-Khilaafah.pps"
+    },
+    {
+      "id": "nahjul-satan",
+      "title": "About Satan",
+      "order": 14,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Satan.pps",
+      "file": "Nahjul-Satan.pps"
+    },
+    {
+      "id": "nahjul-contemporaries",
+      "title": "About Ali's contemporaries",
+      "order": 15,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Contemporaries.pps",
+      "file": "Nahjul-Contemporaries.pps"
+    },
+    {
+      "id": "nahjul-day-of-judgment",
+      "title": "About Day of Judgment",
+      "order": 16,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Day-Of-Judgment.pps",
+      "file": "Nahjul-Day-Of-Judgment.pps"
+    },
+    {
+      "id": "nahjul-benu-umayya",
+      "title": "About Benu Umayya",
+      "order": 17,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Benu%20Umayya.pps",
+      "file": "Nahjul-Benu Umayya.pps"
+    },
+    {
+      "id": "nahjul-heaven",
+      "title": "About Heaven",
+      "order": 18,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Heaven.pps",
+      "file": "Nahjul-Heaven.pps"
+    },
+    {
+      "id": "nahjul-knowledge",
+      "title": "About Knowledge",
+      "order": 19,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Knowledge.pps",
+      "file": "Nahjul-Knowledge.pps"
+    },
+    {
+      "id": "nahjul-hell",
+      "title": "About Hell",
+      "order": 20,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Hell.pps",
+      "file": "Nahjul-Hell.pps"
+    },
+    {
+      "id": "nahjul-faculty-of-thinking",
+      "title": "AboutFaculty of Thinking",
+      "order": 21,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Faculty%20of%20Thinking.pps",
+      "file": "Nahjul-Faculty of Thinking.pps"
+    },
+    {
+      "id": "nahjul-selections",
+      "title": "Selections from Nahjul Balaaghah",
+      "order": 22,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Selections.pps",
+      "file": "Nahjul-Selections.pps"
+    },
+    {
+      "id": "nahjul-discord",
+      "title": "About Malice andDiscord",
+      "order": 23,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Discord.pps",
+      "file": "Nahjul-Discord.pps"
+    },
+    {
+      "id": "nahjul-oppression",
+      "title": "About Oppression",
+      "order": 24,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Oppression.pps",
+      "file": "Nahjul-Oppression.pps"
+    },
+    {
+      "id": "nahjul-tawhid",
+      "title": "About Allah (Tawhid)",
+      "order": 25,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Tawhid.pps",
+      "file": "Nahjul-Tawhid.pps"
+    },
+    {
+      "id": "nahjul-attributes",
+      "title": "About Allah's Attributes",
+      "order": 26,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Attributes.pps",
+      "file": "Nahjul-Attributes.pps"
+    },
+    {
+      "id": "nahjul-allahsworks",
+      "title": "About Allah's Works",
+      "order": 27,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Allah'sWorks.pps",
+      "file": "Nahjul-Allah'sWorks.pps"
+    },
+    {
+      "id": "nahjul-thanks-to-allah",
+      "title": "About Thanks to Allah",
+      "order": 28,
+      "sourceUrl": "https://islamicbooks.info/Nahjul-Thanks-to-Allah.pps",
+      "file": "Nahjul-Thanks-to-Allah.pps"
+    }
+  ],
+  "orphans": [
+    "A Tour in Baghdad.pps",
+    "AL_AKSA_MOSQUE.pps",
+    "Arabic-Ashuraa-Statistics.pps",
+    "As'haab in the Quran.pps",
+    "I will never forget my Iraq 2.pps",
+    "Iraqi Dinner in Baghdad.pps",
+    "Love-Ahlul Bayt.pps",
+    "Old_Baghdad.pps",
+    "On the Prophet.pps",
+    "seven_miracle_1_pp.pps"
+  ],
+  "missingFile": [
+    {
+      "collection": "slides",
+      "id": "schools-thought",
+      "title": "Basics of Madh'habs",
+      "order": 20,
+      "sourceUrl": "https://islamicbooks.info/Schools-Thought.pps",
+      "file": "Schools-Thought.pps"
+    },
+    {
+      "collection": "slides",
+      "id": "al-mahdi-anecdotes-and-sayings",
+      "title": "Al-Mahdi: Anecdotes and Sayings",
+      "order": 76,
+      "sourceUrl": "https://islamicbooks.info/Al-Mahdi-Anecdotes%20and%20Sayings.pps",
+      "file": "Al-Mahdi-Anecdotes and Sayings.pps"
+    }
+  ],
+  "crossListed": [
+    {
+      "file": "Nahjul-Muhammad.pps",
+      "appearances": [
+        {
+          "collection": "slides",
+          "title": "Ali about Muhammad",
+          "order": 9
+        },
+        {
+          "collection": "nahjul",
+          "title": "About Prophet Muhammad (pbuh)",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "file": "Nahjul-Muhammad-Mission.pps",
+      "appearances": [
+        {
+          "collection": "slides",
+          "title": "Ali about Muhammad's Mission",
+          "order": 11
+        },
+        {
+          "collection": "nahjul",
+          "title": "About Muhammad's Mission",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "file": "Nahjul-Ahlul-Bayt.pps",
+      "appearances": [
+        {
+          "collection": "slides",
+          "title": "Ali about Ahlul Bayt",
+          "order": 17
+        },
+        {
+          "collection": "nahjul",
+          "title": "About Ahlul Bayt",
+          "order": 9
+        }
+      ]
+    },
+    {
+      "file": "What is Nahjul Balaaghah.pps",
+      "appearances": [
+        {
+          "collection": "slides",
+          "title": "Ali's Nahjul Balaaghah",
+          "order": 28
+        },
+        {
+          "collection": "nahjul",
+          "title": "What is Nahjul Balaaghah?",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "file": "Nahjul-Benu Umayya.pps",
+      "appearances": [
+        {
+          "collection": "slides",
+          "title": "Ali about Benu Umayya",
+          "order": 30
+        },
+        {
+          "collection": "nahjul",
+          "title": "About Benu Umayya",
+          "order": 17
+        }
+      ]
+    },
+    {
+      "file": "Nahjul-Selections.pps",
+      "appearances": [
+        {
+          "collection": "slides",
+          "title": "Selections from Nahjul Balaaghah",
+          "order": 32
+        },
+        {
+          "collection": "nahjul",
+          "title": "Selections from Nahjul Balaaghah",
+          "order": 22
+        }
+      ]
+    }
+  ],
+  "idCollisions": [],
+  "sourceUrlMismatches": []
+}
