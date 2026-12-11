@@ -18,7 +18,7 @@ import path from 'node:path';
 import { loadPage, lookup } from './lib/source.mjs';
 import { clean } from './lib/rules.mjs';
 import { visibleText, words, bag, diffBags } from './lib/text.mjs';
-import { readSection, sectionWords } from './lib/section.mjs';
+import { readSection, sectionWords, titleWords } from './lib/section.mjs';
 
 const SECTIONS = path.resolve('src/content/library/sections');
 const args = process.argv.slice(2);
@@ -84,7 +84,7 @@ for (const file of files) {
 
   const sourceBag = bag(words(visibleText($, $('body')[0] ?? $.root()[0])));
   const sectionBag = bag(sectionWords(section));
-  const d = diffBags(sourceBag, sectionBag);
+  const d = diffBags(sourceBag, sectionBag, bag(titleWords(section)));
 
   const ok = d.missing.length === 0 && d.added.length === 0;
   if (!ok) failures++;

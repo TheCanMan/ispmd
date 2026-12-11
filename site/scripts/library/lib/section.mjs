@@ -97,8 +97,21 @@ export function bodyText(body) {
   return normalizeChars(s);
 }
 
-/** Every word a reader of this section sees, title included. */
+/** Every word a reader of this section's body sees. */
 export function sectionWords(section) {
-  const title = section.frontmatter.title ?? '';
-  return [...words(title), ...words(bodyText(section.body))];
+  return words(bodyText(section.body));
+}
+
+/**
+ * The title's words.
+ *
+ * The title is counted asymmetrically, and deliberately. It can cover a
+ * source word the body does not have - when a page's masthead is the same
+ * words as the title, the masthead is dropped from the body and the title is
+ * what the reader sees in its place. It can never satisfy the other
+ * direction: a word in the title is not evidence that the body may contain an
+ * extra one. So it forgives omissions and is ignored for additions.
+ */
+export function titleWords(section) {
+  return words(section.frontmatter.title ?? '');
 }

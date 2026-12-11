@@ -7,6 +7,20 @@ order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-1-Iman/01-Hereafter.htm"
 ---
+Click one of the following topics:
+
+What will Happen to us when we Die?
+
+What will Happen on Day of Judgment?
+
+Tell me about Heaven.
+
+What Happens if we do not Gain Heaven?
+
+Questions
+
+## The Hereafter
+
 <table>
 <tbody>
 <tr><td rowspan="6">Basics of Faith</td><td>1. Allah</td></tr>
@@ -34,7 +48,7 @@ When we die, our souls will be kept for us. Our bodies will decay and be no more
 
 No one knows when the Day of Judgment will come, but it will surely come. Only Almighty Allah knows the moment of the Day of Judgment, and He has told no one. We ought to prepare for this day by being good Muslims since on the Day of Judgment we will pay for our deeds, good or bad. All our deeds, small or large, everything we have ever done, will be judged fairly, truthfully, completely and with Allah's Justice.
 
-## What Will Happen on Day of Judgment?
+## What will Happen on Day of Judgment??
 
 Many scary things will happen on that Day. There will be a special chain of happenings. By this Day, all living things will be dead. All people will be dead. All animals will be dead and all the plants will be dead.
 
@@ -50,7 +64,7 @@ When we are judged, what we have ever done will be brought before us. We will re
 
 Allah will be the great Judge. He will hear all we say, and our actions, deeds, intentions, and behavior will be judged in a very fair and a most just manner.
 
-## Tell Me About Heaven
+## Tell me about Heaven.
 
 If we have been moral and good and if we have lived a good Muslim life, then we will receive our just reward. We will win Paradise (Heaven) and Allah Almighty will grant us the ultimate. We will live in Paradise eternally forever. We will be very, very happy over there. We will be happiest when we are near the Almighty.
 
@@ -64,7 +78,9 @@ See what the Almighty says in His Holy Book, the Quran in Surah 2: Ayah 25:
 
 <p lang="ar" dir="rtl">كُلَّمَا رُزِقُواْ مِنْهَا مِن ثَمَرَةٍ رِّزْقاً قَالُواْ هَـذَا الَّذِي رُزِقْنَا مِن قَبْلُ وَأُتُواْ بِهِ مُتَشَابِها</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَلَهُمْ فِيهَا أَزْوَاجٌ مُّطَهَّرَةٌ وَهُمْ فِيهَا خَالِدُونَ</p><p>"GIVE THE GLAD TIDINGS</p></div>
+<p lang="ar" dir="rtl">وَلَهُمْ فِيهَا أَزْوَاجٌ مُّطَهَّرَةٌ وَهُمْ فِيهَا خَالِدُونَ</p>
+
+"GIVE THE GLAD TIDINGS
 
 TO THOSE WHO BELIEVE AND DO GOOD DEEDS, THAT THEIR PORTION IS HEAVENS..."
 

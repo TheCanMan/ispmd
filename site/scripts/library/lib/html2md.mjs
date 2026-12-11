@@ -17,7 +17,7 @@
  */
 import { isBlock, visibleText, words, normalizeChars } from './text.mjs';
 import { resolveHref } from './source.mjs';
-import { deshout } from './headings.mjs';
+import { deshout, authorCase, buildCaseMap } from './headings.mjs';
 
 const TRANSPARENT = new Set(['div', 'center', 'span', 'font', 'nobr', 'form', 'fieldset', 'blockquote']);
 const INLINE_SKIP = new Set(['script', 'style', 'head', 'meta', 'link', 'noframes', 'noscript', 'select', 'option']);
@@ -52,11 +52,12 @@ function escapeBlockStart(s) {
 }
 
 class Ctx {
-  constructor({ sitePath, linkFor, imageFor, footnotes }) {
+  constructor({ sitePath, linkFor, imageFor, footnotes, caseMap }) {
     this.sitePath = sitePath;
     this.linkFor = linkFor;
     this.imageFor = imageFor;
     this.footnotes = footnotes ?? new Map();
+    this.caseMap = caseMap ?? new Map();
     this.images = [];
     this.notes = [];
   }
@@ -67,6 +68,10 @@ class Ctx {
  * explicit hard break (`\\\n`).
  */
 function inlineText($, el, ctx) {
+  // A bare text node: `$(textNode).contents()` is empty, so this has to be
+  // handled before the walk. Text sits directly inside a cell or paragraph
+  // all over the source once lib/repair.mjs has taken the theme font tags off.
+  if (el?.type === 'text') return escapeText(normalizeChars(el.data ?? ''));
   let out = '';
   for (const c of $(el).contents().toArray()) {
     if (c.type === 'text') {
@@ -262,8 +267,6 @@ function hasBlockDescendant($, el) {
 
 /** One paragraph-ish block from a run of nodes. Decides heading / list / Arabic. */
 function paragraph($, nodes, ctx, opts) {
-  const frag = $('<div></div>');
-  for (const n of nodes) frag.append($(n).clone());
   const raw = nodes.map((n) => visibleText($, n)).join('');
   if (!words(raw).length && !nodes.some((n) => n.type === 'tag' && $(n).find('img').length)) {
     return '';
@@ -278,8 +281,8 @@ function paragraph($, nodes, ctx, opts) {
 
   if (headingLevel) {
     // A heading is a single line: the hard breaks Word left inside it go.
-    const line = deshout(md.replace(/\\\n/g, ' ').replace(/\s+/g, ' ').trim());
-    return `${'#'.repeat(headingLevel)} ${line}`;
+    const flat = md.replace(/\\\n/g, ' ').replace(/\s+/g, ' ').trim();
+    return `${'#'.repeat(headingLevel)} ${recase($, nodes, flat, ctx)}`;
   }
 
   // A bullet typed as a literal character rather than marked up as a list.
@@ -290,7 +293,52 @@ function paragraph($, nodes, ctx, opts) {
     return `<p lang="ar" dir="rtl">${stripArabicSpans(md)}</p>`;
   }
 
-  return opts.cell ? md : escapeBlockStart(md);
+  // Escaped in cells too: a cell that reads "1. Allah" is the author's own
+  // text, not a list, and `1\.` keeps it that way in Markdown and - once
+  // toHtml has taken the escape off - inside a raw HTML cell as well.
+  return escapeBlockStart(md);
+}
+
+/**
+ * A heading's case: the author's own mixed-case wording where the page gives
+ * one, otherwise the declared de-shouting rule.
+ *
+ * A heading is often `1.&nbsp; <A name="...">ALLAH HAS ALWAYS BEEN</A>`, with
+ * the numbering outside the bookmark, so the bookmark's own text is what gets
+ * matched against the harvested wording and the numbering is put back in
+ * front of it.
+ */
+function recase($, nodes, flat, ctx) {
+  const tags = nodes.filter((n) => n.type === 'tag');
+  if (tags.length) {
+    const bookmark = $(tags)
+      .find('a[name]')
+      .addBack('a[name]')
+      .filter((_, a) => !a.attribs.href && words(visibleText($, a)).length)
+      .first();
+    if (bookmark.length) {
+      const anchored = visibleText($, bookmark[0]).replace(/\s+/g, ' ').trim();
+      const authored = authorCase(ctx.caseMap, bookmark[0].attribs.name, anchored);
+      if (authored) {
+        // Swap the bookmarked run for the author's own wording and leave
+        // everything around it alone. The enumerator in front of a heading -
+        // "A.", "VII:", "1." - sits outside the bookmark, and slicing it off
+        // would lose a character the author typed.
+        const at = flat.toLowerCase().indexOf(anchored.toLowerCase());
+        if (at >= 0) {
+          // Keep the punctuation the bookmark happens to have swallowed: the
+          // bookmark on "VII: AL-TASLEEM" starts at the colon, and the
+          // contents list spells the heading without it.
+          const lead = anchored.match(/^[^\p{L}\p{N}]*/u)[0];
+          const trail = anchored.slice(lead.length).match(/[^\p{L}\p{N}]*$/u)[0];
+          return (flat.slice(0, at) + lead + authored + trail + flat.slice(at + anchored.length))
+            .replace(/\s+/g, ' ')
+            .trim();
+        }
+      }
+    }
+  }
+  return deshout(flat);
 }
 
 /**
@@ -546,13 +594,47 @@ function bilingualPairs($, dataRows, ctx, opts) {
   });
 }
 
+const LIST_LINE = /^[ \t]*(?:[-*+]|\d+\.)[ \t]+\S/;
+
+function isListBlock(b) {
+  return LIST_LINE.test(b.split('\n')[0] ?? '');
+}
+
+/** A Markdown list block, as HTML, so it survives inside a raw HTML cell. */
+function listToHtml(block) {
+  const ordered = /^[ \t]*\d+\.[ \t]/.test(block.split('\n')[0] ?? '');
+  const items = [];
+  for (const line of block.split('\n')) {
+    const m = line.match(/^[ \t]*(?:[-*+]|\d+\.)[ \t]+([\s\S]*)$/);
+    if (m) items.push(m[1]);
+    else if (items.length) items[items.length - 1] += ' ' + line.trim();
+  }
+  const tag = ordered ? 'ol' : 'ul';
+  return `<${tag}>${items.map((i) => `<li>${toHtml(i.trim())}</li>`).join('')}</${tag}>`;
+}
+
 function renderTable($, dataRows, ctx, opts, width) {
   const spans = dataRows.some((cells) =>
     cells.some((c) => Number(c.attribs?.colspan) > 1 || Number(c.attribs?.rowspan) > 1)
   );
-  const cell = (c) => {
-    const inner = blocks($, c, ctx, { ...opts, headings: false, cell: true });
-    return inner.join(' ').replace(/\s*\\\n\s*/g, ' ').replace(/\s+/g, ' ').trim();
+  const cellBlocks = (c) => blocks($, c, ctx, { ...opts, headings: false, cell: true });
+  /** A cell in a GFM table: one line, so a list in it cannot be represented. */
+  const cell = (c) =>
+    cellBlocks(c).join(' ').replace(/\s*\\\n\s*/g, ' ').replace(/\s+/g, ' ').trim();
+  /**
+   * A cell in an HTML table, where blocks survive.
+   *
+   * A list has to become a real `<ul>`/`<ol>`, not Markdown: Markdown is not
+   * processed inside a raw HTML block, so `1. Having Good Intentions` would
+   * ship as literal text and add two dozen numbers to the page that the
+   * source draws from the list itself.
+   */
+  const htmlCell = (c) => {
+    const bs = cellBlocks(c);
+    if (bs.length === 1 && !isListBlock(bs[0])) return toHtml(bs[0]);
+    return bs
+      .map((b) => (isListBlock(b) ? listToHtml(b) : `<p>${toHtml(b)}</p>`))
+      .join('');
   };
   /**
    * The source never uses <th>: a header row is a first row whose every cell
@@ -575,7 +657,9 @@ function renderTable($, dataRows, ctx, opts, width) {
    * table is written as <table><tbody>, the same form LIBRARY.md asks for when
    * cells span.
    */
-  if (spans || !headerish(dataRows[0])) {
+  /** A GFM row is one line per cell, so a cell holding a list forces HTML. */
+  const hasListCell = dataRows.some((cells) => cells.some((c) => cellBlocks(c).some(isListBlock)));
+  if (spans || hasListCell || !headerish(dataRows[0])) {
     const rows = dataRows
       .map((cells) => {
         const tds = cells
@@ -583,7 +667,7 @@ function renderTable($, dataRows, ctx, opts, width) {
             const attrs = [];
             if (Number(c.attribs?.colspan) > 1) attrs.push(` colspan="${Number(c.attribs.colspan)}"`);
             if (Number(c.attribs?.rowspan) > 1) attrs.push(` rowspan="${Number(c.attribs.rowspan)}"`);
-            return `<td${attrs.join('')}>${toHtml(cell(c))}</td>`;
+            return `<td${attrs.join('')}>${htmlCell(c)}</td>`;
           })
           .join('');
         return `<tr>${tds}</tr>`;
@@ -638,7 +722,7 @@ export function extractFootnotes($) {
 
 export function convertBody($, root, options) {
   const ctx = new Ctx(options);
-  const out = pairVerses(blocks($, root, ctx, {}));
+  const out = pairVerses(nestNumberedHeadings(blocks($, root, ctx, {})));
   return {
     markdown: out
       .map((b) => b.replace(/[ \t]+$/gm, ''))
@@ -646,6 +730,42 @@ export function convertBody($, root, options) {
       .join('\n\n'),
     images: ctx.images,
   };
+}
+
+/**
+ * Heading hierarchy.
+ *
+ * The source has no <h1>-<h6> at all and sets every heading in the same font,
+ * so level has to come from the one structural signal it does carry: the
+ * author numbers subheads under a parent heading. "Allah's 13 Attributes" is
+ * followed by "1. Allah has Always Been", "2. Allah has no Beginning" and so
+ * on, and those are its children.
+ *
+ * A numbered heading becomes `###` only once an unnumbered heading has
+ * appeared above it to be its parent. Pages whose headings are all numbered
+ * from the start have no parent, so they stay flat, which is right.
+ */
+function nestNumberedHeadings(list) {
+  let sawParent = false;
+  return list.map((b) => {
+    const two = /^## (.+)$/.exec(b);
+    if (two) {
+      const numbered = /^\\?\d+\s*[.)]/.test(two[1]);
+      if (!numbered) {
+        sawParent = true;
+        return b;
+      }
+      return sawParent ? `### ${two[1]}` : b;
+    }
+    // A `###` with no `##` above it to belong to - Word's Subhead style used
+    // for the first heading on the page - is that page's top level.
+    const three = /^### (.+)$/.exec(b);
+    if (three && !sawParent) {
+      sawParent = true;
+      return `## ${three[1]}`;
+    }
+    return b;
+  });
 }
 
 const ARABIC_BLOCK = /^<p lang="ar" dir="rtl">([\s\S]*)<\/p>$/;
@@ -664,9 +784,14 @@ function pairVerses(list) {
   for (let i = 0; i < list.length; i++) {
     const m = ARABIC_BLOCK.exec(list[i]);
     const next = list[i + 1];
+    // Both halves have to be long enough to be a verse and its translation. A
+    // chapter masthead is also an Arabic line above a shouted English line
+    // ("الله" over "ALLAH THE ALMIGHTY") and must not be taken for one.
     if (
       m &&
       next &&
+      countWords(m[1]) >= 5 &&
+      countWords(next) >= 6 &&
       !ARABIC_BLOCK.test(next) &&
       !/^[#<|-]/.test(next) &&
       (/^["'“«]/.test(next) || isShoutedBlock(next))
@@ -678,6 +803,10 @@ function pairVerses(list) {
     out.push(list[i]);
   }
   return out;
+}
+
+function countWords(s) {
+  return words(s.replace(/<[^>]+>/g, ' ')).length;
 }
 
 function isShoutedBlock(s) {

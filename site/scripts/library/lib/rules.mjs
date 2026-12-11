@@ -93,7 +93,7 @@ export const NODE_RULES = [
         .filter((a) => {
           const t = text($, a).toLowerCase().replace(/\s+/g, ' ');
           return (
-            /^(back to (the )?(book list|home ?page|list of books|books)|back to list|home page|back to homepage|back to islamic books)$/.test(
+            /^(back to (the )?(book ?list|home ?page|home|list of books|books|index|top|contents|table of contents|islamic ?books|main page)|back to list|home page|to home)$/.test(
               t
             ) ||
             /^(back|home|next|previous|up)$/.test(t)
@@ -117,27 +117,73 @@ export const NODE_RULES = [
       'The "Click one of the following topics" list of in-page links. It only repeats the page\'s own headings; the reader builds its contents list from them.',
     apply: ($) => {
       const out = [];
-      // The whole table cell that holds the list, when the cell is nothing but
-      // the prompt plus in-page links.
-      $('td, div').each((_, cell) => {
+      const isPrompt = (t) => /^click (on )?one of the following/i.test(t);
+      /**
+       * The links such a list is built from: in-page jumps to the page's own
+       * headings, and links straight to a recitation. Both only repeat what
+       * the page already offers - the reader's contents list is built from
+       * the headings, and the recitations are attached to the section itself
+       * under the author's own labels for them.
+       */
+      const LIST_LINK =
+        'a[href^="#"], a[href$=".mp3"], a[href$=".rm"], a[href$=".ram"], a[href$=".wma"], a[href$=".m4a"], a[href$=".wav"]';
+      /** A block that is nothing but those links. */
+      const isLinkOnly = (el) => {
+        const links = $(el).find(LIST_LINK);
+        if (!links.length) return false;
+        const whole = words(text($, el));
+        const linked = words(links.toArray().map((a) => text($, a)).join(' '));
+        if (!whole.length) return false;
+        const rest = [...whole];
+        for (const w of linked) {
+          const i = rest.indexOf(w);
+          if (i >= 0) rest.splice(i, 1);
+        }
+        return rest.length === 0;
+      };
+
+      // The whole cell, when the cell holds the prompt and nothing but links.
+      for (const cell of $('td, div').toArray()) {
         const t = text($, cell);
-        if (!/^click (on )?one of the following/i.test(t)) return;
-        const links = $(cell).find('a[href^="#"]');
-        if (links.length < 2) return;
-        // Only if the cell is link list and nothing else: strip the links and
-        // the prompt, and what is left must be empty.
-        const rest = t
-          .replace(/^click (on )?one of the following[^:]*:?/i, '')
-          .replace(/\s+/g, ' ')
-          .trim();
-        const linkText = links
-          .toArray()
-          .map((a) => text($, a))
-          .join(' ');
-        const restWords = words(rest).filter((w) => !words(linkText).includes(w));
-        if (restWords.length > 0) return;
-        out.push(cell);
-      });
+        if (!isPrompt(t)) continue;
+        const links = $(cell).find(LIST_LINK);
+        if (links.length < 2) continue;
+        const rest = t.replace(/^click (on )?one of the following[^:]*:?/i, '');
+        const restWords = words(rest);
+        const linked = words(links.toArray().map((a) => text($, a)).join(' '));
+        const left = [...restWords];
+        for (const w of linked) {
+          const i = left.indexOf(w);
+          if (i >= 0) left.splice(i, 1);
+        }
+        if (left.length === 0) out.push(cell);
+      }
+
+      // Otherwise the prompt paragraph and the run of link-only blocks after
+      // it. Several books lay the list out as loose paragraphs beside the
+      // chapter's own text, so there is no cell to take.
+      for (const el of $('p, div, center').toArray()) {
+        if (!isPrompt(text($, el))) continue;
+        if ($(el).find('p, div, td, table').length) continue;
+        let n = $(el).next();
+        let taken = 0;
+        while (n.length) {
+          const node = n[0];
+          const t = text($, node);
+          if (!words(t).length) {
+            const after = n.next();
+            out.push(node);
+            n = after;
+            continue;
+          }
+          if (!isLinkOnly(node)) break;
+          const after = n.next();
+          out.push(node);
+          n = after;
+          taken++;
+        }
+        if (taken >= 2) out.push(el);
+      }
       return out;
     },
   },

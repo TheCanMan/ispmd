@@ -26,7 +26,7 @@ Allah (swt) loves us a great deal. He wants us to be truthful and honest. Ha wan
 
 What Allah did was to choose Prophets and He taught them His religion. In Arabic, a Prophet is called Nabiy, and a Messenger of Allah is called Rasool Llaah. When we say: Rasool-lul‑Laah, we mean the Messenger of Allah, usually Muhammad (pbuh).
 
-## What Did the Prophets Do?
+## What did the Prophets do??
 
 Each Prophet was an exceptional man specifically chosen by Allah. Allah does not speak to a Prophet directly. He sends the Angel Jubra'eel to announce this news to the chosen Prophet. Upon seeing Jubra'eel for the first time, the Prophet becomes apprehensive and scared. However, as Jubra'eel appears more often, the Prophet becomes used to him and anxiously awaits his reappearance.
 
@@ -58,7 +58,7 @@ One in particular was Prophet Nooh (Noah). Although he tried very hard and for a
 
 Prophet Loot (Lot) was another. He also tried very hard to teach people to believe in Allah and to follow His Commands. Only a few believed. Most made fun of him instead and continued in their evil ways. When after a long time people did not accept Loot's Message, Allah (swt) saved Loot and the believers by commanding them to leave that city. After they had left, a massive earthquake shook the earth killing all the evil people there.
 
-## What Did the Prophets Teach?
+## What did the Prophets teach??
 
 All of the Prophets taught about the Oneness of Almighty Allah and His greatness. They taught us to worship Allah. They taught us about the Religion of Allah. The people of the time liked to do evil things. They followed Sheitan and his sneaky whisperings. They followed their desires. This made them greedy, cruel and unkind. It made them cheat and lie, and it made them do many evil things to fulfill their desires.
 

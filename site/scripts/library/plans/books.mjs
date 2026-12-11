@@ -10,7 +10,7 @@
  * Each book's own toc.htm is authoritative for which chapters it has and in
  * what order. Title.htm supplies the book's title and its one-line theme.
  */
-import { loadPage, resolveHref, lookup, toUrl } from '../lib/source.mjs';
+import { loadPage, resolveHref, lookup, toUrl, htmlPages } from '../lib/source.mjs';
 import { visibleText, words, tidy } from '../lib/text.mjs';
 import { slugify, uniqueSlug } from '../lib/slug.mjs';
 
@@ -111,7 +111,69 @@ function chapters(dir) {
     }
     if (order.length) break;
   }
+  if (!order.length) {
+    for (const p of navChain(dir)) add(p, undefined);
+  }
   return order.map((p) => ({ path: p, tocName: seen.get(p) }));
+}
+
+/** Every crawled chapter page of a book directory. */
+function chapterPages(dir) {
+  return htmlPages()
+    .filter((p) => p.startsWith(dir + '/'))
+    .filter((p) => !/\/(index|toc|title|series_of_islamic_books|header)\.html?$/i.test(p));
+}
+
+/**
+ * Chapter order from the FrontPage navigation chain, for a book with no
+ * contents page of its own.
+ *
+ * H-16-Ahlul-3 is the one: its index.htm and toc.htm were never served (403),
+ * so there is nothing to read an order from. Every page still carries
+ * FrontPage's Back/Next buttons, and following Next from the page nothing
+ * points to recovers the author's own sequence. Anything the chain does not
+ * reach is appended in crawl order rather than dropped.
+ */
+function navChain(dir) {
+  const pages = chapterPages(dir);
+  const set = new Set(pages);
+  const next = new Map();
+  const pointedAt = new Set();
+
+  for (const p of pages) {
+    const { $ } = loadPage(p);
+    for (const img of $('img[src*="next_cmp"], img[src*="_derived/next"]').toArray()) {
+      const href = $(img).closest('a').attr('href');
+      const target = resolveHref(p, href);
+      if (!target || !set.has(target.path) || target.path === p) continue;
+      next.set(p, target.path);
+      pointedAt.add(target.path);
+      break;
+    }
+  }
+
+  const heads = pages.filter((p) => !pointedAt.has(p));
+  const out = [];
+  const seen = new Set();
+  for (const head of heads.length ? heads : pages.slice(0, 1)) {
+    let cur = head;
+    while (cur && !seen.has(cur)) {
+      seen.add(cur);
+      out.push(cur);
+      cur = next.get(cur);
+    }
+  }
+  for (const p of pages) if (!seen.has(p)) out.push(p);
+  return out;
+}
+
+/** The book's own landing page, if the crawl actually got one. */
+function servedIndex(row) {
+  for (const p of [row.href, `${row.dir}/toc.htm`, `${row.dir}/index.htm`]) {
+    const r = lookup(p);
+    if (r?.file && r.status === 200) return p;
+  }
+  return null;
 }
 
 export function plan() {
@@ -120,10 +182,26 @@ export function plan() {
   const works = [];
   const takenWorkSlugs = new Set();
 
+  /**
+   * Books 11 and 12 are both called "Salat (Prayer)" in the Book Name column;
+   * the Hyperlink column distinguishes them ("Salat-Sunni", "Salat-Shi'a").
+   * Where the name is ambiguous the link text is what makes the URL readable,
+   * rather than a numeric suffix.
+   */
+  const nameCount = new Map();
+  for (const r of rows) {
+    const k = slugify(r.bookName, r.dir);
+    nameCount.set(k, (nameCount.get(k) ?? 0) + 1);
+  }
+
   for (const row of rows) {
     const tp = titlePage(row.dir);
     const title = tp?.title || row.bookName;
-    const slug = uniqueSlug(slugify(`${row.bookName}`, row.dir), takenWorkSlugs);
+    const base = slugify(row.bookName, row.dir);
+    const slug = uniqueSlug(
+      nameCount.get(base) > 1 ? slugify(row.linkName, row.dir) : base,
+      takenWorkSlugs
+    );
     const chaps = chapters(row.dir);
     const takenSectionSlugs = new Set();
 
@@ -140,7 +218,7 @@ export function plan() {
         summary: tp?.summary,
         lang: 'en',
         order: row.number,
-        sourceUrl: toUrl(tp?.titlePath ?? row.href),
+        sourceUrl: toUrl(tp?.titlePath ?? servedIndex(row) ?? chaps[0]?.path ?? row.href),
       },
       /** Not carried into a content file: the title page's own Subject/Theme table. */
       notes: { titlePath: tp?.titlePath, tocNames: chaps.map((c) => c.tocName) },

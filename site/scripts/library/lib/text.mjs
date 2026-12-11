@@ -103,11 +103,13 @@ export function bag(tokens) {
  * does not (`missing`) and the words the section has beyond the source
  * (`added`), both with counts.
  */
-export function diffBags(sourceBag, sectionBag) {
+export function diffBags(sourceBag, sectionBag, titleBag = new Map()) {
   const missing = [];
   const added = [];
   for (const [w, n] of sourceBag) {
-    const have = sectionBag.get(w) ?? 0;
+    // The title stands in for a masthead the converter dropped from the body,
+    // so it may cover a source word; see lib/section.mjs titleWords().
+    const have = (sectionBag.get(w) ?? 0) + (titleBag.get(w) ?? 0);
     if (have < n) missing.push([w, n - have]);
   }
   for (const [w, n] of sectionBag) {

@@ -20,7 +20,7 @@ import { clean, excludedPage } from './lib/rules.mjs';
 import { visibleText, words, tidy } from './lib/text.mjs';
 import { convertBody, extractFootnotes, isArabicText } from './lib/html2md.mjs';
 import { slugify, uniqueSlug } from './lib/slug.mjs';
-import { deshout, KEEP_CAPS } from './lib/headings.mjs';
+import { deshout, KEEP_CAPS, buildCaseMap, authorCase } from './lib/headings.mjs';
 
 const ROOT = path.resolve('src/content/library');
 const AUDIO = JSON.parse(fs.readFileSync(path.resolve('src/data/library-audio.json'), 'utf8')).audio;
@@ -60,7 +60,15 @@ for (const p of plans) {
     if (w.notes?.indexPath) linkMap.set(w.notes.indexPath, workUrl);
     const single = w.sections.length === 1;
     w.sections.forEach((s) => {
-      s.slug = uniqueSlug(slugify(s.slugHint ?? '', s.sitePath.split('/').pop()), s.taken);
+      // Same order of preference as the title itself: the contents list name,
+      // then the page's own <title>, then its filename. Slugs are URLs, so
+      // they are settled here, before anything is written.
+      const hint =
+        s.slugHint && slugify(s.slugHint) ? s.slugHint : pageTitle(loadPage(s.sitePath).$);
+      s.slug = uniqueSlug(
+        slugify(hint, s.sitePath.split('/').pop().replace(/\.html?$/i, '')),
+        s.taken
+      );
       linkMap.set(s.sitePath, single ? workUrl : `${workUrl}${s.slug}/`);
     });
   }
@@ -92,6 +100,7 @@ const stats = { works: 0, sections: 0, images: 0, audio: 0, footnotes: 0 };
 const exclusions = new Map();
 const perCollection = new Map();
 const problems = [];
+const titleAudit = [];
 
 for (const p of plans) {
   wipe(path.join(ROOT, 'sections', p.id));
@@ -116,6 +125,15 @@ for (const p of plans) {
         continue;
       }
 
+      // Harvested before the rules run: the "Click one of the following
+      // topics" list is removed as navigation, but it is also the only place
+      // the page writes its own headings in mixed case.
+      const caseMap = buildCaseMap($);
+      // Also before the rules run: the link text beside a recitation is the
+      // author's own label for it ("Listen to Surah Al-Fatiha"), and the
+      // link list itself is removed as navigation.
+      const audio = audioFor($, s.sitePath);
+
       const { removed } = clean($);
       record(removed);
 
@@ -126,6 +144,7 @@ for (const p of plans) {
       const result = convertBody($, $('body')[0] ?? $.root()[0], {
         sitePath: s.sitePath,
         footnotes: fnMap,
+        caseMap,
         linkFor,
         imageFor: (src, from, alt) => imageFor(src, from, alt, imgDir, images),
       });
@@ -135,21 +154,21 @@ for (const p of plans) {
       // Footnote definitions, in reference order, as GFM footnotes.
       if (defs.length) {
         const notes = defs
-          .map((d) => {
-            const $$ = loadPage(s.sitePath).$; // fresh parse keeps the definition intact
-            const text = footnoteText($, d);
-            return `[^${d.number}]: ${text}`;
-          })
+          .map((d) => `[^${d.number}]: ${footnoteText($, d)}`)
           .filter((n) => n.replace(/^\[\^\d+\]:\s*/, '').trim());
         if (notes.length) body += '\n\n' + notes.join('\n\n');
         stats.footnotes += notes.length;
       }
 
-      const titled = sectionTitle($, s, body);
+      const titled = sectionTitle(s, body, caseMap, pageTitle($));
       const title = titled.title;
       body = titled.body;
+      titleAudit.push({
+        file: path.relative(ROOT, path.join(dir, `${String(s.order).padStart(3, '0')}-${s.slug}.md`)),
+        title,
+        from: titled.from,
+      });
 
-      const audio = audioFor($, s.sitePath);
       if (audio.length) {
         stats.audio += audio.length;
         cstat.audio += audio.length;
@@ -236,50 +255,100 @@ function frontmatter(o) {
 }
 
 /**
- * The section's title, and the body with the page's own masthead removed.
+ * The section's title, and the body with the page's own masthead removed when
+ * the masthead says nothing the title does not.
  *
- * LIBRARY.md: the title is the page's `<h1>`, it lives in front matter, and it
- * is never repeated in the body. So the title has to be the page's own
- * masthead - not the name the book's contents list uses - or the masthead's
- * words would be lost when it is dropped.
+ * The title is the name the work's own contents page gives the section -
+ * Title.htm's Subject column, or toc.htm's link text. That is the author's own
+ * naming, it is already mixed case, and it is the name a reader met in the
+ * contents list a moment earlier.
  *
- * The contents list still gets a say in one thing: case. Where it names the
- * same section in the same words, its casing is used, because "Al-Qadr" and
- * "AL-QADR" are the same words and the first is how the author wrote it in
- * his own table of contents. Where the two differ in words, the page's own
- * masthead wins and lib/headings.mjs re-cases it if it is shouted.
+ * The masthead is dropped from the body only when it is the same words as the
+ * title, which is what LIBRARY.md means by not repeating the title in the
+ * body. When it says more than the title does - "ALLAH THE ALMIGHTY" where the
+ * contents list says "Allah Almighty" - it stays, because dropping it would
+ * lose a word the author wrote.
+ *
+ * `from` records where the title came from, for the audit table.
  */
-function sectionTitle($, s, body) {
+function sectionTitle(s, body, caseMap, pageTitle) {
   const toc = (s.tocName ?? '').replace(/\s+/g, ' ').trim();
   const blocks = body.split('\n\n');
+
+  // The masthead: the page's first line of text, or its first heading.
+  let mastheadIndex = -1;
+  let masthead = '';
   let eligible = 0;
   for (let i = 0; i < Math.min(6, blocks.length); i++) {
     const b = blocks[i];
     if (/^<(table|div)/.test(b)) continue;
-    // An English section's masthead is its English line. The Arabic name of
-    // the chapter sits above it and stays in the body.
+    // An English section's masthead is its English line; the Arabic name of
+    // the chapter sits above it and always stays in the body.
     if (s.lang !== 'ar' && /^<p lang="ar"/.test(b)) continue;
-    const line = b
-      .replace(/^#+\s*/, '')
-      .replace(/^<p[^>]*>|<\/p>$/g, '')
-      .replace(/\\\n/g, ' ')
-      .trim();
-    const got = words(line);
-    if (!got.length) {
-      continue;
-    }
-    const isHeading = b.startsWith('#');
+    const line = stripMarkup(b.replace(/^#+\s*/, '').replace(/\\\n/g, ' '));
+    if (!words(line).length) continue;
     const first = eligible === 0;
     eligible++;
-    if (got.length > 14) continue;
-    // A masthead is a heading, or the page's first line of text.
-    if (!isHeading && !first) continue;
-    const title = words(toc).join(' ') === got.join(' ') ? toc : deshout(stripMarkup(line));
-    blocks.splice(i, 1);
-    return { title, body: blocks.join('\n\n') };
+    if (words(line).length > 14) continue;
+    if (!b.startsWith('#') && !first) continue;
+    mastheadIndex = i;
+    masthead = line;
+    break;
   }
-  if (toc && words(toc).length) return { title: toc, body };
-  return { title: s.sitePath.split('/').pop().replace(/\.html?$/i, ''), body };
+
+  const sameWords =
+    masthead && toc && words(masthead).join(' ') === words(toc).join(' ');
+  const sameWords2 = (a, b) => a && b && words(a).join(' ') === words(b).join(' ');
+
+  if (toc && words(toc).length) {
+    if (sameWords) {
+      blocks.splice(mastheadIndex, 1);
+      return { title: toc, body: blocks.join('\n\n'), from: 'contents list (masthead dropped)' };
+    }
+    return { title: toc, body, from: 'contents list' };
+  }
+
+  /**
+   * No contents list. The page's own <title> is the next best name: the author
+   * set it, it is mixed case, and it distinguishes pages the mastheads do not
+   * - /H-16-Ahlul-3/ has four chapters whose masthead is the single word
+   * "Lifetime", and their titles are "Al-Kadhim Part 3", "Al-Ridha Part 2" and
+   * so on. The masthead stays in the body, so no word is lost.
+   */
+  if (pageTitle && words(pageTitle).length) {
+    if (sameWords2(masthead, pageTitle)) {
+      blocks.splice(mastheadIndex, 1);
+      return { title: pageTitle, body: blocks.join('\n\n'), from: 'page <title> (masthead dropped)' };
+    }
+    return { title: pageTitle, body, from: 'page <title>' };
+  }
+
+  if (masthead) {
+    const authored = authorCase(caseMap, '', masthead);
+    blocks.splice(mastheadIndex, 1);
+    return {
+      title: authored ?? deshout(masthead),
+      body: blocks.join('\n\n'),
+      from: 'page masthead',
+    };
+  }
+
+  return {
+    title: s.sitePath.split('/').pop().replace(/\.html?$/i, ''),
+    body,
+    from: 'source filename',
+  };
+}
+
+/**
+ * The page's own <title>, unless it is one of the placeholders FrontPage and
+ * Word leave behind.
+ */
+function pageTitle($) {
+  const t = ($('title').first().text() ?? '').replace(/\s+/g, ' ').trim();
+  if (!t) return '';
+  if (/^(new page( \d+)?|untitled( document)?|document|home|index|page \d+|\.+)$/i.test(t)) return '';
+  return t;
 }
 
 function stripMarkup(s) {
@@ -298,12 +367,14 @@ function audioFor($, sitePath) {
   const out = [];
   const seen = new Set();
   const candidates = [
-    ...$('a[href]').toArray().map((a) => a.attribs.href),
-    ...$('embed[src], audio[src], source[src], param[value]').toArray().map(
-      (e) => e.attribs.src ?? e.attribs.value
-    ),
+    ...$('a[href]')
+      .toArray()
+      .map((a) => ({ href: a.attribs.href, label: visibleText($, a).replace(/\s+/g, ' ').trim() })),
+    ...$('embed[src], audio[src], source[src], param[value]')
+      .toArray()
+      .map((e) => ({ href: e.attribs.src ?? e.attribs.value, label: '' })),
   ];
-  for (const href of candidates) {
+  for (const { href, label } of candidates) {
     if (!href) continue;
     const target = resolveHref(sitePath, href);
     if (!target) continue;
@@ -314,7 +385,10 @@ function audioFor($, sitePath) {
     seen.add(entry.key);
     out.push({
       key: entry.key,
-      title: entry.sourceName.replace(/\.[a-z0-9]+$/i, '').replace(/[_]+/g, ' ').trim(),
+      title:
+        label && label.length <= 120
+          ? label
+          : entry.sourceName.replace(/\.[a-z0-9]+$/i, '').replace(/[_]+/g, ' ').trim(),
       mime: entry.mime,
       durationSec: entry.durationSec,
       bytes: entry.bytes,
@@ -402,4 +476,16 @@ if (unresolved.size) {
 if (problems.length) {
   console.log('\nproblems');
   for (const p of problems) console.log(`  ${p}`);
+}
+
+if (args.includes('--titles')) {
+  console.log('\ntitle audit');
+  const w = Math.max(...titleAudit.map((t) => t.file.length), 4);
+  for (const t of titleAudit) {
+    console.log(`  ${t.file.padEnd(w)}  ${JSON.stringify(t.title).padEnd(42)}  ${t.from}`);
+  }
+  const byFrom = new Map();
+  for (const t of titleAudit) byFrom.set(t.from, (byFrom.get(t.from) ?? 0) + 1);
+  console.log('  ---');
+  for (const [k, n] of [...byFrom].sort((a, b) => b[1] - a[1])) console.log(`  ${String(n).padStart(5)}  ${k}`);
 }
