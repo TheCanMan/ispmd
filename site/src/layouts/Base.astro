@@ -27,6 +27,8 @@ interface Props {
   bodyClass?: string;
   /** Suppress the default OG image when a page has a better one. */
   ogImage?: string;
+  /** Keeps the page out of search engines. The library sets this from one flag. */
+  noindex?: boolean;
 }
 
 const {
@@ -36,6 +38,7 @@ const {
   jsonLd,
   bodyClass = '',
   ogImage = '/img/og-default.jpg',
+  noindex = false,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -54,6 +57,7 @@ const bodyClasses = [bodyClass, transparentHeader ? 'has-transparent-header' : '
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical.href} />
+    {noindex && <meta name="robots" content="noindex" />}
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="theme-color" content="#F8FAF7" />
