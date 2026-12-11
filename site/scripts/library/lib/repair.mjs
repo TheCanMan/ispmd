@@ -22,14 +22,40 @@
 /** Presentational wrappers with no semantics the converter uses. */
 const UNWRAP = 'font, basefont, nobr, big, small, tt, blink, marquee';
 
+/** Blocks that cannot legally sit inside a paragraph or a heading. */
+const BLOCK_IN_PARAGRAPH = 'p, div, table, ul, ol, dl, blockquote, center, h1, h2, h3, h4, h5, h6, pre, address, tr, td, th';
+
 export function repair($) {
-  const stats = { unwrapped: 0, listItemsLifted: 0, cellsLifted: 0 };
+  const stats = { unwrapped: 0, paragraphsUnwrapped: 0, listItemsLifted: 0, cellsLifted: 0 };
 
   // Innermost first, so nesting collapses in one pass.
   const wrappers = $(UNWRAP).toArray().reverse();
   for (const el of wrappers) {
     $(el).replaceWith($(el).contents());
     stats.unwrapped++;
+  }
+
+  /**
+   * A paragraph cannot contain a table, a list or another paragraph. Word left
+   * `<P class=MsoNormal>` unclosed constantly, and htmlparser2 does not imply
+   * the end tag, so on every khutba page the whole sermon - seventy-nine
+   * paragraphs and a table - parses as children of one <p> that was opened
+   * above the navigation strip. Converting that <p> as a paragraph flattens
+   * the entire sermon into a single line.
+   *
+   * Unwrapping the offending <p> puts its own text back at the parent level,
+   * where it becomes a paragraph again, and lets the blocks inside it be
+   * blocks. Order is preserved.
+   */
+  for (let pass = 0; pass < 12; pass++) {
+    const broken = $('p, h1, h2, h3, h4, h5, h6')
+      .toArray()
+      .filter((el) => $(el).find(BLOCK_IN_PARAGRAPH).length > 0);
+    if (!broken.length) break;
+    for (const el of broken.reverse()) {
+      $(el).replaceWith($(el).contents());
+      stats.paragraphsUnwrapped++;
+    }
   }
 
   // Anything still standing between a list and its items, or a row and its

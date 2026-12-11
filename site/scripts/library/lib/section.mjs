@@ -92,6 +92,11 @@ export function bodyText(body) {
   s = s.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1');          // links: keep the text
   s = s.replace(/<!--[\s\S]*?-->/g, ' ');
   s = s.replace(/<[^>]+>/g, (tag) => (INLINE_TAG.test(tag) ? '' : ' '));
+  // Emphasis markers come off before the escapes do. Word italicises part of
+  // a word all the time - `o*bedience*` is one word in the source - and an
+  // asterisk left in the middle of it would split it in two.
+  const HOLD = '\u0000';
+  s = s.replace(/\\\*/g, HOLD).replace(/\*/g, '').split(HOLD).join('\\*');
   s = s.replace(/\\([\\`*_[\]<>|#=+.)-])/g, '$1');        // our own escapes
   s = decodeEntities(s);
   return normalizeChars(s);

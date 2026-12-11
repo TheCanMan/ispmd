@@ -771,30 +771,44 @@ function nestNumberedHeadings(list) {
 const ARABIC_BLOCK = /^<p lang="ar" dir="rtl">([\s\S]*)<\/p>$/;
 
 /**
- * A Quranic verse and its translation, which the source sets as two
- * consecutive paragraphs, become the `lib-pair` LIBRARY.md asks for.
+ * A Quranic verse and its translation, set as two consecutive paragraphs,
+ * become the `lib-pair` LIBRARY.md asks for.
  *
- * The signal has to be strong enough that ordinary commentary after a verse is
- * not swallowed into the pair, so the following block must look like a
- * translation: opened with a quotation mark, or set entirely in capitals,
- * which is how this author writes every translation of the Quran.
+ * Only when the alignment is unambiguous. `lib-pair` is a claim that these two
+ * blocks say the same thing, and a wrong claim is worse than no claim: on
+ * khutba 6 the verse runs across two Arabic paragraphs and its translation
+ * across three, and pairing them off one by one would print the second half of
+ * the Arabic beside the first third of the English. So a pair needs exactly
+ * one Arabic block, with no Arabic block before it, and exactly one
+ * translation block after it, with no continuation of that translation after
+ * that. Verses the source lays out any other way stay as the paragraphs they
+ * are; truly aligned material is in two-column tables, which bilingualPairs
+ * handles from the markup itself.
  */
 function pairVerses(list) {
+  const translationish = (b) =>
+    b && !ARABIC_BLOCK.test(b) && !/^[#<|-]/.test(b) && (/^["'“«]/.test(b) || isShoutedBlock(b));
+  /** A block that carries on the translation above it rather than starting something. */
+  const continues = (b) =>
+    b &&
+    !ARABIC_BLOCK.test(b) &&
+    !/^[#<|-]/.test(b) &&
+    (/^\p{Ll}/u.test(b.replace(/^[\\"'“«(]+/, '')) || translationish(b));
+
   const out = [];
   for (let i = 0; i < list.length; i++) {
     const m = ARABIC_BLOCK.exec(list[i]);
     const next = list[i + 1];
-    // Both halves have to be long enough to be a verse and its translation. A
-    // chapter masthead is also an Arabic line above a shouted English line
-    // ("الله" over "ALLAH THE ALMIGHTY") and must not be taken for one.
+    // A chapter masthead is also an Arabic line above a shouted English line
+    // ("الله" over "ALLAH THE ALMIGHTY"), so both halves have to be long
+    // enough to be a verse and a translation rather than two titles.
     if (
       m &&
-      next &&
       countWords(m[1]) >= 5 &&
+      !ARABIC_BLOCK.test(list[i - 1] ?? '') &&
+      translationish(next) &&
       countWords(next) >= 6 &&
-      !ARABIC_BLOCK.test(next) &&
-      !/^[#<|-]/.test(next) &&
-      (/^["'“«]/.test(next) || isShoutedBlock(next))
+      !continues(list[i + 2])
     ) {
       out.push(`<div class="lib-pair"><p lang="ar" dir="rtl">${toHtml(m[1])}</p><p>${toHtml(next)}</p></div>`);
       i++;

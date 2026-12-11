@@ -86,9 +86,36 @@ const WORD = /[\p{L}\p{N}][\p{L}\p{N}\p{M}'’ʼ]*/gu;
  * not stable text. Letters, digits and Arabic combining marks are kept.
  */
 export function words(s) {
-  return (normalizeChars(s).toLowerCase().match(WORD) ?? []).map((w) =>
-    w.replace(/[’ʼ]/g, "'")
-  );
+  return (normalizeChars(s).toLowerCase().match(WORD) ?? [])
+    .flatMap(splitScripts)
+    .map((w) => w.replace(/[’ʼ]/g, "'"));
+}
+
+const ARABIC_RUN = /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿\p{M}]+/gu;
+
+/**
+ * Split a token where the script changes.
+ *
+ * The source runs Arabic straight into English with no space between them -
+ * "العـلـمthe", "malikأنــس" - because the two sat in adjacent tags that
+ * happened to touch. A word cannot be half Arabic and half Latin, so the
+ * boundary between the scripts is a word boundary on both sides of the
+ * comparison. Without this the source reads one token where the section reads
+ * two, and a correct file is reported as both missing and adding a word.
+ */
+function splitScripts(token) {
+  ARABIC_RUN.lastIndex = 0;
+  if (!ARABIC_RUN.test(token)) return [token];
+  ARABIC_RUN.lastIndex = 0;
+  const parts = [];
+  let last = 0;
+  for (let m; (m = ARABIC_RUN.exec(token)); ) {
+    if (m.index > last) parts.push(token.slice(last, m.index));
+    parts.push(m[0]);
+    last = m.index + m[0].length;
+  }
+  if (last < token.length) parts.push(token.slice(last));
+  return parts.filter((p) => /[\p{L}\p{N}]/u.test(p));
 }
 
 /** Multiset of words, for comparing a section against its source page. */

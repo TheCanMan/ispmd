@@ -189,6 +189,16 @@ export const NODE_RULES = [
   },
 
   {
+    id: 'footnote-markers',
+    content: false,
+    mode: 'empty',
+    reason:
+      'The bracketed numbers Word prints for an endnote reference and beside its definition. They are the apparatus of a footnote, not prose: GFM draws its own from [^n], so counting the source\'s copy would read every one as a word the section had lost. The note\'s own text is kept.',
+    apply: ($) =>
+      $('a[href^="#_ftn"], a[href^="#_edn"], a[name^="_ftn"], a[name^="_edn"]').toArray(),
+  },
+
+  {
     id: 'order-this-book',
     reason:
       'The "order this book from the author" block: price, check instructions, publisher street address, phone and fax. A residential address and a personal phone line; not republished in any form.',
@@ -278,7 +288,11 @@ export function clean($) {
       if (w.length && samples.length < 3) {
         samples.push(text($, el).slice(0, 80));
       }
-      $(el).remove();
+      // `mode: 'empty'` keeps the element and drops only its text. Footnote
+      // anchors have to stay: the converter reads their href to number the
+      // GFM footnote, and finds the definitions by their name.
+      if (rule.mode === 'empty') $(el).empty();
+      else $(el).remove();
     }
     removed.push({
       id: rule.id,
