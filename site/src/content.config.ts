@@ -46,4 +46,141 @@ const calendar = defineCollection({
   }),
 });
 
-export const collections = { calendar };
+/* ------------------------------------------------------------------------
+ * THE LIBRARY - see LIBRARY.md for the contract these schemas encode.
+ *
+ * Three levels: collection -> work -> section. Text lives in sections
+ * (markdown files, one per original source page). Heavy media (audio, slide
+ * images, original decks) lives in R2 and is referenced by key only; see
+ * src/data/library.ts mediaUrl().
+ * ---------------------------------------------------------------------- */
+
+const LIB = './src/content/library';
+
+const collectionId = z.enum([
+  'books', // Series of Islamic Books, 20 volumes
+  'madhhabs', // Schools of Thought: A Shi'a-Sunni Dialogue
+  'khutbas', // 40 Khutbas of Jumu'ah
+  'articles', // Interesting articles, English, various authors
+  'articles-ar', // Articles in Arabic, various authors
+  'duas', // Du'aas translated, with recitation audio
+  'quizzes', // Multiple-choice question sets
+  'slides', // Slide shows
+  'nahjul', // Themes of Nahjul Balaaghah (slide shows)
+  'listen', // Listen: YouTube recitations and talks, Arabic
+]);
+
+const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'kebab-case ascii slug');
+const mediaKey = z.string().regex(/^[a-z0-9][a-z0-9/._-]*$/, 'R2 key: lowercase, no spaces');
+const sourceUrl = z.string().url().startsWith('https://islamicbooks.info/');
+
+const audioRef = z.object({
+  key: mediaKey,
+  title: z.string().min(1),
+  mime: z.enum(['audio/mpeg', 'audio/mp4']),
+  durationSec: z.number().positive(),
+  bytes: z.number().int().positive(),
+});
+
+const libraryCollections = defineCollection({
+  loader: glob({ pattern: '*.json', base: `${LIB}/collections` }),
+  schema: z.object({
+    id: collectionId,
+    title: z.string().min(1),
+    summary: z.string().min(1),
+    order: z.number().int(),
+    kind: z.enum(['text', 'slides', 'quiz', 'video']),
+    sourceUrl,
+  }),
+});
+
+const libraryWorks = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: `${LIB}/works` }),
+  schema: z.object({
+    collection: collectionId,
+    slug,
+    title: z.string().min(1),
+    /** Book number in the original series table, books only. */
+    number: z.number().int().positive().optional(),
+    level: z.enum(['Elementary', 'Basic', 'Mid-Level', 'Advanced']).optional(),
+    /** The source's own "Content" column, verbatim. Never inferred. */
+    perspective: z.enum(['Sunni', "Shi'a", "Shi'a-Sunni"]).optional(),
+    subject: z.string().optional(),
+    author: z.string().min(1),
+    summary: z.string().optional(),
+    lang: z.enum(['en', 'ar']),
+    order: z.number().int(),
+    sourceUrl,
+    /** Deck id in libraryDecks, for slide/quiz works. */
+    deck: z.string().optional(),
+    /** Quiz id in libraryQuizzes, for quiz works. */
+    quiz: z.string().optional(),
+    /** Listen collection only. */
+    video: z.object({ youtubeId: z.string(), title: z.string() }).array().optional(),
+  }),
+});
+
+const librarySections = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: `${LIB}/sections` }),
+  schema: z.object({
+    collection: collectionId,
+    /** slug of the owning work */
+    work: slug,
+    slug,
+    title: z.string().min(1),
+    order: z.number().int().nonnegative(),
+    lang: z.enum(['en', 'ar']),
+    sourceUrl,
+    audio: audioRef.array().optional(),
+  }),
+});
+
+const libraryDecks = defineCollection({
+  loader: glob({ pattern: '*.json', base: `${LIB}/decks` }),
+  schema: z.object({
+    id: slug,
+    title: z.string().min(1),
+    sourceUrl,
+    slides: z
+      .object({
+        key: mediaKey,
+        width: z.number().int().positive(),
+        height: z.number().int().positive(),
+        /** Text extracted from the slide; used for alt text and search. */
+        text: z.string(),
+      })
+      .array()
+      .min(1),
+    pdf: z.object({ key: mediaKey, bytes: z.number().int().positive() }),
+  }),
+});
+
+const libraryQuizzes = defineCollection({
+  loader: glob({ pattern: '*.json', base: `${LIB}/quizzes` }),
+  schema: z.object({
+    id: slug,
+    title: z.string().min(1),
+    deck: slug,
+    sourceUrl,
+    questions: z
+      .object({
+        prompt: z.string().min(1),
+        choices: z.string().min(1).array().min(2),
+        answer: z.number().int().nonnegative(),
+        /** 1-based slide numbers in the deck this question was read from. */
+        slides: z.number().int().positive().array().min(1),
+      })
+      .refine((q) => q.answer < q.choices.length, 'answer index out of range')
+      .array()
+      .min(1),
+  }),
+});
+
+export const collections = {
+  calendar,
+  libraryCollections,
+  libraryWorks,
+  librarySections,
+  libraryDecks,
+  libraryQuizzes,
+};

@@ -1,0 +1,462 @@
+{
+  "audio": {
+    "https://islamicbooks.info/H-11-Salat-Sunni/Ikhlaas-112.mp3": {
+      "key": "audio/h-11-salat-sunni/ikhlaas-112.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 27.8,
+      "bytes": 87384,
+      "sourceName": "Ikhlaas-112.mp3"
+    },
+    "https://islamicbooks.info/H-11-Salat-Sunni/Kawthar-108.mp3": {
+      "key": "audio/h-11-salat-sunni/kawthar-108.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 27.8,
+      "bytes": 87384,
+      "sourceName": "Kawthar-108.mp3"
+    },
+    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-alfan2.rm": {
+      "key": "audio/h-24-arabic/aziz-ali-alfan2.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 577.3,
+      "bytes": 4748096,
+      "sourceName": "Aziz-Ali-alfan2.rm"
+    },
+    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-doktor.rm": {
+      "key": "audio/h-24-arabic/aziz-ali-doktor.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 336.6,
+      "bytes": 2765184,
+      "sourceName": "Aziz-Ali-doktor.rm"
+    },
+    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-eshna_oo_shofna.rm": {
+      "key": "audio/h-24-arabic/aziz-ali-eshna-oo-shofna.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 470.3,
+      "bytes": 3865647,
+      "sourceName": "Aziz-Ali-eshna_oo_shofna.rm"
+    },
+    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-kul_hal_yzool.rm": {
+      "key": "audio/h-24-arabic/aziz-ali-kul-hal-yzool.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 421.3,
+      "bytes": 3463969,
+      "sourceName": "Aziz-Ali-kul_hal_yzool.rm"
+    },
+    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-mina.rm": {
+      "key": "audio/h-24-arabic/aziz-ali-mina.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 477.0,
+      "bytes": 3935058,
+      "sourceName": "Aziz-Ali-mina.rm"
+    },
+    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-radio.rm": {
+      "key": "audio/h-24-arabic/aziz-ali-radio.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 352.2,
+      "bytes": 2884509,
+      "sourceName": "Aziz-Ali-radio.rm"
+    },
+    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-ya_arab.rm": {
+      "key": "audio/h-24-arabic/aziz-ali-ya-arab.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 704.4,
+      "bytes": 5785090,
+      "sourceName": "Aziz-Ali-ya_arab.rm"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Abu%20Hamza-Thamali.mp3": {
+      "key": "audio/h-25-duaas/abu-hamza-thamali.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 3408.3,
+      "bytes": 13637426,
+      "sourceName": "Abu Hamza-Thamali.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Adhum_al-Bala.mp3": {
+      "key": "audio/h-25-duaas/adhum-al-bala.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 174.6,
+      "bytes": 2792932,
+      "sourceName": "Adhum_al-Bala.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Allahhumakunle.mp3": {
+      "key": "audio/h-25-duaas/allahhumakunle.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 66.3,
+      "bytes": 1061038,
+      "sourceName": "Allahhumakunle.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Du'aa%20Asr.mp3": {
+      "key": "audio/h-25-duaas/duaa-asr.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 158.0,
+      "bytes": 2527862,
+      "sourceName": "Du'aa Asr.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Du'aa%20Ishaa.mp3": {
+      "key": "audio/h-25-duaas/duaa-ishaa.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 212.1,
+      "bytes": 3393039,
+      "sourceName": "Du'aa Ishaa.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Du'aa%20Maghrib.mp3": {
+      "key": "audio/h-25-duaas/duaa-maghrib.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 110.1,
+      "bytes": 1762164,
+      "sourceName": "Du'aa Maghrib.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Du'aa%20yaman%20azhara%20al%20jameel.mp3": {
+      "key": "audio/h-25-duaas/duaa-yaman-azhara-al-jameel.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 88.0,
+      "bytes": 1407334,
+      "sourceName": "Du'aa yaman azhara al jameel.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Du'aa-Dhuhr.mp3": {
+      "key": "audio/h-25-duaas/duaa-dhuhr.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 159.5,
+      "bytes": 2552106,
+      "sourceName": "Du'aa-Dhuhr.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Du'aa-Sabah.mp3": {
+      "key": "audio/h-25-duaas/duaa-sabah.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 1086.9,
+      "bytes": 17389648,
+      "sourceName": "Du'aa-Sabah.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Du'aa-Taufeeq-Ta'ah.rm": {
+      "key": "audio/h-25-duaas/duaa-taufeeq-taah.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 239.0,
+      "bytes": 1203698,
+      "sourceName": "Du'aa-Taufeeq-Ta'ah.rm"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Du'aa-al-asharat.rm": {
+      "key": "audio/h-25-duaas/duaa-al-asharat.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 1926.2,
+      "bytes": 15981577,
+      "sourceName": "Du'aa-al-asharat.rm"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Du'aa-ramadan.rm": {
+      "key": "audio/h-25-duaas/duaa-ramadan.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 125.9,
+      "bytes": 627478,
+      "sourceName": "Du'aa-ramadan.rm"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Du'aa-wihdah.wma": {
+      "key": "audio/h-25-duaas/duaa-wihdah.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 171.5,
+      "bytes": 1395962,
+      "sourceName": "Du'aa-wihdah.wma"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Duaa_mashlool.mp3": {
+      "key": "audio/h-25-duaas/duaa-mashlool.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 1231.3,
+      "bytes": 19700403,
+      "sourceName": "Duaa_mashlool.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Friday.mp3": {
+      "key": "audio/h-25-duaas/friday.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 210.1,
+      "bytes": 1470482,
+      "sourceName": "Friday.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Husain-arafa.mp3": {
+      "key": "audio/h-25-duaas/husain-arafa.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 5164.5,
+      "bytes": 10333128,
+      "sourceName": "Husain-arafa.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Iftitah-aleftetah.mp3": {
+      "key": "audio/h-25-duaas/iftitah-aleftetah.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 995.2,
+      "bytes": 1994448,
+      "sourceName": "Iftitah-aleftetah.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Kumayl-monavari.mp3": {
+      "key": "audio/h-25-duaas/kumayl-monavari.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 1640.0,
+      "bytes": 26239578,
+      "sourceName": "Kumayl-monavari.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Mujeer.mp3": {
+      "key": "audio/h-25-duaas/mujeer.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 1033.2,
+      "bytes": 16531984,
+      "sourceName": "Mujeer.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-01.mp3": {
+      "key": "audio/h-25-duaas/munajat-01.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 482.8,
+      "bytes": 3381496,
+      "sourceName": "Munajat-01.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-02-Shakeen.mp3": {
+      "key": "audio/h-25-duaas/munajat-02-shakeen.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 305.2,
+      "bytes": 2138296,
+      "sourceName": "Munajat-02-Shakeen.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-03.mp3": {
+      "key": "audio/h-25-duaas/munajat-03.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 377.2,
+      "bytes": 2642296,
+      "sourceName": "Munajat-03.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-04.mp3": {
+      "key": "audio/h-25-duaas/munajat-04.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 356.1,
+      "bytes": 2494456,
+      "sourceName": "Munajat-04.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-06.mp3": {
+      "key": "audio/h-25-duaas/munajat-06.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 436.7,
+      "bytes": 3058936,
+      "sourceName": "Munajat-06.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-07.mp3": {
+      "key": "audio/h-25-duaas/munajat-07.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 274.5,
+      "bytes": 1923256,
+      "sourceName": "Munajat-07.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-08.mp3": {
+      "key": "audio/h-25-duaas/munajat-08.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 454.0,
+      "bytes": 3179896,
+      "sourceName": "Munajat-08.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-09.mp3": {
+      "key": "audio/h-25-duaas/munajat-09.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 408.9,
+      "bytes": 2864056,
+      "sourceName": "Munajat-09.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-10.mp3": {
+      "key": "audio/h-25-duaas/munajat-10.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 253.3,
+      "bytes": 1775416,
+      "sourceName": "Munajat-10.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-11.mp3": {
+      "key": "audio/h-25-duaas/munajat-11.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 433.8,
+      "bytes": 3038776,
+      "sourceName": "Munajat-11.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-12.mp3": {
+      "key": "audio/h-25-duaas/munajat-12.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 452.1,
+      "bytes": 3166456,
+      "sourceName": "Munajat-12.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-13.mp3": {
+      "key": "audio/h-25-duaas/munajat-13.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 381.0,
+      "bytes": 2669176,
+      "sourceName": "Munajat-13.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-14.mp3": {
+      "key": "audio/h-25-duaas/munajat-14.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 351.3,
+      "bytes": 2460856,
+      "sourceName": "Munajat-14.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Munajat-15.mp3": {
+      "key": "audio/h-25-duaas/munajat-15.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 253.3,
+      "bytes": 1775416,
+      "sourceName": "Munajat-15.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Nudba.mp3": {
+      "key": "audio/h-25-duaas/nudba.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 1520.4,
+      "bytes": 24325676,
+      "sourceName": "Nudba.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Sahar-baha.mp3": {
+      "key": "audio/h-25-duaas/sahar-baha.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 676.1,
+      "bytes": 2708420,
+      "sourceName": "Sahar-baha.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Saturday.rm": {
+      "key": "audio/h-25-duaas/saturday.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 237.3,
+      "bytes": 1972698,
+      "sourceName": "Saturday.rm"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Seyyidush-Shuhuda.wma": {
+      "key": "audio/h-25-duaas/seyyidush-shuhuda.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 476.3,
+      "bytes": 3946930,
+      "sourceName": "Seyyidush-Shuhuda.wma"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Sunday.ram": {
+      "key": "audio/h-25-duaas/sunday.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 181.4,
+      "bytes": 1492406,
+      "sourceName": "Sunday.ram"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Tawassul-kadhem.mp3": {
+      "key": "audio/h-25-duaas/tawassul-kadhem.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 1053.4,
+      "bytes": 16853880,
+      "sourceName": "Tawassul-kadhem.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/Thursday.ram": {
+      "key": "audio/h-25-duaas/thursday.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 160.3,
+      "bytes": 1314384,
+      "sourceName": "Thursday.ram"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/hal%20min%20nasir%20yansuruna%20final.mp3": {
+      "key": "audio/h-25-duaas/hal-min-nasir-yansuruna-final.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 482.6,
+      "bytes": 7721434,
+      "sourceName": "hal min nasir yansuruna final.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/kerbala%20your%20tragedy%20we%20will%20narrate.mp3": {
+      "key": "audio/h-25-duaas/kerbala-your-tragedy-we-will-narrate.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 432.8,
+      "bytes": 6928970,
+      "sourceName": "kerbala your tragedy we will narrate.mp3"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/monday.ram": {
+      "key": "audio/h-25-duaas/monday.m4a",
+      "mime": "audio/mp4",
+      "durationSec": 249.6,
+      "bytes": 2053910,
+      "sourceName": "monday.ram"
+    },
+    "https://islamicbooks.info/H-25-Du'aas/unique%20are%20your%20sacrifices%20zainab%20and%20hussain.mp3": {
+      "key": "audio/h-25-duaas/unique-are-your-sacrifices-zainab-and-hussain.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 236.8,
+      "bytes": 3789217,
+      "sourceName": "unique are your sacrifices zainab and hussain.mp3"
+    },
+    "https://islamicbooks.info/H-3-Surahs/Asr-103.mp3": {
+      "key": "audio/h-3-surahs/asr-103.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 23.8,
+      "bytes": 51767,
+      "sourceName": "Asr-103.mp3"
+    },
+    "https://islamicbooks.info/H-3-Surahs/Falaq-113.mp3": {
+      "key": "audio/h-3-surahs/falaq-113.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 38.3,
+      "bytes": 119028,
+      "sourceName": "Falaq-113.mp3"
+    },
+    "https://islamicbooks.info/H-3-Surahs/Fatiha-001.mp3": {
+      "key": "audio/h-3-surahs/fatiha-001.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 37.8,
+      "bytes": 79666,
+      "sourceName": "Fatiha-001.mp3"
+    },
+    "https://islamicbooks.info/H-3-Surahs/Ikhlaas-112.mp3": {
+      "key": "audio/h-3-surahs/ikhlaas-112.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 27.8,
+      "bytes": 87384,
+      "sourceName": "Ikhlaas-112.mp3"
+    },
+    "https://islamicbooks.info/H-3-Surahs/Kafiroon-109.mp3": {
+      "key": "audio/h-3-surahs/kafiroon-109.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 54.7,
+      "bytes": 168060,
+      "sourceName": "Kafiroon-109.mp3"
+    },
+    "https://islamicbooks.info/H-3-Surahs/Kawthar-108.mp3": {
+      "key": "audio/h-3-surahs/kawthar-108.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 27.8,
+      "bytes": 87384,
+      "sourceName": "Kawthar-108.mp3"
+    },
+    "https://islamicbooks.info/H-3-Surahs/Maa'on-107.mp3": {
+      "key": "audio/h-3-surahs/maaon-107.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 52.7,
+      "bytes": 162228,
+      "sourceName": "Maa'on-107.mp3"
+    },
+    "https://islamicbooks.info/H-3-Surahs/Masad-111.mp3": {
+      "key": "audio/h-3-surahs/masad-111.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 32.5,
+      "bytes": 69112,
+      "sourceName": "Masad-111.mp3"
+    },
+    "https://islamicbooks.info/H-3-Surahs/Naas-114.mp3": {
+      "key": "audio/h-3-surahs/naas-114.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 47.9,
+      "bytes": 147864,
+      "sourceName": "Naas-114.mp3"
+    },
+    "https://islamicbooks.info/H-3-Surahs/Nasr-110.mp3": {
+      "key": "audio/h-3-surahs/nasr-110.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 38.3,
+      "bytes": 119028,
+      "sourceName": "Nasr-110.mp3"
+    },
+    "https://islamicbooks.info/H-3-Surahs/Quraish-106.mp3": {
+      "key": "audio/h-3-surahs/quraish-106.mp3",
+      "mime": "audio/mpeg",
+      "durationSec": 32.5,
+      "bytes": 69112,
+      "sourceName": "Quraish-106.mp3"
+    }
+  },
+  "skipped": [
+    {
+      "url": "https://islamicbooks.info/H-25-Du'aas/Tuesday.ram",
+      "reason": "pointer to external host: http://www.duas.org/realaudio/tuesday.ra"
+    },
+    {
+      "url": "https://islamicbooks.info/H-25-Du'aas/Ziyarah-Kabirah.ram",
+      "reason": "pointer to external host: http://www.14top.com/sounds/sdb/zrt/shiasounds-12799.mp3?rpcontexturl=http://www.14top.com/~onefouto/sounds//copyright.h"
+    }
+  ]
+}
