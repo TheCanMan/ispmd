@@ -74,25 +74,31 @@ else
   done
 fi
 kill "$PREVIEW_PID" 2>/dev/null; wait "$PREVIEW_PID" 2>/dev/null
-echo "=== PHRASES (all must be absent) ==="; cd dist
-for q in "Camp NWMI" "Nobody here is fundraising" "gave up on" "in the business of" "Say so when you enroll" "before the year starts" "separate organization" "no phone tree" "learns a word" "dressed up as a virtue" "most itself" "points at" "not what a year costs" "no endowment" "form reply" "turned away" "meet you at the door" "Better than either" "not a classroom" "never quite been able to name" "worth real money"; do n=$(grep -rl -F "$q" . 2>/dev/null | wc -l | tr -d ' '); [ "$n" != "0" ] && { echo "  *** '$q' in $n file(s)"; FAIL=1; }; done; echo "  phrases ok"
-echo "=== FACTS ==="; iec=$(grep -rl '340-2070' . | wc -l | tr -d ' '); res=$(grep -ril 'red clover\|15216\|20853' . | wc -l | tr -d ' '); our=$(grep -ril 'our address\|our building' . | wc -l | tr -d ' '); isp=$(grep -rl '929-1441' . | wc -l | tr -d ' ')
+# The library carries a third party's books verbatim; the copy rules below
+# govern the school's own pages. Library content has its own leak check
+# (check:library), and these phrases may legitimately occur in a book.
+echo "=== PHRASES (all must be absent outside /library) ==="; cd dist
+for q in "Camp NWMI" "Nobody here is fundraising" "gave up on" "in the business of" "Say so when you enroll" "before the year starts" "separate organization" "no phone tree" "learns a word" "dressed up as a virtue" "most itself" "points at" "not what a year costs" "no endowment" "form reply" "turned away" "meet you at the door" "Better than either" "not a classroom" "never quite been able to name" "worth real money"; do n=$(grep -rl -F --exclude-dir=library --exclude-dir=pagefind "$q" . 2>/dev/null | wc -l | tr -d ' '); [ "$n" != "0" ] && { echo "  *** '$q' in $n file(s)"; FAIL=1; }; done; echo "  phrases ok"
+echo "=== FACTS ==="; iec=$(grep -rl '340-2070' . | wc -l | tr -d ' '); res=$(grep -ril 'red clover\|15216\|20853' . | wc -l | tr -d ' '); our=$(grep -ril --exclude-dir=library --exclude-dir=pagefind 'our address\|our building' . | wc -l | tr -d ' '); isp=$(grep -rl '929-1441' . | wc -l | tr -d ' ')
 echo "  IEC-number:$iec residential:$res our-address:$our ISP-number:$isp"; { [ "$iec" != 0 ] || [ "$res" != 0 ] || [ "$our" != 0 ] || [ "$isp" = 0 ]; } && FAIL=1
 echo "=== DEAD LINKS ==="; python3 - <<'PY' || FAIL=1
 import re,os,glob,sys
 routes={'/'}
 for f in glob.glob('**/*.html',recursive=True): routes.add('/'+f.replace('/index.html','/').replace('.html',''))
+known={r.rstrip('/') for r in routes}
 dead={}
 unreadable=[]
 for f in glob.glob('**/*.html',recursive=True):
     try: html=open(f,encoding='utf8',errors='ignore').read()
     except OSError as e: unreadable.append((f,e.strerror)); continue
     for m in set(re.findall(r'href="(/[^"#?]*)"',html)):
+        # Library media is served from R2 by functions/library/media, not from dist.
+        if m.startswith('/library/media/'): continue
         if '.' in os.path.basename(m):
             try: ok=os.path.exists('.'+m)
             except OSError: ok=True
             if not ok: dead.setdefault(m,set()).add(f)
-        elif m.rstrip('/') and m.rstrip('/') not in {r.rstrip('/') for r in routes}: dead.setdefault(m,set()).add(f)
+        elif m.rstrip('/') and m.rstrip('/') not in known: dead.setdefault(m,set()).add(f)
 for f,err in unreadable: print(f"  note unreadable, skipped: {f} ({err})")
 print("  none" if not dead else "  *** "+str(dead)); sys.exit(1 if dead else 0)
 PY
