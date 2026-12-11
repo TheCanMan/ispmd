@@ -969,6 +969,7 @@
   .lib-spine__title {
     writing-mode: horizontal-tb;
     white-space: normal;
+    max-width: none;   /* the two-line cap belongs to the upright spine only */
     font-size: var(--fs-body);
   }
 
