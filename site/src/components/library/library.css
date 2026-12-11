@@ -13,6 +13,38 @@
    ===================================================================== */
 
 /* ---------------------------------------------------------------------
+   ARABIC FACES FOR RUNNING TEXT
+
+   The site's own Amiri and Reem Kufi files (global.css) are subset to the
+   epigraph's nineteen letters, which is all the school's pages set. The
+   library sets whole books in Arabic, and Arabic shaping needs every letter
+   of a word to come from ONE face, so the full Arabic subsets are declared
+   here, covering the whole Arabic range, and this stylesheet is only ever
+   on library pages: the other pages keep their 15 KB of Arabic, and a
+   library page uses the full face for everything, epigraph included.
+   Declared after global.css's faces, so they take precedence where ranges
+   overlap.
+   --------------------------------------------------------------------- */
+
+@font-face {
+  font-family: "Amiri";
+  src: url("/fonts/amiri-arabic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+@font-face {
+  font-family: "Reem Kufi";
+  src: url("/fonts/reem-kufi-arabic.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+/* ---------------------------------------------------------------------
    HEAD  - the typographic masthead of every library page but the landing
    --------------------------------------------------------------------- */
 
@@ -1376,9 +1408,15 @@
   background: var(--tint-sienna);
 }
 
+/* One focus indicator: the card's ring. The radio inside gives up its own
+   outline, which was drawn square around a round control inside the ring. */
 .lib-quiz__choice:has(input:focus-visible) {
   outline: var(--focus-width) solid var(--focus-color);
   outline-offset: var(--focus-offset);
+}
+
+.lib-quiz__choice input:focus-visible {
+  outline: none;
 }
 
 .lib-quiz__choice[data-state="correct"] {
