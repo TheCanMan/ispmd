@@ -1,0 +1,112 @@
+---
+/**
+ * The series table: number, title, level, subject, perspective, with
+ * filters by level and perspective. The source's own Table-Books.htm in a
+ * form that works at 390px.
+ *
+ * The table is complete without JavaScript. The filters are buttons that
+ * hide rows; the status line says what is shown, and a row count is never
+ * carried by the buttons alone.
+ */
+import { workPath, pad2, libraryCopy as c, type LibWork } from '../../data/library';
+
+interface Props {
+  books: LibWork[];
+}
+
+const { books } = Astro.props;
+
+const levels = ['Elementary', 'Basic', 'Mid-Level', 'Advanced'].filter((l) =>
+  books.some((b) => b.data.level === l)
+);
+const perspectives = ['Sunni', "Shi'a", "Shi'a-Sunni"].filter((p) =>
+  books.some((b) => b.data.perspective === p)
+);
+---
+
+<div class="lib-books" data-book-table>
+  <div class="lib-filters" data-pagefind-ignore>
+    <fieldset class="lib-filters__group" data-filter="level">
+      <legend>{c.level}</legend>
+      <button class="lib-chip" type="button" aria-pressed="true" data-value="">{c.allLevels}</button>
+      {levels.map((l) => <button class="lib-chip" type="button" aria-pressed="false" data-value={l}>{l}</button>)}
+    </fieldset>
+
+    <fieldset class="lib-filters__group" data-filter="perspective">
+      <legend>{c.perspective}</legend>
+      <button class="lib-chip" type="button" aria-pressed="true" data-value="">{c.allPerspectives}</button>
+      {perspectives.map((p) => <button class="lib-chip" type="button" aria-pressed="false" data-value={p}>{p}</button>)}
+    </fieldset>
+
+    <p class="lib-filters__status t-small" role="status" aria-live="polite" data-status>
+      {c.showingAll}
+    </p>
+  </div>
+
+  <table class="lib-table" role="table">
+    <thead role="rowgroup">
+      <tr role="row">
+        <th role="columnheader" scope="col">{c.number}</th>
+        <th role="columnheader" scope="col">Title</th>
+        <th role="columnheader" scope="col">{c.level}</th>
+        <th role="columnheader" scope="col">{c.subject}</th>
+        <th role="columnheader" scope="col">{c.perspective}</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      {
+        books.map((b) => (
+          <tr role="row" data-level={b.data.level} data-perspective={b.data.perspective}>
+            <td role="cell" class="lib-table__num">{pad2(b.data.number ?? 0)}</td>
+            <td role="cell" class="lib-table__title">
+              <a href={workPath('books', b.data.slug)}>{b.data.title}</a>
+            </td>
+            <td role="cell" data-label={c.level}>{b.data.level}</td>
+            <td role="cell" data-label={c.subject}>{b.data.subject}</td>
+            <td role="cell" data-label={c.perspective}>{b.data.perspective}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-book-table]')) {
+    const rows = [...root.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+    const status = root.querySelector<HTMLElement>('[data-status]');
+    const groups = [...root.querySelectorAll<HTMLElement>('[data-filter]')];
+    const state: Record<string, string> = {};
+
+    const apply = () => {
+      let shown = 0;
+      for (const row of rows) {
+        const ok = groups.every((g) => {
+          const key = g.dataset.filter!;
+          return !state[key] || row.dataset[key] === state[key];
+        });
+        row.hidden = !ok;
+        if (ok) shown++;
+      }
+      if (status) {
+        const parts = groups.map((g) => state[g.dataset.filter!]).filter(Boolean);
+        status.textContent =
+          shown === rows.length
+            ? `Showing all ${rows.length} books.`
+            : `Showing ${shown} of ${rows.length} books: ${parts.join(', ')}.`;
+      }
+    };
+
+    for (const group of groups) {
+      const key = group.dataset.filter!;
+      const chips = [...group.querySelectorAll<HTMLButtonElement>('.lib-chip')];
+      for (const chip of chips) {
+        chip.addEventListener('click', () => {
+          state[key] = chip.dataset.value ?? '';
+          for (const other of chips) other.setAttribute('aria-pressed', String(other === chip));
+          apply();
+        });
+      }
+    }
+  }
+</script>

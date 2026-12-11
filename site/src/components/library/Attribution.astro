@@ -1,0 +1,34 @@
+---
+/**
+ * LIBRARY.md: "Every library page shows attribution: author, 'First
+ * published at islamicbooks.info', and a link to the original page."
+ */
+import Icon from '../Icon.astro';
+import { source, libraryCopy as c } from '../../data/library';
+
+interface Props {
+  author?: string;
+  sourceUrl: string;
+}
+
+const { author = source.author, sourceUrl } = Astro.props;
+---
+
+<aside class="lib-attribution" aria-label="Source" data-pagefind-ignore>
+  <p class="t-small">
+    {c.by} {author}. {c.firstPublished} {source.site}.
+  </p>
+  <p class="t-small">
+    <a class="link" href={sourceUrl} rel="noopener noreferrer" target="_blank">
+      {c.readOriginal}<Icon name="external" size={14} class="lib-attribution__icon" />
+    </a>
+  </p>
+</aside>
+
+<style>
+  :global(.lib-attribution__icon) {
+    display: inline-block;
+    vertical-align: -0.1em;
+    margin-inline-start: 0.3em;
+  }
+</style>

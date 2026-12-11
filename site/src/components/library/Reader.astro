@@ -1,0 +1,67 @@
+---
+/**
+ * One section of a work: the contents rail, the audio if any, the text,
+ * previous/next. Used by the section route and, for a single-section
+ * work, inlined on the work page.
+ *
+ * Arabic sections set lang="ar" dir="rtl" on the prose container, never on
+ * the page (LIBRARY.md).
+ */
+import { render } from 'astro:content';
+import Contents from './Contents.astro';
+import AudioPlayer from './AudioPlayer.astro';
+import PrevNext from './PrevNext.astro';
+import type { LibSection } from '../../data/library';
+
+interface Props {
+  section: LibSection;
+  prev?: { title: string; href: string; lang?: 'en' | 'ar' };
+  next?: { title: string; href: string; lang?: 'en' | 'ar' };
+}
+
+const { section, prev, next } = Astro.props;
+const { Content, headings } = await render(section);
+const rtl = section.data.lang === 'ar';
+const audio = section.data.audio ?? [];
+---
+
+<div class="lib-reader" data-reader>
+  <div class="lib-reader__rail">
+    <Contents headings={headings} lang={section.data.lang} />
+  </div>
+
+  <div class="lib-reader__body">
+    {audio.length > 0 && (
+      <div class="lib-reader__audio stack stack-3">
+        {audio.map((a) => <AudioPlayer src={a} />)}
+      </div>
+    )}
+
+    <div class="lib-prose" lang={rtl ? 'ar' : undefined} dir={rtl ? 'rtl' : undefined}>
+      <Content />
+    </div>
+
+    <PrevNext prev={prev} next={next} />
+  </div>
+</div>
+
+<style>
+  .lib-reader__audio {
+    margin-block-end: var(--s-6);
+  }
+</style>
+
+<script>
+  /**
+   * A source table wider than the column gets its own scroll box, so the
+   * page never scrolls sideways. Done here rather than in Markdown because
+   * the body markup is fixed by LIBRARY.md and carries no wrappers.
+   */
+  for (const table of document.querySelectorAll<HTMLTableElement>('.lib-prose table')) {
+    if (table.parentElement?.classList.contains('lib-table-scroll')) continue;
+    const wrap = document.createElement('div');
+    wrap.className = 'lib-table-scroll';
+    table.replaceWith(wrap);
+    wrap.append(table);
+  }
+</script>

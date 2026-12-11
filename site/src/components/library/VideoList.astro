@@ -1,0 +1,71 @@
+---
+/**
+ * The Listen collection's videos. A facade: a titled frame with a play
+ * button, and the YouTube iframe is created only when a reader asks for
+ * it, so a page of ten videos loads ten thumbnails and no players. Each
+ * video also links out, for anyone who would rather watch there.
+ */
+import Icon from '../Icon.astro';
+import { libraryCopy as c } from '../../data/library';
+
+interface Props {
+  videos: { youtubeId: string; title: string }[];
+}
+
+const { videos } = Astro.props;
+---
+
+<ol class="stack stack-7">
+  {
+    videos.map((v) => (
+      <li class="lib-video" data-video={v.youtubeId}>
+        <h2 class="t-subtitle" lang="ar" dir="rtl">{v.title}</h2>
+        <div class="lib-video__frame">
+          <img
+            src={`https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg`}
+            alt=""
+            width="480"
+            height="360"
+            loading="lazy"
+            decoding="async"
+            style="width:100%;height:100%;object-fit:cover"
+          />
+          <button class="lib-video__load" type="button" data-video-load aria-label={`Play: ${v.title}`}>
+            {c.play}
+          </button>
+        </div>
+        <p class="t-small">
+          <a class="link" href={`https://www.youtube.com/watch?v=${v.youtubeId}`} rel="noopener noreferrer" target="_blank">
+            {c.watch}<Icon name="external" size={14} class="lib-video__ext" />
+          </a>
+        </p>
+      </li>
+    ))
+  }
+</ol>
+
+<style>
+  :global(.lib-video__ext) {
+    display: inline-block;
+    vertical-align: -0.1em;
+    margin-inline-start: 0.3em;
+  }
+</style>
+
+<script>
+  for (const item of document.querySelectorAll<HTMLElement>('[data-video]')) {
+    const id = item.dataset.video!;
+    const frame = item.querySelector<HTMLElement>('.lib-video__frame');
+    const button = item.querySelector<HTMLButtonElement>('[data-video-load]');
+    if (!frame || !button) continue;
+    button.addEventListener('click', () => {
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
+      iframe.title = button.getAttribute('aria-label') ?? 'Video';
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture';
+      iframe.allowFullscreen = true;
+      frame.replaceChildren(iframe);
+      iframe.focus();
+    });
+  }
+</script>

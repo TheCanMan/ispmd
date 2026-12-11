@@ -1,0 +1,1456 @@
+/* =====================================================================
+   THE LIBRARY  - stylesheet for /library/**  (LIBRARY.md, DESIGN.md)
+
+   Imported once by LibraryPage.astro. Global rather than scoped because the
+   reader's body is Markdown rendered at build time, and a scoped style can
+   never reach it. Every value is a token from global.css; where a size is
+   derived it is derived from a token, and the derivation is explained.
+
+   One idea governs the section: the chrome is quiet so the text is loud. The
+   landing page gets the site's shader masthead; every other library page
+   opens on a plain typographic head, because a reader who moves through
+   forty chapters does not want a 52svh band at the top of each one.
+   ===================================================================== */
+
+/* ---------------------------------------------------------------------
+   HEAD  - the typographic masthead of every library page but the landing
+   --------------------------------------------------------------------- */
+
+.lib-head {
+  padding-block: var(--s-6) var(--s-6);
+  border-block-end: var(--border-hair) solid var(--rule);
+}
+
+@media (min-width: 1024px) {
+  .lib-head {
+    padding-block: var(--s-7) var(--s-7);
+  }
+}
+
+.lib-head__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.lib-head__title {
+  max-width: 24ch;   /* a book title is not a slogan; it wraps like a title page */
+}
+
+/* Section pages carry a long title (a khutba, a chapter) and sit one role
+   down from the work page so the hierarchy reads on the way in. */
+.lib-head__title--section {
+  max-width: 30ch;
+}
+
+/* Arabic titles are set in the Kufi display face, never letter-spaced. */
+.lib-head__title[lang="ar"] {
+  font-family: var(--font-kufi);
+  font-variation-settings: var(--vf-kufi);
+  letter-spacing: var(--tr-arabic);
+  line-height: 1.3;
+}
+
+.lib-head__lead {
+  max-width: var(--measure-lead);
+}
+
+/* ---- breadcrumb ---- */
+
+.lib-crumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.lib-crumb li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  color: var(--text-faint);
+}
+
+/* The separator is a hairline rotated to the pattern's own angle, not a
+   slash: 36 degrees off vertical. */
+.lib-crumb li + li::before {
+  content: "";
+  width: var(--border-hair);
+  height: 0.9em;
+  background: var(--rule-strong);
+  transform: rotate(36deg);
+}
+
+.lib-crumb a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text-soft);
+  text-decoration: none;
+}
+
+/* ---- metadata ---- */
+
+.lib-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-6);
+}
+
+.lib-meta div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+
+.lib-meta dt {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  line-height: var(--lh-label);
+  letter-spacing: var(--tr-label);
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.lib-meta dd {
+  font-family: var(--font-text);
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+  color: var(--text-soft);
+}
+
+/* ---------------------------------------------------------------------
+   READER  - contents rail + text
+   --------------------------------------------------------------------- */
+
+.lib-reader {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: var(--s-6) var(--grid-gap);
+}
+
+.lib-reader__rail,
+.lib-reader__body {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+@media (min-width: 1024px) {
+  .lib-reader__rail {
+    grid-column: 1 / 4;
+    position: sticky;
+    /* The fixed header is 76px at this width (7.1). */
+    inset-block-start: calc(76px + var(--s-5));
+    align-self: start;
+    max-height: calc(100vh - 76px - var(--s-6));
+    overflow-y: auto;
+  }
+
+  .lib-reader__body {
+    grid-column: 4 / 10;
+  }
+}
+
+@media (min-width: 1280px) {
+  .lib-reader__body {
+    grid-column: 4 / 9;
+  }
+}
+
+/* ---- contents ---- */
+
+.lib-contents__list {
+  display: flex;
+  flex-direction: column;
+  border-inline-start: var(--border-hair) solid var(--rule);
+}
+
+.lib-contents__list a {
+  display: block;
+  padding-block: var(--s-2);
+  padding-inline-start: var(--s-4);
+  margin-inline-start: calc(-1 * var(--border-hair));
+  border-inline-start: var(--border-thin) solid transparent;
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-variation-settings: var(--vf-ui);
+  line-height: 1.3;
+  color: var(--text-soft);
+  text-decoration: none;
+  transition: color var(--dur-fast) var(--ease-out),
+              border-color var(--dur-fast) var(--ease-out);
+}
+
+.lib-contents__list li[data-depth="3"] a {
+  padding-inline-start: var(--s-6);
+  color: var(--text-faint);
+}
+
+.lib-contents__list a[aria-current="true"] {
+  color: var(--text);
+  border-inline-start-color: var(--sienna);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lib-contents__list a:hover {
+    color: var(--text);
+  }
+}
+
+/* Below 1024 the contents fold into a disclosure above the text, so a
+   phone reader is one tap from any heading and never scrolls past a list. */
+.lib-contents__fold {
+  border-block: var(--border-hair) solid var(--rule);
+}
+
+.lib-contents__fold summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  min-height: 44px;
+  padding-block: var(--s-3);
+  cursor: pointer;
+  list-style: none;
+  color: var(--text);
+}
+
+.lib-contents__fold summary::-webkit-details-marker {
+  display: none;
+}
+
+.lib-contents__fold summary .icon {
+  color: var(--sienna);
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+.lib-contents__fold[open] summary .icon {
+  transform: rotate(180deg);
+}
+
+.lib-contents__fold .lib-contents__list {
+  padding-block: var(--s-2) var(--s-4);
+}
+
+@media (min-width: 1024px) {
+  .lib-contents__fold {
+    display: none;
+  }
+}
+
+.lib-contents--rail {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .lib-contents--rail {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-3);
+  }
+}
+
+/* ---------------------------------------------------------------------
+   PROSE  - the Markdown body. LIBRARY.md "Section body markup" lists every
+   construct that can appear here; nothing else is styled.
+   --------------------------------------------------------------------- */
+
+.lib-prose {
+  max-width: var(--measure);
+  font-family: var(--font-text);
+  font-size: var(--fs-body);
+  font-variation-settings: var(--vf-text);
+  line-height: var(--lh-body);
+  letter-spacing: var(--tr-body);
+  color: var(--text-soft);
+  overflow-wrap: break-word;
+}
+
+.lib-prose > * + * {
+  margin-block-start: var(--s-5);
+}
+
+.lib-prose h2,
+.lib-prose h3 {
+  font-family: var(--font-display);
+  color: var(--text);
+  max-width: 30ch;
+}
+
+.lib-prose h2 {
+  font-size: var(--fs-subtitle);
+  font-variation-settings: var(--vf-subtitle);
+  line-height: var(--lh-subtitle);
+  letter-spacing: var(--tr-subtitle);
+  margin-block-start: var(--s-8);
+  /* The heading is a scroll target; keep it clear of the fixed header. */
+  scroll-margin-block-start: calc(76px + var(--s-5));
+}
+
+.lib-prose h3 {
+  font-size: var(--fs-lead);
+  font-variation-settings: var(--vf-subtitle);
+  line-height: var(--lh-lead);
+  letter-spacing: var(--tr-subtitle);
+  margin-block-start: var(--s-7);
+  scroll-margin-block-start: calc(76px + var(--s-5));
+}
+
+.lib-prose h2 + *,
+.lib-prose h3 + * {
+  margin-block-start: var(--s-4);
+}
+
+.lib-prose strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.lib-prose a {
+  color: var(--text-link);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-decoration-thickness: var(--border-hair);
+  text-underline-offset: 0.18em;
+  transition: text-decoration-color var(--dur-fast) var(--ease-out),
+              text-decoration-thickness var(--dur-fast) var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lib-prose a:hover {
+    text-decoration-color: var(--text-link);
+    text-decoration-thickness: var(--border-thin);
+  }
+}
+
+/* global.css strips list styles site-wide; a book's lists get them back. */
+.lib-prose ul,
+.lib-prose ol {
+  padding-inline-start: 1.5em;
+}
+
+.lib-prose ul { list-style: disc; }
+.lib-prose ol { list-style: decimal; }
+
+.lib-prose li + li {
+  margin-block-start: var(--s-2);
+}
+
+.lib-prose li::marker {
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+}
+
+.lib-prose blockquote {
+  padding-inline-start: var(--s-5);
+  border-inline-start: var(--border-thick) solid var(--rule-accent);
+  font-style: italic;
+}
+
+.lib-prose blockquote > * + * {
+  margin-block-start: var(--s-4);
+}
+
+.lib-prose img {
+  border-radius: var(--radius-sm);
+  background: var(--fill-mist);
+  height: auto;
+}
+
+.lib-prose p:has(> img:only-child) {
+  margin-block: var(--s-6);
+}
+
+.lib-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+/* ---- tables ---- */
+
+.lib-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+}
+
+.lib-prose th,
+.lib-prose td {
+  padding: var(--s-3) var(--s-3) var(--s-3) 0;
+  border-block-end: var(--border-hair) solid var(--rule);
+  text-align: start;
+  vertical-align: top;
+}
+
+.lib-prose th {
+  font-family: var(--font-display);
+  font-variation-settings: var(--vf-ui-strong);
+  color: var(--text);
+  border-block-end-color: var(--rule-strong);
+}
+
+/* A source table wider than a phone scrolls inside its own box; the page
+   never scrolls sideways (DESIGN.md 10). The wrapper is added by the reader
+   script, so a table without JavaScript still renders - it just clips. */
+.lib-table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ---- Arabic ----
+   Amiri is drawn small on the body; it needs a size step to read at the
+   same apparent size as Literata. 1.3 x body is the step, derived from the
+   body token rather than invented. Never letter-spaced (DESIGN.md 3). */
+
+.lib-prose [lang="ar"] {
+  font-family: var(--font-naskh);
+  font-size: calc(var(--fs-body) * 1.3);
+  line-height: var(--lh-arabic);
+  letter-spacing: var(--tr-arabic);
+  text-transform: none;
+}
+
+.lib-prose span[lang="ar"] {
+  font-size: 1.2em;
+  line-height: 1;
+}
+
+.lib-prose p[lang="ar"] {
+  color: var(--text);
+}
+
+/* A whole Arabic section: the container carries dir="rtl", so every
+   logical property above already flips. The remaining work is type. */
+.lib-prose[lang="ar"] {
+  font-family: var(--font-naskh);
+  font-size: calc(var(--fs-body) * 1.3);
+  line-height: var(--lh-arabic);
+  max-width: 44ch;   /* Arabic glyphs are wider; 44ch of Amiri is about the Latin measure */
+}
+
+.lib-prose[lang="ar"] h2,
+.lib-prose[lang="ar"] h3 {
+  font-family: var(--font-kufi);
+  font-variation-settings: var(--vf-kufi);
+  letter-spacing: var(--tr-arabic);
+  line-height: 1.4;
+}
+
+.lib-prose[lang="ar"] li::marker {
+  font-family: var(--font-naskh);
+}
+
+/* ---- bilingual pairs ----
+   Arabic and its translation side by side from 768px, Arabic on the right
+   where an Arabic reader starts; stacked below, Arabic first, as in the
+   source. Each pair is ruled off so a du'aa of twelve pairs reads as
+   twelve verses rather than one wall. */
+
+.lib-pair {
+  display: grid;
+  gap: var(--s-3) var(--grid-gap);
+  padding-block: var(--s-4);
+  border-block-end: var(--border-hair) solid var(--rule-faint);
+}
+
+.lib-pair + .lib-pair {
+  margin-block-start: 0;
+}
+
+.lib-pair > p[lang="ar"] {
+  color: var(--text);
+}
+
+.lib-pair > .lib-translit {
+  font-size: var(--fs-small);
+  font-style: italic;
+  color: var(--text-faint);
+}
+
+@media (min-width: 768px) {
+  .lib-pair {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .lib-pair > p[lang="ar"] {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .lib-pair > p:not([lang="ar"]) {
+    grid-column: 1;
+  }
+}
+
+/* ---- footnotes ----
+   GFM footnotes arrive as <sup><a data-footnote-ref> in the text and a
+   <section data-footnotes> at the end. The label is "Notes" (astro.config). */
+
+.lib-prose sup {
+  line-height: 0;
+}
+
+.lib-prose a[data-footnote-ref] {
+  display: inline-block;
+  min-width: 1.4em;
+  padding-inline: 0.2em;
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  text-align: center;
+  text-decoration: none;
+  color: var(--text-link);
+  border: var(--border-hair) solid var(--rule-strong);
+  border-radius: var(--radius-xs);
+  line-height: 1.5;
+  vertical-align: 0.35em;
+}
+
+.lib-prose .footnotes {
+  margin-block-start: var(--s-8);
+  padding-block-start: var(--s-5);
+  border-block-start: var(--border-hair) solid var(--rule);
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+}
+
+.lib-prose .footnotes h2 {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  font-variation-settings: normal;
+  line-height: var(--lh-label);
+  letter-spacing: var(--tr-label);
+  text-transform: uppercase;
+  color: var(--text-faint);
+  margin-block-start: 0;
+}
+
+.lib-prose .footnotes ol {
+  padding-inline-start: 2em;
+}
+
+.lib-prose .footnotes li {
+  padding-inline-start: var(--s-2);
+  border-radius: var(--radius-xs);
+  transition: background-color var(--dur-base) var(--ease-out);
+}
+
+/* Following a reference lands here; the note is lit so the eye finds it. */
+.lib-prose .footnotes li:target {
+  background: var(--tint-amber);
+  scroll-margin-block-start: calc(76px + var(--s-6));
+}
+
+.lib-prose .footnotes li p {
+  display: inline;
+}
+
+.lib-prose a[data-footnote-backref] {
+  margin-inline-start: var(--s-2);
+  text-decoration: none;
+  font-family: var(--font-mono);
+}
+
+/* ---------------------------------------------------------------------
+   PREVIOUS / NEXT
+   --------------------------------------------------------------------- */
+
+.lib-turn {
+  display: grid;
+  gap: var(--grid-gap);
+  margin-block-start: var(--s-8);
+  border-block-start: var(--border-hair) solid var(--rule);
+}
+
+@media (min-width: 600px) {
+  .lib-turn {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+.lib-turn__link {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding-block: var(--s-5);
+  min-height: 44px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.lib-turn__link--next {
+  text-align: end;
+  align-items: flex-end;
+}
+
+@media (min-width: 600px) {
+  .lib-turn__link--next {
+    grid-column: 2;
+  }
+}
+
+.lib-turn__title {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.lib-turn__link .icon {
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lib-turn__link--next:hover .icon { transform: translateX(6px); }
+  .lib-turn__link--prev:hover .icon { transform: translateX(-6px); }
+}
+
+/* ---------------------------------------------------------------------
+   ATTRIBUTION  - on every library page, at the end of the content
+   --------------------------------------------------------------------- */
+
+.lib-attribution {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding-block: var(--s-6);
+  border-block-start: var(--border-hair) solid var(--rule);
+}
+
+.lib-attribution a {
+  color: var(--text-link);
+}
+
+/* ---------------------------------------------------------------------
+   WORK LIST  - sections of a work, works of a collection
+   --------------------------------------------------------------------- */
+
+.lib-list {
+  border-block-start: var(--border-hair) solid var(--rule);
+}
+
+.lib-list__row {
+  display: grid;
+  grid-template-columns: 3.5ch minmax(0, 1fr);
+  gap: var(--s-2) var(--s-5);
+  align-items: baseline;
+  padding-block: var(--s-4);
+  min-height: 44px;
+  border-block-end: var(--border-hair) solid var(--rule);
+  text-decoration: none;
+  color: var(--text);
+}
+
+.lib-list__row--plain {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.lib-list__num {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-faint);
+}
+
+.lib-list__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-lead);
+  font-variation-settings: var(--vf-subtitle);
+  line-height: var(--lh-lead);
+  letter-spacing: var(--tr-subtitle);
+}
+
+.lib-list__title[lang="ar"] {
+  font-family: var(--font-kufi);
+  font-variation-settings: var(--vf-kufi);
+  letter-spacing: var(--tr-arabic);
+  /* An Arabic title in an English list keeps the list's left edge; the
+     text itself still runs right to left. */
+  text-align: left;
+}
+
+.lib-list__meta {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-1) var(--s-4);
+  font-family: var(--font-text);
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+  color: var(--text-faint);
+}
+
+.lib-list__row--plain .lib-list__meta {
+  grid-column: 1;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  a.lib-list__row:hover .lib-list__title {
+    color: var(--text-link);
+  }
+}
+
+/* ---------------------------------------------------------------------
+   SEARCH FORM  - DESIGN.md 7.8 form controls, the first the site has owned
+   --------------------------------------------------------------------- */
+
+.lib-search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  max-width: var(--measure);
+}
+
+.lib-search__field {
+  flex: 1 1 16rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.lib-search__input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  font-family: var(--font-text);
+  font-size: var(--fs-body);
+  color: var(--text);
+  background: var(--paper);
+  border: var(--border-hair) solid var(--rule-strong);
+  border-radius: var(--radius-sm);
+}
+
+.lib-search__input::placeholder {
+  color: var(--text-faint);
+}
+
+.lib-search__input:focus-visible {
+  outline: var(--focus-width) solid var(--focus-color);
+  outline-offset: var(--focus-offset);
+}
+
+.lib-search .btn {
+  align-self: flex-end;
+}
+
+/* ---------------------------------------------------------------------
+   THE SHELF  - the landing page's one bold element: twenty spines
+   --------------------------------------------------------------------- */
+
+.lib-shelf {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: var(--s-2);
+  align-items: end;
+  padding-block-end: var(--s-2);
+  border-block-end: var(--border-thick) solid var(--rule-strong);
+}
+
+@media (min-width: 1024px) {
+  .lib-shelf {
+    grid-template-columns: repeat(20, minmax(0, 1fr));
+  }
+}
+
+.lib-spine {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-3) 0;
+  /* A shelf of equal heights reads as a chart. Books are not equal: the
+     level the author assigned sets the spine height, so the shelf shows
+     the series climbing from elementary to advanced at a glance. The
+     level is also written in the table below; the height is never the
+     only carrier. */
+  min-height: 240px;
+  background: var(--paper);
+  border: var(--border-hair) solid var(--rule);
+  border-radius: var(--radius-xs);
+  text-decoration: none;
+  color: var(--text);
+  transition: border-color var(--dur-base) var(--ease-out),
+              transform var(--dur-base) var(--ease-out),
+              box-shadow var(--dur-base) var(--ease-out);
+}
+
+.lib-spine[data-level="Basic"]     { min-height: 264px; }
+.lib-spine[data-level="Mid-Level"] { min-height: 288px; }
+.lib-spine[data-level="Advanced"]  { min-height: 312px; }
+
+@media (hover: hover) and (pointer: fine) {
+  .lib-spine:hover {
+    border-color: var(--rule-accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+  }
+}
+
+.lib-spine__num {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  color: var(--text-faint);
+}
+
+.lib-spine__title {
+  flex: 1;
+  writing-mode: vertical-rl;
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-variation-settings: var(--vf-ui-strong);
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  max-height: 100%;
+  overflow: hidden;
+  /* A long title runs onto a second line of the spine, as it would on a
+     printed one, rather than being cut. */
+  max-width: 2.4em;
+}
+
+/* Below 768 the books lie flat: a stack, one per row, title readable
+   without turning the phone. */
+@media (max-width: 767px) {
+  .lib-shelf {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    align-items: stretch;
+    border-block-end: 0;
+    border-block-start: var(--border-hair) solid var(--rule);
+    padding-block-end: 0;
+  }
+
+  .lib-spine,
+  .lib-spine[data-level] {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--s-4);
+    min-height: 44px;
+    padding: var(--s-3) 0;
+    background: transparent;
+    border: 0;
+    border-block-end: var(--border-hair) solid var(--rule);
+    border-radius: 0;
+  }
+
+  .lib-spine__num {
+    min-width: 2.5ch;
+  }
+
+  .lib-spine__title {
+    writing-mode: horizontal-tb;
+    white-space: normal;
+    font-size: var(--fs-body);
+  }
+
+  .lib-spine:hover {
+    transform: none;
+    box-shadow: none;
+  }
+}
+
+/* ---------------------------------------------------------------------
+   BOOK TABLE  - the series table with filters (/library/books/)
+   --------------------------------------------------------------------- */
+
+.lib-filters {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  margin-block-end: var(--s-6);
+}
+
+.lib-filters__group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.lib-filters__group legend {
+  float: left;   /* keeps the legend inline with its buttons */
+  margin-inline-end: var(--s-3);
+  padding: 0;
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  letter-spacing: var(--tr-label);
+  text-transform: uppercase;
+  color: var(--text-faint);
+  min-width: 10ch;
+}
+
+.lib-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 14px;
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-variation-settings: var(--vf-ui);
+  line-height: 1;
+  color: var(--text);
+  background: transparent;
+  border: var(--border-hair) solid var(--rule-strong);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out),
+              border-color var(--dur-fast) var(--ease-out);
+}
+
+.lib-chip[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--text-on-dark);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lib-chip:not([aria-pressed="true"]):hover {
+    border-color: var(--rule-accent);
+  }
+}
+
+.lib-filters__status {
+  min-height: 1.5em;
+}
+
+.lib-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-block-start: var(--border-hair) solid var(--rule);
+}
+
+.lib-table th,
+.lib-table td {
+  padding: var(--s-4) var(--s-4) var(--s-4) 0;
+  border-block-end: var(--border-hair) solid var(--rule);
+  text-align: start;
+  vertical-align: baseline;
+}
+
+.lib-table th {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  font-weight: 400;
+  letter-spacing: var(--tr-label);
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.lib-table td {
+  font-family: var(--font-text);
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+  color: var(--text-soft);
+}
+
+.lib-table__num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-faint);
+  width: 4ch;
+}
+
+.lib-table__title a {
+  font-family: var(--font-display);
+  font-size: var(--fs-lead);
+  font-variation-settings: var(--vf-subtitle);
+  line-height: var(--lh-lead);
+  letter-spacing: var(--tr-subtitle);
+  color: var(--text);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lib-table__title a:hover {
+    color: var(--text-link);
+  }
+}
+
+.lib-table tr[hidden] {
+  display: none;
+}
+
+/* Under 768px the table turns into stacked rows. The roles are set in the
+   markup so the table stays a table to assistive tech when its cells stop
+   being display: table-cell. */
+@media (max-width: 767px) {
+  .lib-table,
+  .lib-table thead,
+  .lib-table tbody,
+  .lib-table tr,
+  .lib-table th,
+  .lib-table td {
+    display: block;
+  }
+
+  .lib-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .lib-table tr {
+    display: grid;
+    grid-template-columns: 3.5ch minmax(0, 1fr);
+    gap: var(--s-1) var(--s-4);
+    padding-block: var(--s-4);
+    border-block-end: var(--border-hair) solid var(--rule);
+  }
+
+  .lib-table td {
+    padding: 0;
+    border: 0;
+  }
+
+  .lib-table__num {
+    grid-row: 1 / span 4;
+    width: auto;
+  }
+
+  .lib-table td[data-label]:not(.lib-table__title)::before {
+    content: attr(data-label) " ";
+    font-family: var(--font-mono);
+    font-size: var(--fs-label);
+    letter-spacing: var(--tr-label);
+    text-transform: uppercase;
+    color: var(--text-faint);
+    margin-inline-end: var(--s-2);
+  }
+}
+
+/* ---------------------------------------------------------------------
+   AUDIO PLAYER  - a styled surface over a native <audio preload="none">
+   --------------------------------------------------------------------- */
+
+.lib-audio {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  padding: var(--s-4) var(--s-5);
+  background: var(--vellum);
+  border: var(--border-hair) solid var(--rule);
+  border-radius: var(--radius-md);
+}
+
+.lib-audio__row {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+}
+
+.lib-audio__toggle {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--paper);
+  background: var(--sienna);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--dur-base) var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lib-audio__toggle:hover {
+    background: var(--ink);
+  }
+}
+
+.lib-audio__toggle svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.lib-audio__toggle .pause { display: none; }
+.lib-audio[data-playing="true"] .lib-audio__toggle .play { display: none; }
+.lib-audio[data-playing="true"] .lib-audio__toggle .pause { display: block; }
+
+.lib-audio__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  min-width: 0;
+}
+
+.lib-audio__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-variation-settings: var(--vf-ui-strong);
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.lib-audio__time {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-faint);
+}
+
+.lib-audio__seek {
+  width: 100%;
+  height: 24px;
+  margin: 0;
+  background: transparent;
+  accent-color: var(--sienna);
+  cursor: pointer;
+}
+
+.lib-audio__seek:focus-visible {
+  outline: var(--focus-width) solid var(--focus-color);
+  outline-offset: var(--focus-offset);
+}
+
+/* Without JavaScript the native controls stand in. With it they are
+   replaced by the surface above and the element stays in the DOM. */
+.lib-audio[data-enhanced="true"] audio {
+  display: none;
+}
+
+.lib-audio[data-enhanced="false"] .lib-audio__row,
+.lib-audio[data-enhanced="false"] .lib-audio__seek {
+  display: none;
+}
+
+.lib-audio audio {
+  width: 100%;
+}
+
+/* ---------------------------------------------------------------------
+   SLIDE VIEWER  - scroll-snap track, so swiping is native and the buttons
+   and keys only drive the scroll position
+   --------------------------------------------------------------------- */
+
+.lib-slides {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.lib-slides__track {
+  display: flex;
+  gap: var(--s-4);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  border-radius: var(--radius-sm);
+  outline-offset: var(--focus-offset);
+}
+
+.lib-slides__track::-webkit-scrollbar {
+  display: none;
+}
+
+.lib-slides__track:focus-visible {
+  outline: var(--focus-width) solid var(--focus-color);
+}
+
+.lib-slides__slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  margin: 0;
+}
+
+.lib-slides__slide img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--slide-ratio, 4 / 3);
+  object-fit: contain;
+  background: var(--vellum);
+  border: var(--border-hair) solid var(--rule);
+  border-radius: var(--radius-sm);
+}
+
+.lib-slides__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+}
+
+.lib-slides__nav {
+  display: flex;
+  gap: var(--s-2);
+}
+
+.lib-slides__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--text);
+  border: var(--border-hair) solid var(--rule-strong);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out);
+}
+
+.lib-slides__btn:disabled {
+  color: var(--text-faint);
+  border-color: var(--rule);
+  cursor: default;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lib-slides__btn:not(:disabled):hover {
+    border-color: var(--text);
+  }
+}
+
+.lib-slides__count {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-soft);
+}
+
+/* ---------------------------------------------------------------------
+   QUIZ  - one question at a time
+   --------------------------------------------------------------------- */
+
+.lib-quiz {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+  max-width: var(--measure);
+}
+
+.lib-quiz__progress {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  letter-spacing: var(--tr-label);
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.lib-quiz__question {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.lib-quiz__prompt {
+  display: block;
+  padding: 0;
+  margin-block-end: var(--s-5);
+  max-width: 34ch;
+}
+
+.lib-quiz__choices {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.lib-quiz__choice {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-3);
+  min-height: 44px;
+  padding: var(--s-3) var(--s-4);
+  border: var(--border-hair) solid var(--rule);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: border-color var(--dur-fast) var(--ease-out),
+              background-color var(--dur-fast) var(--ease-out);
+}
+
+.lib-quiz__choice input {
+  margin: 0.3em 0 0;
+  accent-color: var(--sienna);
+  flex: none;
+}
+
+.lib-quiz__choice:has(input:checked) {
+  border-color: var(--rule-accent);
+  background: var(--tint-sienna);
+}
+
+.lib-quiz__choice:has(input:focus-visible) {
+  outline: var(--focus-width) solid var(--focus-color);
+  outline-offset: var(--focus-offset);
+}
+
+.lib-quiz__choice[data-state="correct"] {
+  border-color: var(--state-ok);
+  background: var(--tint-sienna);
+}
+
+.lib-quiz__choice[data-state="incorrect"] {
+  border-color: var(--state-error);
+}
+
+.lib-quiz__choice[data-state] {
+  cursor: default;
+}
+
+.lib-quiz__feedback {
+  min-height: 1.6em;
+}
+
+.lib-quiz__feedback[data-state="correct"] { color: var(--state-ok); }
+.lib-quiz__feedback[data-state="incorrect"] { color: var(--state-error); }
+
+.lib-quiz__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3) var(--s-5);
+  align-items: center;
+}
+
+.lib-quiz__score {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.lib-quiz__review li {
+  display: grid;
+  grid-template-columns: 3ch minmax(0, 1fr);
+  gap: var(--s-1) var(--s-3);
+  padding-block: var(--s-4);
+  border-block-end: var(--border-hair) solid var(--rule);
+}
+
+.lib-quiz__review .num {
+  font-family: var(--font-mono);
+  color: var(--text-faint);
+}
+
+.lib-quiz__review .verdict {
+  grid-column: 2;
+  font-size: var(--fs-small);
+}
+
+.lib-quiz__review .verdict[data-state="correct"] { color: var(--state-ok); }
+.lib-quiz__review .verdict[data-state="incorrect"] { color: var(--state-error); }
+
+/* Without JavaScript the quiz cannot run; the slides still can. */
+.lib-quiz[data-enhanced="false"] .lib-quiz__live {
+  display: none;
+}
+
+.lib-quiz[data-enhanced="true"] .lib-quiz__static {
+  display: none;
+}
+
+/* ---------------------------------------------------------------------
+   VIDEO (Listen)  - a facade; the iframe loads on request
+   --------------------------------------------------------------------- */
+
+.lib-video {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.lib-video__frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--fill-mist);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: var(--border-hair) solid var(--rule);
+}
+
+.lib-video__frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.lib-video__load {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-3);
+  width: 100%;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-variation-settings: var(--vf-ui-strong);
+}
+
+.lib-video__load::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-block: 10px solid transparent;
+  border-inline-start: 16px solid var(--sienna);
+}
+
+/* ---------------------------------------------------------------------
+   SEARCH RESULTS
+   --------------------------------------------------------------------- */
+
+.lib-results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+  max-width: var(--measure);
+}
+
+.lib-result {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding-block: var(--s-4);
+  border-block-end: var(--border-hair) solid var(--rule);
+}
+
+.lib-result__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-lead);
+  font-variation-settings: var(--vf-subtitle);
+  line-height: var(--lh-lead);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.lib-result__crumb {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  color: var(--text-faint);
+}
+
+.lib-result__excerpt mark {
+  background: var(--tint-amber);
+  color: var(--text);
+}
+
+/* ---------------------------------------------------------------------
+   PRINT  - a chapter prints as a chapter
+   --------------------------------------------------------------------- */
+
+@media print {
+  .lib-reader__rail,
+  .lib-contents__fold,
+  .lib-turn,
+  .lib-crumb,
+  .lib-audio,
+  .lib-search {
+    display: none !important;
+  }
+
+  .lib-reader__body {
+    grid-column: 1 / -1;
+  }
+}

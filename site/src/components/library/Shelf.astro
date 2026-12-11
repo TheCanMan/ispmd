@@ -1,0 +1,35 @@
+---
+/**
+ * The twenty books as spines on a shelf. The landing page's one bold
+ * element; everything around it is quiet.
+ *
+ * From 1024px: twenty spines in a row, heights by level, standing on a
+ * rule. 768 to 1023: two rows of ten. Below 768 the books lie flat in a
+ * stack, one per row, so the page never scrolls sideways (DESIGN.md 10).
+ */
+import { workPath, pad2, type LibWork } from '../../data/library';
+
+interface Props {
+  books: LibWork[];
+}
+
+const { books } = Astro.props;
+---
+
+<ol class="lib-shelf" data-stagger-vector>
+  {
+    books.map((book) => (
+      <li data-motion="tile-in">
+        <a
+          class="lib-spine"
+          href={workPath('books', book.data.slug)}
+          data-level={book.data.level}
+          aria-label={`${book.data.number}. ${book.data.title}${book.data.level ? `, ${book.data.level}` : ''}`}
+        >
+          <span class="lib-spine__num" aria-hidden="true">{pad2(book.data.number ?? 0)}</span>
+          <span class="lib-spine__title" aria-hidden="true">{book.data.title}</span>
+        </a>
+      </li>
+    ))
+  }
+</ol>

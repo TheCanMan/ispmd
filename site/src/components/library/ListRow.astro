@@ -1,0 +1,23 @@
+---
+/**
+ * One row of a library list: a number, a title, a line of metadata. Used
+ * for the sections of a work and the works of a collection. Hairlines, no
+ * boxes, as everywhere on this site.
+ */
+interface Props {
+  href: string;
+  title: string;
+  num?: string;
+  meta?: string[];
+  lang?: 'en' | 'ar';
+}
+
+const { href, title, num, meta = [], lang = 'en' } = Astro.props;
+const rtl = lang === 'ar';
+---
+
+<a class:list={['lib-list__row', { 'lib-list__row--plain': !num }]} href={href} data-motion="tile-in">
+  {num && <span class="lib-list__num">{num}</span>}
+  <span class="lib-list__title" lang={rtl ? 'ar' : undefined} dir={rtl ? 'rtl' : undefined}>{title}</span>
+  {meta.length > 0 && <span class="lib-list__meta">{meta.map((m) => <span>{m}</span>)}</span>}
+</a>

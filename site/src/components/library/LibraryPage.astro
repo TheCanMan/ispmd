@@ -1,0 +1,43 @@
+---
+/**
+ * The shell of every library page. LIBRARY.md, "Routes (UI)".
+ *
+ * Owns three things every library page must have and none may forget:
+ *   - the `noindex` state, read from the single LIBRARY_INDEXABLE flag;
+ *   - the Pagefind body boundary, so the search index holds library pages
+ *     and nothing else (pages without data-pagefind-body are skipped once
+ *     any page carries it);
+ *   - the attribution at the end: author, "First published at
+ *     islamicbooks.info", a link to the original page.
+ *
+ * Pages supply the head (breadcrumb, title, metadata) through the `head`
+ * slot and their content through the default slot.
+ */
+import Base from '../../layouts/Base.astro';
+import Attribution from './Attribution.astro';
+import { LIBRARY_INDEXABLE } from '../../data/library';
+import './library.css';
+
+interface Props {
+  title: string;
+  description: string;
+  /** The original page at islamicbooks.info. */
+  sourceUrl: string;
+  author?: string;
+  /** Left out of the search index (the search page itself). */
+  unindexed?: boolean;
+  bodyClass?: string;
+}
+
+const { title, description, sourceUrl, author, unindexed = false, bodyClass = '' } = Astro.props;
+---
+
+<Base title={title} description={description} noindex={!LIBRARY_INDEXABLE} bodyClass={`lib ${bodyClass}`}>
+  <slot name="head" />
+  <div data-pagefind-body={unindexed ? undefined : ''}>
+    <slot />
+  </div>
+  <div class="container">
+    <Attribution author={author} sourceUrl={sourceUrl} />
+  </div>
+</Base>

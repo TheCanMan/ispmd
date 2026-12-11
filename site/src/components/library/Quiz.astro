@@ -1,0 +1,200 @@
+---
+/**
+ * A multiple-choice quiz, one question at a time.
+ *
+ * The questions are in the HTML as data, and without JavaScript they render
+ * as a plain readable list with the answers folded away, so nothing is lost.
+ * With it: a question, its choices as a radio group, "Check answer", spoken
+ * feedback through a live region, then the next question; at the end a
+ * score and a review of every answer, and a link to the original slides.
+ */
+import Button from '../Button.astro';
+import { libraryCopy as c, type LibQuiz } from '../../data/library';
+
+interface Props {
+  quiz: LibQuiz;
+  slidesHref: string;
+}
+
+const { quiz, slidesHref } = Astro.props;
+const questions = quiz.data.questions;
+const payload = JSON.stringify(questions.map((q) => ({ prompt: q.prompt, choices: q.choices, answer: q.answer })));
+---
+
+<div class="lib-quiz" data-quiz data-enhanced="false" data-pagefind-ignore>
+  <script type="application/json" data-quiz-data set:html={payload} />
+
+  {/* Without JavaScript. */}
+  <ol class="lib-quiz__static stack stack-5">
+    {
+      questions.map((q, i) => (
+        <li class="stack stack-3">
+          <p class="t-subtitle">{i + 1}. {q.prompt}</p>
+          <ol class="stack stack-2">
+            {q.choices.map((ch) => <li class="t-body">{ch}</li>)}
+          </ol>
+          <details>
+            <summary class="t-ui">Answer</summary>
+            <p class="t-body">{q.choices[q.answer]}</p>
+          </details>
+        </li>
+      ))
+    }
+  </ol>
+
+  {/* With JavaScript. */}
+  <div class="lib-quiz__live" data-quiz-live>
+    <p class="lib-quiz__progress" data-quiz-progress></p>
+
+    <form data-quiz-form novalidate>
+      <fieldset class="lib-quiz__question">
+        <legend class="lib-quiz__prompt t-subtitle" data-quiz-prompt></legend>
+        <div class="lib-quiz__choices" data-quiz-choices></div>
+      </fieldset>
+
+      <p class="lib-quiz__feedback t-body" role="status" aria-live="polite" data-quiz-feedback></p>
+
+      <div class="lib-quiz__actions">
+        <Button type="submit" variant="ghost">
+          <span data-quiz-submit-label>{c.quizCheck}</span>
+        </Button>
+      </div>
+    </form>
+
+    <div class="lib-quiz__score" data-quiz-score hidden>
+      <h2 class="t-title" data-quiz-score-line></h2>
+      <h3 class="t-label">{c.quizReview}</h3>
+      <ol class="lib-quiz__review" data-quiz-review></ol>
+      <div class="lib-quiz__actions">
+        <Button type="button" variant="ghost" data-quiz-again>{c.quizAgain}</Button>
+      </div>
+    </div>
+  </div>
+
+  <p class="t-body">
+    <a class="link" href={slidesHref}>{c.originalSlides}</a>
+  </p>
+</div>
+
+<script>
+  interface Q { prompt: string; choices: string[]; answer: number }
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-quiz]')) {
+    const data = root.querySelector<HTMLScriptElement>('[data-quiz-data]');
+    const form = root.querySelector<HTMLFormElement>('[data-quiz-form]');
+    const prompt = root.querySelector<HTMLElement>('[data-quiz-prompt]');
+    const choicesEl = root.querySelector<HTMLElement>('[data-quiz-choices]');
+    const feedback = root.querySelector<HTMLElement>('[data-quiz-feedback]');
+    const progress = root.querySelector<HTMLElement>('[data-quiz-progress]');
+    const submitLabel = root.querySelector<HTMLElement>('[data-quiz-submit-label]');
+    const score = root.querySelector<HTMLElement>('[data-quiz-score]');
+    const scoreLine = root.querySelector<HTMLElement>('[data-quiz-score-line]');
+    const review = root.querySelector<HTMLElement>('[data-quiz-review]');
+    const again = root.querySelector<HTMLButtonElement>('[data-quiz-again]');
+    if (!data || !form || !prompt || !choicesEl || !feedback || !progress || !submitLabel || !score || !scoreLine || !review || !again) continue;
+
+    const questions: Q[] = JSON.parse(data.textContent || '[]');
+    if (!questions.length) continue;
+    root.dataset.enhanced = 'true';
+
+    let index = 0;
+    let checked = false;
+    const given: number[] = [];
+
+    const show = (i: number) => {
+      index = i;
+      checked = false;
+      const q = questions[i];
+      progress.textContent = `Question ${i + 1} of ${questions.length}`;
+      prompt.textContent = q.prompt;
+      feedback.textContent = '';
+      feedback.removeAttribute('data-state');
+      submitLabel.textContent = 'Check answer';
+      choicesEl.innerHTML = '';
+      q.choices.forEach((ch, k) => {
+        const label = document.createElement('label');
+        label.className = 'lib-quiz__choice';
+        const input = document.createElement('input');
+        input.type = 'radio';
+        input.name = 'choice';
+        input.value = String(k);
+        const span = document.createElement('span');
+        span.className = 't-body';
+        span.textContent = ch;
+        label.append(input, span);
+        choicesEl.append(label);
+      });
+      choicesEl.querySelector<HTMLInputElement>('input')?.focus();
+    };
+
+    const finish = () => {
+      form.hidden = true;
+      progress.hidden = true;
+      const right = given.filter((g, i) => g === questions[i].answer).length;
+      scoreLine.textContent = `You got ${right} of ${questions.length}.`;
+      review.innerHTML = '';
+      questions.forEach((q, i) => {
+        const li = document.createElement('li');
+        const num = document.createElement('span');
+        num.className = 'num';
+        num.textContent = String(i + 1);
+        const p = document.createElement('p');
+        p.className = 't-body';
+        p.textContent = q.prompt;
+        const v = document.createElement('p');
+        v.className = 'verdict';
+        const ok = given[i] === q.answer;
+        v.dataset.state = ok ? 'correct' : 'incorrect';
+        v.textContent = ok
+          ? `Correct: ${q.choices[q.answer]}`
+          : `You chose ${q.choices[given[i]]}. The answer is ${q.choices[q.answer]}.`;
+        li.append(num, p, v);
+        review.append(li);
+      });
+      score.hidden = false;
+      scoreLine.setAttribute('tabindex', '-1');
+      scoreLine.focus();
+    };
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (checked) {
+        if (index + 1 < questions.length) show(index + 1);
+        else finish();
+        return;
+      }
+      const picked = form.querySelector<HTMLInputElement>('input[name="choice"]:checked');
+      if (!picked) {
+        feedback.textContent = 'Choose an answer first.';
+        feedback.removeAttribute('data-state');
+        return;
+      }
+      const q = questions[index];
+      const value = Number(picked.value);
+      given[index] = value;
+      checked = true;
+      const ok = value === q.answer;
+      feedback.dataset.state = ok ? 'correct' : 'incorrect';
+      feedback.textContent = ok ? 'Correct.' : `Not quite. The answer is ${q.choices[q.answer]}.`;
+      const labels = [...choicesEl.querySelectorAll<HTMLElement>('.lib-quiz__choice')];
+      labels.forEach((label, k) => {
+        const input = label.querySelector('input')!;
+        input.disabled = true;
+        if (k === q.answer) label.dataset.state = 'correct';
+        else if (k === value) label.dataset.state = 'incorrect';
+        else label.dataset.state = 'other';
+      });
+      submitLabel.textContent = index + 1 < questions.length ? 'Next question' : 'See your score';
+    });
+
+    again.addEventListener('click', () => {
+      given.length = 0;
+      score.hidden = true;
+      form.hidden = false;
+      progress.hidden = false;
+      show(0);
+    });
+
+    show(0);
+  }
+</script>
