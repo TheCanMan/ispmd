@@ -17,12 +17,15 @@ import {
   workPath,
   source,
   libraryCopy as c,
+  type LibWork,
+  type LibDeck,
+  type LibCollection,
 } from '../../../../data/library';
 
 export async function getStaticPaths() {
   const col = (await getLibraryCollections()).find((k) => k.data.id === 'quizzes')!;
   const works = await getWorks('quizzes');
-  const paths = [];
+  const paths: { params: { work: string }; props: { work: LibWork; deck: LibDeck; col: LibCollection } }[] = [];
   for (const work of works) {
     const deck = work.data.deck ? await getDeck(work.data.deck) : undefined;
     if (deck) paths.push({ params: { work: work.data.slug }, props: { work, deck, col } });

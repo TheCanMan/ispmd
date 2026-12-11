@@ -40,7 +40,7 @@ const countLabel = (id: string) => {
   description={c.landingDescription}
   sourceUrl={`${source.siteUrl}HomePage/homepage.htm`}
 >
-  <Masthead preset="faqs" label={c.title.toUpperCase()} lines={c.landingLines} slot="head" />
+  <Masthead preset="faqs" label={c.title.toUpperCase()} lines={[...c.landingLines]} slot="head" />
 
   <Section ground="paper" grid rhythm="sm">
     <div class="landing__intro">

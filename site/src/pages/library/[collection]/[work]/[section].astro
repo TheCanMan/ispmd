@@ -21,12 +21,26 @@ import {
   titleLang,
   source,
   libraryCopy as c,
+  type LibSection,
+  type LibWork,
+  type LibCollection,
 } from '../../../../data/library';
 
 export async function getStaticPaths() {
   const collections = await getLibraryCollections();
   const works = await getWorks();
-  const paths = [];
+  const paths: {
+    params: { collection: string; work: string; section: string };
+    props: {
+      section: LibSection;
+      work: LibWork;
+      col: LibCollection;
+      index: number;
+      count: number;
+      prev?: LibSection;
+      next?: LibSection;
+    };
+  }[] = [];
   for (const work of works) {
     const col = collections.find((k) => k.data.id === work.data.collection);
     if (!col || col.data.kind !== 'text') continue;
