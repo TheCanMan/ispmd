@@ -2,6 +2,11 @@
 /**
  * LIBRARY.md: "Every library page shows attribution: author, 'First
  * published at islamicbooks.info', and a link to the original page."
+ *
+ * The author line appears only where a page has one author - a work or a
+ * section. The landing and the collection indexes hold many authors'
+ * material (the series, other writers' articles, Dr. Akbarian's khutbas,
+ * recitations), so they carry the source line and the link alone.
  */
 import Icon from '../Icon.astro';
 import { source, libraryCopy as c } from '../../data/library';
@@ -11,12 +16,12 @@ interface Props {
   sourceUrl: string;
 }
 
-const { author = source.author, sourceUrl } = Astro.props;
+const { author, sourceUrl } = Astro.props;
 ---
 
 <aside class="lib-attribution" aria-label="Source" data-pagefind-ignore>
   <p class="t-small">
-    {c.by} {author}. {c.firstPublished} {source.site}.
+    {author && <>{c.by} {author}. </>}{c.firstPublished} {source.site}.
   </p>
   <p class="t-small">
     <a class="link" href={sourceUrl} rel="noopener noreferrer" target="_blank">

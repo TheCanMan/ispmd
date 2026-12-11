@@ -18,6 +18,7 @@ import {
   collectionPath,
   workPath,
   sectionPath,
+  titleLang,
   source,
   libraryCopy as c,
 } from '../../../../data/library';
@@ -44,11 +45,9 @@ export async function getStaticPaths() {
 const { section, work, col, index, count, prev, next } = Astro.props;
 const d = section.data;
 const w = work.data;
-const rtlCol = w.collection === 'articles-ar' || w.collection === 'listen';
-
 const crumbs = [
   { label: c.title, href: libraryRoot },
-  { label: col.data.title, href: collectionPath(w.collection), lang: (rtlCol ? 'ar' : 'en') as 'en' | 'ar' },
+  { label: col.data.title, href: collectionPath(w.collection), lang: titleLang(col.data.title) },
   { label: w.title, href: workPath(w.collection, w.slug), lang: w.lang },
 ];
 

@@ -19,6 +19,7 @@ import {
   getLibraryCollections,
   getWorks,
   collectionPath,
+  titleLang,
   source,
   libraryCopy as c,
 } from '../../data/library';
@@ -60,15 +61,15 @@ const countLabel = (id: string) => {
     </div>
   </Section>
 
-  <Section ground="paper" container="narrow">
+  <Section ground="paper">
     <SectionHeader label={c.collectionsHeading.toUpperCase()} />
-    <div class="lib-list landing__collections" data-stagger-vector>
+    <div class="lib-list lib-list--2col landing__collections" data-stagger-vector>
       {
         collections.map((col) => (
           <ListRow
             href={collectionPath(col.data.id)}
             title={col.data.title}
-            lang={col.data.id === 'articles-ar' || col.data.id === 'listen' ? 'ar' : 'en'}
+            lang={titleLang(col.data.title)}
             meta={[col.data.summary, countLabel(col.data.id)]}
           />
         ))
@@ -105,6 +106,10 @@ const countLabel = (id: string) => {
 
   .landing__collections {
     margin-block-start: var(--s-5);
+  }
+
+  .landing__collections :global(.lib-list__row) {
+    align-content: start;
   }
 
   /* The summary is the source's own description of the collection, kept

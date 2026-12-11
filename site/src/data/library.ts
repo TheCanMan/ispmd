@@ -68,7 +68,7 @@ export const libraryCopy = {
     "Twenty Islamic books by Dr. A. S. Hashim, forty Friday khutbas, articles in English and Arabic, translated du'aas with recitations, slide shows and quizzes. First published at islamicbooks.info.",
   landingLines: ['A library of', 'Islamic books.'],
   landingLead:
-    "Twenty books by Dr. A. S. Hashim, from the elementary to the advanced level. With them, forty Friday khutbas, articles in English and Arabic, translated du'aas with recitations, slide shows and quizzes. All of it was first published at islamicbooks.info and is carried here in full.",
+    "Twenty books by Dr. A. S. Hashim, from the elementary to the advanced level. With them, forty Friday khutbas, articles in English and Arabic, translated du'aas with recitations, slide shows and quizzes. All of it was first published at islamicbooks.info.",
   searchLabel: 'Search the library',
   searchPlaceholder: 'A word, a name, a surah',
   searchButton: 'Search',
@@ -178,4 +178,17 @@ export function formatBytes(bytes: number): string {
 /** Two digits for the series number, so "01" sits under "20". */
 export function pad2(n: number): string {
   return String(n).padStart(2, '0');
+}
+
+/**
+ * Whether a title is Arabic, so the markup can carry lang="ar" dir="rtl".
+ * Decided from the text itself, never from a collection id: the content
+ * agent may give any work or collection an Arabic title, or none.
+ */
+export function isArabic(text: string): boolean {
+  return /[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]/.test(text);
+}
+
+export function titleLang(text: string): 'en' | 'ar' {
+  return isArabic(text) ? 'ar' : 'en';
 }

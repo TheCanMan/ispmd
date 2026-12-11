@@ -421,6 +421,15 @@
   color: var(--text);
 }
 
+/* A section that opens with a lone Arabic line is opening with its Arabic
+   title, as the source pages do (the book's name, the du'aa's name). It is
+   set at the Arabic display size, in the text column, aligned to the
+   column's right edge as any RTL line is. */
+.lib-prose > p[lang="ar"]:first-child {
+  font-size: var(--fs-arabic);
+  line-height: var(--lh-arabic);
+}
+
 /* A whole Arabic section: the container carries dir="rtl", so every
    logical property above already flips. The remaining work is type. */
 .lib-prose[lang="ar"] {
@@ -628,6 +637,15 @@
 
 .lib-list {
   border-block-start: var(--border-hair) solid var(--rule);
+}
+
+/* A two-column list from 1024 up, for the landing's ten collections. */
+@media (min-width: 1024px) {
+  .lib-list--2col {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: var(--grid-gap);
+  }
 }
 
 .lib-list__row {
@@ -1389,12 +1407,8 @@
   font-variation-settings: var(--vf-ui-strong);
 }
 
-.lib-video__load::before {
-  content: "";
-  width: 0;
-  height: 0;
-  border-block: 10px solid transparent;
-  border-inline-start: 16px solid var(--sienna);
+.lib-video__mark {
+  fill: var(--sienna);
 }
 
 /* ---------------------------------------------------------------------

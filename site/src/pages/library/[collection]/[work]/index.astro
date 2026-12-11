@@ -27,6 +27,7 @@ import {
   sectionPath,
   quizSlidesPath,
   pad2,
+  titleLang,
   source,
   libraryCopy as c,
 } from '../../../../data/library';
@@ -49,7 +50,7 @@ const single = sections.length === 1 ? sections[0] : undefined;
 
 const crumbs = [
   { label: c.title, href: libraryRoot },
-  { label: col.data.title, href: collectionPath(d.collection), lang: (d.collection === 'articles-ar' || d.collection === 'listen' ? 'ar' : 'en') as 'en' | 'ar' },
+  { label: col.data.title, href: collectionPath(d.collection), lang: titleLang(col.data.title) },
 ];
 
 const marker = d.number ? `Book ${d.number} of 20` : undefined;

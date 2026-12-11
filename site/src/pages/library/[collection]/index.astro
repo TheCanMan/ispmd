@@ -15,6 +15,7 @@ import {
   libraryRoot,
   workPath,
   pad2,
+  titleLang,
   source,
   libraryCopy as c,
 } from '../../../data/library';
@@ -28,7 +29,6 @@ const { col } = Astro.props;
 const id = col.data.id;
 const works = await getWorks(id);
 const isBooks = id === 'books';
-const rtlTitle = id === 'articles-ar' || id === 'listen';
 
 /* A work with many sections says so in its meta line. */
 const sectionCounts = new Map<string, number>();
@@ -55,7 +55,7 @@ const metaFor = (w: (typeof works)[number]) => {
     slot="head"
     crumbs={[{ label: c.title, href: libraryRoot }]}
     title={col.data.title}
-    lang={rtlTitle ? 'ar' : 'en'}
+    lang={titleLang(col.data.title)}
   >
     <p class="t-lead lib-head__lead">{col.data.summary}</p>
   </LibraryHead>

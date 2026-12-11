@@ -31,6 +31,7 @@ const { videos } = Astro.props;
             style="width:100%;height:100%;object-fit:cover"
           />
           <button class="lib-video__load" type="button" data-video-load aria-label={`Play: ${v.title}`}>
+            <svg class="lib-video__mark" viewBox="0 0 16 20" width="16" height="20" aria-hidden="true" focusable="false"><path d="M0,0 L16,10 L0,20 Z" /></svg>
             {c.play}
           </button>
         </div>
