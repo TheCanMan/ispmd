@@ -26,6 +26,18 @@ import { join } from 'node:path';
 import sharp from 'sharp';
 import { loadManifest, getPublishPlan, allDecks } from './decks-plan.mjs';
 
+
+/**
+ * Named exclusion, as in LIBRARY.md "Out of scope": email addresses are not
+ * carried into slide text (it feeds alt text and the search index). Two
+ * decks sign off with their compiler's address. The slide images and PDF
+ * are facsimiles of the original deck and are left as they are.
+ * Accepts an Arabic comma where the dot belongs, as one source page writes it.
+ */
+export function redactEmails(text) {
+  return text.replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\s?[.\u060C]\s?[A-Za-z0-9-]+)+/g, '');
+}
+
 const run = promisify(execFile);
 
 const here = new URL('.', import.meta.url).pathname;
@@ -122,7 +134,7 @@ async function convertOne(deck, slot) {
       key: `decks/${id}/${key3}.webp`,
       width: info.width,
       height: info.height,
-      text: text.replace(/\f/g, '').trim(),
+      text: redactEmails(text.replace(/\f/g, '').trim()),
     });
   }
 
