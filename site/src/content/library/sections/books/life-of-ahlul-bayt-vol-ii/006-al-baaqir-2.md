@@ -6,6 +6,7 @@ title: "Al-Baaqir-2"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-15-Ahlul-2/H-15-Baaqir-2.htm"
+summary: "Politics at Al-Baaqir's Times"
 ---
 POLITICS
 

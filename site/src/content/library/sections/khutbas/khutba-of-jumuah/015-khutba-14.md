@@ -6,6 +6,7 @@ title: "Khutba #14"
 order: 15
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-14.htm"
+summary: "Status of the Muslim Family"
 ---
 ## Status of the Muslim Family
 

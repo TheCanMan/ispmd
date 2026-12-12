@@ -6,6 +6,7 @@ title: "Al-Sajjad-1"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-15-Ahlul-2/H-15-Sajjad-1.htm"
+summary: "Up to Al-Sajjad's (Zainul Abideen) Imamah"
 ---
 ## Before Imamah
 

@@ -6,6 +6,7 @@ title: "Yusuf"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-8-Prophets-1/8-Prophets-6.htm"
+summary: "Life of Prophet Yusuf (Joseph)"
 ---
 (JOSEPH)
 

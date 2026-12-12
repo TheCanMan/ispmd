@@ -6,6 +6,7 @@ title: "The Angels"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-1-Iman/01-Angels.htm"
+summary: "General discussion about the Angels"
 ---
 <table>
 <tbody>

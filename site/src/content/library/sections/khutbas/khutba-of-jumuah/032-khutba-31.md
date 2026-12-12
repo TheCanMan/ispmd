@@ -6,6 +6,7 @@ title: "Khutba #31"
 order: 32
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-31.htm"
+summary: "Islam’s Attitude towards Violence"
 ---
 ## Islam’s Attitude towards Violence
 

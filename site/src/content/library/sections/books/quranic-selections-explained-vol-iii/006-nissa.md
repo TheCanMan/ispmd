@@ -6,6 +6,7 @@ title: "Nissa'"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-19-Qur3/H-19-Nisaa-5.htm"
+summary: "Jesus Christ as the servant (and Messenger) of God)"
 ---
 Click one of the following topics:
 

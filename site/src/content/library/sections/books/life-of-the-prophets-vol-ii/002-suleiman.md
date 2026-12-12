@@ -6,6 +6,7 @@ title: "Suleiman"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-9-Prophets-2/H-9-Prophets-2.htm"
+summary: "Life of Prophet Suleiman (Solomon)"
 ---
 PROPHET SULEIMAN
 

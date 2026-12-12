@@ -6,6 +6,7 @@ title: "Saum"
 order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Ahlul-Saum-2.htm"
+summary: "2. Saum, Fasting Ramadhan"
 ---
 ## Al-Saum
 

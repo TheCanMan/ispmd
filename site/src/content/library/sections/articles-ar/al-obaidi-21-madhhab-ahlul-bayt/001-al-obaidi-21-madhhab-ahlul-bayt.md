@@ -17,7 +17,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-21-Madhhab%20Ahlul%2
 
 <p lang="ar" dir="rtl">القرضاوي وغيره هم الذين يروجون الان للفكر التبريري</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">هل كان مذهب أهل البيت مذهبا احاديا أم فلسفية شمولية؟</p>
 

@@ -6,6 +6,7 @@ title: "Al-Ankaboot"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-19-Qur3/H-19-Ankaboot-3.htm"
+summary: "Salat, good character, and About how to communicate with the people of the Book"
 ---
 Click one of the following topics:
 

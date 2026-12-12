@@ -6,6 +6,7 @@ title: "As a Muslim"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-1-Iman/01-Muslim.htm"
+summary: "General view about being a Muslim"
 ---
 <table>
 <tbody>

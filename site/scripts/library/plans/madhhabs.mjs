@@ -22,7 +22,10 @@ export function plan() {
   const claimed = new Set(entries.map((e) => e.path));
   const extra = unlisted(DIR, claimed);
 
-  const sections = [...entries.map((e) => ({ path: e.path, name: e.name })), ...extra.map((p) => ({ path: p, name: undefined }))];
+  const sections = [
+    ...entries.map((e) => ({ path: e.path, name: e.name, summary: e.description })),
+    ...extra.map((p) => ({ path: p, name: undefined, summary: undefined })),
+  ];
   const taken = new Set();
 
   const tp = lookup(TITLE_PAGE)?.status === 200 ? loadPage(TITLE_PAGE) : null;
@@ -36,6 +39,7 @@ export function plan() {
       order: 2,
       kind: 'text',
       sourceUrl: toUrl(TABLE),
+      indexPaths: [TABLE, TITLE_PAGE, `${DIR}/tbc.htm`, `${DIR}/index.htm`],
     },
     works: [
       {
@@ -54,6 +58,7 @@ export function plan() {
           sitePath: s.path,
           tocName: s.name,
           slugHint: s.name,
+          summary: s.summary,
           order: i + 1,
           lang: 'en',
           taken,

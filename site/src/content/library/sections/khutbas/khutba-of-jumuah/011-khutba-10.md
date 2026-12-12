@@ -6,6 +6,7 @@ title: "Khutba #10"
 order: 11
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-10.htm"
+summary: "Mercy Versus Confronting Injustice and Oppression"
 ---
 ## Mercy Versus Confronting Injustice and Oppression
 

@@ -6,6 +6,7 @@ title: "Quraish"
 order: 10
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-3-Surahs/3-Quraish.htm"
+summary: "Surah about Quraish"
 audio:
   - key: "audio/h-3-surahs/quraish-106.mp3"
     title: "Listen to Surah Quraish"

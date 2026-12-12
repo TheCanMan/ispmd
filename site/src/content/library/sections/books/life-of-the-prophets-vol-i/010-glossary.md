@@ -6,6 +6,7 @@ title: "Glossary"
 order: 10
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-8-Prophets-1/8-Prophets-Glossary.htm"
+summary: "Definition of various terms that appear on this book"
 ---
 <table>
 <tbody>

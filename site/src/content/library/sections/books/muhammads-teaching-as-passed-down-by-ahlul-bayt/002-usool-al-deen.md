@@ -6,6 +6,7 @@ title: "Usool al-Deen"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Tawhid-One.htm"
+summary: "Usool of Deen Fundamentals of Faith:"
 ---
 ## Al-Tawhid
 

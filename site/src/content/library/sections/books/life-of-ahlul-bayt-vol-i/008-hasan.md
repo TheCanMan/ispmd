@@ -6,6 +6,7 @@ title: "Hasan"
 order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-14-Ahlul-1/H-14-Hasan-7.htm"
+summary: "A brief account of Al-Hasan's life time."
 ---
 AL-HASAN
 

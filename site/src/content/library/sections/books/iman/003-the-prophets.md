@@ -6,6 +6,7 @@ title: "The Prophets"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-1-Iman/01-Prophets.htm"
+summary: "General view about the Prophets"
 ---
 <table>
 <tbody>

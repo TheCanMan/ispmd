@@ -6,6 +6,7 @@ title: "Khums"
 order: 10
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Ahlul-Khums-4.htm"
+summary: "4. Khums, The Fifth in support of Islam"
 ---
 ## Al-Khums
 

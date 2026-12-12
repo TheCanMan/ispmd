@@ -6,6 +6,7 @@ title: "Ikhlaas"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-3-Surahs/3-Ikhlaas.htm"
+summary: "Surah of Oneness of God"
 audio:
   - key: "audio/h-3-surahs/ikhlaas-112.mp3"
     title: "Listen to Surah Al-Ikhlaas"

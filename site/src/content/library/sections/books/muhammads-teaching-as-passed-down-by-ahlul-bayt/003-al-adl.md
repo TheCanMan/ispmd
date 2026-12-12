@@ -6,6 +6,7 @@ title: "Al-Adl"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Al-Adl-2.htm"
+summary: "2. Divine Justice"
 ---
 DIVINE JUSTICE
 

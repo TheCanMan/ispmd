@@ -6,6 +6,7 @@ title: "Khutba #11"
 order: 12
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-11.htm"
+summary: "Rights of Parents Versus Rights of Children"
 ---
 ## Rights of Parents Versus Rights of Children
 

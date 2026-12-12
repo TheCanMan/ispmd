@@ -6,6 +6,7 @@ title: "Khutba #34"
 order: 35
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-34.htm"
+summary: "The Essence and the Core of Islam"
 ---
 ## The Essence and the Core of Islam
 

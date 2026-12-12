@@ -6,6 +6,7 @@ title: "Omar"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-6-Khulafaa/6-Omar.htm"
+summary: "The second authentic Khalifa after the Prophet (pbuh)"
 ---
 OMAR (r)
 

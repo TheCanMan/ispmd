@@ -6,6 +6,7 @@ title: "Khutba #4"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-4.htm"
+summary: "Islam: the Complete Way of Life"
 ---
 ## Islam: the Complete Way of Life
 

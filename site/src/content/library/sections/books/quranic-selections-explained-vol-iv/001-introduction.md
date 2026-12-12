@@ -6,6 +6,7 @@ title: "Introduction"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-20-Qur4/H-20-Introduction.htm"
+summary: "Introduction about the Quran"
 ---
 THE HOLY QURAN
 

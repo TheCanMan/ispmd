@@ -6,6 +6,7 @@ title: "The Hereafter"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-1-Iman/01-Hereafter.htm"
+summary: "Day of Judgment and the final abode"
 ---
 Click one of the following topics:
 

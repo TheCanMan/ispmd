@@ -6,6 +6,7 @@ title: "Khutba #33"
 order: 34
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-33.htm"
+summary: "Peace and the life of the Prophet of Islam"
 ---
 ## Peace and the life of the Prophet of Islam
 

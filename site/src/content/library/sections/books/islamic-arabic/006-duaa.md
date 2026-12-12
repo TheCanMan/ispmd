@@ -6,6 +6,7 @@ title: "Du'aa"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-10-IslamicArabic/H-10-Arabic-6.htm"
+summary: "Words often used to invoke Du'aas"
 ---
 ## Du'aa (Supplication)
 

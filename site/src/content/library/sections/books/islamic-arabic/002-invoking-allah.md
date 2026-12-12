@@ -6,6 +6,7 @@ title: "Invoking Allah"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-10-IslamicArabic/H-10-Arabic-2.htm"
+summary: "Words often used to invoke Allah's name"
 ---
 ## Invoking Allah at all Times
 

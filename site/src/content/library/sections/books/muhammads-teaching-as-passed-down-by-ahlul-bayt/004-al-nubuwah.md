@@ -6,6 +6,7 @@ title: "Al-Nubu'wah"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Al-Nubu'wah-3.htm"
+summary: "3. Nubu'wah (Prophethood)"
 ---
 PROPHETHOOD
 

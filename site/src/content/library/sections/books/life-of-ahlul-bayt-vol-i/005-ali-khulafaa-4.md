@@ -6,6 +6,7 @@ title: "Ali-Khulafaa-4"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-14-Ahlul-1/H-14-Ali-Khulafaa-4.htm"
+summary: "Ali During the Khilaafah of Abu Bakr, Omar, and Uthman"
 ---
 ALI DURING the 1st three KHALIFAS
 

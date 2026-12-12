@@ -6,6 +6,7 @@ title: "Khutba #37"
 order: 38
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-37.htm"
+summary: "The Quran and its Influence"
 ---
 ## The Quran and its Influence
 

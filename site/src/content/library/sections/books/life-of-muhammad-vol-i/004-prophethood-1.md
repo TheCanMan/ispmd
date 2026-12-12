@@ -6,6 +6,7 @@ title: "Prophethood #1"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-4-Muhammad/4-Muhammad-4.htm"
+summary: "Early period pf Prophethood while in Mecca"
 ---
 ## Prophethood:
 

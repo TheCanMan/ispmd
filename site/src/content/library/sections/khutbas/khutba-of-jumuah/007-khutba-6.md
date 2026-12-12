@@ -6,6 +6,7 @@ title: "Khutba #6"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-6.htm"
+summary: "Jihad Versus Martyrdom in Islam"
 ---
 ## Jihad Versus Martyrdom in Islam
 

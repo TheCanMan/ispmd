@@ -6,6 +6,7 @@ title: "Madh'habs Evolution"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Madh'habs-1.htm"
+summary: "A brief discussion of the development of various Madh'habs"
 ---
 MADH'HABS
 

@@ -15,7 +15,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-30-Reforms-Islam.htm
 
 <p lang="ar" dir="rtl">اذا استطعنا ان نفك الالتباس بين الحقيقة الموضوعية</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">كيف يجب ان نختار طريقاً للاصلاح الديني؟</p>
 

@@ -31,7 +31,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-2-Politics-Ahlul%20B
 
 <p lang="ar" dir="rtl">المصادر المعتمدة</p>
 
-e
+[e](/library/)
 
 <p lang="ar" dir="rtl">السياسة كما رسمتها مدرسة أهل البيت العظام<br>آراء الكاتب</p>
 

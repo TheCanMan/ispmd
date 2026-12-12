@@ -6,6 +6,7 @@ title: "Quran & Ahlul Bayt"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Quran-Ahlul-6.htm"
+summary: "Various references of the Quran about Ahlul Bayt"
 ---
 The Holy Quran Speaks about
 

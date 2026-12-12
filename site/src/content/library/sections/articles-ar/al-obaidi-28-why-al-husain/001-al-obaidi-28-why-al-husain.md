@@ -11,7 +11,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-28-Why%20Al-Husain.h
 
 <p lang="ar" dir="rtl">من هنا فأن قضية الامام الحسين هي ليست القضية التي</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">لماذا الحسين بن علي دون الآخرين؟ بمناسبة الاربعينية الخالدة</p>
 

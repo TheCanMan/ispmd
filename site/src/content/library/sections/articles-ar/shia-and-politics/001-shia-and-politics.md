@@ -91,7 +91,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/V-Shia%20and%20Politics.htm"
 
 <p lang="ar" dir="rtl">المصادر والهوامش</p>
 
-ge
+[ge](/library/)
 
 <p lang="ar" dir="rtl">الشيعــة في المشهد السياسي العراقي الراهن</p>
 
@@ -500,4 +500,4 @@ Acknowledgment: http://www.alnoor.se/article.asp?id=14854#comments
 16. <p lang="ar" dir="rtl">امحمد مهدي شمس الدين- الوصايا- تقديم غسان تويني، دار النهار، بيروت، ص1، 2002، ص 55- ص57.</p>
 17. <p lang="ar" dir="rtl">عبد الحسين شعبان، معاناة العلماء والاكاديميون العراقيون- مخاوف وتحديات، مجلة المستقبل العربي، أيار (مايو) 2005.</p>
 
-ack to HomePage
+[ack to Home](/library/)Page

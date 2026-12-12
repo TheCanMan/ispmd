@@ -6,6 +6,7 @@ title: "Khutba #40"
 order: 41
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-40.htm"
+summary: "The Prophet’s Muslim State in Medina"
 ---
 ## The Prophet’s Muslim State in Medina
 

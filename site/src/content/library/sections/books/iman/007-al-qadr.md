@@ -6,6 +6,7 @@ title: "Al-Qadr"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-1-Iman/01-Qadr.htm"
+summary: "Man's freedom to choose. Glossary"
 ---
 <table>
 <tbody>

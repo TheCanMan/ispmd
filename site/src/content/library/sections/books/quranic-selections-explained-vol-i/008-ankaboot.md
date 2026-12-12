@@ -6,6 +6,7 @@ title: "Ankaboot"
 order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-17-Qur-1/H-17-Ankaboot-7.htm"
+summary: "Life is a Test"
 ---
 Click one of the following topics:
 

@@ -6,6 +6,7 @@ title: "Prophethood #3"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-4-Muhammad/4-Muhammad-6.htm"
+summary: "Later period pf Prophethood while in Mecca"
 ---
 ## Prophethood:
 

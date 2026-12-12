@@ -6,6 +6,7 @@ title: "Hadith Introduction"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-7-Ethics/7-Ethics-1.htm"
+summary: "What is Hadith: a general outlook in brief"
 ---
 SOME POINTS OF BEHAVIOR OF THE ISLAMIC CODE OF ETHICS
 

@@ -6,6 +6,7 @@ title: "Karbala"
 order: 10
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Karbala-9.htm"
+summary: "The happenings of Karbala and the historical consequences"
 ---
 Chain of Events
 

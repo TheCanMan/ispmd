@@ -6,6 +6,7 @@ title: "Personal relationship"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-7-Ethics/7--Ethics-6.htm"
+summary: "Family and Personal relationship"
 ---
 the following topics:
 

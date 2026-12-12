@@ -6,6 +6,7 @@ title: "Nahjul & Ahlul Bayt"
 order: 9
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Nahj-Ahlul-8.htm"
+summary: "Nahjul Balaaghah about Ahlul Bayt"
 ---
 e
 

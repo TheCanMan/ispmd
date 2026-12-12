@@ -6,6 +6,7 @@ title: "Al-Saadiq-3"
 order: 11
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-15-Ahlul-2/H-15-Saadiq-3.htm"
+summary: "Al-Saadiq's Perspectives of his Imamah"
 ---
 Specifics
 

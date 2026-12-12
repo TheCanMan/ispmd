@@ -6,6 +6,7 @@ title: "Al-Saadiq-2"
 order: 10
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-15-Ahlul-2/H-15-Saadiq-2.htm"
+summary: "Politics at Al-Saadiq's Times"
 ---
 POLITICS
 

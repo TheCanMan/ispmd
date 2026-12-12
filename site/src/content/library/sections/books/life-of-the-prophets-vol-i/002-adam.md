@@ -6,6 +6,7 @@ title: "Adam"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-8-Prophets-1/8-Prophets-2.htm"
+summary: "Life of Prophet Adam"
 ---
 ## Prophet Adam:
 

@@ -6,6 +6,7 @@ title: "Aali-Imraan"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-19-Qur3/H-19-Imraan-2.htm"
+summary: "Reflection About People of understanding and signs of the Creation"
 ---
 EXCERPTS FROM SURAH
 

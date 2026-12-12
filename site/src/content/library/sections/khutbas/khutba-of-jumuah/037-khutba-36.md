@@ -6,6 +6,7 @@ title: "Khutba #36"
 order: 37
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-36.htm"
+summary: "A Look into the Future of Mankind"
 ---
 ## A Look into the Future of Mankind
 

@@ -6,6 +6,7 @@ title: "Al-Baaqir-3"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-15-Ahlul-2/H-15-Baaqir-3.htm"
+summary: "Al-Baaqir's Perspectives of his Imamah"
 ---
 Specifics
 

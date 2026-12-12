@@ -6,6 +6,7 @@ title: "Al-Sajjad-2"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-15-Ahlul-2/H-15-Sajjad-2.htm"
+summary: "Politics at Zainul Abideen's Times"
 ---
 Chronology
 

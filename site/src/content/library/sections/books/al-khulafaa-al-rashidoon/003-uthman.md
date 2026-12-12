@@ -6,6 +6,7 @@ title: "Uthman"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-6-Khulafaa/6-Uthman.htm"
+summary: "The third first authentic Khalifa after the Prophet (pbuh)"
 ---
 UTHMAN (r)
 

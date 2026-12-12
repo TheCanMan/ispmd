@@ -6,6 +6,7 @@ title: "Glossary"
 order: 9
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-19-Qur3/H-19-Glossary.htm"
+summary: "Definition of various terms that appear on this book"
 ---
 <table>
 <tbody>

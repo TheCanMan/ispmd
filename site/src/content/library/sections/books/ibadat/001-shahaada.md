@@ -6,6 +6,7 @@ title: "Shahaada"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-2-Ibadat/2-shahaada.htm"
+summary: "Declaration of Faith"
 ---
 (Declaration of Faith)
 

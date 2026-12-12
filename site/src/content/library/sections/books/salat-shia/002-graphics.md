@@ -6,6 +6,7 @@ title: "Graphics"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/Shii-Salat/H-12-SalatSH-2.htm"
+summary: "Graphics about number of Rak'as of different salats"
 ---
 Back to Book List
 

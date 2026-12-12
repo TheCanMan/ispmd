@@ -6,6 +6,7 @@ title: "Salat"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-10-IslamicArabic/H-10-Arabic-4.htm"
+summary: "Words often used during Salat"
 ---
 ## Phrases After Intending the Salat
 

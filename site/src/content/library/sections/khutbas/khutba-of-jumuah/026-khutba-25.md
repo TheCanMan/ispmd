@@ -6,6 +6,7 @@ title: "Khutba #25"
 order: 26
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-25.htm"
+summary: "Spiritual and Temporal Authority in Islam"
 ---
 ## Spiritual and Temporal Authority in Islam
 

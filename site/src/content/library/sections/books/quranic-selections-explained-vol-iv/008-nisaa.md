@@ -6,6 +6,7 @@ title: "Nisaa'"
 order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-20-Qur4/H-20-Nisaa-7.htm"
+summary: "The Truth about Jesus Christ"
 ---
 Click one of the following topics:
 

@@ -6,6 +6,7 @@ title: "Al-Sajjad-3"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-15-Ahlul-2/H-15-Sajjad-3.htm"
+summary: "Al-Sajjad's Perspectives of his Imamah"
 ---
 Specifics
 

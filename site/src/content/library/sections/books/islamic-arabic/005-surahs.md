@@ -6,6 +6,7 @@ title: "Surahs"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-10-IslamicArabic/H-10-Arabic-5.htm"
+summary: "Words often used in certain Surahs"
 ---
 ## Phrases After Intending the Salat
 

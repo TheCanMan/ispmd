@@ -6,6 +6,7 @@ title: "Alphabet"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-10-IslamicArabic/H-10-Arabic-1.htm"
+summary: "Arabic Alphabet, Vowels (Dhamma, Fat'ha, Kasra), + others"
 ---
 ## Arabic Alphabet
 

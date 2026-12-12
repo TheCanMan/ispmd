@@ -6,6 +6,7 @@ title: "Ibrahim"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-8-Prophets-1/8-Prophets-4.htm"
+summary: "Life of Prophet Ibrahim (Abraham)"
 ---
 Ibrahim in Arabia-II Outline
 

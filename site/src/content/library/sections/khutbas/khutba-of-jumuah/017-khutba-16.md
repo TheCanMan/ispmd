@@ -6,6 +6,7 @@ title: "Khutba #16"
 order: 17
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-16.htm"
+summary: "Freedom"
 ---
 ## Freedom
 

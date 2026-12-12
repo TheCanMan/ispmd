@@ -6,6 +6,7 @@ title: "Preliminary"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-11-Salat-Sunni/H-11-Salat-1.htm"
+summary: "General introductory remarks"
 ---
 AL-SALAT ACCORDING TO
 

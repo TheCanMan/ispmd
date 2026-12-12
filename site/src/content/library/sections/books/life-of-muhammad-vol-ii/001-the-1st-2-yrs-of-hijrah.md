@@ -6,6 +6,7 @@ title: "The 1st 2 Yrs of Hijrah"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-5-Muhammad/5-Muhammad-1.htm"
+summary: "Muhammad in the Critical years after the Hijrah"
 ---
 MUHAMMAD:
 

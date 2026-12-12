@@ -6,6 +6,7 @@ title: "Fatiha"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-3-Surahs/3-Fatiha.htm"
+summary: "Surah Fatiha is like Table of Content of the Holy Quran"
 audio:
   - key: "audio/h-3-surahs/fatiha-001.mp3"
     title: "Listen to Surah Al-Fatiha"

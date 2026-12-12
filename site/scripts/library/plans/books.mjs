@@ -82,6 +82,43 @@ function titlePage(dir) {
   return null;
 }
 
+/**
+ * The author's own one-line theme for each chapter.
+ *
+ * Every book's title page carries a two-column table - "Subject" linking to
+ * the chapter, "Theme" describing it ("General view about being a Muslim",
+ * "About the Almighty and His attributes"). Taken verbatim, keyed by the page
+ * the Subject cell links to. toc.htm sometimes carries the same table, so it
+ * is read as a fallback.
+ */
+function chapterThemes(dir, titlePath) {
+  const themes = new Map();
+  for (const page of [titlePath, `${dir}/toc.htm`, `${dir}/Title.htm`]) {
+    if (!page) continue;
+    const row = lookup(page);
+    if (!row?.file || row.status !== 200) continue;
+    const { $ } = loadPage(page);
+    for (const tr of $('tr').toArray()) {
+      const cells = $(tr).children('td, th').toArray();
+      if (cells.length < 2) continue;
+      for (let i = 0; i < cells.length - 1; i++) {
+        const link = $(cells[i]).find('a[href]').first();
+        if (!link.length) continue;
+        const target = resolveHref(page, link.attr('href'));
+        if (!target || !target.path.startsWith(dir + '/')) continue;
+        const theme = cellText($, cells[i + 1]);
+        if (!theme || !words(theme).length) continue;
+        // A column of chapter links beside another column of chapter links is
+        // a two-column contents list, not a subject-and-theme pair.
+        if ($(cells[i + 1]).find('a[href]').length) continue;
+        if (!themes.has(target.path)) themes.set(target.path, theme);
+      }
+    }
+    if (themes.size) break;
+  }
+  return themes;
+}
+
 /** Chapter pages of a book, in toc order. */
 function chapters(dir) {
   const seen = new Map();
@@ -211,6 +248,7 @@ export function plan() {
       takenWorkSlugs
     );
     const chaps = chapters(row.dir);
+    const themes = chapterThemes(row.dir, tp?.titlePath);
     const takenSectionSlugs = new Set();
 
     works.push({
@@ -233,6 +271,7 @@ export function plan() {
       sections: chaps.map((c, i) => ({
         sitePath: c.path,
         tocName: c.tocName,
+        summary: themes.get(c.path),
         order: i + 1,
         lang: 'en',
         slugHint: c.tocName,

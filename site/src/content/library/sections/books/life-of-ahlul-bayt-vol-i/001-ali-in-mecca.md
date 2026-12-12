@@ -6,6 +6,7 @@ title: "Ali-in-Mecca"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-14-Ahlul-1/H-14-Ali-Mecca-1.htm"
+summary: "Ali's birth, childhood, and early years"
 ---
 ## Ali in Childhood
 

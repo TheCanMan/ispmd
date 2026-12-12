@@ -6,6 +6,7 @@ title: "Prophethood #2"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-4-Muhammad/4-Muhammad-5.htm"
+summary: "Middle period pf Prophethood while in Mecca"
 ---
 ## Prophethood:
 

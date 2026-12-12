@@ -6,6 +6,7 @@ title: "Iman"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-10-IslamicArabic/H-10-Arabic-3.htm"
+summary: "Words often used in regard to Iman"
 ---
 ## Words Often Used in Iman
 

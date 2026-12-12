@@ -6,6 +6,7 @@ title: "Khutba #15"
 order: 16
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-15.htm"
+summary: "The Hereafter and the Fate of the Sinners"
 ---
 ## The Hereafter and the Fate of the Sinners
 

@@ -6,6 +6,7 @@ title: "Khutba #19"
 order: 20
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-19.htm"
+summary: "Specific Criteria for Humanity = Salvation"
 ---
 ## Specific Criteria for Humanity = Salvation
 

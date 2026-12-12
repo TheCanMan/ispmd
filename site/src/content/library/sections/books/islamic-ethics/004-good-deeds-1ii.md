@@ -6,6 +6,7 @@ title: "Good Deeds #1II"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-7-Ethics/7--Ethics-4.htm"
+summary: "About other deeds a person is encouraged to do"
 ---
 SOME ISLAMIC DIRECTIVES
 

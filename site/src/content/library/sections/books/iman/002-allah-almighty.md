@@ -6,6 +6,7 @@ title: "Allah Almighty"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-1-Iman/01-Allah.htm"
+summary: "About the Almighty and His attributes"
 ---
 Click one of the following topics:
 

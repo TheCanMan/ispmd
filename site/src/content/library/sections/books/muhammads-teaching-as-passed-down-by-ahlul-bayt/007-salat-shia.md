@@ -6,6 +6,7 @@ title: "Salat, Shi'a"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Ahlul-Salat-1.htm"
+summary: "Furoo' of Deen Rituals and Acts of Worship Hadith of the Prophet and Imams"
 ---
 ## Al-Salat
 

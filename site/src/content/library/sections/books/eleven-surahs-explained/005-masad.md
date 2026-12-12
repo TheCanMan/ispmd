@@ -6,6 +6,7 @@ title: "Masad"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-3-Surahs/3-Masad.htm"
+summary: "Surah about Abu Lahab"
 audio:
   - key: "audio/h-3-surahs/masad-111.mp3"
     title: "Listen to Surah Al-Masad"

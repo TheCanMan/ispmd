@@ -6,6 +6,7 @@ title: "Nahjul Balaaghah"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Nahj-5.htm"
+summary: "A discussion of Nahjul Balaaghah, a collection of Imam Ali's Sermons, Sayings, and letters"
 ---
 An Overview
 

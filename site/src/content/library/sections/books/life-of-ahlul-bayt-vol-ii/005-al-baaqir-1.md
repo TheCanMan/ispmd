@@ -6,6 +6,7 @@ title: "Al-Baaqir-1"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-15-Ahlul-2/H-15-Baaqir1.htm"
+summary: "Up to Al-Baaqir's Imamah"
 ---
 Before his Imamah
 

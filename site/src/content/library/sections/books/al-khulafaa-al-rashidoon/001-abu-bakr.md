@@ -6,6 +6,7 @@ title: "Abu Bakr"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-6-Khulafaa/6-Abu-Bakr.htm"
+summary: "The first authentic Khalifa after the Prophet (pbuh)"
 ---
 ABU BAKR (r)
 

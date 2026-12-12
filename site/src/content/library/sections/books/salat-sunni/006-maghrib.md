@@ -6,6 +6,7 @@ title: "Maghrib"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-11-Salat-Sunni/H-11-Salat-Mafgrib.htm"
+summary: "Detail of Salat Maghrib (Evening Salat)"
 audio:
   - key: "audio/h-3-surahs/fatiha-001.mp3"
     title: "Listen to Surah Al-Fatiha"

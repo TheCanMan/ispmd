@@ -6,6 +6,7 @@ title: "Baqarah"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-17-Qur-1/H-17-Baqarah-1.htm"
+summary: "Allah"
 ---
 <p lang="ar" dir="rtl">وَهُوَ الْعَلِيُّ الْعَظِيمُ</p>
 

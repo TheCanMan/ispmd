@@ -6,6 +6,7 @@ title: "Khutba #29"
 order: 30
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-29.htm"
+summary: "The Scholar’s Goals in Contemporary Islamic Movements"
 ---
 ## The Scholar’s Goals in Contemporary Islamic Movements
 

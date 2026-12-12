@@ -17,7 +17,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-27-Al-Taff.htm"
 
 <p lang="ar" dir="rtl">وحين استلمت السلطة من قبل العباسيين وأنحرفت القييادة</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">معركة الطف قطب العبودية, رداً على حاتم عبد الواحد</p>
 

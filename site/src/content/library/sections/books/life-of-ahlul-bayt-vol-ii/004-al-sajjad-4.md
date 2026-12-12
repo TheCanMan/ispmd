@@ -6,6 +6,7 @@ title: "Al-Sajjad-4"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-15-Ahlul-2/H-15-Sajjad-4.htm"
+summary: "Al-Sajjad's Educational Expertise"
 ---
 Educational Expertise
 

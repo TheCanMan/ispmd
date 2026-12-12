@@ -6,6 +6,7 @@ title: "Sanctuaries III"
 order: 13
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Holy%20Shrines-12.htm"
+summary: "Short description of the shrine of Imam Al-Ridha, Al-Haadi and Askari, and Abu Hanifa along with Al-Gaylaani"
 ---
 Holy Sanctuaries Part III
 

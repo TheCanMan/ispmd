@@ -6,6 +6,7 @@ title: "Glossary"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-6-Khulafaa/6-Glossary.htm"
+summary: "Definition of various terms that appear on this book"
 ---
 <table>
 <tbody>

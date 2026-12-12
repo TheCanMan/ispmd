@@ -132,6 +132,8 @@ export function plan() {
       order: 6,
       kind: 'text',
       sourceUrl: toUrl(TABLES[4]),
+      /** Every index table of this collection: a link to one means the collection. */
+      indexPaths: TABLES,
     },
     works,
   };

@@ -6,6 +6,7 @@ title: "Al-Maad"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Al-Maad-5.htm"
+summary: "5. Al-Ma'ad (the Hereafter)"
 ---
 ## Al-Ma'aad
 

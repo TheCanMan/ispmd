@@ -6,6 +6,7 @@ title: "Preliminary"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/Shii-Salat/H-12-SalatSH-1.htm"
+summary: "Preliminaries about Salat proceedings"
 ---
 AL-SALAT ACCORDING TO
 

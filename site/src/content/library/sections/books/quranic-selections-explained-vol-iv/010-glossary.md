@@ -6,6 +6,7 @@ title: "Glossary"
 order: 10
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-20-Qur4/H-20-Glossary.htm"
+summary: "Definition of various terms that appear on this book"
 ---
 <table>
 <tbody>

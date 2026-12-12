@@ -6,6 +6,7 @@ title: "Sanctuaries I"
 order: 11
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Holy%20Shrines-10.htm"
+summary: "Short description of Ka'ba, the Prophet's Mosque, and Masjid Al-Aqsa"
 ---
 Holy Sanctuaries Part I
 

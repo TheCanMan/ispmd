@@ -6,6 +6,7 @@ title: "Khutba #38"
 order: 39
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-38.htm"
+summary: "The Prophet’s treatment of women"
 ---
 ## The Prophet’s treatment of women
 

@@ -6,6 +6,7 @@ title: "3rd to 5th Yrs of Hijrah"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-5-Muhammad/5-Muhammad-2.htm"
+summary: "Muhammad from the 3rd up to the 6th year of Hijrah"
 ---
 MUHAMMAD:
 

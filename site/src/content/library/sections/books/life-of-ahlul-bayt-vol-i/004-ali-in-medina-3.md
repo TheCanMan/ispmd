@@ -6,6 +6,7 @@ title: "Ali-in-Medina-3"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-14-Ahlul-1/H-14-Ali-Medina-3.htm"
+summary: "Ali during the 8-10 years of Hijrah"
 ---
 ALI: 8-10 HIJRAH
 

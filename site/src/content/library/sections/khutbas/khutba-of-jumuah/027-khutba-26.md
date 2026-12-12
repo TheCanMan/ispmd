@@ -6,6 +6,7 @@ title: "Khutba #26"
 order: 27
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-26.htm"
+summary: "The Muslim Ummah and its Unity"
 ---
 ## The Muslim Ummah and its Unity
 
