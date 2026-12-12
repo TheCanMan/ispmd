@@ -13,8 +13,6 @@ audio:
     durationSec: 5164.5
     bytes: 10333128
 ---
-Click one of the following Links:
-
 Listen to this Du'aa (Wait for the download. This file is large, it takes much time to download.)
 
 Author: Imam Al-Husain

@@ -27,14 +27,23 @@ export function slugify(s, fallback = '') {
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '')
     .replace(/-{2,}/g, '-');
-  if (base) return base;
+  // A slug that survives as nothing but digits is not a name.
+  //
+  // An Arabic title reduces to whatever ASCII digits happen to be in it:
+  // "من يعرف هذا السرّ في الرقم 12؟" became "12", and the next article with a
+  // 12 in its title became "12-2". Those are public URLs that say nothing, so
+  // a base with no ASCII letter in it is treated as no base at all and the
+  // fallback - the author's own transliteration in the filename - is used
+  // instead. A digit-only slug is only accepted when there is no fallback to
+  // prefer, and then it is still better than "untitled".
+  if (base && /[a-z]/.test(base)) return base;
   // One step only. An Arabic title and an Arabic fallback both reduce to
   // nothing, and recursing on the empty string never terminates.
   if (fallback) {
     const alt = slugify(fallback, '');
-    if (alt && alt !== 'untitled') return alt;
+    if (alt && alt !== 'untitled' && /[a-z]/.test(alt)) return alt;
   }
-  return 'untitled';
+  return base || 'untitled';
 }
 
 /** Unique within a set, by appending -2, -3 ... Deterministic given insertion order. */

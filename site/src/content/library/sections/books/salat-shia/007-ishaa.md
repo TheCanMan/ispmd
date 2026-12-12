@@ -30,11 +30,9 @@ SALAT OF ISHAA'
 
 Late Evening Prayer
 
-<table>
-<tbody>
-<tr><td><img src="./img/shia-ishaa-1-small2.jpg" alt="Illustration: Shia Ishaa 1 small2"></td><td></td><td><img src="./img/shia-ishaa-2-small2.jpg" alt="Illustration: Shia Ishaa 2 small2"></td></tr>
-</tbody>
-</table>
+![First and second Rak'a positions, ending in Tashah-hud, for a four-Rak'a Salat.](./img/shia-ishaa-1-small2.jpg)
+
+![Third and fourth Rak'a positions ending in Tashah-hud and Tasleem for a four-Rak'a Salat.](./img/shia-ishaa-2-small2.jpg)
 
 Salat of Ishaa' consists of four Rak'as as follows:
 

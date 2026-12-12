@@ -308,8 +308,6 @@ Co-existing in an amiable way, fully respecting each other's belief and practice
 </tbody>
 </table>
 
-![Illustration: citsepa](./img/citsepa.gif)
-
 \[1\] Sahih Al-Bukhari Vol 4, Page 164. Also Sahih Muslim Page 119 (Both are Sunni in school of Islamic thought). They reported that the Prophet (pbuh) mentioned the number of the Imams after him will be twelve. According to Yanabi' Al-Mawadda by Al-Qandoozi (who is Hanafi), the Prophet mentioned the twelve Imams by name.
 
 \[2\] Quran, Surah 33, Ayah 33.

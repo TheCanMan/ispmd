@@ -67,7 +67,7 @@ Ali at the age of 30 accompanied the Prophet (pbuh) to perform Omrah. The Muslim
 
 The Hudaibiya treaty proved very favorable to Islam, and after Hudaibiya the expansion of Islam accelerated. There was always someone or some group who wanted to learn about Islam and more than ever before, it was an active time of teaching Islam. Numerous people and many tribes came to learn about and embrace Islam.
 
-## ALI (a.s.) AND THE PROPHET (pbuh)
+## Ali (a.s.) And The Prophet (pbuh)
 
 By now the 30 year old Ali (a.s.) had spent about 25 years under the care and tutoring of Muhammad (pbuh). Ali's early childhood, teen years and young adulthood were spent in this warm and close company.
 

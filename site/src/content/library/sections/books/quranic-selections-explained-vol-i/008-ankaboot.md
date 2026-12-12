@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-17-Qur-1/H-17-Ankaboot-7.htm"
 summary: "Life is a Test"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">الم أَحَسِبَ النَّاسُ أَن يُتْرَكُوا أَن يَقُولُوا آمَنَّا وَهُمْ لا يُفْتَنُونَ</p>
 
 <p lang="ar" dir="rtl">وَلَقَدْ فَتَنَّا الَّذِينَ مِن قَبْلِهِمْ</p>
@@ -48,7 +46,7 @@ AL-ANKABOOT (Surah 29)
 
 <p lang="ar" dir="rtl">وَالَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ لَنُكَفِّرَنَّ عَنْهُمْ سَيِّئَاتِهِمْ وَلَنَجْزِيَنَّهُمْ أَحْسَنَ الَّذِي كَانُوا يَعْمَلُونَ</p>
 
-### A.L.M. Do people think they will get away by saying:
+### A.l.m. Do people think they will get away by saying:
 
 ### "We believe," and they will not be put to the test?
 
@@ -78,11 +76,11 @@ AL-ANKABOOT (Surah 29)
 
 ### and We shall reward them better merits for their deeds.
 
-### AYAH: 1-7
+### Ayah: 1-7
 
 ## الم أَحَسِبَ النَّاسُ أَن يُتْرَكُوا أَن يَقُولُوا آمَنَّا وَهُمْ <span lang="ar" dir="rtl">لا</span> يُفْتَنُونَ
 
-### A.L.M. Do people think they will get away by saying:
+### A.l.m. Do people think they will get away by saying:
 
 ### "We believe," and they will not be put to the test?
 

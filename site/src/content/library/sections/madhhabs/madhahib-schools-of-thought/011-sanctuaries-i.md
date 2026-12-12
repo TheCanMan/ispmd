@@ -47,8 +47,6 @@ These are but a very small sample of holy sanctuaries. They represent certain as
 
 ## The Holy Ka’ba
 
-Click one of the following topics:
-
 <div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ أَوَّلَ بَيْتٍ وُضِعَ لِلنَّاسِ لَلَّذِي بِبَكَّةَ مُبَارَكًا وَهُدًى لِّلْعَالَمِينَ</p><p>“The first sanctuary appointed for mankind was that at Bakka [Mecca] a blessed place, a guidance to the peoples” Aali-Imran, 96</p></div>
 
 Prophet Ibrahim and his son Ismail built the Ka’ba. The Ka’ba however, was rebuilt a number of times afterwards, but always by maintaining the original stonework and dimensions. The Ka’ba has a great role in Islam, being the focal point of all prayers as well as a destination for worship and devotion. As translated from the Quran:
@@ -69,7 +67,7 @@ The Station of Ibrahim (Maqam Ibrahim) **<span lang="ar" dir="rtl">مـقام إ
 
 It is circled with silver. the trace of footprints is clear in the stone. The late King Faisal Bin Abd AI-Aziz ordered to make a crystal glass cover over it supported by an iron framework and with a marble foundation.
 
-![Illustration: IbrahimMaqam small](./img/ibrahimmaqam-small.gif)
+![Golden glass enclosure housing the stone, with a worshipper praying before it.](./img/ibrahimmaqam-small.gif)
 
 Station of Prophet Ibrahim
 
@@ -178,7 +176,7 @@ The president of the Islamic Society of North America (ISNA) had the opportunity
 
 ## The Prophet’s Mosque
 
-![Illustration: Prophet1 small](./img/prophet1-small.gif)
+![Minarets and the mosque's dome lit at dusk, with worshippers in the courtyard below.](./img/prophet1-small.gif)
 
 Muslims are drawn to Medina, not as a religious duty as in the case of Mecca, but out of love and reverence for God's last Prophet. For it is in this city the Prophet Muhammad established the first Islamic community, spent the last years of his life, and where he and many of his companions are buried. Known by more than 90 names that generally denote love and devotion, the city is most commonly called Medina (The City **<span lang="ar" dir="rtl">ألمديـنــه</span>**), short for Medina Al‑Nabiy (City of the Prophet) or Al‑Medina Al‑Munawwarah <span lang="ar" dir="rtl">**ألمـديـنــه ألمـنـــوره**</span> (the Luminous City), a reference to its association with the Prophet.
 
@@ -196,7 +194,7 @@ Expansion of the Mosque was needed once more. So far the house of Ali had been p
 
 For many centuries no major additional improvements were made to the mosque, although various Muslim rulers funded renovation work and endowments for the mosque's operations and upkeep. The last expansion before the modern era was completed in 1849 by Sultan Abdul Majid the Second, bringing the mosque's total area to a little more than 120,000 square feet. In 1950, Saudi Arabia undertook the largest expansion project the mosque had ever witnessed. It more than doubled the size of the complex to accommodate the ever‑increasing number of Muslims visiting the site, which grew steadily year by year, reaching more than 100,000 in 1955.
 
-![Illustration: Prophet2 small](./img/prophet2-small.gif)
+![Interior view of the mosque's colonnaded prayer hall with patterned carpets.](./img/prophet2-small.gif)
 
 Further Expansion:
 
@@ -214,7 +212,7 @@ Several kinds of marble and granite were used to build the vast, open courtyard 
 
 With the completion of the expansion project, the Prophet's Mosque can easily accommodate the more than two million worshippers that congregate around the Haj season and visit throughout the year.
 
-![Illustration: Prophet3 small](./img/prophet3-small.gif)
+![Green dome and minaret of the mosque against a daytime sky.](./img/prophet3-small.gif)
 
 The City of Medina
 
@@ -228,13 +226,13 @@ As the mosque has expanded in recent decades, so has the city that surrounds it.
 
 were demolished to the ground. They are no more than rubles these days. This took place in 1925 by the Saudi government despite of world-wide protest at the time.
 
-![Illustration: Baqii 1 small](./img/baqii-1-small.gif)
+![Old illustration of Al-Baqi' cemetery's domed shrines before their 1925 demolition.](./img/baqii-1-small.gif)
 
 Al-Baqi'i where many Imams and their mother Fatima were buried, as well as many Sahaaba. These structures were demolished by the authorities of the government around 1925.
 
 Present day picture of the same area:
 
-![Illustration: Baqii 2 small](./img/baqii-2-small.gif)
+![Present-day view of Al-Baqi' as an open, unmarked graveyard.](./img/baqii-2-small.gif)
 
 Al-Baqi'i after its demolition in 1925: Only rubble left
 
@@ -250,7 +248,7 @@ Medina continues to cultivate extensive gardens and farms that produce a variety
 
 ## Al-Masjid Al-Aqsa
 
-![Illustration: Aqsa 2 small](./img/aqsa-2-small.gif)
+![The golden Dome of the Rock in Jerusalem's Noble Sanctuary.](./img/aqsa-2-small.gif)
 
 Glimpses of History
 
@@ -298,7 +296,7 @@ The Dome of the Rock stretches 20 meters (60 ft) across the Noble Rock, rising t
 
 Al‑Aqsa Mosque
 
-![Illustration: Aqsa 1 small](./img/aqsa-1-small.gif)
+![Al-Aqsa Mosque's grey dome in the foreground, with the golden Dome of the Rock behind it.](./img/aqsa-1-small.gif)
 
 After completion of the Dome of the Rock, construction began at the site of the original timber mosque built in the time of Omar. A vast congregational mosque rose up, accommodating more than five thousand worshippers. Originally commissioned by Abdul Malik ibn Marwan, but was completed by his son Al‑Walid in 705AD. The mosque took 7 years of work by the most skilled artisans and artist of the world. The cost of building totaled all the revenue of 7 years from the country of Egypt. It is a masterpiece.
 

@@ -93,13 +93,49 @@ export function isShouted(s) {
 }
 
 /**
+ * A line that shouts only some of its words.
+ *
+ * The khutba book's title page reads "KHUTBA of jumu'ah". A whole-line test
+ * sees the lower-case words, concludes the line is not shouted and leaves the
+ * shout in place. So a word is re-cased on its own account: three letters or
+ * more, no lower-case in it, and not one of the tokens that are capitals for
+ * a reason.
+ */
+export function hasShoutedWord(s) {
+  return wordsOfLine(s).some(isShoutedWord);
+}
+
+function wordsOfLine(s) {
+  return s.match(/[\p{L}\p{N}][\p{L}\p{N}'\u2019.-]*/gu) ?? [];
+}
+
+function isShoutedWord(w) {
+  const bare = w.replace(/[^\p{L}\p{N}]/gu, '');
+  if (bare.length < 3) return false;
+  if (ALWAYS_CAPS.has(bare)) return false;
+  if (/\p{Ll}/u.test(bare)) return false;
+  return /\p{Lu}/u.test(bare);
+}
+
+/**
  * Re-case a shouted heading. Each word takes an initial capital; the short
  * function words above stay lower-case unless they open the heading or follow
  * a colon; anything in ALWAYS_CAPS keeps its capitals. Letters themselves are
  * untouched.
  */
 export function deshout(s) {
-  if (KEEP_CAPS || !isShouted(s)) return s;
+  if (KEEP_CAPS) return s;
+  // A line that shouts every word is re-cased as a title. A line that shouts
+  // only some of its words has just those words re-cased, so the author's own
+  // casing of the rest is left exactly as he typed it.
+  if (!isShouted(s)) {
+    if (!hasShoutedWord(s)) return s;
+    return s.replace(/[\p{L}\p{N}][\p{L}\p{N}'\u2019.-]*/gu, (w) =>
+      isShoutedWord(w)
+        ? w.toLowerCase().replace(/(^|[-\u2011\u2013/(])(\p{Ll})/gu, (m, sep, ch) => sep + ch.toUpperCase())
+        : w
+    );
+  }
   let afterBreak = true;
   return s.replace(/[\p{L}\p{N}][\p{L}\p{N}'’.­-]*|[^\p{L}\p{N}]+/gu, (tok) => {
     if (!/^[\p{L}\p{N}]/u.test(tok)) {

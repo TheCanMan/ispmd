@@ -53,7 +53,7 @@ NON‑SPECIFIC BUT UNDERSTOOD:
 6. Blessings to Muhammad are finalized by blessings for Ahlul Bayt: Al‑Ahzaab: Surah 33, Ayah 56.
 7. This chapter is the first in the series referring to Ahlul Bayt. Subsequent chapters will deal with referrals to Ahlul Bayt in, a) the Hadith, b) Nahjul Balaaghah, c) by Ahlul Bayt themselves, and d) by the scholars in Islam.
 
-## QURAN PURIFIES AHLUL BAYT: <span lang="ar" dir="rtl">التطهير</span>
+## Quran Purifies Ahlul Bayt: <span lang="ar" dir="rtl">التطهير</span>
 
 Al‑Ahzaab, Surah 33, Ayah 33.
 
@@ -91,7 +91,7 @@ The Ayah indicates that *Allah Himself has honored Ahlul Bayt so specifically,* 
 
 As events unfolded through the ensuing 329 years (following the Hijrah), the contributions Ahlul Bayt made to Islam has, without doubt, verified the very essence of this Ayah and confirmed what Allah promised. Ahlul Bayt sacrificed everything at hand for the sake of teaching Islam in its *pristine form*. They jeopardized, if not sacrificed their own lives and even the lives of their children for the purpose! Ahlul Bayt stood for the righteous and the upright, and for the ideals of Islam, and because of that they suffered dearly at the hands of tyrants and detractors.
 
-## QURAN SPECIFIES WILAAYAH (AUTHORITY) OF ALI: <span lang="ar" dir="rtl">الولآيه</span>
+## Quran Specifies Wilaayah (Authority) OF Ali: <span lang="ar" dir="rtl">الولآيه</span>
 
 Surah 5 (Maa'ida), Ayah 55.
 
@@ -169,7 +169,7 @@ Many Muslim scholars, commentators and Traditionists whom the U*mmah* acclaims w
 
 - It also unquestionably confirmed as to who were the members of the family of the Holy Prophet.[^6]
 
-## QURAN, THE COMMAND TO OBEY: <span lang="ar" dir="rtl">الطاعه</span>
+## Quran, The Command TO Obey: <span lang="ar" dir="rtl">الطاعه</span>
 
 Surah 4 (Nisaa'), Ayah 59 commands us to obey the Wali, (the one vested with authority)
 
@@ -289,7 +289,7 @@ The Holy Quran commands the faithful to associate with *Al‑Saadiqeen***<span l
 
 Polytheism (plural deity or Ghayr‑Allah) is the worst falsehood. Ali had never worshipped (Ghayr‑Allah), he worshipped none but Allah all the way through. And only Ali is known as the <span lang="ar" dir="rtl">كرم الله وجهه</span> *Karramallaahu wajhahu,* the genuine truthful —and so are the Imams among the purified Ahlul Bayt of the Prophet (pbuh). No one, therefore, except those mentioned in Ahzaab: 33 and Aali Imraan: 61, are meant to be Al‑Saadiqeen (the truthful). Thus this Ayah is explicit (though indirectly), in that Al‑Saadiqeen are Ahlul Bayt themselves. Thus we are enjoined to associate ourselves with their cause.
 
-## QURAN ABOUT LOVE OF AHLUL BAYT: <span lang="ar" dir="rtl">المــوده في القــربى</span>
+## Quran About Love OF Ahlul Bayt: <span lang="ar" dir="rtl">المــوده في القــربى</span>
 
 Surah 42 (Shoora), Ayah 23 demands the love of Ahlul Bayt.
 
@@ -426,8 +426,6 @@ That it is a duty the Quran had established
 Suffice it that so privileged your distinction is
 
 That Salat becomes invalid if Salawaat is not invoked for you.
-
-![Illustration: citsepa](./img/citsepa.gif)
 
 [^1]: (See Yanabi Al‑Mawadda, Al‑Qandoozi, Page 87).
 

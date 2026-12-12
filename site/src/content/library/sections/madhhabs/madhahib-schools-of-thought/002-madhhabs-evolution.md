@@ -74,7 +74,7 @@ Because of political predicaments with the rulers, and because Ahlul Bayt took t
 
 When the government of Benu Umayya became weak, Al‑Saadiq saw a golden opportunity, and he was the first to be able to freely pass down the teachings of Prophet Muhammad (pbuh) as his family had taught him. Thus the basis of the Ja'fari (Shi'i) School of Thought crystallized.
 
-## IMAM AL‑SAADIQ: **<span lang="ar" dir="rtl">الامام جـعــفـر الصــادق</span>**
+## Imam AL‑Saadiq: **<span lang="ar" dir="rtl">الامام جـعــفـر الصــادق</span>**
 
 Head of Ja'fari Madh'hab: 83H‑148H
 
@@ -142,7 +142,7 @@ Al‑Madh'hab Al‑Hanafi was the product of the Fiqh rules and regulations as t
 
 The Al‑Hanafi School of Thought tends to put more emphasis on Qiyas **<span lang="ar" dir="rtl">القـيــاس</span>** (Analogy) and Raa'y <span lang="ar" dir="rtl">**الــرأى**</span> (personal opinion) than an emphasis on Hadith choices, and the deductions there from. It does not acknowledge the Imamah of Ahlul Bayt. The Hanafi School of Thought began its popularity in the last quarter of the second century Hijrah.
 
-## ABU HANIFA: **<span lang="ar" dir="rtl">ابو حنيفه النعمان ابن ثابت</span>**
+## Abu Hanifa: **<span lang="ar" dir="rtl">ابو حنيفه النعمان ابن ثابت</span>**
 
 Head of Al‑Madh'hab Al‑Hanafi: 80H‑150H
 
@@ -167,7 +167,7 @@ Abu Hanifa had tutored 36 students to become scholars in Islam. Particularly fam
 
 Though 3 years older than Al‑Saadiq, Abu Hanifa died in 150H two years after Al‑Saadiq's death. Abu Hanifa is claimed to have died in prison or soon after he was released, because of poisoning by Khalifa Al-Mansoor. It is thought that Khalifa Al‑Mansoor had put the aging Abu Hanifa in jail because of either not agreeing with Al‑Mansoor's dictates, or that Al‑Mansoor discovered the support Abu Hanifa gave to the revolt by Muhammad Dhul Nafs Al‑Zakiya who was devotee of Ahlul Bayt. If this was true then Abu Hanifa died in support of the cause of Ahlul Bayt against oppression.
 
-## HIGHLIGHTS of Al‑Madh'hab Al‑Hanafi
+## Highlights of Al‑Madh'hab Al‑Hanafi
 
 Al‑Madh'hab Al‑Hanafi took off after Abu Hanifa died in 150H. Of his close followers some stand out in spreading the Fiqh. The main ones are Abu Yusuf, Muhammad Sheybani, and Al‑Lu'lu'i.
 
@@ -183,7 +183,7 @@ Al‑Madh'hab Al‑Maaliki was the product of the Fiqh (rules and regulations) a
 
 FEATURES of Al‑Madh'hab Al‑Maaliki The Maaliki School of Thought tends to emphasize the authenticity of the Hadith **<span lang="ar" dir="rtl">اهل الحديث</span>** , the care in its selection, and the deductions there from. It also used some degree of Qiyas (Analogy) and Raa'y (Personal opinion). It does not acknowledge the Imamah of Ahlul Bayt. Malik Ibn Anas was supporter and a proponent of Ahlul Hadith. The Maaliki School of Thought began its popularity in the last quarter of the second century H.
 
-## MALIK IBN ANAS: **<span lang="ar" dir="rtl">مالك بن انـس</span>**
+## Malik Ibn Anas: **<span lang="ar" dir="rtl">مالك بن انـس</span>**
 
 Head of Al‑Madh'hab Al‑Maaliki 93‑179H
 
@@ -211,7 +211,7 @@ Al‑Madh'hab Al‑Shafi'i was the product of the Fiqh (rules and regulations) a
 
 Al‑Shafi'i School of Thought stands in‑between the Maaliki and Hanafi Madh'habs in that it uses some of the ways of Al‑Maaliki Madh'hab and some of the Hanafi, i.e. less in the way of Qiyas (Analogy) and Raa'y (personal opinion). It excels in the technique of Istin'baat <span lang="ar" dir="rtl">الإستنباط</span> (deductive reasoning) for reaching a Fiqh verdict. Like other Sunni Madh'habs, Al‑Shafi'i's do not acknowledge the Imamah of Ahlul Bayt, though all of them were supportive of Ahlul Bayt. The Al‑Shafi'i School of Thought began its popularity around 190H and picked up steam in the century that followed.
 
-## IBN IDREES AL‑SHAFI'I: **<span lang="ar" dir="rtl">ابن ادريــس الشـــافـعى</span>**
+## Ibn Idrees AL‑Shafi'i: **<span lang="ar" dir="rtl">ابن ادريــس الشـــافـعى</span>**
 
 Head of Al‑Madh'hab Al‑Shafi'i: 150H‑204H
 
@@ -243,7 +243,7 @@ Unlike other Sunni Madh'habs, Al‑Hanbali's School of Thought has almost no use
 
 Also like other Sunni Madh'habs, Al‑Hanbalis do not acknowledge the Imamah of Ahlul Bayt, though Ibn Hanbal was very supportive of Ahlul Bayt. Al‑Hanbali School of Thought began its ascendancy with the full patronage of Khalifa Al‑Mutawak'kil around 235H, but it never became widely spread.
 
-## IBN HANBAL: **<span lang="ar" dir="rtl">ابن حـنـبــــل</span>**
+## Ibn Hanbal: **<span lang="ar" dir="rtl">ابن حـنـبــــل</span>**
 
 Head of Al‑Madh'hab Al‑Hanbali: 164H‑241H
 
@@ -373,8 +373,6 @@ HANBALI:
 <tr><td>Zandeeqs:</td><td>Agnostic or atheist.</td></tr>
 </tbody>
 </table>
-
-![Illustration: citsepa](./img/citsepa.gif)
 
 \[1\] Ma'rifat Uloom Al-Hadith, Al-Neisaaboori, Page 55.
 

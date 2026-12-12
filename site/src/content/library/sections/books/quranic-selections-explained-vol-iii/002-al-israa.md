@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-19-Qur3/H-19-Israa-1.htm"
 summary: "The Holy Quran"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">وَقُرْآناً فَرَقْنَاهُ لِتَقْرَأَهُ عَلَى النَّاسِ عَلَى مُكْثٍ وَنَزَّلْنَاهُ تَنزِيلاً</p>
 
 <p lang="ar" dir="rtl">قُلْ آمِنُواْ بِهِ أَوْ لاَ تُؤْمِنُواْ</p>

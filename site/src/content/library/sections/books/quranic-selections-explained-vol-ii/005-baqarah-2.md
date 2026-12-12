@@ -7,8 +7,6 @@ order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-18-Qur2/H-18-Baqarah-5.htm"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">وَلَنَبْلُوَنَّكُمْ بِشَيْءٍ مِّنَ الْخَوفْ وَالْجُوعِ</p>
 
 <p lang="ar" dir="rtl">وَنَقْصٍ مِّنَ الأَمَوَالِ وَالأنفُسِ وَالثَّمَرَات</p>
@@ -49,7 +47,7 @@ AL-BAQARAH (Surah 2)
 
 ### and they are those who are rightly guided.
 
-### AYAH: 155-157
+### Ayah: 155-157
 
 ## وَلَنَبْلُوَنَّكُمْ بِشَيْءٍ مِّنَ الْخَوفْ وَالْجُوعِ
 

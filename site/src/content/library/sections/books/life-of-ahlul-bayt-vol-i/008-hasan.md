@@ -38,7 +38,7 @@ EVENTS AND HAPPENINGS
 
 Ø Mu'awiya dies
 
-## IMAM AL-HASAN (a.s.)
+## Imam Al-Hasan (a.s.)
 
 THE 2ND DESIGNATED IMAM
 
@@ -50,7 +50,7 @@ A heavy responsibility fell upon Al-Hasan's shoulders and people from all around
 
 Lineage:
 
-![Illustration: H 14 H1](./img/h-14-h1.jpg)
+![Family tree: Al-Hasan's parents Ali and Fatima, and grandparents Abu Talib and Muhammad.](./img/h-14-h1.jpg)
 
 AL-HASAN (a.s.) REVIEWS HIS LIFE:
 
@@ -256,7 +256,7 @@ If Islam does not accept Caesar-like rule, and Mu'awiya insists upon it, one sti
 
 Mu'awiya thought and thought, and he took a long time for this one. He proceeded step by step according to priorities. The most important priority was the treaty with Imam Al-Hasan which said that if Al-Hasan (a.s.) was to outlive Mu'awiya, he would be the Khalifa. Mu'awiya thought, "if Al-Hasan does not outlive me, I will do as I please," so Mu'awiya lay a wicked plan—he did it carefully, very carefully.
 
-## MU'AWIYA KILLS IMAM AL-HASAN (a.s.) BY POISONING
+## Mu'awiya Kills Imam Al-Hasan (a.s.) BY Poisoning
 
 A cold blooded murderer can achieve his aim in many of different ways. Mu'awiya, knowing the weakness of people for money or power, set to the task. His aim was to murder Imam Al-Hasan but to do it in an imperceptible manner.
 

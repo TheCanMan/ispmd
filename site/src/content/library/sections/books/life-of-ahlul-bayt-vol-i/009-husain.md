@@ -42,13 +42,13 @@ EVENTS AND HAPPENINGS
 
 Ø Only Zainul Abideen and the women are not killed, but they were chained and poorly treated
 
-## IMAM AL-HUSAIN (a.s.)
+## Imam Al-Husain (a.s.)
 
 THE 3RD DESIGNATED IMAM
 
 Lineage:
 
-![Illustration: H 14 H2](./img/h-14-h2.jpg)
+![Family tree: Al-Husain's parents Ali and Fatima, and grandparents Abu Talib and Muhammad.](./img/h-14-h2.jpg)
 
 When Al-Husain (a.s.) became formally the Designated Imam he was 46 years old. He looked and acted like his father Imam Ali (a.s.). He had many grey hairs by then, some in the head, others in the beard. His life experience was essentially a mirror image of that of his brother.
 
@@ -94,7 +94,7 @@ Despite all of this, there were people who still held to their Islamic ideals. T
 
 Imam Husain and his family represented purity, goodness, uprightness and virtue. Imam Husain was the representative of Prophet Muhammad (pbuh), so how could he accept the devil Yazid as representing Islam? Imam Husain was born and reared in a family that exemplified Islamic ethics, a family that was Islamic virtue itself. Husain (a.s.) learned Islam from its very source and was urging others to understand it well and to apply it and hold to its ideals. How could such a pure man, no matter what the odds against him are, accept such an evil man like Yazid to represent Islam! Never could he give such a man his allegiance.
 
-## THEY SEND FOR IMAM HUSAIN (a.s.)
+## They Send For Imam Husain (a.s.)
 
 It was June, the hot season with temperatures around 100-110° F. Tension was high not only in Medina but in all towns everywhere. The tension and anxiety were related to Yazid and how such a man could represent Islam! This was like blasphemy. People were unable of making a meaningful response, most were in a state of paralysis. People were seized with fright and fear, a fear for their lives and livelihood. The freedom Islam brought was crushed, not only by Mu'awiya but worse yet by Yazid and Benu Umayya.
 
@@ -170,7 +170,7 @@ Al-Husain killed, head cut off by Shimr, body trampled upon
 
 Left over women chained and taken to Yazid, then freed
 
-## AL-HUSAIN (a.s.) INTERCEPTED:
+## Al-Husain (a.s.) Intercepted:
 
 Upon entering Iraq a cloud of dust was noticed from a distance, and Al-Husain soon saw numerous trotting horses rushing toward him. This force of 1,000 led by Al-Hur was to intercept Husain's group. Once face to face with Imam Husain the two sides talked, each explaining his mission. Tension and a heavy unhappy feeling was in the air. When time for Salat was due Imam Husain lead the Salat, not only for his camp of 72 but also for the foe of 1,000. He did that not once but on two occasions.
 

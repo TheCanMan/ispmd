@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-25-Du'aas/Du'aa-Ziyarah%20al-Kabirah.htm"
 ---
-Click one of the following Links:
-
 Author: Imam Al-Haadi
 
 1\. Salams for Ahlul Bayt:

@@ -30,7 +30,7 @@ SALAT OF SUBH
 
 Morning Prayer
 
-![Illustration: Salat Subh 1 small2](./img/salat-subh-1-small2.jpg)
+![Standing, bowing, prostration and sitting positions across both Rak'as of Subh prayer.](./img/salat-subh-1-small2.jpg)
 
 Salat of Subh (Morning Prayer) consists of two Rak'as. It is performed in the following steps:
 

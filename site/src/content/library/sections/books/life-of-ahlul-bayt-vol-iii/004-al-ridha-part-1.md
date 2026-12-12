@@ -45,7 +45,7 @@ EVENTS AND HAPPENINGS:
 
 Ø Al-Ridha becomes the Imam, age 35 years.
 
-## BIRTH
+## Birth
 
 Year of 148H: Al-Ridha is Born:
 
@@ -131,7 +131,7 @@ Al-Ridha knew that there had developed many intellectual centers of learning in 
 
 The Golden Chain of Narration
 
-![Illustration: H 16 R8](./img/h-16-r8.jpg)
+![Golden Chain of Narration diagram from Muhammad through Ali and the Imams in succession down to Al-Ridha.](./img/h-16-r8.jpg)
 
 Al-Ridha often remembered how his grandfather Imam Al‑Saadiq had said that his narration was the same as that of his father's who narrated from his father up to Prophet Muhammad (pbuh).
 

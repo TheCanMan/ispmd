@@ -36,7 +36,7 @@ At a critical moment the oldest member stood up and said, "I have a suggestion, 
 
 It was an excellent solution, the best. Everybody was satisfied, none felt insulted, and each had his share of the privilege and honor of participating in the act. This brilliant solution prevented certain war among the clans of Quraish, and brought forth satisfaction and equity.
 
-## MUHAMMAD (pbuh) IN MARRIED LIFE
+## Muhammad (pbuh) IN Married Life
 
 Muhammad and Khadija were well suited to each other. Muhammad, being very mature, noble in character and straightforward, was the perfect husband. He also found in his wife Khadija, a shining example of what a woman could be. She was the Tahira, or the Pure, as he called her. It was a marriage of faith and purity.
 

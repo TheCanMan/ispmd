@@ -87,7 +87,7 @@ Ali was the son of Abu Talib, the famous uncle of Prophet Muhammad (pbuh) who up
 
 Lineage
 
-![Illustration: H 14 A1](./img/h-14-a1.jpg)
+![Family tree: Ali's parents Abu Talib and Fatima, and grandparents Abdul Mut'talib and Asad.](./img/h-14-a1.jpg)
 
 ## Stories of Childhood
 

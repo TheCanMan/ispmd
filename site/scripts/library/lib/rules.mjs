@@ -145,6 +145,25 @@ export const NODE_RULES = [
   },
 
   {
+    id: 'theme-decoration',
+    reason:
+      "FrontPage theme decoration: the citrus/inmotion separator bars, textured background tiles, themed bullets and rules, and anything under _themes/ or _derived/. These are 2003 page furniture, not illustrations - citsepa.gif, the citrus separator bar, was being carried into 56 sections as though it were a photograph.",
+    apply: ($) =>
+      $('img')
+        .toArray()
+        .filter((img) => {
+          const src = (img.attribs.src ?? '').toLowerCase();
+          if (!src) return false;
+          if (/(^|\/)_(themes|derived)\//.test(src)) return true;
+          const base = src.split('/').pop() ?? '';
+          // The theme's own asset names: <theme>sepa, <theme>text, <theme>rule,
+          // <theme>bul, plus the generic separator and bullet images.
+          return /^(citsepa|cittext|citrule|citbul|inmsepa|inmtextb|inmrule|inmbul)/.test(base) ||
+            /^(sepa|separator|hrule|divider|bullet|bull\d|line\d|spacer|blank|pixel|dot)[-_.0-9]*\.(gif|jpg|png)$/.test(base);
+        }),
+  },
+
+  {
     id: 'go-to-top',
     reason: 'FrontPage chrome: up-arrow "go to top of page" links and the #top anchor.',
     apply: ($) => [
@@ -160,7 +179,9 @@ export const NODE_RULES = [
       'The "Click one of the following topics" list of in-page links. It only repeats the page\'s own headings; the reader builds its contents list from them.',
     apply: ($) => {
       const out = [];
-      const isPrompt = (t) => /^click (on )?one of the following/i.test(t);
+      const isPrompt = (t) =>
+        /^click\s+(on\s+)?(one\s+of\s+)?(the\s+)?following\s*(topics?|links?|subjects?|items?)?\s*:?\s*$/i.test(t) ||
+        /^click\s+(on\s+)?(one\s+of\s+)?(the\s+)?following\b/i.test(t);
       /**
        * The links such a list is built from: in-page jumps to the page's own
        * headings, and links straight to a recitation. Both only repeat what
@@ -225,7 +246,12 @@ export const NODE_RULES = [
           n = after;
           taken++;
         }
-        if (taken >= 2) out.push(el);
+        // The prompt goes whether or not its list was still here to take.
+        // Several pages lost their links to another rule first - an audio link
+        // list, a run of theme images - and the instruction to click them was
+        // left stranded as body text. On its own it instructs the reader to
+        // click a list this reader does not have.
+        out.push(el);
       }
       return out;
     },
@@ -322,7 +348,9 @@ export const NODE_RULES = [
     id: 'hit-counter',
     reason: 'FrontPage hit counter, Quantcast tag and Google search box of the old home page.',
     apply: ($) => [
-      ...$('img[src*="_vti_bin"], img[src*="fpcount"], img[src*="quantcast"]').toArray(),
+      ...$(
+        'img[src*="_vti_bin"], img[src*="fpcount"], img[src*="quantcast"], img[src*="ico-hits"], img[src*="counter"], img[src*="hitcount"]'
+      ).toArray(),
       ...$('form').toArray(),
       ...$('p, td, div')
         .toArray()

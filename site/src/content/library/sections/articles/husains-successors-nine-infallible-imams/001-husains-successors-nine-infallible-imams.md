@@ -17,7 +17,7 @@ Yasin T. al-Jibouri
 
 The hero of Karbala’, Imam Husain (<span lang="ar" dir="rtl">ﻉ</span>), was succeeded by nine sinless and infallible Imams who led the Islamic nation and are still leading it to the Straight Path, the path of happiness in the life of this world and salvation in the life to come. Following is a brief account of these Imams (<span lang="ar" dir="rtl">ﻉ</span>).
 
-## **1) IMAM ALI IBN AL-HUSAIN ZAIN AL-ABIDIN** **(<span lang="ar" dir="rtl">ﻉ</span>)**
+## **1) Imam Ali Ibn Al-Husain Zain Al-Abidin** **(<span lang="ar" dir="rtl">ﻉ</span>)**
 
 Imam Husain (<span lang="ar" dir="rtl">ﻉ</span>) was succeeded as the nation’s spiritual leader by his only surviving son Ali, nicknamed “Zain al-Abidin,” the best of those who worship the Almighty, and also “as-Sajjad,” the one who quite often prostrates to Allah. Ali was born on the fifteenth of Jumada II, 38 A.H. (November 19, 658 A.D.) when his grandfather, Imam Ali ibn Abu Talib (<span lang="ar" dir="rtl">ﻉ</span>), was administering the affairs of caliphate at Kufa. Karbala’ used to be a suburb of Kufa, but it later expanded into a large city, due to the shrine built for Imam Husain (<span lang="ar" dir="rtl">ﻉ</span>), a shrine which many tyrants, including the fanatical Wahhabis of Saudi Arabia, attacked, looted, and tried unsuccessfully to obliterate, and housing a prestigious theological center.
 
@@ -71,8 +71,6 @@ As regarding the great poet al-Farazdaq, to whom reference is made above, we wou
 
 <p lang="ar" dir="rtl"><strong>رائعة الفرزدق .. في مدح الإمام زين العابدين بن الحسين بن علي</strong></p>
 
-![Illustration: citsepa](./img/citsepa.gif)
-
 <p lang="ar" dir="rtl">هذه قصيده للفرزدق يمدح بها الإمام زين العابدين بن الحسين بن علي<br>رحمه الله وهي من أجمل ماقال الفرزدق.....</p>
 
 <p lang="ar" dir="rtl"><strong>وسبب القصيدهـ هو/ حج هشام بن عبد الملك فحاول أن يلمس الحجر الأسود فلم يستطع من شدة الازدحام فوقف جانباً، وإذا بالامام مقبلاً يريد لمس الحجر فانفرج له الناس ووقفوا جانباً تعظيماً له حتى لمس الحجر وقبله ومضى فعاد الناس الى ما كانوا عليه. فانزعج هشام وقال: من هذا؟ وصادف أن كان الفرزدق الشاعر واقفاً فأجابه هذا علي بن الحسين بن علي ثم أنشد فيه قصيدته المشهورة التي يقول فيها:</strong></p>
@@ -116,7 +114,7 @@ The reign of the antagonistic Umayyad rulers never permitted Imam Zain al-Abidin
 
 The calm and peaceful life of the Imam could not be tolerated by the cruel Umayyad regime. The Syrian monarch al-Walid ibn Abdul-Malik had him poisoned, and the Imam died inside the Medina jail on the 25th of Muharram, 95 A.H. (October 20, 713 A.D.). Imam Muhammed al-Baqir (<span lang="ar" dir="rtl">ﻉ</span>) conducted the burial ceremony, laying him to rest in the graveyard of Jannat al-Baqa beside his uncle, Imam Hasan (<span lang="ar" dir="rtl">ﻉ</span>). May the Almighty cut off the hands of the tyrants and those who support them wherever and whoever they may be...
 
-## **2) IMAM MUHAMMED AL-BAQIR** **(<span lang="ar" dir="rtl">ﻉ</span>)**
+## **2) Imam Muhammed Al-Baqir** **(<span lang="ar" dir="rtl">ﻉ</span>)**
 
 He was named after his great grandfather Prophet Muhammed, peace be with him and his progeny, and he was called "al-Baqir" which means "the splitter of knowledge". His father is Imam Zain al-Abidin (<span lang="ar" dir="rtl">ﻉ</span>) and his mother is Fatima daughter of Imam Hasan (<span lang="ar" dir="rtl">ﻉ</span>), the Prophet’s grandson. His lineage, therefore, reaches the Prophet of Islam (<span lang="ar" dir="rtl">ﻉ</span>) on both parents’ sides. Imam Husain (<span lang="ar" dir="rtl">ﻉ</span>), the younger grandson of the Prophet, is his grandfather. He has the unique attribute of having inherited the qualities of Imam Ali ibn Abu Talib (<span lang="ar" dir="rtl">ﻉ</span>) and Fatima daughter of the Prophet Muhammed (<span lang="ar" dir="rtl">ﺹ</span>).
 
@@ -224,7 +222,7 @@ Hisham harassed not only the Prophet’s family but also their followers, dignit
 
 The more the Umayyads learned about the Imam’s prestige and popularity, the more intolerable his existence became. At last they resorted to the same soundless weapon, poison, which used to be applied by those cunning monarchs quite often to eliminate their opponents or suspects. A saddle was presented to the Imam to which poison was skillfully applied. When he mounted on it, poison affected his whole body. After spending a few days suffering the pain of his ailment, he expired on the seventh of Thul-Hijja, 114 A.H./January 28, 733 A.D. He was laid to rest underneath the same dome in Jannat al-Baqi where Imam Hasan (<span lang="ar" dir="rtl">ﻉ</span>) and Imam Zain al-Abidin (<span lang="ar" dir="rtl">ﻉ</span>) already lay.
 
-## **3) IMAM JAFER AL-SADIQ** **(<span lang="ar" dir="rtl">ﻉ</span>)**
+## **3) Imam Jafer Al-Sadiq** **(<span lang="ar" dir="rtl">ﻉ</span>)**
 
 His name is Ja'far, and he is known as al-Sadiq and Abu Abdullah, son of Imam Muhammed al-Baqir (<span lang="ar" dir="rtl">ﻉ</span>) son of Imam Zain al-Abidin (<span lang="ar" dir="rtl">ﻉ</span>) son of Imam Husain (<span lang="ar" dir="rtl">ﻉ</span>). His mother was Umm Farwah daughter of Qasim son of Muhammed son of \[first caliph\] Abu Bakr who was one of the seven most prominent jurists of Medina. Thus, the sixth Imam has an impressive lineage.
 
@@ -286,7 +284,7 @@ Sometimes he himself debated with the opponents especially the atheists. Apart f
 
 Such a great teacher and scholar can never be ambitious for power. But the government of his time regarded his popularity as a constant threat. It finally resorted to the use of their soundless weapon, poison, to put an end to this great man, just as other governments did to his ancestors and offspring. History always repeats itself; it is a wheel in an endless motion. The governor of Medina was directed to offer him poisoned grapes the efficacy of which ended his life on Shawwal 15, 148 A.H./December 4, 765 A.D. when he was 65. His funeral was arranged by his son and successor, Imam Musa al-Kadhim (<span lang="ar" dir="rtl">ﻉ</span>), who led the burial prayers. He was laid to rest in the same compound at Jannat al-Baqi where Imam al-Hasan (<span lang="ar" dir="rtl">ﻉ</span>), Imam Zain al-Abidin (<span lang="ar" dir="rtl">ﻉ</span>), and Imam al-Baqir (<span lang="ar" dir="rtl">ﻉ</span>) are buried...
 
-## **4) IMAM MUSA AL-Kadhim (<span lang="ar" dir="rtl">ﻉ</span>)**
+## **4) Imam Musa AL-Kadhim (<span lang="ar" dir="rtl">ﻉ</span>)**
 
 His name is Musa; “al-Kadhim” and “Abul-Hasan” are his titles. He is usually called Musa al-Kadhim. Imam Ja’far as-Sadiq (<span lang="ar" dir="rtl">ﻉ</span>) was his father whose lineage, by five generations, reaches the Holy Prophet (<span lang="ar" dir="rtl">ﺹ</span>). His mother, Hamida Khatun, was a North African Berber. He was born on Safar 7, 128 A.H./November 8, 745 A.D. The knowledge of his father, Imam Ja'far al-Sadiq (<span lang="ar" dir="rtl">ﻉ</span>), saturated the Islamic world. Although two elder sons, Isma'eel and Abdullah, had already illuminated the house, the addition of the new-born brought unequalled happiness to the family, probably because Providence had decided to maintain the continuity of Imamate through him.
 
@@ -894,7 +892,7 @@ We have to translate these statements into actions in our daily life and be in h
 
 May the Almighty enable us and your own self to follow in the footsteps of Imam a-Ridha (*<span lang="ar" dir="rtl">ﻉ</span>*), and may He strengthen our conviction, keep our feet firm on His Right Path, the Path of happiness in the life of this world and of salvation in the life to come, Allahomma aammen.
 
-## **6) IMAM MUHAMMAD AT-TAQI (*<span lang="ar" dir="rtl">ﻉ</span>*)**
+## **6) Imam Muhammad At-Taqi (*<span lang="ar" dir="rtl">ﻉ</span>*)**
 
 His name is Muhammed; “Abu Ja'far,” at-Taqi and al-Jawad are his titles. He is sometimes called Abu Ja'far II, the first being Imam Muhammed al-Baqir (*<span lang="ar" dir="rtl">ﻉ</span>*). His father’s name is Imam Ali al-Ridha (*<span lang="ar" dir="rtl">ﻉ</span>*); his respected mother is known as Subaika or Sukayna. He was born in Medina on the 10th of Rajab 195 A.H./April 8, 811 A.D. At that time, al-Amin son of Harun ar-Rashid was the monarch of Baghdad.
 
@@ -954,7 +952,7 @@ Al-Muta'sim now got a chance to settle his difference in this matter. Imam Muham
 
 Upon his arrival at Baghdad, Imam at-Taqi was not harmed by al-Muta'sim. But the Imam’s stay in Baghdad was a forcible act which can be labelled as custody or house arrest. Imam Ali an-Naqi (*<span lang="ar" dir="rtl">ﻉ</span>*), therefore, was killed with the very same soundless weapon which was quite frequently used against his ancestors. He was poison, so he died on the 29th of Thul-Qida, 220 A.H./November 24, 835 A.D. and was buried near his grandfather Imam Musa al-Kadhim (*<span lang="ar" dir="rtl">ﻉ</span>*). It is due to these two saints’ tombs that the place is called Kadhimain (the two Kadhims, the enduring ones). Inna Lillah wa Inna Ilayhi Rajian; surely we belong to Allah, and to Him shall we return.
 
-## **7) IMAM ALI AN-NAQI (*<span lang="ar" dir="rtl">ﻉ</span>*)**
+## **7) Imam Ali An-Naqi (*<span lang="ar" dir="rtl">ﻉ</span>*)**
 
 His name, Ali, is usually prefixed by his titles “Abul-Hasan” and “an-Naqi,” the pure one.Since both Imams Ali al-Murtada and Ali al-Ridha (*<span lang="ar" dir="rtl">ﻉ</span>*) were also called “Abul-Hasan” each, Imam Ali an-Naqi is known as “Abul-Hasan III.” His mother’s name is Sumana Khatun. He was born in Medina on Rajab 5, 214 A.H./September 8, 829 A.D. He enjoyed the love of his father Imam at-Taqi (*<span lang="ar" dir="rtl">ﻉ</span>*) for only six years because his father had to leave for Baghdad where he died on the 29th of Thu al-Qida 220 A.H./November 24, 835 A.D. and the responsibilities of Imamate devolved on his young son’s shoulders. Providence was the only tutor and instructor that reared and raised him to the extreme zenith of learning.
 
@@ -1015,7 +1013,7 @@ But Imam Ali an-Naqi (*<span lang="ar" dir="rtl">ﻉ</span>*) could not be suspe
 
 The Imam (*<span lang="ar" dir="rtl">ﻉ</span>*) died during the reign of al-Mu'tazz Billah in Samarra’ on the 3rd of Rajab 254 A.H./June 28, 868 A.D. His death was attended only by his son Hasan al-'Askari who led the funeral prayers and arranged his burial, laying him to rest in his own residence. Now high stands his mausoleum which is being visited daily by tens of thousands of pilgrims from all over the world.
 
-## **8) IMAM HASAN AL-'ASKARI (*<span lang="ar" dir="rtl">ﻉ</span>*)**
+## **8) Imam Hasan Al-'askari (*<span lang="ar" dir="rtl">ﻉ</span>*)**
 
 His name is al-Hasan, “Abu Muhammed.” Being a resident of Askar, a suburb of Samarra’, he is titled “al-'Askari.” His father was Imam Ali an-Naqi (*<span lang="ar" dir="rtl">ﻉ</span>*) and his mother was Salal Khatun, a role model of piety, adoration, chastity and generosity. He was born in Medina on the tenth of Rabi' al-Akhir, 232 A.H./ December 4, 846 A.D. He lived under the care of his respected father upto the age of 11. Then his father had to leave for Samarra’ and he was to accompany him and thus share the hardships of the journey with the family. At Samarra’, he spent his time with his father either in imprisonment or in partial freedom. He had, however, the opportunity to benefit from his father’s teaching and instruction. His father died in 254 A.H./868 A.D. when he himself was twenty-two. Four months before his death, the father declared his son to be his successor and executor of his will, asking his followers to bear witnes to the fact. Thus were the responsibilities of Imamate vested upon him which he fulfilled even in the face of great difficulties and hostilities.
 
@@ -1077,7 +1075,7 @@ These are the details of the Imam’s scholarly attainments, a wonderful perform
 
 A busy man, who is engaged in the service of religion and scholarship, usually does not have time for politics or subversive activities. But the Imam’s spiritual supremacy and his increasing popularity made him intolerable to his contemporary monarchs. Al-Mu'tamid Billah, the Abbaside ruler, administered his poisoning, so the Imam (*<span lang="ar" dir="rtl">ﻉ</span>*) died on the 8th of Rabi' al-Awwal of 260 A.H./January 1, 874 A.D. and was buried in Samarra’ by his father’s side. His mausoleum, in spite of hostile circumstances, has been a sacred shrine for his admirers ever since and is visited daily by tens of thousands of pilgrims from all over the world.
 
-## **9) THE AWAITED ONE, IMAM AL-MEHDI (*<span lang="ar" dir="rtl">ﻉ</span>*)**
+## **9) The Awaited One, Imam Al-Mehdi (*<span lang="ar" dir="rtl">ﻉ</span>*)**
 
 Muhammed son of Hasan al-'Askari (*<span lang="ar" dir="rtl">ﻉ</span>*) is a facsimile of his name-sake and great ancestor, the Holy Prophet Muhammed (*<span lang="ar" dir="rtl">ﺹ</span>*), in form and in manners. His mother was Nerjis Khatun, granddaughter of the contemporary Byzantine king who was a descendant of prophet Sham’un (Shemon, or Simon, trustee of Jesus Christ \[*<span lang="ar" dir="rtl">ﻉ</span>*\]). He was born on the 15th of Sha'ban, 255 A.H./July 29, 869 A.D. His father, Imam Hasan al-'Askari (*<span lang="ar" dir="rtl">ﻉ</span>*), gave away loaves of bread and meat as charity and sacrificed several goats for aqiqah, birth celebration. He also instructed his pious sister, Halima Khatun, to tutor his child in the Divine Law.
 
@@ -1226,8 +1224,6 @@ The Messenger of Allah (*<span lang="ar" dir="rtl">ﻉ</span>*) is quoted by Abu
 There is no doubt that you, dear reader, know that it is very costly to print books, and philanthropists in the Muslim world are rare and endangered species. Once you find one, you will find out that he is willing to spend money on anything except on a book! This is very sad, very tragic, very shameful. Islam spread through a Book: the Holy Qur’an. That was all the early generations of Muslims needed besides the presence of the Messenger of Allah. But times have changed; we do not have the presence of the Messenger of Allah in our midst to ask him whenever we need to know, and his Sunnah has suffered acutely of alteration, addition, deletion, custom-designing and tailoring to fit the needs of the powerful politicians of the times, so much so that it is now very hard to find the pristine truth among all the numerous different views and interpretations. This is why the reader has to spend more effort to get to know the truth; nobody is going to hand it to you on a golden platter. You have to work hard to acquire it. “Easy come, easy go.” Yet readers who would like to earn a place in Paradise through their dissemination of Islamic knowledge, such as the knowledge included in this book, are very much needed and are advised in earnest to send their contributions to the Publisher of this book in order to help him print more copies of it and make them available to those who cannot afford to purchase them. Some readers erroneously surmise that book publishers are wealthy people who make a lot of money selling books, but, alas, this applies ONLY to non-Muslim publishers. After all, Allah will judge our actions according to our intentions, and if you help promote a book seeking the Pleasure of Allah, rest assured that you will be richly rewarded. It remains to see how strong you are against the temptations of Satan who will try his best, and his worst, to dissuade you from doing so. He very well knows that nothing in the world stands between him and corrupting the minds of Muslims more than accurate knowledge about Allah and the men of Allah. May Allah Taala include us among the latter, *Allahomma Aameen*.
 
 May Allah Taala accept our humble effort; may He forgive our sins and shortcomings; may He take our hands and guide us to what He loves and prefers, *Allahomma Aameen, Wassalamo Alaikom wa Ra**matullahi wa Barakatuh*.
-
-![Illustration: citsepa](./img/citsepa.gif)
 
 \[1\]Ibn Abul-Hadid, *Sharh Nahjul-Balagha*, Vol. 16, p. 15.
 

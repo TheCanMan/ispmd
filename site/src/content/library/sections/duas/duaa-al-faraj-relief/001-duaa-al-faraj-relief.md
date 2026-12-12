@@ -13,8 +13,6 @@ audio:
     durationSec: 174.6
     bytes: 2792932
 ---
-Click the following Links:
-
 Author: Imam Al-Mahdi
 
 Listen to this Du'aa

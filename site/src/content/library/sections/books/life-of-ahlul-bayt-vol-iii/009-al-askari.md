@@ -289,7 +289,7 @@ A large number of the authentic Hadiths in their books \[of Al-Sihaah Al-Sittah\
 
 The Golden Chain of Narration
 
-![Illustration: H 16 A5](./img/h-16-a5.jpg)
+![Golden Chain of Narration diagram from Muhammad through Ali and the Imams in succession down to Al-Askari.](./img/h-16-a5.jpg)
 
 ► The Imamiyah-Shi'a and the Hadith: Because of their exclusive reliance on Ahlul Bayt's narration, what came to be known as the Golden Chain of Narration, the Imamah-Asserters (Imamiyah-Shi'a) did not suffer from plethora of Hadiths. Their sources were direct since the Imams were living then and could be quoted with relative ease.
 

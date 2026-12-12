@@ -13,8 +13,6 @@ audio:
     durationSec: 1053.4
     bytes: 16853880
 ---
-Click one of the following Links:
-
 As narrated by Majlisi
 
 1\. Beseeching God through Muhammad:

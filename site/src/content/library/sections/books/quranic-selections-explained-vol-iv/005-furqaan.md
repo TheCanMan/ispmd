@@ -78,7 +78,7 @@ AL-FURQAAN (Surah 25)
 
 ### "Would that I had taken the Path with the Messenger."
 
-### AYAH: 21-27
+### Ayah: 21-27
 
 ## وَقَالَ الَّذِينَ لا يَرْجُونَ لِقَاءنَا لَوْلا أُنزِلَ عَلَيْنَا الْمَلائِكَةُ أَوْ نَرَى رَبَّنَا
 

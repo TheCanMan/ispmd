@@ -7,8 +7,6 @@ order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-18-Qur2/H-18-Israa-2.htm"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">إِنَّ هَـذَا الْقُرْآنَ يِهْدِي لِلَّتِي هِيَ أَقْوَمُ</p>
 
 <p lang="ar" dir="rtl">وَيُبَشِّرُ الْمُؤْمِنِينَ الَّذِينَ يَعْمَلُونَ الصَّالِحَاتِ</p>
@@ -53,7 +51,7 @@ AL-ISRAA' (Surah 17)
 
 ### for man is given to haste.
 
-### AYAH: 9-11
+### Ayah: 9-11
 
 ## إِنَّ هَـذَا الْقُرْآنَ يِهْدِي لِلَّتِي هِيَ أَقْوَمُ
 

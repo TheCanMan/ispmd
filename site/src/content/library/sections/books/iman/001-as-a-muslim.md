@@ -75,7 +75,7 @@ Prophet Muhammad (pbuh) taught us to be good Muslims. A Muslim believes in:
 
 This is the basics of what constitutes Iman, or Fundamentals of the Faith. We will learn more about these beliefs later on.
 
-## IMAN
+## Iman
 
 (Basics of Belief)
 

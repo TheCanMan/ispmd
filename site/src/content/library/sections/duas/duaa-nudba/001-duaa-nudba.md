@@ -13,8 +13,6 @@ audio:
     durationSec: 1520.4
     bytes: 24325676
 ---
-Click one of the following Links:
-
 Listen to Du'aa of Nudba (Wait for the download. This file is large, it takes much time to download.)
 
 Dua in 'Zaad-ul-Maad' by Imam Jafar-al-Saadiq.

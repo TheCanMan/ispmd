@@ -54,7 +54,7 @@ angel Gabriel announced the Prophethood of Muhammad (pbuh).
 
 Once said, in a commanding way, that figure of a man disappeared. The Angel was gone. Muhammad was left alone: feeling weak, pale, and tired; he was feeling sick. His head was swimming with notions and ideas—he was almost disoriented.
 
-### MUHAMMAD (pbuh) GOES HOME
+### Muhammad (pbuh) Goes Home
 
 Khadija was worried because her husband Muhammad had been away much longer than usual. She decided to send a friend to the Cave of Hiraa to see whether Muhammad had been hurt or if he were involved in an accident. Not too long after that, however, she heard fast, firm footsteps approaching the door. With a hopeful feeling, she hurried to the door and opened it. She was delighted and relieved to see Muhammad at last. She was very surprised, however, to see him sick‑looking, pale, shaky, and weak. There was something wrong, she thought to herself, something must have happened.
 

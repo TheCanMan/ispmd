@@ -13,8 +13,6 @@ audio:
     durationSec: 995.2
     bytes: 1994448
 ---
-Click one of the following Links:
-
 Author: Imam Al-Mahdi
 
 1\. To open the Du'aa by Praising God:

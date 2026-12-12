@@ -87,6 +87,27 @@ for (const w of works) {
   if (new Set(orders).size !== orders.length) fail(`${rel}: two sections share an order`);
 }
 
+/**
+ * A slug is a public URL, so it has to name the thing.
+ *
+ * An Arabic title reduces to whatever ASCII digits are in it, which gave
+ * /library/articles-ar/1-2/ and a dozen like it. Any slug without a letter in
+ * it is a slug that was derived from nothing.
+ */
+const NAMELESS_SLUG = /^[0-9]+(-[0-9]+)*$/;
+for (const w of works) {
+  if (NAMELESS_SLUG.test(w.slug)) {
+    fail(`${path.relative(ROOT, w.f)}: slug "${w.slug}" is only digits, so the URL names nothing`);
+  }
+}
+for (const s of sections) {
+  if (NAMELESS_SLUG.test(s.frontmatter.slug ?? '')) {
+    fail(
+      `${path.relative(ROOT, s.f)}: slug "${s.frontmatter.slug}" is only digits, so the URL names nothing`
+    );
+  }
+}
+
 const workKeys = new Set(works.map((w) => `${w.collection}/${w.slug}`));
 for (const s of sections) {
   const fm = s.frontmatter;
@@ -151,6 +172,46 @@ for (const s of sections) {
 for (const f of walk(path.join(ROOT, 'sections'), '')) {
   if (!f.includes(`${path.sep}img${path.sep}`)) continue;
   if (!usedImages.has(path.resolve(f))) warn(`unused image: ${path.relative(ROOT, f)}`);
+}
+
+/* ------------------------------ alt text ------------------------------ */
+
+/**
+ * An image with no alt text has to say so deliberately.
+ *
+ * Empty alt is correct markup for decoration and wrong for a photograph, and
+ * nothing in the output distinguishes the two by looking at it. So the only
+ * image allowed to ship with an empty alt is one that scripts/library/
+ * image-alt.json names with an empty description - a human saying "this is
+ * decoration". Anything else is a photograph nobody has described, and that
+ * fails here rather than shipping silently to a screen-reader user.
+ */
+const ALT_FILE = path.resolve('scripts/library/image-alt.json');
+const ALT_TEXT = fs.existsSync(ALT_FILE) ? JSON.parse(fs.readFileSync(ALT_FILE, 'utf8')) : {};
+const DECORATIVE = new Set();
+for (const [key, value] of Object.entries(ALT_TEXT)) {
+  if (String(value ?? '').trim()) continue;
+  DECORATIVE.add(key);
+  const parts = key.split('/');
+  DECORATIVE.add(`${parts[0]}/${parts[parts.length - 1]}`);
+}
+
+for (const s of sections) {
+  const fm = s.frontmatter;
+  const rel = path.relative(ROOT, s.f);
+  for (const m of s.body.matchAll(/!\[([^\]]*)\]\(\.\/img\/([^)\s]+)\)/g)) {
+    if (m[1].trim()) continue;
+    const file = m[2];
+    const key = `${fm.collection}/${fm.work}/img/${file}`;
+    if (DECORATIVE.has(key) || DECORATIVE.has(`${fm.collection}/${file}`)) continue;
+    fail(
+      `${rel}: image ./img/${file} has no alt text and is not declared decorative. ` +
+        `Add "${key}" to scripts/library/image-alt.json - a description, or "" if it really is decoration.`
+    );
+  }
+  for (const m of s.body.matchAll(/<img src="\.\/img\/([^"]+)"(?![^>]*alt="[^"]+")/g)) {
+    fail(`${rel}: raw <img> for ./img/${m[1]} - Astro does not process one inside an HTML block`);
+  }
 }
 
 /* ------------------------------- media -------------------------------- */

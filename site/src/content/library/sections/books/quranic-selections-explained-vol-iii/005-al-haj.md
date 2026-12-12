@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-19-Qur3/H-19-Haj-4.htm"
 summary: "The Quran and the reaction of the Disbelievers"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">وَيَعْبُدُونَ مِن دُونِ اللَّهِ مَا لَمْ يُنَزِّلْ بِهِ سُلْطَانًا وَمَا لَيْسَ لَهُم بِهِ عِلْمٌ</p>
 
 <p lang="ar" dir="rtl">ٌ وَمَا لِلظَّالِمِينَ مِن نَّصِيرٍ</p>
@@ -80,7 +78,7 @@ AL‑HAJ (Surah 22)
 
 ### surely Allah is Mighty and Exalted.
 
-### AYAH: 71‑74
+### Ayah: 71‑74
 
 ## وَيَعْبُدُونَ مِن دُونِ اللَّهِ مَا لَمْ يُنَزِّلْ بِهِ سُلْطَانًا وَمَا لَيْسَ لَهُم بِهِ عِلْمٌ
 

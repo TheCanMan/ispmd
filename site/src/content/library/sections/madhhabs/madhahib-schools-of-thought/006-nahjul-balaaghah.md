@@ -24,7 +24,7 @@ Nahjul Balaaghah
 
 **SERMONS AND SAYINGS OF ALI**
 
-## WHAT IS NAHJUL BALAAGHAH? <span lang="ar" dir="rtl">نهــــج البــــلاغه</span>
+## What IS Nahjul Balaaghah? <span lang="ar" dir="rtl">نهــــج البــــلاغه</span>
 
 Nahjul Balaaghah is a highly valued book consisting of the 254 sermons, 48 letters, and 212 sayings of Imam Ali (a.s.) as compiled by Syed al-Radhee.
 
@@ -140,11 +140,11 @@ Ummah up to the present time. Many commentaries and books were written on its be
 
 ## Excerpts from Nahjul Balaaghah
 
-## ABOUT ALLAH'S GREATNESS: <span lang="ar" dir="rtl">**عن الله جل جلاله**</span>
+## About Allah's Greatness: <span lang="ar" dir="rtl">**عن الله جل جلاله**</span>
 
 From Sermon 152, Page 211.
 
-![Illustration: Page 91 small](./img/page-91-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah's Sermon 152, on Allah's greatness.](./img/page-91-small.jpg)
 
 Praise be to Allah who made the creation a sign of His Eternal Presence; the evolution of His creation a manifestation of His Eternity; the similarity of His creation a proof that nothing is similar to Him.
 
@@ -158,11 +158,11 @@ Praise be to Allah who made the creation a sign of His Eternal Presence; the evo
 
 - Allah is All‑Knowing; nothing adds to His Knowledge. He is All‑Powerful; nothing detracts from His Power.
 
-## ABOUT THE QURAN: <span lang="ar" dir="rtl">**عن القـــــرآن**</span>
+## About The Quran: <span lang="ar" dir="rtl">**عن القـــــرآن**</span>
 
 From Sermon 198, Page 315.
 
-![Illustration: Page 91 2 small](./img/page-91-2-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah's Sermon 198, on the Quran.](./img/page-91-2-small.jpg)
 
 Allah has made the Quran a stream that quenches the thirst of the learned, a bloom for the hearts of the Muslim jurists, a guide for the righteous, a remedy that eradicates all ailments, a light that dissipates all darkness, a rope that holds the faithful together, and a citadel that is invincible.
 
@@ -188,13 +188,13 @@ The Quran is integrity for those who follow it, security for the hearts of those
 
 The Quran is a miracle for him who aspires to it and a shield to protect him. It is the fountain of knowledge for those who want to learn; of wisdom for those in need to speak, and it is a source of legislation for the jurists.
 
-## ABOUT THE PROPHET (pbuh): <span lang="ar" dir="rtl">**عن النـبـي ( ص)**</span>
+## About The Prophet (pbuh): <span lang="ar" dir="rtl">**عن النـبـي ( ص)**</span>
 
 In Sermon 94, Page 139 Ali refers to Allah, the Prophets, then to Muhammad (pbuh), eulogizing him in a poetic manner, referring to the Prophet’s background, his status, and his family.
 
 Imam Ali says:
 
-![Illustration: Page 92 small](./img/page-92-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah's passage on the Prophet Muhammad.](./img/page-92-small.jpg)
 
 Allah brought forth Muhammad from a glorious origin, and an honorable seed. It was the honorable lineage from which Allah had brought forth other Prophets; and from which He selected His trustees \[family\].
 
@@ -202,7 +202,7 @@ Muhammad's descendants \[Ahlul Bayt\] are the best descendants, his \[Muhammad�
 
 The Prophet (pbuh) is the Imam \[Supreme Leader\] of all who fear Allah, and the light for all who seek guidance. Muhammad (pbuh) is a lamp with an ever burning flame, a meteor ever shining, and a flint of a bright spark
 
-## ALI DESCRIBING HIMSELF: **<span lang="ar" dir="rtl">علي عـن نفسـه</span>**
+## Ali Describing Himself: **<span lang="ar" dir="rtl">علي عـن نفسـه</span>**
 
 You know my close place with the Prophet, peace be upon him, by virtue of kinship and the distinct station he bestowed upon me. As a child, he used to put me in his lap. He would hold me to his chest, and put me to sleep in his bed. I was able to touch him and smell the sweet scent of his body. He would even moisten hard food for me.
 
@@ -222,7 +222,7 @@ Once there was only one Muslim house: the one that housed the Prophet (pbuh), Kh
 
 *Ali was admonishing his audience about Ahlul Bayt*: Khutba 97, Page 143
 
-![Illustration: Page 94 small](./img/page-94-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah's passage on Ahlul Bayt and the Prophet's companions.](./img/page-94-small.jpg)
 
 Be keen observant of the behavior of your Prophet's household (Ahlul Bayt)! Emulate their example and do not deviate from it. Never will they lead you astray, nor will they take you back to misguidance. If they stay, stay with them. If they move follow their steps, do not go ahead of them (in thought) for that would lead you astray, nor lag behind them, for that would bring about your ruin.
 
@@ -252,11 +252,11 @@ O' people! The person liked best by Allah is the one who seeks Allah's help to o
 
 - Such a person is one who has seen the right path of Islam and had adopted it, has recognized the truth and justice and boldly faces difficulties and overcomes obstacles: thus associating himself with Allah and the religion of Islam.
 
-## ABOUT GOOD CHARACTER: **<span lang="ar" dir="rtl">عن خُـــلـُق الأشـــــخاص</span>**
+## About Good Character: **<span lang="ar" dir="rtl">عن خُـــلـُق الأشـــــخاص</span>**
 
 When a man asked Imam Ali for advice, Ali replied admonishingly, “
 
-![Illustration: Page 96 small](./img/page-96-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah's passage on good character.](./img/page-96-small.jpg)
 
 - Do not yearn for a better world (to come by) without laboring for it; and do not postpone atonement (for you do not know how long you are going to live.”
 
@@ -278,7 +278,7 @@ When a man asked Imam Ali for advice, Ali replied admonishingly, “
 
 - Such a man is full of criticism for others and of praise for himself.”
 
-## ABOUT IMAN: <span lang="ar" dir="rtl">**عن الإيـمــــان**</span>
+## About Iman: <span lang="ar" dir="rtl">**عن الإيـمــــان**</span>
 
 ***In a sermon Imam Ali quoted the Prophet (pbuh) saying:***
 
@@ -288,7 +288,7 @@ When a man asked Imam Ali for advice, Ali replied admonishingly, “
 
 - Allah has *Prohibited theft* to secure the integrity of the whole; *Prohibited fornication* to remove doubts about blood relationship; and *Prohibited homosexuality* to protect the health and maintain continuity of the community. Allah has ordered *Giving witness* to ensure justice, and *Abstention from lying* to propagate truth. Allah has also required that *Security be maintained* so that fear may be eliminated. Allah promotes *Honesty* to be the system of the nation and *Obedience* to be a sign of deference for the Imam of the Ummah (Ahlul Bayt).”
 
-## ABOUT TAWHID (ONENESS OF ALLAH): **<span lang="ar" dir="rtl">عن الــتوحـيـــــــد</span>**
+## About Tawhid (Oneness OF Allah): **<span lang="ar" dir="rtl">عن الــتوحـيـــــــد</span>**
 
 ***Tawhid is the subject dealing with the Almighty, His creation, and the relationship between the Creator and the Created,*** though literally speaking Tawhid means Oneness (Unity) of Allah. What follows is a translation of one of the Khutbas Imam Ali had given in regard to this subject:
 

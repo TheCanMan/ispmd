@@ -240,8 +240,32 @@ function anchor($, el, ctx) {
   return `[${inner}](${target})`;
 }
 
+/**
+ * A caption beside an image: the text in the image's own table cell, or in
+ * its own paragraph, with the image itself taken out.
+ *
+ * This is how the author captions a photograph - a cell holding
+ * `<p><img></p><p>As it used to be</p>`. Only the enclosing cell or paragraph
+ * is read, never the next block, so a body paragraph that happens to follow a
+ * picture is never mistaken for its caption.
+ */
+function captionBeside($, el) {
+  const host = $(el).closest('td, th, p, figure, caption');
+  if (!host.length) return '';
+  if (host.find('img').length !== 1) return '';
+  const clone = host.clone();
+  clone.find('img').remove();
+  const t = visibleText($, clone[0]).replace(/\s+/g, ' ').trim();
+  return words(t).length && words(t).length <= 25 ? t : '';
+}
+
 function image($, el, ctx) {
-  const got = ctx.imageFor(el.attribs?.src, ctx.sitePath, el.attribs?.alt);
+  const got = ctx.imageFor(
+    el.attribs?.src,
+    ctx.sitePath,
+    el.attribs?.alt,
+    captionBeside($, el)
+  );
   if (!got) return '';
   ctx.images.push(got);
   return `![${got.alt.replace(/[[\]]/g, '')}](./img/${got.name})`;
@@ -324,7 +348,13 @@ function hasBlockDescendant($, el) {
 /** One paragraph-ish block from a run of nodes. Decides heading / list / Arabic. */
 function paragraph($, nodes, ctx, opts) {
   const raw = nodes.map((n) => visibleText($, n)).join('');
-  if (!words(raw).length && !nodes.some((n) => n.type === 'tag' && $(n).find('img').length)) {
+  // `find` looks at descendants only, so an <img> that is itself the node has
+  // to be checked directly. Without this a cell holding nothing but a
+  // photograph was dropped as an empty paragraph.
+  const hasImage = nodes.some(
+    (n) => n.type === 'tag' && (n.name === 'img' || $(n).find('img').length > 0)
+  );
+  if (!words(raw).length && !hasImage) {
     return '';
   }
 
@@ -353,7 +383,7 @@ function paragraph($, nodes, ctx, opts) {
     // where it reads as a list marker that is not one.
     const inner = stripArabicSpans(md);
     const html = containsBlockHtml(inner) ? htmlBreaks(inner) : toHtml(inner);
-    return `<p lang="ar" dir="rtl">${trimBreaks(html)}</p>`;
+    return liftImages(`<p lang="ar" dir="rtl">${trimBreaks(html)}</p>`, opts);
   }
 
   // Escaped in cells too: a cell that reads "1. Allah" is the author's own
@@ -429,6 +459,30 @@ function mergeArabicSpans(md) {
     if (next === out) return out;
     out = next;
   }
+}
+
+/**
+ * An image must never be left inside a raw HTML block.
+ *
+ * Astro does not process Markdown inside one, so a `./img/...` path in an
+ * HTML paragraph ships verbatim and 404s. The Arabic shrine articles caption
+ * a photograph by putting it in the same paragraph as its caption, so the
+ * image comes out and follows the paragraph as a Markdown image, which Astro
+ * optimises. Order is preserved and the caption stays where the author put it.
+ */
+function liftImages(block, opts) {
+  if (opts?.cell) return block;
+  const images = [];
+  const stripped = block.replace(/<img\b[^>]*>/g, (tag) => {
+    const src = /src="([^"]*)"/.exec(tag)?.[1];
+    if (!src) return '';
+    const alt = /alt="([^"]*)"/.exec(tag)?.[1] ?? '';
+    images.push(`![${alt.replace(/[[\]]/g, '')}](${src})`);
+    return '';
+  });
+  if (!images.length) return block;
+  const text = stripped.replace(/<p([^>]*)>\s*(?:<br>\s*)*<\/p>/g, '').trim();
+  return [text, ...images].filter((b) => b && !/^<p[^>]*><\/p>$/.test(b)).join('\n\n');
 }
 
 /** A whole-Arabic block does not need per-run spans inside it. */
@@ -599,11 +653,22 @@ function table($, el, ctx, opts) {
 
   const multi = dataRows.filter((row) => row.span >= 2).length;
   const nested = dataRows.some((row) => row.cells.some((c) => $(c).find('table').length > 0));
+  /**
+   * A table holding pictures is a layout table.
+   *
+   * Astro does not process Markdown inside a raw HTML block, so an <img> left
+   * in an HTML cell ships its `./img/...` path verbatim and breaks - 42 broken
+   * images across the salat chapters and four articles. Every one of these
+   * tables is FrontPage laying photographs out side by side, with a caption
+   * under each at most, so unwrapping it gives Markdown images that Astro
+   * optimises and captions that read in order.
+   */
+  const pictures = dataRows.some((row) => row.cells.some((c) => $(c).find('img').length > 0));
   const bulky = dataRows.some((row) =>
     row.cells.some((c) => words(visibleText($, c)).length > 220)
   );
 
-  if (multi < 1 || nested || bulky || width < 2) {
+  if (multi < 1 || nested || bulky || pictures || width < 2) {
     // Pure layout: FrontPage used tables for borders and centring.
     for (const row of grid) unwrap(row);
     return out;
@@ -816,7 +881,7 @@ export function extractFootnotes($) {
 
 export function convertBody($, root, options) {
   const ctx = new Ctx(options);
-  const out = pairVerses(nestNumberedHeadings(blocks($, root, ctx, {})));
+  const out = pairVerses(nestNumberedHeadings(promoteStraySteps(blocks($, root, ctx, {}))));
   return {
     markdown: out
       .map((b) => b.replace(/[ \t]+$/gm, ''))
@@ -824,6 +889,48 @@ export function convertBody($, root, options) {
       .join('\n\n'),
     images: ctx.images,
   };
+}
+
+/**
+ * A step in a numbered series the author forgot to bookmark.
+ *
+ * Each salat chapter is a series - "I: The Intention", "II: The First Rak'a",
+ * ... "VIII: Al-Tasleem" - and every one of them carries a Word bookmark
+ * except the first, so the first was a paragraph and the reader's contents
+ * rail began at II.
+ *
+ * Only series enumerated the way a series is and not the way prose is: a
+ * Roman numeral or a letter followed by a colon or a bracket, with at least
+ * two bookmarked headings already using that exact style on the page. Plain
+ * "1." is deliberately excluded - this author numbers narrative paragraphs
+ * that way ("7. So Allah (God) created man.") and those are not headings.
+ */
+const ENUMERATOR = /^\\?(?:([IVXLCDM]{1,7})|([A-Z]))\s*([:)\]])\s+\S/;
+
+function stepStyle(line) {
+  const m = ENUMERATOR.exec(line);
+  if (!m) return null;
+  return `${m[1] ? 'roman' : 'letter'}${m[3]}`;
+}
+
+function promoteStraySteps(list) {
+  const styles = new Map();
+  for (const b of list) {
+    const m = /^(#{2,3}) (.+)$/.exec(b);
+    if (!m) continue;
+    const style = stepStyle(m[2]);
+    if (style) styles.set(style, (styles.get(style) ?? 0) + 1);
+  }
+  const established = new Set([...styles].filter(([, n]) => n >= 2).map(([k]) => k));
+  if (!established.size) return list;
+
+  return list.map((b) => {
+    if (/^[#<|\-*]/.test(b) || b.includes('\n')) return b;
+    const line = b.replace(/\\\n/g, ' ').replace(/\s+/g, ' ').trim();
+    if (!line || words(line).length > 10) return b;
+    const style = stepStyle(line);
+    return style && established.has(style) ? `## ${line.replace(/^\\/, '')}` : b;
+  });
 }
 
 /**

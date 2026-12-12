@@ -64,7 +64,7 @@ AL-SHOORA (Surah 42)
 
 ### Surely Allah does not like those who offend
 
-### AYAH: 36-40
+### Ayah: 36-40
 
 ## فَمَا أُوتِيتُم مِّن شَيْءٍ فَمَتَاعُ الْحَيَاةِ الدُّنْيَا
 

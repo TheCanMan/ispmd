@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-1-Iman/01-Hereafter.htm"
 summary: "Day of Judgment and the final abode"
 ---
-Click one of the following topics:
-
 What will Happen to us when we Die?
 
 What will Happen on Day of Judgment?

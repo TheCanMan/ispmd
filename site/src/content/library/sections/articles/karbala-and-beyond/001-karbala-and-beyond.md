@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Yasin%20a-Jibouri-l-Karbala-Husain-6.htm"
 ---
-Click one of the following Links:
-
 THE ETERNAL STRUGGLE BETWEEN RIGHT AND WRONG
 
 HUSAIN AND HIS FOES, MARTYRDOM
@@ -235,7 +233,7 @@ After the Battle of Camel, Ali (<span lang="ar" dir="rtl">ﻉ</span>) had to fig
 
 This much should suffice the reader to form an idea about Imam al-Husain’s father, so let us now discuss the hero of our story.
 
-## **IMAM HUSAIN SON OF IMAM ALI** (<span lang="ar" dir="rtl">ﻉ</span>)
+## **Imam Husain Son OF Imam Ali** (<span lang="ar" dir="rtl">ﻉ</span>)
 
 Imam al-Husain (<span lang="ar" dir="rtl">ﻉ</span>), the Master of Martyrs and the hero of this brief history review, was the greatest spiritual leader of his time in the entire world of Islam. He was an Imam, the brother of an Imam, and the son of an Imam. None in history ever enjoyed such merits. All religious authorities admitted his moral, spiritual and religious superiority over everyone else. They admitted that if there was an individual fit for the spiritual and religious vicegerency of the Holy prophet of Islam (<span lang="ar" dir="rtl">ﻉ</span>), Imam al-Husain (<span lang="ar" dir="rtl">ﻉ</span>) was the person best suited for it. Imam al-Husain (<span lang="ar" dir="rtl">ﻉ</span>) was born in Medina on the 15th of the month of Ramadan, 3 A.H./March 1, 625 A.D. and was named " al-Husain" which means "Junior al-Hasan," since his older brother is named " al-Hasan." Ali (<span lang="ar" dir="rtl">ﻉ</span>) chose to name both his sons after Shabar and Shubayr, sons of prophet Aaron, older brother of Prophet Moses, peace be with both of them. Even during his childhood, Imam al-Husain (<span lang="ar" dir="rtl">ﻉ</span>) was known for his brilliance, piety, and lofty upbringing. His grandfather, the Prophet of Islam, surrounded him with his affection and taught him a great deal, making him the custodian of Allah’s knowledge, and so did Imam al-Husain’s mother, Fatima (<span lang="ar" dir="rtl">ﻉ</span>), the Head of all the Women of the World, and so did his father Imam Ali (<span lang="ar" dir="rtl">ﻉ</span>) whom the Prophet (<span lang="ar" dir="rtl">ﺹ</span>) took as a "brother" when he joined the Ansar and the Muhajiran with the bond of brotherhood following his historic migration from Mecca to Medina. The Prophet (<span lang="ar" dir="rtl">ﺹ</span>), who never uttered a word out of favoritism or in response to an emotional outburst, called Imam al-Husain (<span lang="ar" dir="rtl">ﻉ</span>) and his older brother Imam al-Hasan (<span lang="ar" dir="rtl">ﻉ</span>) "Masters of the Youths of Paradise;" all the residents of Paradise are young.
 
@@ -1357,8 +1355,6 @@ The Messenger of Allah (*<span lang="ar" dir="rtl">ﻉ</span>*) is quoted by Abu
 There is no doubt that you, dear reader, know that it is very costly to print books, and philanthropists in the Muslim world are rare and endangered species. Once you find one, you will find out that he is willing to spend money on anything except on a book! This is very sad, very tragic, very shameful. Islam spread through a Book: the Holy Qur’an. That was all the early generations of Muslims needed besides the presence of the Messenger of Allah. But times have changed; we do not have the presence of the Messenger of Allah in our midst to ask him whenever we need to know, and his Sunnah has suffered acutely of alteration, addition, deletion, custom-designing and tailoring to fit the needs of the powerful politicians of the times, so much so that it is now very hard to find the pristine truth among all the numerous different views and interpretations. This is why the reader has to spend more effort to get to know the truth; nobody is going to hand it to you on a golden platter. You have to work hard to acquire it. “Easy come, easy go.” Yet readers who would like to earn a place in Paradise through their dissemination of Islamic knowledge, such as the knowledge included in this book, are very much needed and are advised in earnest to send their contributions to the Publisher of this book in order to help him print more copies of it and make them available to those who cannot afford to purchase them. Some readers erroneously surmise that book publishers are wealthy people who make a lot of money selling books, but, alas, this applies ONLY to non-Muslim publishers. After all, Allah will judge our actions according to our intentions, and if you help promote a book seeking the Pleasure of Allah, rest assured that you will be richly rewarded. It remains to see how strong you are against the temptations of Satan who will try his best, and his worst, to dissuade you from doing so. He very well knows that nothing in the world stands between him and corrupting the minds of Muslims more than accurate knowledge about Allah and the men of Allah. May Allah Taala include us among the latter, *Allahomma Aameen*.
 
 May Allah Taala accept our humble effort; may He forgive our sins and shortcomings; may He take our hands and guide us to what He loves and prefers, *Allahomma Aameen, Wassalamo Alaikom wa Ra**matullahi wa Barakatuh*.
-
-![Illustration: citsepa](./img/citsepa.gif)
 
 \[1\]Ibn Abul-Hadid, *Sharh Nahjul-Balagha*, Vol. 16, p. 15.
 

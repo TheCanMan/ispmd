@@ -52,7 +52,7 @@ The focus of the discussion will be on the Shi'a Ah'kaam compared to the Sunnis.
 
 It is noteworthy that the ***belief*** of a Shi'i and that of a Sunni are similar and alike by about 95% degree. Some *technical differences* do exist however, though minor they are, notwithstanding the fact that the *less educated Muslim* tends to dwell on them and exaggerate. A good many people deliberately blow these differences out of proportion, often in a move for self‑exaltation and to gain self-recognition to themselves or to others of their kind.
 
-## FIQH: **<span lang="ar" dir="rtl">الفــــــقه</span>**
+## Fiqh: **<span lang="ar" dir="rtl">الفــــــقه</span>**
 
 Each of the Shi'a and the Sunni schools has its particular Fiqh. The Fiqh is the summation of the rules and regulations formulated by the leader of the Madh'hab according to certain methodology (format) formulated by that Madh'hab. Since each Madh'hab has its particular Fiqh, the rules of one Madh'hab may differ in subtle or not so subtle ways from other Madh'habs. A Hanafi may differ from a Shafi'i and Hanbali, a Maaliki may differ from Hanafi or Shafi'i or Shi'a. The Shi'a may differ from most of the Sunni Madh'habs, or be in agreement with 3 out of 4 in some aspects. In this chapter, some outstanding matter in the technique of performing the Salat are explained.
 
@@ -354,8 +354,6 @@ In addition to the invalidators specified by the Shi'a, the Sunni add:
 <tr><td>Zayd ibn Arqam:</td><td>A great Sahaabi.</td></tr>
 </tbody>
 </table>
-
-![Illustration: citsepa](./img/citsepa.gif)
 
 \[1\] As reported by Youssef M'roueh in the convention of the Assembly of Ahlul Bayt held at the IEC, Potomac, Nov. 17, 1996. Youssef M'roueh is a Muslim scholar, author and historian of science, and radiation control physicist).
 

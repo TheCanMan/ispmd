@@ -14,7 +14,7 @@ ZAINUL ABIDEEN (a.s.)
 
 (AL‑SAJJAD)
 
-## ZAINUL ABIDEEN: Before Imamah
+## Zainul Abideen: Before Imamah
 
 EVENTS AND HAPPENINGS:
 
@@ -50,7 +50,7 @@ Later, a baby boy was born to Al‑Husain and Shahr Banu. The baby had many of t
 
 Lineage
 
-![Illustration: H 15 S2](./img/h-15-s2.jpg)
+![Family tree: Zainul Abideen's parents Al-Husain and Shahr Banu, and grandparents Ali and Yazdajird.](./img/h-15-s2.jpg)
 
 GRANDFATHER IS ASSASSINATED
 

@@ -54,7 +54,7 @@ Both Adam and Eve felt very guilty and bad inside, since their action was very w
 
 By so doing, Adam and Eve became ordinary people, and they had to live like us for only a certain span of time on this earth. They are to die like us too, and they will be recreated again to be judged by Allah (swt) on the Day of Judgment for their actions. (Surah 2: Ayah 36. Also Surah 20: Ayah 123.)
 
-## ADAM (a.s) Events
+## Adam (a.s) Events
 
 1. Lived in the Garden of Bliss
 2. Angels were commanded to give in (bow) to dam

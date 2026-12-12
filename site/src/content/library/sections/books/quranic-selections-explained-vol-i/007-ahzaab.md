@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-17-Qur-1/H-17-Ahzaab-6.htm"
 summary: "Muhammad Status"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">مَّا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِّن رِّجَالِكُمْ</p>
 
 <p lang="ar" dir="rtl">وَلَكِن رَّسُولَ اللَّهِ وَخَاتَمَ النَّبِيِّينَ</p>
@@ -98,7 +96,7 @@ AL-AHZAAB (Surah 33)
 
 ### there shall be for them a great grace from Allah.
 
-### AYAH: 40-47
+### Ayah: 40-47
 
 ## مَّا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِّن رِّجَالِكُمْ
 

@@ -7,8 +7,12 @@ order: 1
 lang: "ar"
 sourceUrl: "https://islamicbooks.info/H-24-Arabic/V-Masjid%200f%20Prophet-Umbrella.htm"
 ---
-<table>
-<tbody>
-<tr><td></td><td><p lang="ar" dir="rtl">ساحات المسجد النبوي الشريف بعد تركيب المظلات</p><p><span lang="ar" dir="rtl"><img src="./img/1-prophet-mosque.png" alt="Illustration: 1 Prophet Mosque"></span></p><p><img src="./img/2-prophet-mosque.png" alt="Illustration: 2 Prophet Mosque"></p><p><img src="./img/3-prophet-mosque.png" alt="Illustration: 3 Prophet Mosque"></p><p><img src="./img/5-prophet-mosque.png" alt="Illustration: 5 Prophet Mosque"></p><p><img src="./img/5-prophet-mosque.png" alt="Illustration: 5 Prophet Mosque"></p></td></tr>
-</tbody>
-</table>
+<span lang="ar" dir="rtl">![Giant open umbrella canopies shade the mosque's marble courtyard, with visitors walking beneath.](./img/1-prophet-mosque.png)</span>
+
+![Wide view of the courtyard with a minaret, open umbrella canopies and crowds at dusk.](./img/2-prophet-mosque.png)
+
+![Furled umbrella canopy poles and minarets around the mosque's green dome in daytime.](./img/3-prophet-mosque.png)
+
+![Open umbrella canopies shade the courtyard as visitors, including a wheelchair user, cross it.](./img/5-prophet-mosque.png)
+
+![Open umbrella canopies shade the courtyard as visitors, including a wheelchair user, cross it.](./img/5-prophet-mosque.png)

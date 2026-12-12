@@ -37,7 +37,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Ridha%20Al-Attar-13-The%20Buwa
 
 <p lang="ar" dir="rtl">بقلم الدكتور رضا العطار</p>
 
-![Illustration: Buwaihi map](./img/buwaihi-map.gif)
+![Arabic-labeled map of the Buyid state's territory across Iraq and Persia, including Baghdad and Fars.](./img/buwaihi-map.gif)
 
 <p lang="ar" dir="rtl">نشات دولة البويهيين بالاساس نتيجة جهود ثلاثة اخوة. كان ابوهم فقير الحال. شائت ظروف الحياة ان يكون هؤلاء الاولاد في خدمة ملك الفرس مردارش، وبعدما اكتشف الملك صفة الشجاعة القتالية والكفائة الادارية فيهم الزمهم مناصب حكومية عالية في مملكته. وعندما قتل هذا الملك انقلب الاخوة على مملكته وتمكنوا من فرض سيطرتهم على المدن الرئيسية فيها، وعندما استتب الوضع السياسي لهم بعشر سنوات اتجهوا بجيش جرار صوب العراق واحتلوا بغداد عاصمة الا مبراطورية العباسية.</p>
 

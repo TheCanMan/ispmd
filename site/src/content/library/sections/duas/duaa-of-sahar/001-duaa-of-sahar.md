@@ -13,8 +13,6 @@ audio:
     durationSec: 676.1
     bytes: 2708420
 ---
-Click one of the following Links:
-
 Author: Imam Al-Baaqir
 
 1\. Invoking Allah's Glory:

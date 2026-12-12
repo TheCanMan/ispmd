@@ -109,7 +109,7 @@ Depending on the 400 Usool (the 400 Books) three massive works of collecting the
 
 The above table is taken from: Sources of the Hadith to the Ja'fari (Shi'a) by Muhammad Husain Al-Jalali.
 
-## SOME HADITHS OF THE PROPHET (pbuh)
+## Some Hadiths OF The Prophet (pbuh)
 
 ► Prophet Muhammad (pbuh) said: Tomorrow (on the Day of Judgment), closest to me in station will be those of you, who are true of word, trustworthy as custodians, reliable in promises, noble in disposition and are friendly with people.
 

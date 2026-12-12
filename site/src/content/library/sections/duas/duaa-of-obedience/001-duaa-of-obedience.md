@@ -13,8 +13,6 @@ audio:
     durationSec: 239
     bytes: 1203698
 ---
-Click one of the following Links:
-
 Author: Imam Al-Mahdi
 
 1\. Beseeching Allah for obedience:

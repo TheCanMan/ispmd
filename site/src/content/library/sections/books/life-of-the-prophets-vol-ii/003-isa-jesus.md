@@ -38,7 +38,7 @@ When a population lives under faulty conditions, especially with distorted Divin
 
 Allah, of course, knew them best, and He wanted to show them His religion by a means in which they understood and believed, as in miracles. The first and foremost of the supernatural phenomena to follow was the miraculous birth of Isa
 
-## MARYAM (Mary) THE MOTHER OF ISA (JESUS)
+## Maryam (Mary) The Mother OF Isa (Jesus)
 
 Maryam was a pure woman dedicated to the Almighty. Maryam grew up in the house of Prophet Zakariah (Zachariah) who was a man of purity and the father of Yahya or (John the Baptist). Maryam was raised in a house of virtue; she was very devoted to the Almighty. She was often found at the temple praying to Allah.
 
@@ -248,7 +248,7 @@ Prophet Isa also had his own specific Revelations and his specific teachings. He
 
 Prophet Isa had twelve disciples, his trusted helpers, and they were good men whom the Holy Quran calls True Muslims. The disciples helped continue the spread of Allah's Message during the life of Isa and afterwards.
 
-## ISA and the Miracles: Outline
+## Isa and the Miracles: Outline
 
 Jesus Christ
 

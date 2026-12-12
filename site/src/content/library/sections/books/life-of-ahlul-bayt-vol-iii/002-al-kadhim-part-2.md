@@ -9,8 +9,6 @@ sourceUrl: "https://islamicbooks.info/H-16-Ahlul-3/H-16-Kadhim-2.htm"
 ---
 Politics
 
-Click one of the following topics:
-
 At the Beginning of Al-Kadhim's Imamah
 
 The Evolving Khilaafah of Benu Abbas

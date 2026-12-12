@@ -13,8 +13,6 @@ audio:
     durationSec: 1033.2
     bytes: 16531984
 ---
-Click one of the following Links:
-
 Author: Imam Ali
 
 1\. Entreating God by some of His 99 Supreme Names:

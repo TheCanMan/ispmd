@@ -7,8 +7,6 @@ order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-18-Qur2/H-18-Baqarah-3.htm"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">لاَ إِكْرَاهَ فِي الدِّينِ قَد تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ</p>
 
 <p lang="ar" dir="rtl">فَمَنْ يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِن بِاللّهِ</p>
@@ -59,7 +57,7 @@ AL-BAQARAH (Surah 2)
 
 ### they shall abide therein eternally.
 
-### AYAH: 256-257
+### Ayah: 256-257
 
 ## لاَ إِكْرَاهَ فِي الدِّينِ قَد تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ
 

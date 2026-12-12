@@ -111,7 +111,7 @@ Musa was carrying a heavy stick and unconsciously he hit Fir'own's servant with 
 
 Musa felt guilty, for surely he didn't mean to kill the man, all that he wanted was to stop him from beating the other and to stop the fight. Musa was a good man, he never meant to kill. Musa returned home with a heavy heart, his head was twirling, and feeling as guilty as could be. He begged of Allah to forgive him over and over again. In a matter of a few days the news spread. People learned that Musa the gentleman had killed Fir'own's servant. Everyone, it seemed, became mad at Musa and false rumors started to spread. They wanted to punish Musa, even to kill him! Musa was frightened and had sleepless nights. He wanted to run for his life and flee to a far away and safer land. The more he thought about it the more he wanted to leave before anyone could catch up with him. (Surah 28: Ayah 14-21.)
 
-## MUSA in Egypt
+## Musa in Egypt
 
 <table>
 <tbody>
@@ -209,7 +209,7 @@ Finally, and in desperation, Musa asked, "Do you want me to show you how true my
 
 Fir'own noticed that he was dwarfed since the people were very impressed by Musa and the new miracles he was showing. People started to believe in him. Fir'own had a sinking feeling and worried that he could lose his grip on power. He worried about his kingdom, his power, and the God-like image he lead the people to believe. Because of that, Fir'own said, "Musa must be doing some form of magic. Therefore, let us have a special day for a contest between him and other magicians." (Surah 7: Ayah 109-110.)
 
-## MUSA (a.s) in Sinai.
+## Musa (a.s) in Sinai.
 
 <table>
 <tbody>
@@ -371,7 +371,7 @@ Finally, the Israelites formed their own army. They crossed the desert to the bl
 
 It was not easy but they fought hard and won many battles. It made them confident in themselves gaining self-respect and control of their own destiny. Later, the Israelites became the rulers of Palestine with the faith of Musa and Allah's Directives. The people of the land lived in peace and harmony with the ruling Israelites.
 
-## MUSA LEAVING EGYPT: in Sinai
+## Musa Leaving Egypt: in Sinai
 
 <table>
 <tbody>

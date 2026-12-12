@@ -184,7 +184,7 @@ Ali wrote the Surahs according to their chronological order. He knew the occasio
 
 IMAM ALI (a.s.)
 
-## DURING KHILAAFAH OF OMAR (r)
+## During Khilaafah OF Omar (r)
 
 EVENTS AND HAPPENINGS:
 

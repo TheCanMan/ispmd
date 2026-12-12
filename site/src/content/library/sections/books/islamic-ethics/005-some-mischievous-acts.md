@@ -8,7 +8,7 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-7-Ethics/7--Ethics-5.htm"
 summary: "About mischievous deeds a person is cautioned from committing"
 ---
-## ISLAMIC DIRECTIVES About
+## Islamic Directives About
 
 ## Some Mischievous Acts
 
@@ -22,7 +22,7 @@ Hadith is presented in a story form whereby a scholarly father (Abdul Hamid) res
 
 SOME ISLAMIC DIRECTIVES
 
-## ABOUT Jealousy
+## About Jealousy
 
 MuhammadAli was very determined to make plans in defense of Islam. He knew how ignorant his friends are about the religion. "However," he thought, "I better learn more about Islam myself before I set people's minds right." Once dinner was finished, MuhammadAli lost no time in asking his father about what Islam says about jealousy.
 
@@ -84,7 +84,7 @@ Besides, by jealousy a person often holds grudges and says harsh words behind so
 
 "Well, if so, why feel inferior to a person who has achieved what you are envious of? Why not be content and thankful for what you have?" answered his father and then continued, "And if content, you will not keep the troubling feelings inside." After taking a sip of his tea, Abdul-Rahman asked, "Isn't it better to be grateful to Allah for what He has provided? If yes, then be content and happy and have the good heart to wish others well and be friends."
 
-## ABOUT Suspicion
+## About Suspicion
 
 MuhammadAli had just come from school when he stopped to ask his father a question, "Dad!" he said, "I am having a lot of food for thought. What about suspicion in Islam?"
 
@@ -156,7 +156,7 @@ It surely is better to be certain first before we reach any conclusions. Remembe
 
 After a few moments MuhammadAli's father said, "Let us remember that Almighty God is the Witness, He sees what we do, and knows what is in our hearts. A pure-hearted person shuns malice and suspicion, will fight the urge to indulge in them. By being so, he is the winner, since the Almighty will reward him handsomely."
 
-## ABOUT Ridicule and Mockery
+## About Ridicule and Mockery
 
 MuhammadAli was sad and upset because one of his friends made fun of another whose got feelings were hurt. "How could they do that?" he thought.
 
@@ -216,7 +216,7 @@ Therefore, we are enjoined to be delicate with other people, to avoid mockery an
 
 ## "I feel good," MuhammadAli said, "and thank you for being my Dad."
 
-## ABOUT Spreading Scandal
+## About Spreading Scandal
 
 "If ridicule is bad in the sight of Allah our Creator, spreading scandal must be too?" asked MuhammadAli, having rested after dinner.
 

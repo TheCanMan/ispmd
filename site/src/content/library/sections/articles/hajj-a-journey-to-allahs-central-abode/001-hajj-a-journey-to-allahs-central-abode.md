@@ -15,7 +15,7 @@ By: Salam Al-Attar
 
 ### Like the deoxygenated blood returning to the central bodily organ that we call “the heart”, Muslim pilgrims embark on a journey to the central house of worship, which Allah the Almighty chose to be in the land of Mecca, Saudi Arabia; the cubical edifice known as “the Ka’ba.” During the season of pilgrimage, which takes place in the twelfth lunar month of Dhul Hijjah, Muslims undergo their spiritual “oxygenation” by completing the pilgrimage process. In the last step of that process which begins at the Ka’ba, they return for their final visit to this very House of God (Baitullaah). At that point, God-willing, Muslims are ready to be “pumped” back to their countries of origin where they can resume their roles in society. Similar to the revitalization of an organ upon the nourishment of oxygen-full blood returning to it, the pilgrims’ return home is happily welcomed by all, for their obtained bounties during pilgrimage are shared by their fellow Muslims prior to and during the festive times of Eid al-Adha.
 
-![Illustration: Salam 3](./img/salam-3.jpg)
+![Flowchart of Hajj stages from Ihram through Mina, Arafat and Muzdalifah to the Farewell Tawaf.](./img/salam-3.jpg)
 
 Figure 1. Comparative illustration between blood circulation in the human body and migration pattern to and from Mecca at the time of Pilgrimage. Blue arrows on the globe represent the migration to the Ka’ba (black cube) by prospective pilgrims. The call out box outlines the rites of pilgrimage that take place in Mecca. Red arrows on the globe represent the migration of pilgrims back to their countries of origin. (Note: the diagram of Hajj rites is a diagrammatic representation portraying the major rites of pilgrimage, whose listed details may not be encompassing of all schools of thought. Depending on the school of thought being followed, there are some minor differences in rulings, order of steps, as well as selection of supplications and conducted Prophetic recommendations).
 
@@ -33,9 +33,9 @@ Figure 1. Comparative illustration between blood circulation in the human body a
 
 ### The excitement of the pilgrimage experience and revival of historical events continues as pilgrims move on to pace between the mounts of Al-Safa and Al-Marwa. Going back and forth for seven times commemorates the hardship of Hajar (pbuh), wife of Ibrahim (pbuh), as she ran back and forth between those two mounts in the scorching heat of the desert sun seeking water for her thirsty baby. All the while, baby Ismail, driven by a divine instinct, continued his kicking into the sand until the big moment of relief came to his mother’s eyes upon witnessing the miraculous spring of Zamzam water from the ground. Located about 15 meters east of the Ka’ba, this blessed Zamzam water well continues to quench the thirst of pilgrims to this very day.
 
-![Illustration: Salam 1](./img/salam-1.jpg)
+![Crowds, tents and buses spread across the plain of Mount Arafat with the mountain in the background.](./img/salam-1.jpg)
 
-![Illustration: Salam 2](./img/salam-2.jpg)
+![Close-up of the Ka'ba's black kiswah and gold-embroidered belt, pilgrims circling below.](./img/salam-2.jpg)
 
 Figure 2. The Ka’ba (left) at the time of prayer and mount Arafat (right).
 
@@ -49,7 +49,7 @@ Our sincerest prayers and wishes go to our dear brothers and sisters planning to
 
 The stages of performing the Haj can be summarised as follows:
 
-![Illustration: Salam 4](./img/salam-4.jpg)
+![Map of the Hajj route: Mikat, Mecca, Mina, Arafat, Muzdalifah and back through Mina's Jamraat to Mecca.](./img/salam-4.jpg)
 
 <table>
 <tbody>

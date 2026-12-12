@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-20-Qur4/H-20-Maa'ida-8.htm"
 summary: "Trinity Is Excess in Religion"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">إِنَّهُ مَن يُشْرِكْ بِاللّهِ فَقَدْ حَرَّمَ اللّهُ عَلَيهِ الْجَنَّةَ وَمَأْوَاهُ النَّارُ وَمَا لِلظَّالِمِينَ مِنْ أَنصَارٍ</p>
 
 <p lang="ar" dir="rtl">لَّقَدْ كَفَرَ الَّذِينَ قَالُواْ إِنَّ اللّهَ ثَالِثُ ثَلاَثَةٍ وَمَا مِنْ إِلَـهٍ إِلاَّ إِلَـهٌ وَاحِدٌ</p>
@@ -82,7 +80,7 @@ AL-MAA'IDA (Surah 5)
 
 ### and Allah! He is the All-Hearing, the All-Knowing!
 
-### AYAH: 72-76
+### Ayah: 72-76
 
 ## لَقَدْ كَفَرَ الَّذِينَ قَالُواْ إِنَّ اللّهَ هُوَ الْمَسِيحُ ابْنُ مَرْيَمَ
 

@@ -13,11 +13,13 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/V-Saddam%20and%20Sadr.htm"
 
 <p lang="ar" dir="rtl"><strong>رسالة صدام إلى الشهيد الصدر يهدده بالإعدام .. وجواب الشهيد الصدر عليها</strong></p>
 
-![banner_image](./img/r-banner.jpg)
+![](./img/r-banner.jpg)
 
 <p lang="ar" dir="rtl">السبت 19/12/2009 | 08:03</p>
 
-<p lang="ar" dir="rtl"><img src="./img/ico-hits.png" alt="Illustration: ico hits"> المشاهدات : 354</p>
+<p lang="ar" dir="rtl"> المشاهدات : 354</p>
+
+![المشاهدات : 354](./img/ico-hits.png)
 
 <p lang="ar" dir="rtl">هذه رسالة الطاغية صدام حسين إلى الشهيد الأول الخالد محمد باقر الصدر قدس سره الشريف يهدده فيها بالإعدام إذا لم ينفذ ثلاثة مطاليب ارسلها له الطاغية صدام ..</p>
 

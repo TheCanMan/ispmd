@@ -22,7 +22,7 @@ Hadith is presented in a story form whereby a scholarly father (Abdul Hamid) res
 
 SOME ISLAMIC DIRECTIVES
 
-## ABOUT Kindness
+## About Kindness
 
 MuhammadAli's sore throat got better but his mind was swimming with ideas. He thought about purity, integrity, and truthfulness. His curiosity was growing. He wanted to know about the next item on his Dad's list, kindness. When dinner was over, Abdul-Rahman asked his son how he felt.
 
@@ -133,7 +133,7 @@ At the same time, our religion tells us to avoid being mean. To be careful that 
 7. that a Muslim who stops mischief and wrongdoing has done an act of kindness
 8. to avoid being mean, troublesome or inconsiderate.
 
-## ABOUT Courtesy
+## About Courtesy
 
 MuhammadAli's knowledge of the Islamic ethical points was fast increasing. His keen mind made him even more curious. "Will you please tell me about Courtesy, and what Islam says about it?"
 
@@ -255,7 +255,7 @@ In addition to these things MuhammadAli, you should use restraint in your daily 
 6. To be modest
 7. To be respectful of others.
 
-## ABOUT Contentment
+## About Contentment
 
 MuhammadAli was not able to watch TV, instead his thoughts kept wondering to what his father was going to say that night. "Dad," he said after dinner, "What do you say about being content and gentle?"
 
@@ -319,7 +319,7 @@ Being content gives you a feeling of being satisfied and you are more likely to 
 2. to compare ourselves to those who have less than we have
 3. that being discontent may lead to misery, and may make a person difficult to himself and others.
 
-## ABOUT Compassion
+## About Compassion
 
 For sometime MuhammadAli had been wondering why people lied, cheated, were hard to trust, or had qualities that Islam so clearly advised against. "My father makes things so clear to me. Too bad many Muslims are ignorant of what the Quran or Hadith recommend," MuhammadAli thought to himself. "I can't wait to learn more." That evening, he asked Abdul-Rahman, his father, to talk about compassion.
 
@@ -446,7 +446,7 @@ Tirmidhi And Ibn Maajeh
 3. that the lonely, sick, or needy, need the friendly feelings more than others
 4. that of course the most merciful and compassionate is Allah Almighty, and we constantly need His kindness, compassion, and love.
 
-## ABOUT Forgiveness
+## About Forgiveness
 
 Several days passed before it was possible for MuhammadAli to sit again with his Dad, since his father had gone away on a trip. The days passed slowly, but it gave time for MuhammadAli to review all the things his father had taught him.
 
@@ -533,7 +533,7 @@ The best historic example is when the Muslims triumphed over Mecca. Though they 
 5. To refrain from being mean spirited.
 6. To Allah Almighty will reward us for forgiving rather than avenging. Our forgiving, in compliance with the commands of the Quran, is rewarded by Allah Almighty, and will increase our Thawaab several fold."
 
-## ABOUT Self-Control
+## About Self-Control
 
 At school a group of older boys had made fun of MuhammadAli making him angry. Now he was anxious to talk to his father about the incident. "Dad, it was so hard for me to control myself today, I wanted to punch that guy in the face."
 
@@ -610,7 +610,7 @@ As Muslims we benefit when we practice self-control. In this was we give ourselv
 3. it is better to control yourself, think things through and use reason
 4. imitating our leader Muhammad (pbuh) is best. Therefore, we should be angry and defend Allah's name and Islam whenever we see it misused or misrepresented.
 
-## ABOUT Being Responsible
+## About Being Responsible
 
 Abdul-Rahman asked his son, now that they had finished dinner, "MuhammadAli, how important do you think responsibility is in the eyes of Islam?"
 

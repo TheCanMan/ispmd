@@ -114,7 +114,7 @@ Still fuming with anger the master wanted to find the truth. A friend of his sug
 
 The incident made people gossip about the woman's integrity, and how she was madly in love with her slave, Yusuf. The whole town kept talking, they said many bad things. Yusuf kept to himself asking only Allah to protect him.
 
-## YUSUF (a.s) as a Child
+## Yusuf (a.s) as a Child
 
 <table>
 <tbody>
@@ -294,7 +294,7 @@ Yusuf was an elevated one, a Prophet of Allah, and he preached the religion of A
 
 Yusuf lived the rest of his life in Egypt and he performed all his preaching in Egypt. He was a man with a compassionate heart and loved to see people do well and live decently.
 
-## YUSUF (a.s) in Egypt.
+## Yusuf (a.s) in Egypt.
 
 <table>
 <tbody>

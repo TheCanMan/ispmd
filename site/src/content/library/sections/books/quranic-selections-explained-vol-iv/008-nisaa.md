@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-20-Qur4/H-20-Nisaa-7.htm"
 summary: "The Truth about Jesus Christ"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">يَا أَيُّهَا النَّاسُ قَدْ جَاءكُمُ الرَّسُولُ بِالْحَقِّ مِن رَّبِّكُمْ فَآمِنُواْ خَيْرًا لَّكُمْ</p>
 
 <p lang="ar" dir="rtl">وَإِن تَكْفُرُواْ فَإِنَّ لِلَّهِ مَا فِي السَّمَاوَاتِ وَالأَرْضِ وَكَانَ اللّهُ عَلِيمًا حَكِيمًا</p>
@@ -66,7 +64,7 @@ AL-NISAA' (Surah 4)
 
 ### Allah is sufficient as a protector.
 
-### AYAH: 170-171
+### Ayah: 170-171
 
 ## يَا أَيُّهَا النَّاسُ قَدْ جَاءكُمُ الرَّسُولُ بِالْحَقِّ مِن رَّبِّكُمْ فَآمِنُواْ خَيْرًا لَّكُمْ
 

@@ -13,8 +13,6 @@ audio:
     durationSec: 1231.3
     bytes: 19700403
 ---
-Click one of the following Links:
-
 Author: Imam Ali
 
 1\. Beseeching God and Imploring by His Names:

@@ -25,6 +25,39 @@ import { deshout, KEEP_CAPS, buildCaseMap, authorCase } from './lib/headings.mjs
 const ROOT = path.resolve('src/content/library');
 const AUDIO = JSON.parse(fs.readFileSync(path.resolve('src/data/library-audio.json'), 'utf8')).audio;
 
+/**
+ * Alt text written by hand, keyed "<collection>/<work>/img/<filename>".
+ * Optional: a run without it simply reports the images that still need one.
+ */
+const ALT_FILE = path.resolve('scripts/library/image-alt.json');
+const ALT_TEXT = fs.existsSync(ALT_FILE) ? JSON.parse(fs.readFileSync(ALT_FILE, 'utf8')) : {};
+
+/**
+ * The same file, indexed by collection and image filename.
+ *
+ * image-alt.json was keyed against the slugs of the day, and some of those
+ * slugs have since changed - the articles-ar works that were called "12-2"
+ * and "1-3" now carry the author's own transliterated names. The image
+ * filename is derived from the source file and did not change, so a key whose
+ * work has been renamed is still found by it. Only filenames that are unique
+ * within their collection are indexed this way; an ambiguous one is left to
+ * its exact key, because guessing which of two works a description belongs to
+ * is worse than reporting it missing.
+ */
+const ALT_BY_FILE = (() => {
+  const seen = new Map();
+  for (const [key, value] of Object.entries(ALT_TEXT)) {
+    const parts = key.split('/');
+    const index = `${parts[0]}/${parts[parts.length - 1]}`;
+    if (seen.has(index)) seen.set(index, null);
+    else seen.set(index, { key, value });
+  }
+  return seen;
+})();
+
+const missingAlt = [];
+const altRekeyed = [];
+
 const PLANS = {
   books: () => import('./plans/books.mjs'),
   madhhabs: () => import('./plans/madhhabs.mjs'),
@@ -166,6 +199,8 @@ const exclusions = new Map();
 const perCollection = new Map();
 const problems = [];
 const titleAudit = [];
+const sectionTitles = new Map();
+const themeAudit = [];
 
 for (const p of plans) {
   if (p.works.length) {
@@ -213,7 +248,8 @@ for (const p of plans) {
         footnotes: fnMap,
         caseMap,
         linkFor,
-        imageFor: (src, from, alt) => imageFor(src, from, alt, imgDir, images),
+        imageFor: (src, from, alt, caption) =>
+          imageFor(src, from, alt, imgDir, images, `${p.id}/${w.work.slug}`, caption),
       });
 
       let body = result.markdown;
@@ -228,6 +264,7 @@ for (const p of plans) {
       }
 
       const titled = sectionTitle(s, body, caseMap, pageTitle($));
+      sectionTitles.set(`${p.id}/${w.work.slug}/${s.slug}`, titled.title);
       const title = titled.title;
       body = titled.body;
       titleAudit.push({
@@ -260,6 +297,8 @@ for (const p of plans) {
       stats.images += images.length;
       cstat.images += images.length;
     }
+
+    trimBledThemes(p.id, w, dir);
 
     // A work whose every page turned out to be excluded is not a work. The
     // Aziz Ali song page is the only one: its whole purpose was the
@@ -431,6 +470,50 @@ function pageTitle($) {
   return t;
 }
 
+/**
+ * A theme cell that swallowed the next row's subject.
+ *
+ * H-1-Iman's title page puts "Man's freedom to choose.&nbsp;  Glossary" in the
+ * Theme cell of the Al-Qadr row: the author typed the glossary's name into
+ * the end of the last theme instead of giving it a row of its own. There is
+ * no markup to distinguish it, so it is caught by what it is - a theme ending
+ * in the exact title of another section of the same work - and that trailing
+ * title is removed. The theme is metadata, so fidelity is unaffected.
+ */
+function trimBledThemes(collectionId, w, dir) {
+  if (!fs.existsSync(dir)) return;
+  const titles = w.sections
+    .map((s) => sectionTitles.get(`${collectionId}/${w.work.slug}/${s.slug}`))
+    .filter(Boolean);
+
+  for (const s of w.sections) {
+    const file = path.join(dir, `${String(s.order).padStart(3, '0')}-${s.slug}.md`);
+    if (!fs.existsSync(file)) continue;
+    const raw = fs.readFileSync(file, 'utf8');
+    const m = raw.match(/^summary: (".*")$/m);
+    if (!m) continue;
+    const theme = JSON.parse(m[1]);
+    const mine = sectionTitles.get(`${collectionId}/${w.work.slug}/${s.slug}`);
+    let trimmed = theme;
+    for (const other of titles) {
+      if (!other || other === mine) continue;
+      // Only the whitespace in front of the bled title goes with it: the
+      // period in "Man's freedom to choose." is the author's sentence.
+      const re = new RegExp(`\\s*${other.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*$`, 'i');
+      if (re.test(trimmed) && words(trimmed.replace(re, '')).length >= 2) {
+        trimmed = trimmed.replace(re, '').replace(/[\s]*$/, '');
+      }
+    }
+    if (trimmed === theme) continue;
+    themeAudit.push({
+      file: path.relative(ROOT, file),
+      was: theme,
+      now: trimmed,
+    });
+    fs.writeFileSync(file, raw.replace(m[0], `summary: ${JSON.stringify(trimmed)}`));
+  }
+}
+
 function stripMarkup(s) {
   return s
     .replace(/<[^>]+>/g, '')
@@ -478,7 +561,7 @@ function audioFor($, sitePath) {
 }
 
 /** Copy a content image next to the sections that use it. */
-function imageFor(src, fromPath, alt, imgDir, collected) {
+function imageFor(src, fromPath, alt, imgDir, collected, key, caption) {
   if (!src) return null;
   const target = resolveHref(fromPath, src);
   if (!target) return null;
@@ -490,15 +573,59 @@ function imageFor(src, fromPath, alt, imgDir, collected) {
   const name = `${slugify(base.replace(/\.[a-z0-9]+$/i, ''))}${ext}`;
   fs.mkdirSync(imgDir, { recursive: true });
   fs.copyFileSync(path.join(MIRROR, row.file), path.join(imgDir, name));
-  const got = { name, alt: (alt ?? '').replace(/\s+/g, ' ').trim() || captionFrom(base), srcPath: target.path };
+  const described = altFor(`${key}/img/${name}`, alt, caption);
+  const got = { name, alt: described.alt, altFrom: described.from, srcPath: target.path, key: `${key}/img/${name}` };
   collected.push(got);
+  if (!described.alt && !described.from.startsWith('image-alt.json')) missingAlt.push(got.key);
   return got;
 }
 
-/** No alt text in the source: name the file's own subject, not a guess at content. */
-function captionFrom(base) {
-  const stem = base.replace(/\.[a-z0-9]+$/i, '').replace(/[-_]+/g, ' ').trim();
-  return stem ? `Illustration: ${stem}` : 'Illustration';
+/**
+ * Alt text, in the order the source can be trusted.
+ *
+ * Never from the filename. "Illustration: Salat0Dhuhr 1 small2" tells a screen
+ * reader nothing and is worse than silence, because it sounds like a
+ * description and is not one.
+ *
+ *  1. The page's own alt attribute, when it is a description rather than
+ *     Word's leftovers - the corpus has an asterisk, a Yahoo message id and
+ *     "banner_image" in alt attributes, and only one real description.
+ *  2. A caption beside the image: the text in the same table cell, which is
+ *     how this author captions a photograph ("As it used to be", "After the
+ *     terrorist destruction 2006").
+ *  3. scripts/library/image-alt.json, written separately, keyed
+ *     "<collection>/<work>/img/<filename>".
+ *  4. Empty. An empty alt is the correct markup for decoration and the honest
+ *     markup for an image nobody has described yet; every one of those is
+ *     listed by name at the end of a run so it can be described.
+ */
+function altFor(key, sourceAlt, caption) {
+  const ALT_JUNK = /^(\*+|image\d*|banner_image|photo|picture|img|untitled|[\w.+-]+@[\w.-]+|\d[\d.@\w-]*)$/i;
+  const a = (sourceAlt ?? '').replace(/\s+/g, ' ').trim();
+  if (a && !ALT_JUNK.test(a) && words(a).length >= 2 && !/\.(gif|jpe?g|png)$/i.test(a)) {
+    return { alt: a, from: 'source alt' };
+  }
+  const c = (caption ?? '').replace(/\s+/g, ' ').trim();
+  if (c && words(c).length >= 1 && words(c).length <= 25) {
+    return { alt: c, from: 'source caption' };
+  }
+  if (Object.prototype.hasOwnProperty.call(ALT_TEXT, key)) {
+    const written = String(ALT_TEXT[key] ?? '').replace(/\s+/g, ' ').trim();
+    // An entry written as "" is a deliberate statement that the image is
+    // decoration. That is the only way an image is allowed to have no alt.
+    return { alt: written, from: written ? 'image-alt.json' : 'image-alt.json (decorative)' };
+  }
+  const parts = key.split('/');
+  const hit = ALT_BY_FILE.get(`${parts[0]}/${parts[parts.length - 1]}`);
+  if (hit) {
+    const written = String(hit.value ?? '').replace(/\s+/g, ' ').trim();
+    altRekeyed.push(`${hit.key} -> ${key}`);
+    return {
+      alt: written,
+      from: written ? 'image-alt.json (work renamed)' : 'image-alt.json (decorative, work renamed)',
+    };
+  }
+  return { alt: '', from: 'none' };
 }
 
 function footnoteText($, d) {
@@ -577,9 +704,28 @@ for (const p of plans) {
   }
 }
 
+console.log(
+  `\nalt text: ${stats.images - missingAlt.length} of ${stats.images} images described from the source` +
+    `${Object.keys(ALT_TEXT).length ? ' or image-alt.json' : ' (image-alt.json not present)'}` +
+    `, ${missingAlt.length} still need one`
+);
+for (const k of missingAlt) console.log(`  needs alt  ${k}`);
+if (altRekeyed.length) {
+  console.log(`  ${altRekeyed.length} descriptions found under an older slug and re-keyed`);
+}
+
 if (problems.length) {
   console.log('\nproblems');
   for (const p of problems) console.log(`  ${p}`);
+}
+
+if (themeAudit.length) {
+  console.log(`\nchapter themes that had another section's title bled into them: ${themeAudit.length}`);
+  for (const t of themeAudit) {
+    console.log(`  ${t.file}`);
+    console.log(`    was ${JSON.stringify(t.was)}`);
+    console.log(`    now ${JSON.stringify(t.now)}`);
+  }
 }
 
 if (args.includes('--titles')) {

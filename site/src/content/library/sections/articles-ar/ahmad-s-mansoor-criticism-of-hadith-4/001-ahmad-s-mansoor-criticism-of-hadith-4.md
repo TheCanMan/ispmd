@@ -9,7 +9,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/V-Ahmad%20S%20Mansoor-Criticis
 ---
 <p lang="ar" dir="rtl">آراء الكاتب</p>
 
-![Illustration: amad mansor](./img/amad-mansor.jpg)
+![Portrait of Dr. Ahmad Subhi Mansour writing in a notebook.](./img/amad-mansor.jpg)
 
 د. أحمد صبحي منصور\
 Ahmed Mansour

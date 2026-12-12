@@ -56,7 +56,7 @@ As the remainders of the family were taken from Kufa to Damascus, 700 miles acro
 
 Lineage
 
-![Illustration: H 15 B3](./img/h-15-b3.jpg)
+![Family tree: Al-Baaqir's parents Zainul Abideen and Fatima, and grandparents Al-Husain and Al-Hasan.](./img/h-15-b3.jpg)
 
 AL‑BAAQIR IS BACK IN MEDINA
 
