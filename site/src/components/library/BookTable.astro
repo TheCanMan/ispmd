@@ -8,7 +8,7 @@
  * hide rows; the status line says what is shown, and a row count is never
  * carried by the buttons alone.
  */
-import { workPath, pad2, libraryCopy as c, type LibWork } from '../../data/library';
+import { workPath, pad2, bindingColor, libraryCopy as c, type LibWork } from '../../data/library';
 
 interface Props {
   books: LibWork[];
@@ -57,7 +57,10 @@ const perspectives = ['Sunni', "Shi'a", "Shi'a-Sunni"].filter((p) =>
       {
         books.map((b) => (
           <tr role="row" data-level={b.data.level} data-perspective={b.data.perspective}>
-            <td role="cell" class="lib-table__num">{pad2(b.data.number ?? 0)}</td>
+            <td role="cell" class="lib-table__num">
+              <span class="lib-binding" style={`--binding: ${bindingColor(b.data.number)}`} aria-hidden="true" />
+              {pad2(b.data.number ?? 0)}
+            </td>
             <td role="cell" class="lib-table__title">
               <a href={workPath('books', b.data.slug)}>{b.data.title}</a>
             </td>

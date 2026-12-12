@@ -17,6 +17,7 @@ import SlideViewer from '../../../../components/library/SlideViewer.astro';
 import Quiz from '../../../../components/library/Quiz.astro';
 import VideoList from '../../../../components/library/VideoList.astro';
 import {
+  bindingColor,
   getLibraryCollections,
   getWorks,
   getSections,
@@ -63,7 +64,7 @@ const description = d.summary ?? `${d.title}. ${c.by} ${d.author}. ${c.firstPubl
   sourceUrl={d.sourceUrl}
   author={d.author}
 >
-  <LibraryHead slot="head" crumbs={crumbs} title={d.title} lang={titleLang(d.title)} marker={marker}>
+  <LibraryHead slot="head" crumbs={crumbs} title={d.title} lang={titleLang(d.title)} marker={marker} binding={bindingColor(d.number)}>
     <dl class="lib-meta">
       <div><dt>{c.by}</dt><dd>{d.author}</dd></div>
       {d.level && <div><dt>{c.level}</dt><dd>{d.level}</dd></div>}

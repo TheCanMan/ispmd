@@ -54,8 +54,14 @@ const T = Object.fromEntries(
     'fill-apricot', 'fill-sage', 'fill-sky', 'fill-amber', 'fill-mist',
     'state-ok', 'state-warn', 'state-error',
     'focus-color', 'focus-color-on-dark',
+    ...Array.from({ length: 20 }, (_, i) => `book-${String(i + 1).padStart(2, '0')}`),
   ].map((n) => [n, token(`--${n}`)])
 );
+
+/* Library bindings: every spine carries its title and its number in
+   --text-on-dark, at body-text size. (--text-on-dark-soft was tried for the
+   number and fails on six of the lighter bindings, so it may not be used.) */
+const BOOKS = Array.from({ length: 20 }, (_, i) => `book-${String(i + 1).padStart(2, '0')}`);
 
 const LIGHT = ['paper', 'paper-warm', 'paper-cool', 'vellum'];
 const DARK = ['ink', 'ink-raised', 'slate-deep', 'slate-raised'];
@@ -114,6 +120,16 @@ for (const [fg, grounds, need] of RULES) {
 }
 
 console.log('');
+for (const b of BOOKS) {
+  for (const fg of ['text-on-dark']) {
+    const c = contrast(T[fg], T[b]);
+    if (c < 4.5) {
+      failures++;
+      console.log(`FAIL ${fg} on ${b}  ${c.toFixed(2)} (need 4.5)`);
+    }
+  }
+}
+console.log(`library bindings: ${BOOKS.length} spines checked against text-on-dark`);
 for (const [label, fg, bg, need] of PAIRS) {
   const c = contrast(T[fg], T[bg]);
   if (c < need) failures++;

@@ -263,6 +263,36 @@
   --state-error:      #9B2222;   /* the one non-green: an error signal in green would be wrong */
 
   /* ==========================================================
+     1.6b COLOUR - LIBRARY BINDINGS
+     One bookcloth colour per volume of Dr. Hashim's series, used for the
+     spines on the library shelf and the book's own mark wherever it is
+     named (series table, book page). Volumes of one set share a hue and step
+     in lightness, as a bound set does. Cool hues only (OKLCH 128-320), so the
+     school's no-warm-hue rule holds and check:palette guards it; every one
+     carries --text-on-dark at 5.5:1 or better (checked there).
+     ========================================================== */
+  --book-01: #195C2E;   /* Iman - forest */
+  --book-02: #00686C;   /* Ibadat - teal */
+  --book-03: #65396F;   /* Eleven Surahs - mulberry */
+  --book-04: #0D4980;   /* Life of Muhammad I - navy */
+  --book-05: #1F5790;   /* Life of Muhammad II */
+  --book-06: #065D6B;   /* Al-Khulafaa - petrol */
+  --book-07: #455F1A;   /* Islamic Ethics - moss */
+  --book-08: #00617F;   /* Life of the Prophets I - ocean */
+  --book-09: #0A6D8E;   /* Life of the Prophets II */
+  --book-10: #534B89;   /* Islamic Arabic - violet */
+  --book-11: #005845;   /* Salat (Sunni) - jade */
+  --book-12: #006852;   /* Salat (Shi'a) */
+  --book-13: #543772;   /* Teachings by Ahlul Bayt - plum */
+  --book-14: #24366E;   /* Life of Ahlul Bayt I - indigo */
+  --book-15: #2E417A;   /* Life of Ahlul Bayt II */
+  --book-16: #384C86;   /* Life of Ahlul Bayt III */
+  --book-17: #004125;   /* Quranic Selections I - pine */
+  --book-18: #0A4B2E;   /* Quranic Selections II */
+  --book-19: #175437;   /* Quranic Selections III */
+  --book-20: #235E40;   /* Quranic Selections IV */
+
+  /* ==========================================================
      1.7  COLOUR - SHADOW
      Shadows are ink-tinted. A black shadow on warm paper reads dirty.
      ========================================================== */

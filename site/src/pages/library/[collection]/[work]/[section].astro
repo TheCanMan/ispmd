@@ -11,6 +11,7 @@ import LibraryHead from '../../../../components/library/LibraryHead.astro';
 import Section from '../../../../components/Section.astro';
 import Reader from '../../../../components/library/Reader.astro';
 import {
+  bindingColor,
   getLibraryCollections,
   getWorks,
   getSections,
@@ -80,7 +81,7 @@ const marker = `${noun} ${index + 1} of ${count}`;
   sourceUrl={d.sourceUrl}
   author={w.author}
 >
-  <LibraryHead slot="head" crumbs={crumbs} title={d.title} role="title" lang={titleLang(d.title)} marker={marker} />
+  <LibraryHead slot="head" crumbs={crumbs} title={d.title} role="title" lang={titleLang(d.title)} marker={marker} binding={w.collection === 'books' ? bindingColor(w.number) : undefined} />
 
   <Section ground="paper" rhythm="sm">
     <Reader section={section} prev={link(prev)} next={link(next)} />

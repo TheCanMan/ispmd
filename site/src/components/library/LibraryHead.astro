@@ -20,16 +20,23 @@ interface Props {
   lang?: 'en' | 'ar';
   /** A mono line above the title: "Chapter 3 of 7", "Book 1". */
   marker?: string;
+  /** A book's binding colour (bindingColor()); shown as a small spine beside the marker. */
+  binding?: string;
 }
 
-const { crumbs, title, role = 'display', lang = 'en', marker } = Astro.props;
+const { crumbs, title, role = 'display', lang = 'en', marker, binding } = Astro.props;
 const titleClass = role === 'display' ? 't-display' : 't-title';
 ---
 
 <header class="lib-head">
   <div class="container lib-head__inner" data-motion-group>
     <Breadcrumb crumbs={crumbs} />
-    {marker && <p class="t-label">{marker}</p>}
+    {marker && (
+      <p class="t-label lib-head__marker">
+        {binding && <span class="lib-binding" style={`--binding: ${binding}`} aria-hidden="true" />}
+        {marker}
+      </p>
+    )}
     <h1
       class:list={[titleClass, 'lib-head__title', { 'lib-head__title--section': role === 'title' }]}
       lang={lang === 'ar' ? 'ar' : undefined}

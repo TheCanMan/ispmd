@@ -74,7 +74,7 @@ export const libraryCopy = {
   searchButton: 'Search',
   collectionsHeading: 'The collections',
   shelfHeading: 'The series',
-  shelfLead: 'Twenty books, numbered in the order the author arranged them.',
+  shelfLead: 'Twenty books in four levels, from elementary to advanced.',
   contents: 'Contents',
   onThisPage: 'On this page',
   notes: 'Notes',
@@ -173,6 +173,14 @@ export function formatDuration(seconds: number): string {
 export function formatBytes(bytes: number): string {
   if (bytes >= 1_000_000) return `${(bytes / 1_000_000).toFixed(1)} MB`;
   return `${Math.max(1, Math.round(bytes / 1000))} KB`;
+}
+
+/**
+ * A book's binding colour (global.css 1.6b), as a CSS value. One per volume
+ * of the series; undefined for anything that is not a numbered book.
+ */
+export function bindingColor(number?: number): string | undefined {
+  return number && number >= 1 && number <= 20 ? `var(--book-${pad2(number)})` : undefined;
 }
 
 /** Two digits for the series number, so "01" sits under "20". */

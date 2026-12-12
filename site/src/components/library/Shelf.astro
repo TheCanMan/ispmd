@@ -1,35 +1,79 @@
 ---
 /**
- * The twenty books as spines on a shelf. The landing page's one bold
- * element; everything around it is quiet.
+ * The twenty books on a shelf, lying flat in four piles - one per level the
+ * author assigned, Elementary to Advanced, left to right. The landing page's
+ * one bold element; everything around it is quiet.
  *
- * From 1024px: twenty spines in a row, heights by level, standing on a
- * rule. 768 to 1023: two rows of ten. Below 768 the books lie flat in a
- * stack, one per row, so the page never scrolls sideways (DESIGN.md 10).
+ * Why flat: upright spines force vertical titles, which nobody reads
+ * comfortably and which truncated the long ones. A book lying in a pile shows
+ * its spine horizontally, so every title reads left to right at a normal size
+ * while the page still looks like a shelf.
+ *
+ * Each book wears its own binding colour (--book-NN, global.css 1.6b);
+ * volumes of one set share a hue. A spine's thickness follows the book's
+ * chapter count, and its length and resting offset vary a little, by a fixed
+ * rule from its number, so the piles look stacked by hand but never move
+ * between builds.
+ *
+ * From 1280px: four piles on one shelf. 640 to 1279: two shelves of two.
+ * Below 640: one pile per shelf, full width. Nothing scrolls sideways.
  */
-import { workPath, pad2, type LibWork } from '../../data/library';
+import { workPath, getSections, pad2, type LibWork } from '../../data/library';
 
 interface Props {
   books: LibWork[];
 }
 
 const { books } = Astro.props;
+
+const LEVELS = ['Elementary', 'Basic', 'Mid-Level', 'Advanced'] as const;
+
+const counts = new Map(
+  await Promise.all(books.map(async (b) => [b.data.slug, (await getSections('books', b.data.slug)).length] as const))
+);
+
+const piles = LEVELS.map((level) => ({
+  level,
+  books: books.filter((b) => b.data.level === level).sort((a, b) => (a.data.number ?? 0) - (b.data.number ?? 0)),
+})).filter((p) => p.books.length > 0);
+
+/** Deterministic per-book variation, so a rebuild never reshuffles the pile. */
+function spineStyle(book: LibWork): string {
+  const n = book.data.number ?? 1;
+  const chapters = counts.get(book.data.slug) ?? 8;
+  const thick = 46 + Math.min(chapters, 18); // 47-64px: thicker books have more chapters
+  const len = 88 + ((n * 37) % 13); // 88-100% of the pile's width
+  const shift = Math.round((100 - len) * (((n * 53) % 7) / 6)); // rests a little left or right
+  return [
+    `--binding: var(--book-${pad2(n)})`,
+    `--thick: ${thick}px`,
+    `--len: ${len}%`,
+    `--shift: ${shift}%`,
+  ].join('; ');
+}
+
+const plural = (n: number) => `${n} ${n === 1 ? 'book' : 'books'}`;
 ---
 
-<ol class="lib-shelf" data-stagger-vector>
+<div class="lib-shelf">
   {
-    books.map((book) => (
-      <li data-motion="tile-in">
-        <a
-          class="lib-spine"
-          href={workPath('books', book.data.slug)}
-          data-level={book.data.level}
-          aria-label={`${book.data.number}. ${book.data.title}${book.data.level ? `, ${book.data.level}` : ''}`}
-        >
-          <span class="lib-spine__num" aria-hidden="true">{pad2(book.data.number ?? 0)}</span>
-          <span class="lib-spine__title" aria-hidden="true">{book.data.title}</span>
-        </a>
-      </li>
+    piles.map((pile) => (
+      <section class="lib-pile" aria-labelledby={`pile-${pile.level}`}>
+        <ol class="lib-pile__books" data-stagger-vector>
+          {pile.books.map((book) => (
+            <li data-motion="tile-in">
+              <a class="lib-book" href={workPath('books', book.data.slug)} style={spineStyle(book)}>
+                <span class="lib-book__num">{pad2(book.data.number ?? 0)}</span>
+                <span class="lib-book__title">{book.data.title}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+        <h3 class="lib-pile__label" id={`pile-${pile.level}`}>
+          {pile.level}
+          <span class="lib-pile__count">{plural(pile.books.length)}</span>
+        </h3>
+      </section>
     ))
   }
-</ol>
+</div>

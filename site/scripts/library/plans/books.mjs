@@ -77,6 +77,13 @@ function titlePage(dir) {
       return !tables.some((t) => $(t).find('tr').length > 2 && $(t).find('td').length > 4 && $(t).parents('table').length > 0);
     });
     const pick = (outside.length ? outside : lines).map((l) => l.t);
+    // Three title pages set the volume on a line of its own ("Muhammad (pbuh)"
+    // then "Vol. I"). Taking the first line alone named books 4 and 5
+    // identically and dropped book 9's volume, and the volume then stood in as
+    // the book's theme. A line that is only a volume number belongs to the title.
+    if (pick.length > 1 && /^Vol\.?\s*([IVXLC]+|\d+)\.?$/i.test(pick[1].trim())) {
+      pick.splice(0, 2, `${pick[0]} ${pick[1].trim()}`);
+    }
     return { titlePath: p, title: pick[0], summary: pick[1], all: pick };
   }
   return null;
