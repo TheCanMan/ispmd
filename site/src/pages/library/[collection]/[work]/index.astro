@@ -90,6 +90,7 @@ const description = d.summary ?? `${d.title}. ${c.by} ${d.author}. ${c.firstPubl
             title={s.data.title}
             num={pad2(i + 1)}
             lang={titleLang(s.data.title)}
+            summary={s.data.summary}
             meta={s.data.audio?.length ? [c.listen] : []}
           />
         ))}

@@ -814,6 +814,20 @@
   grid-column: 1;
 }
 
+/* The author's theme line for a chapter, under its title. */
+.lib-list__summary {
+  grid-column: 2;
+  font-family: var(--font-text);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-soft);
+  max-width: var(--measure);
+}
+
+.lib-list__row--plain .lib-list__summary {
+  grid-column: 1;
+}
+
 @media (hover: hover) and (pointer: fine) {
   a.lib-list__row:hover .lib-list__title {
     color: var(--text-link);
