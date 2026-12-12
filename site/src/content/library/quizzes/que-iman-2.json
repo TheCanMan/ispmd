@@ -1,0 +1,528 @@
+{
+  "id": "que-iman-2",
+  "title": "Questions, Iman, Part #2",
+  "deck": "que-iman-2",
+  "sourceUrl": "https://islamicbooks.info/QUE-Iman-2.pps",
+  "questions": [
+    {
+      "prompt": "Does Almighty Allah have a son?",
+      "choices": [
+        "You must be kidding, the answer is no.",
+        "No, but He has a daughter.",
+        "Yes, but I don't know who the wife is.",
+        "Yes, since God has a father."
+      ],
+      "answer": 0,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "Almighty Allah is Supreme, He can do anything. What does that mean?",
+      "choices": [
+        "He has complete capability.",
+        "He has the full knowledge.",
+        "He has the Will if He wants to do anything.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "Can Almighty Allah create anything?",
+      "choices": [
+        "Yes, anything we want.",
+        "Yes, anything He wants to.",
+        "Most everything.",
+        "Yes, within reason."
+      ],
+      "answer": 1,
+      "slides": [
+        4
+      ]
+    },
+    {
+      "prompt": "If Almighty Allah is that powerful, will He be in need of anything?",
+      "choices": [
+        "No.",
+        "No, that is because He is self-sufficient.",
+        "Yes, our love.",
+        "Yes, He wants to be known."
+      ],
+      "answer": 1,
+      "slides": [
+        5
+      ]
+    },
+    {
+      "prompt": "What is meant by the will of Almighty Allah?",
+      "choices": [
+        "He achieves after he decides to do so.",
+        "He does not do it unless He wants to.",
+        "When he wants to, He wills it then executes it.",
+        "a, b, and c above in that order."
+      ],
+      "answer": 3,
+      "slides": [
+        6
+      ]
+    },
+    {
+      "prompt": "When He wants to do something, Almighty Allah wills it first then He does it. How is that?",
+      "choices": [
+        "Nothing is produced unless Allah wills it first.",
+        "God's will precedes anything done.",
+        "Putting things together come immediately after.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        7
+      ]
+    },
+    {
+      "prompt": "How vast is the knowledge of Almighty Allah?",
+      "choices": [
+        "So vast it is limitless.",
+        "Beyond imagination.",
+        "Man's knowledge is like a drop compared to God's.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        8
+      ]
+    },
+    {
+      "prompt": "Can we keep from Almighty Allah?",
+      "choices": [
+        "No, nothing whatsoever.",
+        "Yes, our secrets.",
+        "Yes, our thoughts.",
+        "Yes, we can sneak something."
+      ],
+      "answer": 0,
+      "slides": [
+        9
+      ]
+    },
+    {
+      "prompt": "Can we hide any secrets from Almighty Allah?",
+      "choices": [
+        "No.",
+        "Yes.",
+        "Maybe.",
+        "Some."
+      ],
+      "answer": 0,
+      "slides": [
+        10
+      ]
+    },
+    {
+      "prompt": "We know that Almighty Allah sees us and hears us, does He know what is in our hearts?",
+      "choices": [
+        "Yes, some of the time.",
+        "Yes, all the time.",
+        "No, how can He.",
+        "Maybe."
+      ],
+      "answer": 1,
+      "slides": [
+        11
+      ]
+    },
+    {
+      "prompt": "Can Almighty Allah hear all the people all the time and at the same time?",
+      "choices": [
+        "No, how can this be!",
+        "Yes He can, since His essence is vastly different.",
+        "Yes, but only somewhat.",
+        "all the above."
+      ],
+      "answer": 1,
+      "slides": [
+        12
+      ]
+    },
+    {
+      "prompt": "Can Almighty Allah see us and all the people all the time and at the same time?",
+      "choices": [
+        "Yes He can, since his essence is vastly different.",
+        "Yes, but only at times.",
+        "No, how can this be!",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        13
+      ]
+    },
+    {
+      "prompt": "How can Almighty Allah see and hear us in such a way, yet He has no ears or eyes like ours?",
+      "choices": [
+        "His essence is different from that of His creation.",
+        "That is why He is God.",
+        "He is in no need of any organs.",
+        "a and c above."
+      ],
+      "answer": 3,
+      "slides": [
+        14
+      ]
+    },
+    {
+      "prompt": "Who is the mightiest of all?",
+      "choices": [
+        "Caesar.",
+        "Almighty Allah.",
+        "Myself.",
+        "Muhammad (pbuh)."
+      ],
+      "answer": 1,
+      "slides": [
+        15
+      ]
+    },
+    {
+      "prompt": "Who has made all the oceans and lakes?",
+      "choices": [
+        "Mother nature.",
+        "Almighty Allah.",
+        "Came by itself.",
+        "a and c above through God's power."
+      ],
+      "answer": 1,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "prompt": "Who has created all the animals on earth?",
+      "choices": [
+        "Mother nature.",
+        "Came by itself.",
+        "Almighty Allah.",
+        "a and b above through God's power."
+      ],
+      "answer": 2,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "prompt": "Who wished to make man on earth?",
+      "choices": [
+        "The Prophets.",
+        "Mother nature.",
+        "Almighty Allah.",
+        "All the above."
+      ],
+      "answer": 2,
+      "slides": [
+        18
+      ]
+    },
+    {
+      "prompt": "Who accepts the Will of Almighty Allah?",
+      "choices": [
+        "A true believer.",
+        "a above + in Islam.",
+        "Atheist.",
+        "Ahlul-Kitab."
+      ],
+      "answer": 1,
+      "slides": [
+        19
+      ]
+    },
+    {
+      "prompt": "Who bows to the Will of Almighty Allah?",
+      "choices": [
+        "A true Muslim believer.",
+        "Anybody.",
+        "Atheists.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        20
+      ]
+    },
+    {
+      "prompt": "How is our knowledge compared to that of Almighty Allah?",
+      "choices": [
+        "Infinitesimal.",
+        "Large enough.",
+        "Fair in size.",
+        "The same."
+      ],
+      "answer": 0,
+      "slides": [
+        21
+      ]
+    },
+    {
+      "prompt": "Who knows what is in our minds?",
+      "choices": [
+        "Our mothers.",
+        "Our fathers.",
+        "Only our Lord, Almighty Allah.",
+        "All the above."
+      ],
+      "answer": 2,
+      "slides": [
+        22
+      ]
+    },
+    {
+      "prompt": "Does Almighty Allah hear our prayers and respond to them if He so wishes?",
+      "choices": [
+        "Only sometimes.",
+        "Of course He does, all the time.",
+        "Yes, when He wants to.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        23
+      ]
+    },
+    {
+      "prompt": "Can we hide from Almighty Allah?",
+      "choices": [
+        "Sure we can.",
+        "No, we cannot.",
+        "We can sometimes.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        24
+      ]
+    },
+    {
+      "prompt": "Can we do sneaky things without Almighty Allah seeing us?",
+      "choices": [
+        "Yes.",
+        "Not at all.",
+        "Sometimes.",
+        "If we hide them well."
+      ],
+      "answer": 1,
+      "slides": [
+        25
+      ]
+    },
+    {
+      "prompt": "How close is Almighty Allah to us?",
+      "choices": [
+        "As close as ourselves to ourselves.",
+        "Close enough.",
+        "Around us.",
+        "At a distance."
+      ],
+      "answer": 0,
+      "slides": [
+        26
+      ]
+    },
+    {
+      "prompt": "What happened to Prophet Musa when he wanted to see Almighty Allah?",
+      "choices": [
+        "Couldn't, he fainted.",
+        "a above + the intensity of the moment was too much.",
+        "a and b above.",
+        "He saw God for ten minutes only."
+      ],
+      "answer": 2,
+      "slides": [
+        27
+      ]
+    },
+    {
+      "prompt": "Does Almighty Allah speak to us?",
+      "choices": [
+        "Yes He does in an indirect way.",
+        "Yes directly.",
+        "No.",
+        "Only when we want to."
+      ],
+      "answer": 0,
+      "slides": [
+        28
+      ]
+    },
+    {
+      "prompt": "Does Almighty Allah have a tongue and a mouth like ours?",
+      "choices": [
+        "Probably.",
+        "No, because His essence is different.",
+        "Yes.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        29
+      ]
+    },
+    {
+      "prompt": "Did Almighty Allah speak to one of the Prophets? Who was it?",
+      "choices": [
+        "Muhammad (pbuh) during Mi'raaj.",
+        "Musa (Moses).",
+        "a and b above.",
+        "Isa (Jesus) and Ibrahim (Abraham)."
+      ],
+      "answer": 2,
+      "slides": [
+        30
+      ]
+    },
+    {
+      "prompt": "Which angel did speak to the Prophets on behalf of Almighty Allah?",
+      "choices": [
+        "Mika’il.",
+        "Jibreel.",
+        "Izra'eel.",
+        "Israfeel."
+      ],
+      "answer": 1,
+      "slides": [
+        31
+      ]
+    },
+    {
+      "prompt": "What are the attributes of Almighty Allah?",
+      "choices": [
+        "They are His Sublime Qualities.",
+        "They are thirteen in number.",
+        "There are some that He cannot be.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        32
+      ]
+    },
+    {
+      "prompt": "There are thirteen attributes of Almighty Allah, name five.",
+      "choices": [
+        "Eternal, Non-changeable, Self-sustaining.",
+        "See, Hear, Speak without eyes, ears or mouth.",
+        "Has the Will, Power, and Knowledge.",
+        "All the above + Capability."
+      ],
+      "answer": 3,
+      "slides": [
+        33
+      ]
+    },
+    {
+      "prompt": "Who is Shaitan?",
+      "choices": [
+        "An angel who disobeyed Allah.",
+        "A jinn who defied Allah.",
+        "A jinn within us.",
+        "The good Iblees."
+      ],
+      "answer": 1,
+      "slides": [
+        34
+      ]
+    },
+    {
+      "prompt": "Was Shaitan an angel or was he a Jin?",
+      "choices": [
+        "A jinn.",
+        "Partly jinn, partly angel.",
+        "An angel.",
+        "None of the above."
+      ],
+      "answer": 0,
+      "slides": [
+        35
+      ]
+    },
+    {
+      "prompt": "Why did the Shaitan defy Almighty Allah?",
+      "choices": [
+        "He was too conceited.",
+        "He thought he was better than Adam.",
+        "He thought he was playing it smart.",
+        "a and b above."
+      ],
+      "answer": 3,
+      "slides": [
+        36
+      ]
+    },
+    {
+      "prompt": "The Shaitan was with the angels when Allah ordered everyone to bow to Prophet Adam. Why did Shaitan disobey the Order?",
+      "choices": [
+        "He thought he was superior to Adam.",
+        "He had too much self-pride.",
+        "He felt his self-pride was bigger than disobeying God.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        37
+      ]
+    },
+    {
+      "prompt": "Is the Shaitan bad or good to us?",
+      "choices": [
+        "Very bad.",
+        "The worst enemy.",
+        "Not so bad at times.",
+        "Maybe bad some of the time."
+      ],
+      "answer": 1,
+      "slides": [
+        38
+      ]
+    },
+    {
+      "prompt": "Who will fool us all the time?",
+      "choices": [
+        "Our own self.",
+        "Shaitan in the first place.",
+        "Our friends.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        39
+      ]
+    },
+    {
+      "prompt": "Who tempted Adam and Eve?",
+      "choices": [
+        "Shaitan and themselves.",
+        "Only Shaitan.",
+        "Adam and Eve themselves.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        40
+      ]
+    },
+    {
+      "prompt": "Does Shaitan want us to be bad, mean and use bad language?",
+      "choices": [
+        "Yes, because he wants us to defy Allah.",
+        "Yes, sometimes.",
+        "Yes, most of the time.",
+        "No."
+      ],
+      "answer": 0,
+      "slides": [
+        41
+      ]
+    }
+  ]
+}

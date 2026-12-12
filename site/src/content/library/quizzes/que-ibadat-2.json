@@ -1,0 +1,502 @@
+{
+  "id": "que-ibadat-2",
+  "title": "Questions, Ibadat, Part #2",
+  "deck": "que-ibadat-2",
+  "sourceUrl": "https://islamicbooks.info/QUE-Ibadat-2.pps",
+  "questions": [
+    {
+      "prompt": "Through the Salat we do some exercise, is that good for our bodies?",
+      "choices": [
+        "Somewhat good.",
+        "Extremely good.",
+        "Sometimes good.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "What do we have to do before we do the Salat?",
+      "choices": [
+        "Pray Sunnah.",
+        "Take a bath.",
+        "Do Wudu.",
+        "Fast one day."
+      ],
+      "answer": 2,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "Wudu is a form of cleanliness, do you do it before your Salat?",
+      "choices": [
+        "No.",
+        "Always if it has not been kept.",
+        "Most of the time.",
+        "Sometimes."
+      ],
+      "answer": 1,
+      "slides": [
+        4
+      ]
+    },
+    {
+      "prompt": "A reason to do the Wudu is that we have to be clean before we face the Almighty. Should this remind us to be clean?",
+      "choices": [
+        "All the time.",
+        "Sometimes.",
+        "Often.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        5
+      ]
+    },
+    {
+      "prompt": "Do we have to do the Wudu every time before we do the Salat?",
+      "choices": [
+        "Yes, always.",
+        "Most of the time.",
+        "Always unless the previous Wudu is kept.",
+        "If you want to."
+      ],
+      "answer": 2,
+      "slides": [
+        6
+      ]
+    },
+    {
+      "prompt": "What parts of the body have to be washed during the Wudu?",
+      "choices": [
+        "Washing hands and face.",
+        "Washing arms up to the elbows.",
+        "Wiping head and feet to the ankles.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        7
+      ]
+    },
+    {
+      "prompt": "Mention four points that break the Wudu?",
+      "choices": [
+        "Passing gas.",
+        "Sleeping.",
+        "Urinating.",
+        "All the above + defecating."
+      ],
+      "answer": 3,
+      "slides": [
+        8
+      ]
+    },
+    {
+      "prompt": "If there is no water available for Wudu, what do you have to do before you want to pray?",
+      "choices": [
+        "Pray anyway.",
+        "Tayammum.",
+        "Ghusl.",
+        "None of the above."
+      ],
+      "answer": 1,
+      "slides": [
+        9
+      ]
+    },
+    {
+      "prompt": "What is Tayammum?",
+      "choices": [
+        "Wudu without available water.",
+        "A special prayer during Ramadhan.",
+        "A Surah in the Holy Quran.",
+        "A Companion of the Prophet (pbuh)."
+      ],
+      "answer": 0,
+      "slides": [
+        10
+      ]
+    },
+    {
+      "prompt": "What is Salat of the Sunnah?",
+      "choices": [
+        "A Surah in the Holy Quran.",
+        "A book about the tradition of Muhammad (pbuh).",
+        "A prayer following the tradition of Muhammad (pbuh).",
+        "Asr Prayer of special importance."
+      ],
+      "answer": 2,
+      "slides": [
+        11
+      ]
+    },
+    {
+      "prompt": "What is Salat Nafal?",
+      "choices": [
+        "An optional Salat.",
+        "An obligatory Salat.",
+        "A Salat done on Jumu’ah.",
+        "A Salat done in congregation."
+      ],
+      "answer": 0,
+      "slides": [
+        12
+      ]
+    },
+    {
+      "prompt": "What is Salat of Jumu’ah?",
+      "choices": [
+        "Janaaza Prayer.",
+        "Sunnah Prayer.",
+        "Nafal Prayer.",
+        "Congregational Prayer done on Friday?"
+      ],
+      "answer": 3,
+      "slides": [
+        13
+      ]
+    },
+    {
+      "prompt": "What is Salat of Eid-ul-Fitr?",
+      "choices": [
+        "Salat for the newborn.",
+        "Salat for the Eid of the end of Ramadhan?",
+        "Salat when the moon is in eclipse.",
+        "None of the above."
+      ],
+      "answer": 1,
+      "slides": [
+        14
+      ]
+    },
+    {
+      "prompt": "What is Salat of Eid-ul-Adha?",
+      "choices": [
+        "A special Salat on Eid of sacrifice.",
+        "A special Salat when the moon eclipses.",
+        "A Salat with a Du’aa.",
+        "Sunnah prayer."
+      ],
+      "answer": 0,
+      "slides": [
+        15
+      ]
+    },
+    {
+      "prompt": "What is Salat of Janaaza?",
+      "choices": [
+        "A prayer for someone who is born.",
+        "A prayer for a martyr.",
+        "A prayer for our relatives.",
+        "A prayer for someone who had just died."
+      ],
+      "answer": 3,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "prompt": "What is Khutba?",
+      "choices": [
+        "A Surah in the Holy Quran.",
+        "The name of the Prophet's uncle.",
+        "A talk, given by the Imam to Friday congregation.",
+        "A short talk given every Thursday."
+      ],
+      "answer": 2,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "prompt": "Why is it very important to do Salat of Friday in the Mosque?",
+      "choices": [
+        "The mosque is the center for worship.",
+        "The mosque is the priority gathering place.",
+        "You meet other people of same interest + a and b.",
+        "Allah wants us to do our dealings in the mosques."
+      ],
+      "answer": 2,
+      "slides": [
+        18
+      ]
+    },
+    {
+      "prompt": "What is Athan?",
+      "choices": [
+        "A person who calls for prayer.",
+        "The call for Salat.",
+        "A Surah in the Holy Quran.",
+        "A night in Ramadhan."
+      ],
+      "answer": 1,
+      "slides": [
+        19
+      ]
+    },
+    {
+      "prompt": "What is a Mu'ath'in?",
+      "choices": [
+        "Imam leading Friday Salat.",
+        "The call for Salat.",
+        "A person who calls for Salat.",
+        "A Companion of the Prophet (pbuh)."
+      ],
+      "answer": 2,
+      "slides": [
+        20
+      ]
+    },
+    {
+      "prompt": "When you say Allaahu Akbar four times in Athan, does that remind you of the supremacy of Allah (swt)?",
+      "choices": [
+        "Yes, always.",
+        "No.",
+        "Sometimes.",
+        "Most of the above."
+      ],
+      "answer": 3,
+      "slides": [
+        21
+      ]
+    },
+    {
+      "prompt": "When you say Allaahu Akbar, it means Allah is supreme. Why is that?",
+      "choices": [
+        "Because Muhammad (pbuh) said so.",
+        "Because Allah (swt) wants it that way.",
+        "Because Allah (swt) is the Almighty.",
+        "To remind us of humility."
+      ],
+      "answer": 2,
+      "slides": [
+        22
+      ]
+    },
+    {
+      "prompt": "What is Iqaama?",
+      "choices": [
+        "A Surah in the Holy Quran.",
+        "Announcement of the start of the Salat.",
+        "A Prophet who preceded Prophet David.",
+        "Announcement of the start of the Athan."
+      ],
+      "answer": 1,
+      "slides": [
+        23
+      ]
+    },
+    {
+      "prompt": "Do you always have to say the Iqaama before you do the Salat?",
+      "choices": [
+        "Sometimes.",
+        "Not at all, it is optional.",
+        "Yes, always.",
+        "Yes, but most of the time."
+      ],
+      "answer": 2,
+      "slides": [
+        24
+      ]
+    },
+    {
+      "prompt": "Which direction do you face when you want to do the Salat?",
+      "choices": [
+        "Jerusalem.",
+        "South.",
+        "East.",
+        "Towards the Ka'ba in Mecca."
+      ],
+      "answer": 3,
+      "slides": [
+        25
+      ]
+    },
+    {
+      "prompt": "What is the meaning of Qibla?",
+      "choices": [
+        "Direction in which you pray.",
+        "First battle in Islam.",
+        "Place where Muhammad (pbuh) was born.",
+        "A Companion of the Prophet."
+      ],
+      "answer": 0,
+      "slides": [
+        26
+      ]
+    },
+    {
+      "prompt": "Where is the Ka'ba?",
+      "choices": [
+        "In Mecca.",
+        "In Medina.",
+        "In Jerusalem.",
+        "On the mountains of Mecca."
+      ],
+      "answer": 0,
+      "slides": [
+        27
+      ]
+    },
+    {
+      "prompt": "Why should we face the Ka'ba when we pray?",
+      "choices": [
+        "Allah (swt) wanted it that way.",
+        "It unifies the Muslims.",
+        "It distinguishes the Muslims.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        28
+      ]
+    },
+    {
+      "prompt": "Does the Ka'ba act as a focus to unite the Muslims in prayer?",
+      "choices": [
+        "No.",
+        "Sometimes.",
+        "Always.",
+        "None of the above."
+      ],
+      "answer": 2,
+      "slides": [
+        29
+      ]
+    },
+    {
+      "prompt": "What is a Rak'a?",
+      "choices": [
+        "A portion of Salat?",
+        "A Surah in the Holy Quran.",
+        "A Prophet's name.",
+        "A voluntary part of Salat."
+      ],
+      "answer": 0,
+      "slides": [
+        30
+      ]
+    },
+    {
+      "prompt": "What does a Rak'a consist of?",
+      "choices": [
+        "Standing and bowing in prayer.",
+        "Getting up momentarily.",
+        "Kneeling down twice.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        31
+      ]
+    },
+    {
+      "prompt": "Does each Rak'a have to be done in the same and proper manner?",
+      "choices": [
+        "Sometimes.",
+        "Not necessarily so.",
+        "Yes always.",
+        "None of the above."
+      ],
+      "answer": 2,
+      "slides": [
+        32
+      ]
+    },
+    {
+      "prompt": "Do all Salats consist of the same number of Rak'as?",
+      "choices": [
+        "Yes, of course.",
+        "No, of course not.",
+        "Only occasionally.",
+        "Only Salat of Maghrib, Dhuhr, and Asr."
+      ],
+      "answer": 1,
+      "slides": [
+        33
+      ]
+    },
+    {
+      "prompt": "How many Rak'as are there for Subh (Fajr) Salat?",
+      "choices": [
+        "Four.",
+        "Three.",
+        "Two.",
+        "Six."
+      ],
+      "answer": 2,
+      "slides": [
+        34
+      ]
+    },
+    {
+      "prompt": "How many Rak'as are there for Dhuhr Salat?",
+      "choices": [
+        "Six.",
+        "Two.",
+        "Four.",
+        "One."
+      ],
+      "answer": 2,
+      "slides": [
+        35
+      ]
+    },
+    {
+      "prompt": "How many Rak'as are there for Asr Salat?",
+      "choices": [
+        "Three.",
+        "Four.",
+        "Two.",
+        "Five."
+      ],
+      "answer": 1,
+      "slides": [
+        36
+      ]
+    },
+    {
+      "prompt": "How many Rak'as are there for Maghrib Salat?",
+      "choices": [
+        "Six.",
+        "Two.",
+        "Four.",
+        "Three."
+      ],
+      "answer": 3,
+      "slides": [
+        37
+      ]
+    },
+    {
+      "prompt": "How many Rak'as are there for Ishaa Salat?",
+      "choices": [
+        "Four.",
+        "Three.",
+        "Two.",
+        "Five"
+      ],
+      "answer": 0,
+      "slides": [
+        38
+      ]
+    },
+    {
+      "prompt": "Do you always do the same number of Rak'as when you are traveling?",
+      "choices": [
+        "No.",
+        "Yes.",
+        "Sometimes.",
+        "None of the above."
+      ],
+      "answer": 0,
+      "slides": [
+        39
+      ]
+    }
+  ]
+}

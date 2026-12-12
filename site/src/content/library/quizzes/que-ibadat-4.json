@@ -1,0 +1,502 @@
+{
+  "id": "que-ibadat-4",
+  "title": "Questions, Ibadat, Part #4",
+  "deck": "que-ibadat-4",
+  "sourceUrl": "https://islamicbooks.info/QUE-Ibadat-4.pps",
+  "questions": [
+    {
+      "prompt": "It is very good to read all of the Holy Quran during the month of Ramadhan, can you do so for next Ramadhan?",
+      "choices": [
+        "Yes, I will, insha' Allah.",
+        "No, I cannot.",
+        "Yes, I'll try my very best, insha' Allah.",
+        "No, I don't have the time."
+      ],
+      "answer": 2,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "What is Leilatul-Qadr (Night of power)?",
+      "choices": [
+        "Religiously the most important night.",
+        "The angels are commanded to descend with blessings.",
+        "A night of intensified worship + a and b.",
+        "A night when our powers of thinking is increased miraculously, + b."
+      ],
+      "answer": 2,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "What happens during Leilatul-Qadr?",
+      "choices": [
+        "Read the Quran.",
+        "It is better than 1000 months, religiously.",
+        "To gather and socialize + a.",
+        "b above + angels descend."
+      ],
+      "answer": 3,
+      "slides": [
+        4
+      ]
+    },
+    {
+      "prompt": "We pay special Zakat before the end of Ramadhan? What do we call this Zakat?",
+      "choices": [
+        "Zakat-ul Fitr.",
+        "Zakat-ul Wajib.",
+        "Zakat-ul Shukr.",
+        "Zakat-ul A’mal."
+      ],
+      "answer": 0,
+      "slides": [
+        5
+      ]
+    },
+    {
+      "prompt": "How much is the Zakat-ul Fitr per person?",
+      "choices": [
+        "Three dollars.",
+        "Enough to feed a person one regular meal.",
+        "Ten dollars.",
+        "Five dollars."
+      ],
+      "answer": 1,
+      "slides": [
+        6
+      ]
+    },
+    {
+      "prompt": "What do you sacrifice during the month of Ramadhan?",
+      "choices": [
+        "Our wishes and need to eat.",
+        "Our wishes and need to drink.",
+        "Our routine of every-day living.",
+        "All the above out of obedience to Allah."
+      ],
+      "answer": 3,
+      "slides": [
+        7
+      ]
+    },
+    {
+      "prompt": "How does Ramadhan teach us self discipline?",
+      "choices": [
+        "Through fasting.",
+        "Through Prophet's Hadith.",
+        "Through angel's help.",
+        "Through Holy Quran's instructions."
+      ],
+      "answer": 0,
+      "slides": [
+        8
+      ]
+    },
+    {
+      "prompt": "During Ramadhan we watch our manners and conduct carefully. Is that one way Islam teaches us to be good?",
+      "choices": [
+        "This is one of two ways + c.",
+        "This is one of the ways + c.",
+        "Practice on the spot is the best way.",
+        "This is the way, always."
+      ],
+      "answer": 1,
+      "slides": [
+        11
+      ]
+    },
+    {
+      "prompt": "Do you feel that you have become a better human being when you fast?",
+      "choices": [
+        "Yes, usually.",
+        "No, not at all.",
+        "Yes, sometimes.",
+        "Yes, quite often."
+      ],
+      "answer": 3,
+      "slides": [
+        12
+      ]
+    },
+    {
+      "prompt": "During fasting we are following in the footsteps of Prophet Muhammad, does that make us better Muslims?",
+      "choices": [
+        "We follow his footsteps more closely.",
+        "We practice Islam better.",
+        "We feel better Muslims.",
+        "We learn Islam better and put it into practice."
+      ],
+      "answer": 3,
+      "slides": [
+        13
+      ]
+    },
+    {
+      "prompt": "To be a more complete Muslim, we are to have goodness of character. What does that mean?",
+      "choices": [
+        "To be as good as ever possible + b and c.",
+        "To have intentions to be good.",
+        "Islamic goodness comes from Quran and Sunnah.",
+        "Goodness always comes from home environment + b."
+      ],
+      "answer": 0,
+      "slides": [
+        14
+      ]
+    },
+    {
+      "prompt": "One way to purify ourselves is to read the Holy Quran during the month of Ramadhan. How is that?",
+      "choices": [
+        "We take a bath before reading the Holy Quran.",
+        "We make Wudu.",
+        "Self purification by Allah's word.",
+        "Self elevation by Quranic reading."
+      ],
+      "answer": 2,
+      "slides": [
+        15
+      ]
+    },
+    {
+      "prompt": "Do we lose weight when we fast during the month of Ramadhan?",
+      "choices": [
+        "It varies between people.",
+        "Yes, a few pounds.",
+        "No, we gain instead.",
+        "Lose 20 pounds or more."
+      ],
+      "answer": 1,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "prompt": "Is losing weight good for a person who is overweight?",
+      "choices": [
+        "Yes, if he or she has sickness.",
+        "Yes, if he or she is overweight.",
+        "Yes, if he or she loses 2-3 pounds.",
+        "Yes if the person wants to."
+      ],
+      "answer": 1,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "prompt": "Are we obliged to compensate for the days not fasted if we were sick during Ramadhan?",
+      "choices": [
+        "Yes, it is required.",
+        "Not often.",
+        "If you feel like it.",
+        "No need to."
+      ],
+      "answer": 0,
+      "slides": [
+        18
+      ]
+    },
+    {
+      "prompt": "What is the spirit of Ramadhan?",
+      "choices": [
+        "It is a spirit of unity and togetherness.",
+        "Devotion to Allah and Islam.",
+        "Goodness, love and mercy.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        19
+      ]
+    },
+    {
+      "prompt": "In what conditions are we not supposed to fast?",
+      "choices": [
+        "When we travel.",
+        "When we are very hungry.",
+        "If we are sick + a.",
+        "If we love ice cream."
+      ],
+      "answer": 2,
+      "slides": [
+        20
+      ]
+    },
+    {
+      "prompt": "Do we have to compensate when we go through the conditions in which we are not supposed to fast?",
+      "choices": [
+        "Yes, of course.",
+        "No, no need.",
+        "Only when we feel like it.",
+        "Occasionally."
+      ],
+      "answer": 0,
+      "slides": [
+        21
+      ]
+    },
+    {
+      "prompt": "Why should you not fast when you are traveling?",
+      "choices": [
+        "Because you get thirsty.",
+        "Allah (swt) does not want to cause hardship.",
+        "It is less convenient.",
+        "Muhammad (pbuh) said so."
+      ],
+      "answer": 1,
+      "slides": [
+        22
+      ]
+    },
+    {
+      "prompt": "Why should a lady not fast when she is pregnant?",
+      "choices": [
+        "Religiously she does not have to.",
+        "The baby needs nourishment.",
+        "She may get sick.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        23
+      ]
+    },
+    {
+      "prompt": "Are very old people supposed to fast?",
+      "choices": [
+        "Yes, because it may be beneficial.",
+        "No, they are not required to.",
+        "Sometimes, if they so desire.",
+        "Only if they wish."
+      ],
+      "answer": 1,
+      "slides": [
+        24
+      ]
+    },
+    {
+      "prompt": "What are you supposed to do if you forget and break the fast?",
+      "choices": [
+        "Stop eating or drinking and continue fasting.",
+        "Stop fasting.",
+        "Continue eating.",
+        "Fast extra 60 days."
+      ],
+      "answer": 0,
+      "slides": [
+        25
+      ]
+    },
+    {
+      "prompt": "What if you purposely break the fast? Do you have to compensate for that?",
+      "choices": [
+        "Yes, day for day.",
+        "Yes, sixteen days for each day missed.",
+        "Yes, sixty days for each day missed.",
+        "Yes, six days for each day missed."
+      ],
+      "answer": 2,
+      "slides": [
+        26
+      ]
+    },
+    {
+      "prompt": "How do Muslim countries celebrate the end of the month of Ramadhan?",
+      "choices": [
+        "By celebrating five days of Eid-ul-Fitr.",
+        "By celebrating three days of Eid-ul-Fitr.",
+        "By celebrating Zakat-ul-Fitr.",
+        "By doing voluntary fasting."
+      ],
+      "answer": 1,
+      "slides": [
+        27
+      ]
+    },
+    {
+      "prompt": "What happens when the month of Ramadhan is over?",
+      "choices": [
+        "Celebration.",
+        "Go to work as usual.",
+        "Go to school as usual.",
+        "Stop fasting, Eid-ul-Fitr celebration."
+      ],
+      "answer": 3,
+      "slides": [
+        28
+      ]
+    },
+    {
+      "prompt": "What is Eid-ul-Fitr?",
+      "choices": [
+        "Surah about Ramadhan.",
+        "Celebration when Ramadhan ends.",
+        "An angel for Ramadhan.",
+        "A Hadith about Ramadhan."
+      ],
+      "answer": 1,
+      "slides": [
+        29
+      ]
+    },
+    {
+      "prompt": "For how many days is Eid-ul-Fitr celebrated?",
+      "choices": [
+        "One day.",
+        "Three days.",
+        "Two days.",
+        "One week."
+      ],
+      "answer": 1,
+      "slides": [
+        30
+      ]
+    },
+    {
+      "prompt": "What is Zakat?",
+      "choices": [
+        "Arabic word for religious poor-due.",
+        "Name of an angel.",
+        "A Companion of the Prophet (pbuh).",
+        "A Hadith."
+      ],
+      "answer": 0,
+      "slides": [
+        31
+      ]
+    },
+    {
+      "prompt": "Is Zakat one form of taxation?",
+      "choices": [
+        "It may be regarded as a religious tax duty.",
+        "Yes, it certainly is.",
+        "It is the tax itself.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        32
+      ]
+    },
+    {
+      "prompt": "Is Zakat a duty on every Muslim who is capable?",
+      "choices": [
+        "Sometimes.",
+        "No.",
+        "Yes, always.",
+        "Optional."
+      ],
+      "answer": 2,
+      "slides": [
+        33
+      ]
+    },
+    {
+      "prompt": "How do you give the Zakat?",
+      "choices": [
+        "Directly to the poor.",
+        "To an Imam who distributes it to those who qualify.",
+        "To the proper organization.",
+        "One of the above."
+      ],
+      "answer": 3,
+      "slides": [
+        34
+      ]
+    },
+    {
+      "prompt": "Is Zakat a great pillar of Ibadat?",
+      "choices": [
+        "I don't think so.",
+        "Perhaps, but no one gives, it is hard to do.",
+        "Yes, to purify our earnings Islamicly.",
+        "It is a pillar."
+      ],
+      "answer": 3,
+      "slides": [
+        35
+      ]
+    },
+    {
+      "prompt": "When you give Zakat, is that a form of worship?",
+      "choices": [
+        "Yes, since it is cardinal.",
+        "No.",
+        "Maybe.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        36
+      ]
+    },
+    {
+      "prompt": "How does Zakat purify your earnings?",
+      "choices": [
+        "Sure it does, in an Islamic way.",
+        "I cannot see how.",
+        "Yes, because of its good social effect.",
+        "Maybe it does."
+      ],
+      "answer": 0,
+      "slides": [
+        37
+      ]
+    },
+    {
+      "prompt": "How does Zakat help the community?",
+      "choices": [
+        "It helps the needy to a great extent.",
+        "It helps the giver by purifying his earnings.",
+        "a and b above.",
+        "None of the above."
+      ],
+      "answer": 2,
+      "slides": [
+        38
+      ]
+    },
+    {
+      "prompt": "Will a rich person lose too much of his money when he gives his Zakat?",
+      "choices": [
+        "No, only a little.",
+        "Yes, very much.",
+        "The amount will hardly hurt him.",
+        "Relative to his income, it is little."
+      ],
+      "answer": 3,
+      "slides": [
+        39
+      ]
+    },
+    {
+      "prompt": "How much do you think the poor will benefit from the Zakat?",
+      "choices": [
+        "A great deal.",
+        "To some extent.",
+        "Very little.",
+        "So so."
+      ],
+      "answer": 0,
+      "slides": [
+        40
+      ]
+    },
+    {
+      "prompt": "Do you think the society will suffer as much if everyone gives his share of the Zakat?",
+      "choices": [
+        "Yes, just the same.",
+        "No, the society will greatly improve.",
+        "Sometimes it helps.",
+        "None of the above."
+      ],
+      "answer": 1,
+      "slides": [
+        41
+      ]
+    }
+  ]
+}

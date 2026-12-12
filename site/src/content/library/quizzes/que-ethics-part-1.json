@@ -1,0 +1,671 @@
+{
+  "id": "que-ethics-part-1",
+  "title": "Questions, Ethics and Hadith, Part #1",
+  "deck": "que-ethics-part-1",
+  "sourceUrl": "https://islamicbooks.info/QUE-Ethics-Part%201.pps",
+  "questions": [
+    {
+      "prompt": "What is meant by goodness of character?",
+      "choices": [
+        "Way you act according to your common sense.",
+        "Way your friends act.",
+        "Way you think according to the Hadith.",
+        "Way to apply the Divine Commands."
+      ],
+      "answer": 3,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "Can we be good if our intentions for doing things are always bad?",
+      "choices": [
+        "Yes, of course.",
+        "Sometimes.",
+        "No, of course not.",
+        "We can be good by simply thinking we are good."
+      ],
+      "answer": 2,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "Why are intentions important?",
+      "choices": [
+        "Since intentions always lead to actions.",
+        "Good intentions may lead to good or bad actions.",
+        "Since they often lead to bad actions.",
+        "Good intentions often lead to good results."
+      ],
+      "answer": 3,
+      "slides": [
+        4
+      ]
+    },
+    {
+      "prompt": "What will the result be if we intend to do things but not achieve them?",
+      "choices": [
+        "False good feelings + b and c.",
+        "Fooling ourselves.",
+        "The result will be zero.",
+        "It is fun, + b and c."
+      ],
+      "answer": 0,
+      "slides": [
+        5
+      ]
+    },
+    {
+      "prompt": "If intentions alone are not enough, what makes them meaningful?",
+      "choices": [
+        "Attempt to achieve our intentions.",
+        "a above + serious commitment to our intentions.",
+        "Performing our deeds haphazardly.",
+        "a and c above."
+      ],
+      "answer": 1,
+      "slides": [
+        6
+      ]
+    },
+    {
+      "prompt": "Will attempting to achieve our intentions be far better than having intentions without action?",
+      "choices": [
+        "Yes, of course this is obvious.",
+        "Not always + c.",
+        "Depends on how a person regards his/her intentions.",
+        "a and c above."
+      ],
+      "answer": 3,
+      "slides": [
+        7
+      ]
+    },
+    {
+      "prompt": "Can good deeds be done with various kinds of intentions?",
+      "choices": [
+        "Yes, except evil intentions.",
+        "Should be done only with good intentions.",
+        "Yes with any kind of intention.",
+        "a and c above."
+      ],
+      "answer": 0,
+      "slides": [
+        8
+      ]
+    },
+    {
+      "prompt": "How does Islam teach us to have goodness of heart and be pure?",
+      "choices": [
+        "Urges us to do good through good intentions.",
+        "Urges us to follow Allah's commands + a and c.",
+        "Urges us to emulate Prophet Muhammad (pbuh).",
+        "To blindly follow our parents' example."
+      ],
+      "answer": 1,
+      "slides": [
+        9
+      ]
+    },
+    {
+      "prompt": "Islam urges us to purify ourselves, how can we do that?",
+      "choices": [
+        "Good intentions, goodwill, and following the Quran.",
+        "Doing the Wudu and prayers + a.",
+        "Taking a full bath.",
+        "Good intentions with a full bath + b and c."
+      ],
+      "answer": 0,
+      "slides": [
+        10
+      ]
+    },
+    {
+      "prompt": "The Holy Quran teaches that the true winner is the one who has purified himself. What is the first step towards purifying ourselves?",
+      "choices": [
+        "Being good to our parents.",
+        "Solemn intention to follow Allah's commands.",
+        "Follow Allah's commands often.",
+        "Follow the example of Prophet Muhammad."
+      ],
+      "answer": 1,
+      "slides": [
+        11
+      ]
+    },
+    {
+      "prompt": "What is meant by clean heart?",
+      "choices": [
+        "Heart full of goodness with no intention to do bad.",
+        "Heart full of Islamic piety.",
+        "Heart full of social commitment and helping people + a.",
+        "a and b above."
+      ],
+      "answer": 3,
+      "slides": [
+        12
+      ]
+    },
+    {
+      "prompt": "What will the result be if we intend to do things but not achieve them?",
+      "choices": [
+        "False good feelings + b and c.",
+        "Fooling ourselves.",
+        "The result will be zero.",
+        "It is fun, + b and c."
+      ],
+      "answer": 0,
+      "slides": [
+        13
+      ]
+    },
+    {
+      "prompt": "\"Allah is pure and He loves purity and goodness.\" What is meant by this Hadith?",
+      "choices": [
+        "Allah has no negative attributes.",
+        "We have to try to emulate Allah's attributes.",
+        "Allah loves the one who tries to emulate His attributes.",
+        "All above + we therefore become good."
+      ],
+      "answer": 3,
+      "slides": [
+        14
+      ]
+    },
+    {
+      "prompt": "How difficult is it to be pure?",
+      "choices": [
+        "Difficulty depends on degree of purity.",
+        "It is easy.",
+        "Fairly difficult.",
+        "Not difficult at all."
+      ],
+      "answer": 0,
+      "slides": [
+        15
+      ]
+    },
+    {
+      "prompt": "\"A truly pure heart with good measure of mercy will lead to the Garden of Bliss.\" Is that part of being a good Muslim?",
+      "choices": [
+        "Yes, since this is a Hadith.",
+        "Yes, since it is in the Quran.",
+        "Yes, since it is both in the Quran and a Hadith.",
+        "Yes, it is a good saying by my dad."
+      ],
+      "answer": 0,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "prompt": "\"A truthful tongue is the best. It can lead to the least degree of trouble.\" Why is it hard to be truthful most of the time?",
+      "choices": [
+        "It may be embarrassing.",
+        "It may hurt someone's feelings.",
+        "It is more fun not to be truthful.",
+        "a and b above."
+      ],
+      "answer": 3,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "prompt": "Prophet Muhammad (pbuh) urges all people to stick to the truth. Is that possible?",
+      "choices": [
+        "It is possible to stick to the truth all the time.",
+        "Some of the time.",
+        "Most of the time.",
+        "Not possible at all."
+      ],
+      "answer": 2,
+      "slides": [
+        18
+      ]
+    },
+    {
+      "prompt": "To say the truth is wholesome and healthy. Why shouldn't we lie sometimes?",
+      "choices": [
+        "It is good to lie sometimes.",
+        "Truth is wholesome but lying is fun.",
+        "Truth is wholesome but lying can destroy.",
+        "Truth is always difficult, lying is easy."
+      ],
+      "answer": 2,
+      "slides": [
+        19
+      ]
+    },
+    {
+      "prompt": "Prophet Muhammad (pbuh) urges the Muslims to be straightforward. Why not cheat sometimes?",
+      "choices": [
+        "Cheating is wonderful.",
+        "Cheating is destructive.",
+        "By cheating, a person cheats himself.",
+        "b + c, it is very harmful."
+      ],
+      "answer": 3,
+      "slides": [
+        20
+      ]
+    },
+    {
+      "prompt": "What kind of trouble can we have if we cheat?",
+      "choices": [
+        "Hurt ourselves.",
+        "Hurt others + a.",
+        "Hurt society sometimes + b.",
+        "Can become richer + all above."
+      ],
+      "answer": 2,
+      "slides": [
+        21
+      ]
+    },
+    {
+      "prompt": "Why does Allah command us in the Holy Quran to hold to the truth and to be straightforward.",
+      "choices": [
+        "Because we will benefit.",
+        "Though the truth is hard, it is better that we stick to it.",
+        "The society will benefit in the long run.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        22
+      ]
+    },
+    {
+      "prompt": "Why does Allah command us in the Holy Quran to strictly fulfill our promises?",
+      "choices": [
+        "Islam is for integrity, keeping promises is part of that.",
+        "Goodness demands fulfillment of promises.",
+        "Keeping promises is an essential part of Muslim character.",
+        "a and c above."
+      ],
+      "answer": 0,
+      "slides": [
+        23
+      ]
+    },
+    {
+      "prompt": "\"The truth leads to virtue, and virtue leads to Heaven.\" What does that mean?",
+      "choices": [
+        "Only virtuous people deserve Heaven.",
+        "Virtue is an Islamic integrity, truth is virtue.",
+        "Part of virtue is the truth.",
+        "All the above."
+      ],
+      "answer": 2,
+      "slides": [
+        24
+      ]
+    },
+    {
+      "prompt": "What is virtue?",
+      "choices": [
+        "Applying the Divine Commands.",
+        "Applying only the Sunnah.",
+        "Goodness of character.",
+        "To be absolutely in the way of Allah."
+      ],
+      "answer": 0,
+      "slides": [
+        25
+      ]
+    },
+    {
+      "prompt": "According to a Hadith, what are the signs of hypocrites?",
+      "choices": [
+        "He who lies, breaks promises, cannot be trusted.",
+        "A mean person who lies and criticizes.",
+        "One with double personality who hurts others.",
+        "A person who brags about himself all the time."
+      ],
+      "answer": 0,
+      "slides": [
+        26
+      ]
+    },
+    {
+      "prompt": "What can happen if we lie?",
+      "choices": [
+        "People lose trust in us.",
+        "Our noses will grow.",
+        "Break Allah's Commands + b.",
+        "Break up our Islamic integrity + a."
+      ],
+      "answer": 3,
+      "slides": [
+        27
+      ]
+    },
+    {
+      "prompt": "Who was the best example as a man in telling the truth?",
+      "choices": [
+        "Myself.",
+        "Muhammad (pbuh).",
+        "My mother and her sister.",
+        "My father."
+      ],
+      "answer": 1,
+      "slides": [
+        28
+      ]
+    },
+    {
+      "prompt": "Why should we be truthful, trustworthy and pure?",
+      "choices": [
+        "Because Islam wants the best for us.",
+        "Wants purity of character for us.",
+        "To be virtuous and wholesome + a and b.",
+        "Good human relationship + above."
+      ],
+      "answer": 2,
+      "slides": [
+        29
+      ]
+    },
+    {
+      "prompt": "Is to be honest as good as being trustworthy?",
+      "choices": [
+        "Yes, very much so.",
+        "No way, less important.",
+        "It is more important.",
+        "Both are good yet not so important."
+      ],
+      "answer": 0,
+      "slides": [
+        30
+      ]
+    },
+    {
+      "prompt": "Allah commands us to be \"honest in our thoughts as well as in our deeds.\" Why is that?",
+      "choices": [
+        "It is bad to be honest in thoughts and dishonest in deeds.",
+        "Honesty is more important than our deeds.",
+        "Virtue commands honesty in thoughts and deeds.",
+        "Dishonesty in thoughts and deeds is the worst thing."
+      ],
+      "answer": 2,
+      "slides": [
+        31
+      ]
+    },
+    {
+      "prompt": "Suppose being honest would hurt us in certain situations. Can we sneak around this a little?",
+      "choices": [
+        "Yes with a little white lie.",
+        "Yes with minor dishonesty.",
+        "Better not to, yet we may try diplomacy.",
+        "All the above."
+      ],
+      "answer": 2,
+      "slides": [
+        32
+      ]
+    },
+    {
+      "prompt": "In any profession, being honest is a very high quality. Is honesty part of virtue?",
+      "choices": [
+        "Major component of virtue.",
+        "Minor component.",
+        "Virtue is honesty itself.",
+        "No relation."
+      ],
+      "answer": 0,
+      "slides": [
+        33
+      ]
+    },
+    {
+      "prompt": "What can happen if we are dishonest?",
+      "choices": [
+        "Hurt or damage others.",
+        "Often hurt ourselves.",
+        "People lose confidence and trust in us.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        34
+      ]
+    },
+    {
+      "prompt": "Will Allah be pleased with the dishonest people?",
+      "choices": [
+        "He might be, since He is forgiving.",
+        "No He will not be, it is against His Commands.",
+        "Depends on the circumstances.",
+        "a and c above."
+      ],
+      "answer": 1,
+      "slides": [
+        35
+      ]
+    },
+    {
+      "prompt": "Allah commands us in the Holy Quran to fulfill our contracts and promises. Why is that?",
+      "choices": [
+        "A true Muslim must be honest.",
+        "Would be best for the society.",
+        "a and b above + good for us.",
+        "Likes us to be perfect + b."
+      ],
+      "answer": 2,
+      "slides": [
+        36
+      ]
+    },
+    {
+      "prompt": "What is integrity?",
+      "choices": [
+        "Perfection of the Islamic character.",
+        "Personal view of goodness of self.",
+        "Good manners.",
+        "All above + courteous attitude."
+      ],
+      "answer": 0,
+      "slides": [
+        37
+      ]
+    },
+    {
+      "prompt": "Can a believer be a believer without integrity?",
+      "choices": [
+        "Yes, he can.",
+        "No, since Iman without integrity is useless.",
+        "Believers' self is molded by Iman.",
+        "a and b above."
+      ],
+      "answer": 1,
+      "slides": [
+        38
+      ]
+    },
+    {
+      "prompt": "Can you give us an example about the trusteeship of Muhammad (pbuh)?",
+      "choices": [
+        "Enemies and friends called him \"the trustworthy.\"",
+        "People trusted him with their valuables as if he were a bank.",
+        "During Hijrah, the trusted valuables had to be returned.",
+        "He entrusted it to Ali (a.s.) who returned b above."
+      ],
+      "answer": 3,
+      "slides": [
+        39
+      ]
+    },
+    {
+      "prompt": "What is meant by being dependable?",
+      "choices": [
+        "A person who can be trusted.",
+        "A person with integrity.",
+        "Above in a believer.",
+        "A truly good friend who is trustworthy."
+      ],
+      "answer": 2,
+      "slides": [
+        40
+      ]
+    },
+    {
+      "prompt": "Can a man of integrity be at the same time a non-Muslim?",
+      "choices": [
+        "Yes, he can.",
+        "Integrity is linked only to a person's faith.",
+        "Integrity is important only in Islam.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        41
+      ]
+    },
+    {
+      "prompt": "Prophet Muhammad (pbuh) urges us to be kind, and so does the Quran. Why should we be kind?",
+      "choices": [
+        "Kindness is a mark of faith.",
+        "Kindness is a component of godliness.",
+        "Kindness springs from love + the above.",
+        "Kindness is done to gain respect of others."
+      ],
+      "answer": 2,
+      "slides": [
+        42
+      ]
+    },
+    {
+      "prompt": "What is so important about kindness and love?",
+      "choices": [
+        "Kindness in words reaps good feeling.",
+        "Meanness can undermine good relationship.",
+        "Kindness in deeds benefits everyone + a & b.",
+        "a and b."
+      ],
+      "answer": 2,
+      "slides": [
+        43
+      ]
+    },
+    {
+      "prompt": "To have a good solid character, kindness and love should be the basis. What does Islam tell us about that?",
+      "choices": [
+        "\"Kindness is a mark of faith.\"",
+        "\"The most favored to Allah is he who is kindest to Allah's creation.\"",
+        "\"To be blessed by Him who is in Heaven, be kind to those on earth.\"",
+        "\"Kindness to parents reigns supreme\" + above."
+      ],
+      "answer": 3,
+      "slides": [
+        44
+      ]
+    },
+    {
+      "prompt": "How are we to treat our parents and family?",
+      "choices": [
+        "Love, love and more love.",
+        "With a high measure of love, respect and understanding.",
+        "Deeds showing love + b.",
+        "Show love only if they show us love."
+      ],
+      "answer": 2,
+      "slides": [
+        45
+      ]
+    },
+    {
+      "prompt": "How difficult is it to treat others with kindness?",
+      "choices": [
+        "It is very difficult.",
+        "Not difficult if we want to be kind.",
+        "It depends on the situation.",
+        "It is cowardly to be brutal, brave to be kind."
+      ],
+      "answer": 2,
+      "slides": [
+        46
+      ]
+    },
+    {
+      "prompt": "How loving should we feel towards the poor?",
+      "choices": [
+        "Very loving, bound to help.",
+        "Understanding, help as much as we can.",
+        "No need for love, just help a great deal.",
+        "Stop everything we are doing, then help the poor."
+      ],
+      "answer": 1,
+      "slides": [
+        47
+      ]
+    },
+    {
+      "prompt": "How often do you feel kind and loving towards your parents?",
+      "choices": [
+        "Most of the time.",
+        "Only when they are kind to me.",
+        "Only when I am feeling good.",
+        "All the above depending on the situation."
+      ],
+      "answer": 3,
+      "slides": [
+        48
+      ]
+    },
+    {
+      "prompt": "How loving can we be towards the orphans and the needy?",
+      "choices": [
+        "Should be very loving + b and c.",
+        "Orphans and the needy should not be the target of ridicule.",
+        "Understand their predicament and act accordingly.",
+        "We can give them enough care + c."
+      ],
+      "answer": 0,
+      "slides": [
+        49
+      ]
+    },
+    {
+      "prompt": "How important is it to be loving, kind and helpful?",
+      "choices": [
+        "Though important, but more said than done.",
+        "More said than practiced + a.",
+        "Fairly important.",
+        "Important, only sometimes."
+      ],
+      "answer": 1,
+      "slides": [
+        50
+      ]
+    },
+    {
+      "prompt": "Prophet Muhammad (pbuh) said \"For us to have Allah's mercy, we have to show mercy to others.\" Why?",
+      "choices": [
+        "We deserve Allah's mercy if we are kind to others.",
+        "More of Allah's blessings will reach us.",
+        "Mercifulness first and foremost + b above.",
+        "”Have a heart” + a and b above."
+      ],
+      "answer": 3,
+      "slides": [
+        51
+      ]
+    },
+    {
+      "prompt": "To love and to forgive is part of our faith. Do we do that out of love of Allah?",
+      "choices": [
+        "Yes, always.",
+        "Yes, sometimes.",
+        "Yes, thru being humanitarian.",
+        "b and c above."
+      ],
+      "answer": 0,
+      "slides": [
+        52
+      ]
+    }
+  ]
+}

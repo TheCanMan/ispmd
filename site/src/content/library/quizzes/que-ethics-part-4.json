@@ -1,0 +1,658 @@
+{
+  "id": "que-ethics-part-4",
+  "title": "Questions, Ethics and Hadith, Part #4",
+  "deck": "que-ethics-part-4",
+  "sourceUrl": "https://islamicbooks.info/QUE-Ethics-Part%204.pps",
+  "questions": [
+    {
+      "prompt": "Why all this excessive kindness to the parents?",
+      "choices": [
+        "Out of love.",
+        "It is a religious duty.",
+        "They deserve it.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "Muhammad (pbuh) said \"The gateway to Heavens is through the satisfaction of mothers.\" How come?",
+      "choices": [
+        "The mother deserves extra attention.",
+        "Repaying her extra work and toil, she deserves extra attention.",
+        "She is likely to be ignored.",
+        "It is a heavenly command."
+      ],
+      "answer": 1,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "What kind of treatment should a Muslim aim for to please his parents?",
+      "choices": [
+        "Have tender cordial relationships.",
+        "Be supportive and respectful.",
+        "Be helpful, kind and considerate.",
+        "Ease the financial burden if need be + above."
+      ],
+      "answer": 3,
+      "slides": [
+        4
+      ]
+    },
+    {
+      "prompt": "What does the Holy Quran say about treating relatives?",
+      "choices": [
+        "Be close to them, kind and considerate.",
+        "Their priority is second to the parents.",
+        "Eye for eye and tooth for tooth a + b.",
+        "Full support and cooperation + a and b."
+      ],
+      "answer": 3,
+      "slides": [
+        5
+      ]
+    },
+    {
+      "prompt": "\"The best of you towards Allah are those who are best towards their own family.\" What does this Hadith mean?",
+      "choices": [
+        "Allah loves those who are good to their family.",
+        "A good family is the basis of society.",
+        "We are urged to do our best in our family relationship.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        6
+      ]
+    },
+    {
+      "prompt": "\"Who is the closest to you in your family? Then who? Then who?\" What does this Hadith mean?",
+      "choices": [
+        "Mother and father; brothers and sisters; aunts and uncles.",
+        "Grandparents, brothers and sisters.",
+        "Aunts and uncles and grandparents.",
+        "A above in descending order."
+      ],
+      "answer": 3,
+      "slides": [
+        7
+      ]
+    },
+    {
+      "prompt": "What does the Holy Quran say about neighbors?",
+      "choices": [
+        "Don't interfere with their affairs.",
+        "To mind their own business, mind your business + a.",
+        "Treat them as if they are your family.",
+        "Don't antagonize them at all."
+      ],
+      "answer": 2,
+      "slides": [
+        8
+      ]
+    },
+    {
+      "prompt": "\"He who believes in Allah and the Day of Judgment, let him cause no harm to his neighbor.\" What does this Hadith mean?",
+      "choices": [
+        "The great value Islam gives to the neighbors.",
+        "All neighbors deserve the standard of excellence.",
+        "Nasty neighbors are not to be so treated + b.",
+        "a above if they are good."
+      ],
+      "answer": 0,
+      "slides": [
+        9
+      ]
+    },
+    {
+      "prompt": "Give us more Hadiths about neighbors.",
+      "choices": [
+        "\"He is beloved by Allah he who is best among friends.\"",
+        "a + \"and is best in his neighborhood.\"",
+        "a + \"and is best to his mom and dad.\"",
+        "a + \"and is best to Allah's creatures.\""
+      ],
+      "answer": 1,
+      "slides": [
+        10
+      ]
+    },
+    {
+      "prompt": "Islam urges us to help the needy and visit the sick. Why the sick?",
+      "choices": [
+        "To give them medicine.",
+        "Give them love in times of need + a.",
+        "Make them feel better psychologically.",
+        "All the above."
+      ],
+      "answer": 2,
+      "slides": [
+        11
+      ]
+    },
+    {
+      "prompt": "Why does Islam urge us to treat our wives with tenderness and respect?",
+      "choices": [
+        "They are too sensitive and need our appreciation.",
+        "They are always good, need acknowledgement.",
+        "They need constant assurance + a and b.",
+        "The head of the family is to return the favor to the wife."
+      ],
+      "answer": 3,
+      "slides": [
+        12
+      ]
+    },
+    {
+      "prompt": "\"With kindness do admonish your wives.\" What does this Hadith mean?",
+      "choices": [
+        "A good wife deserves all degrees of kindness.",
+        "A good wife deserves all kinds of love.",
+        "On receiving appreciation and love, a smart wife will reciprocate + a and b.",
+        "Admonish her only if she deserves that + a and b."
+      ],
+      "answer": 2,
+      "slides": [
+        13
+      ]
+    },
+    {
+      "prompt": "\"A virtuous wife is a man's best treasure.\" What does this Hadith mean?",
+      "choices": [
+        "Virtue of a woman is the basis of family integrity.",
+        "Virtue leads to stability and trust + a.",
+        "Virtue leads to insecurity and disgust.",
+        "Virtuous wife is rarely appreciated."
+      ],
+      "answer": 1,
+      "slides": [
+        14
+      ]
+    },
+    {
+      "prompt": "Why does Allah the Almighty command us to be very helpful to the widows and the orphans?",
+      "choices": [
+        "They always need help.",
+        "They are in a disadvantaged condition.",
+        "They might hold inferiority complex + b.",
+        "To make them feel good + all above."
+      ],
+      "answer": 2,
+      "slides": [
+        15
+      ]
+    },
+    {
+      "prompt": "Give us some Hadiths about the place of the widow and the orphan in Islam.",
+      "choices": [
+        "\"Striving for the widows and the disadvantaged:\"",
+        "\"Is like he who strives in the way of Allah\" + a.",
+        "\"Is like a hero going to Heaven\" + a.",
+        "\"Is like a true Muslim, full of faith\" + a."
+      ],
+      "answer": 1,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "prompt": "What if an orphan or widow is ill-treated?",
+      "choices": [
+        "Person will go to Hell.",
+        "It will cost the person demerits.",
+        "Person is non-Muslim.",
+        "Person is crude, non-sensitive and cruel."
+      ],
+      "answer": 1,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "prompt": "How many orphans and widows have you helped?",
+      "choices": [
+        "None so far but I intend to help in the future.",
+        "Few.",
+        "10 to 20.",
+        "25 to 50."
+      ],
+      "answer": 0,
+      "slides": [
+        18
+      ]
+    },
+    {
+      "prompt": "How does Islam teach us to treat women?",
+      "choices": [
+        "In a tender gracious manner.",
+        "In a demanding but respectful way.",
+        "In a loving, tender way, but she is to reciprocate.",
+        "One-sided way of respect + a."
+      ],
+      "answer": 2,
+      "slides": [
+        19
+      ]
+    },
+    {
+      "prompt": "\"The rights of women are sacred.\" What does this Hadith mean?",
+      "choices": [
+        "Islam believes in equal rights.",
+        "Rights of women are taken seriously.",
+        "b + religiously binding.",
+        "b + on condition they do their homework."
+      ],
+      "answer": 2,
+      "slides": [
+        20
+      ]
+    },
+    {
+      "prompt": "What does Islam teach us about debts?",
+      "choices": [
+        "Have the intentions to pay it back.",
+        "Do it in writing.",
+        "a and b above done in court.",
+        "a and b above done privately."
+      ],
+      "answer": 3,
+      "slides": [
+        21
+      ]
+    },
+    {
+      "prompt": "\"To delay paying back a debt is a form of malice.\" What does this Hadith mean?",
+      "choices": [
+        "To return the favor you pay back the debt promptly.",
+        "Paying back debts is binding.",
+        "It is sinful not to pay back debts.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        22
+      ]
+    },
+    {
+      "prompt": "What does Islam recommend about treatment of thieves?",
+      "choices": [
+        "Put them in jail.",
+        "Chop their head off.",
+        "Cut the hands of any thief.",
+        "Cut their hands only if the reasons for their thefts meet strict criteria."
+      ],
+      "answer": 3,
+      "slides": [
+        23
+      ]
+    },
+    {
+      "prompt": "What does the Holy Quran say about thieves?",
+      "choices": [
+        "Stealing is a grave sin.",
+        "As to the thief, male or female, cut off his/her hand.",
+        "b + to be an example.",
+        "Only when they satisfy certain strict criteria + above."
+      ],
+      "answer": 2,
+      "slides": [
+        24
+      ]
+    },
+    {
+      "prompt": "Is stealing a grave sin?",
+      "choices": [
+        "Yes, it is.",
+        "No, it is a mild sin.",
+        "It is not a sin.",
+        "It is a sin only if the thief does not need the item."
+      ],
+      "answer": 0,
+      "slides": [
+        25
+      ]
+    },
+    {
+      "prompt": "Who gets hurt from the act of stealing?",
+      "choices": [
+        "The owner.",
+        "The people who buy the goods.",
+        "Everyone who potentially deals with it.",
+        "Only the thief when caught."
+      ],
+      "answer": 2,
+      "slides": [
+        26
+      ]
+    },
+    {
+      "prompt": "Is stealing against the integrity of the faithful?",
+      "choices": [
+        "It is destructive.",
+        "It is wrong in most circumstances.",
+        "It is sinful.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        27
+      ]
+    },
+    {
+      "prompt": "What does Islam say about honest work?",
+      "choices": [
+        "Urges us to do honest work.",
+        "Only encourages us for that.",
+        "The only way there is to work + b.",
+        "One of the ways to do so."
+      ],
+      "answer": 0,
+      "slides": [
+        28
+      ]
+    },
+    {
+      "prompt": "Is begging good?",
+      "choices": [
+        "Yes if you are a beggar.",
+        "Demeaning to the soul, ills the spirit.",
+        "An abhorrent thing to Islam.",
+        "Society is to provide jobs + b and c."
+      ],
+      "answer": 2,
+      "slides": [
+        29
+      ]
+    },
+    {
+      "prompt": "What is usury?",
+      "choices": [
+        "Using machines in a certain way.",
+        "High taxation.",
+        "High interest rates.",
+        "Charging interest rates for lending."
+      ],
+      "answer": 3,
+      "slides": [
+        30
+      ]
+    },
+    {
+      "prompt": "What does the Holy Quran say about usury?",
+      "choices": [
+        "\"Usury belongs to Satan, so avoid it.\"",
+        "\"Allah will deprive usury of all blessings.\"",
+        "\"Usury belongs to Ahlul Kitab, so avoid it.\"",
+        "b + \"But will increase it for deeds of charity.\""
+      ],
+      "answer": 3,
+      "slides": [
+        31
+      ]
+    },
+    {
+      "prompt": "Why is usury forbidden in Islam?",
+      "choices": [
+        "Increases the burden of the needy.",
+        "Increases class difference of wealth in society.",
+        "Increases greed of lenders.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        32
+      ]
+    },
+    {
+      "prompt": "What is the stand of Islam towards liquor?",
+      "choices": [
+        "Encourages us to get drunk",
+        "Mildly prohibiting it.",
+        "Use it to cook with.",
+        "Complete prohibition."
+      ],
+      "answer": 3,
+      "slides": [
+        33
+      ]
+    },
+    {
+      "prompt": "Why do you think Islam prohibited drinking alcohol?",
+      "choices": [
+        "Source of numerous tragedies.",
+        "Grave danger to health, and finance + a and c.",
+        "A big burden on society, and family.",
+        "Only a and c above."
+      ],
+      "answer": 1,
+      "slides": [
+        34
+      ]
+    },
+    {
+      "prompt": "\"Don't drink liquor, for it is the root of evil.\" What does this Hadith mean?",
+      "choices": [
+        "Liquor can lead to numerous mishaps.",
+        "Liquor can destroy families.",
+        "Liquor can be the source of numerous problems.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        35
+      ]
+    },
+    {
+      "prompt": "How does alcohol hurt our health?",
+      "choices": [
+        "Damages the mental condition, stomach, intestine and bones.",
+        "Damages the liver severely + c",
+        "Damage the brain tissue.",
+        "a and c above."
+      ],
+      "answer": 1,
+      "slides": [
+        36
+      ]
+    },
+    {
+      "prompt": "How does alcohol hurt our finances?",
+      "choices": [
+        "It cost a lot of money.",
+        "Often it leads to missing work.",
+        "a and b + money missed can be used for family.",
+        "a and b + gives false security."
+      ],
+      "answer": 2,
+      "slides": [
+        37
+      ]
+    },
+    {
+      "prompt": "What is an alcohol dependent person?",
+      "choices": [
+        "Someone who cannot be without alcohol.",
+        "Someone who depends on alcohol when in distress.",
+        "Someone who has to drink when preparing for a fight.",
+        "Someone who likes the taste but hates the smell of alcohol."
+      ],
+      "answer": 0,
+      "slides": [
+        38
+      ]
+    },
+    {
+      "prompt": "What does Islam say about marriage?",
+      "choices": [
+        "Encourages marriage.",
+        "Live a fruitful happy life + a.",
+        "Live fighting each other + a.",
+        "Live secluded life + a."
+      ],
+      "answer": 1,
+      "slides": [
+        39
+      ]
+    },
+    {
+      "prompt": "\"The most valuable thing in the world is a virtuous woman.\" What does this Hadith mean?",
+      "choices": [
+        "A virtuous woman will practice Islam to the fullest.",
+        "Will be best for the family + a.",
+        "Will be active in her career + a.",
+        "Will be active in government + a."
+      ],
+      "answer": 1,
+      "slides": [
+        40
+      ]
+    },
+    {
+      "prompt": "Give us some Hadiths about married life.",
+      "choices": [
+        "\"Give your wife good council.\"",
+        "\"The best of you are those who behave best to their wives.\"",
+        "\"Wives should bow in obedience to their husbands.\"",
+        "a and b above."
+      ],
+      "answer": 3,
+      "slides": [
+        41
+      ]
+    },
+    {
+      "prompt": "Why should a husband and wife be devoted to each other?",
+      "choices": [
+        "It is so nicely selfish.",
+        "It leads to the best relationship.",
+        "It is best for the children at first.",
+        "a and b above."
+      ],
+      "answer": 1,
+      "slides": [
+        42
+      ]
+    },
+    {
+      "prompt": "What does Islam say about adultery?",
+      "choices": [
+        "It is a grave sin, therefore allowed a few times.",
+        "a above but allowed before marriage .",
+        "a above but not allowed at all.",
+        "Can be done and Allah will forgive any time."
+      ],
+      "answer": 2,
+      "slides": [
+        43
+      ]
+    },
+    {
+      "prompt": "How does the Holy Quran treat those who commit adultery?",
+      "choices": [
+        "Stoning, if adultery is proven beyond a doubt.",
+        "Cutting their hands off.",
+        "A smile and a bow.",
+        "Stoning once suspicion is aroused."
+      ],
+      "answer": 0,
+      "slides": [
+        44
+      ]
+    },
+    {
+      "prompt": "What commands does the Holy Quran give us for man/woman relationship?",
+      "choices": [
+        "Enjoyment of each other through marriage.",
+        "Amiable decent relationship.",
+        "Respect of person rights through intense negotiations.",
+        "Respect of personal rights + and b."
+      ],
+      "answer": 3,
+      "slides": [
+        45
+      ]
+    },
+    {
+      "prompt": "Does Islam emphasize preventive measures?",
+      "choices": [
+        "Yes, and it is very good.",
+        "No, it does not have to.",
+        "Only occasionally.",
+        "In emergency situations."
+      ],
+      "answer": 0,
+      "slides": [
+        46
+      ]
+    },
+    {
+      "prompt": "How does Islam treat divorce?",
+      "choices": [
+        "Be free to divorce.",
+        "The right to divorce is acknowledged.",
+        "b + divorce is better if avoided.",
+        "a + divorce is better if practiced."
+      ],
+      "answer": 2,
+      "slides": [
+        47
+      ]
+    },
+    {
+      "prompt": "Give us some examples of Hadith about divorce?",
+      "choices": [
+        "\"Divorce is lawful in the eyes of Allah.",
+        "\"The most detestable of all lawful things is divorce.\"",
+        "\"No divorce in Islam is ever allowed.\"",
+        "\"Only men have the right to divorce.\""
+      ],
+      "answer": 1,
+      "slides": [
+        48
+      ]
+    },
+    {
+      "prompt": "Does Islam keep the rights of the divorcees well?",
+      "choices": [
+        "Yes, in full equity.",
+        "Islam favors men.",
+        "Islam favors women at the expense of men.",
+        "Yes, but there is discrepancy."
+      ],
+      "answer": 0,
+      "slides": [
+        49
+      ]
+    },
+    {
+      "prompt": "What does Islam say about murder?",
+      "choices": [
+        "\"Killing a human being is like killing all humanity.\"",
+        "\"Killing is lawful in just cause + a.\"",
+        "Killing is the gravest sin of all.",
+        "Killing is rewarded with damnation + c."
+      ],
+      "answer": 1,
+      "slides": [
+        50
+      ]
+    },
+    {
+      "prompt": "How are we to treat the murderer if proven guilty?",
+      "choices": [
+        "Punishment for murder is death.",
+        "Punishment for murder is life imprisonment.",
+        "a + b.",
+        "The punishment is careful Psychiatric observation + c."
+      ],
+      "answer": 0,
+      "slides": [
+        51
+      ]
+    }
+  ]
+}

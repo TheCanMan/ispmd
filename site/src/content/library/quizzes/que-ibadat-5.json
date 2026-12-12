@@ -1,0 +1,814 @@
+{
+  "id": "que-ibadat-5",
+  "title": "Questions, Ibadat, Part #5",
+  "deck": "que-ibadat-5",
+  "sourceUrl": "https://islamicbooks.info/QUE-Ibadat-5.pps",
+  "questions": [
+    {
+      "prompt": "Is Zakat our religious duty or moral duty, or both?",
+      "choices": [
+        "Of course, it is religious.",
+        "It is purely moral.",
+        "It is religious as well as moral.",
+        "It is partly religious and partly moral."
+      ],
+      "answer": 2,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "When you give the Zakat, is it a favor to the poor or an honor to give?",
+      "choices": [
+        "Religious favor.",
+        "Religious honor.",
+        "Both a and b.",
+        "Religious duty."
+      ],
+      "answer": 3,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "Is Zakat a must?",
+      "choices": [
+        "Yes, always for the qualified.",
+        "Yes, always for everyone.",
+        "For some.",
+        "For only the rich."
+      ],
+      "answer": 0,
+      "slides": [
+        4
+      ]
+    },
+    {
+      "prompt": "Do you have to pay the Zakat every year?",
+      "choices": [
+        "Yes, of course.",
+        "Yes but only when you want to.",
+        "Only when you have money to throw away.",
+        "Yes, if you qualify."
+      ],
+      "answer": 3,
+      "slides": [
+        5
+      ]
+    },
+    {
+      "prompt": "How much do you pay for the Zakat?",
+      "choices": [
+        "2.5% of the yearly left over income.",
+        "5%.",
+        "10%.",
+        "15%."
+      ],
+      "answer": 0,
+      "slides": [
+        6
+      ]
+    },
+    {
+      "prompt": "What does the Zakat teach us?",
+      "choices": [
+        "To help one another.",
+        "Purify our wealth.",
+        "Obedience to Allah.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        7
+      ]
+    },
+    {
+      "prompt": "Name three qualifying receivers of the Zakat fund?",
+      "choices": [
+        "The poor, destitute, and for the cause of Allah.",
+        "The kuffar.",
+        "The munafiqeen.",
+        "The poor as well as the middle class."
+      ],
+      "answer": 0,
+      "slides": [
+        8
+      ]
+    },
+    {
+      "prompt": "What is meant when some of the Zakat fund goes \"for the cause of Allah\"?",
+      "choices": [
+        "To support Religious works.",
+        "To spread Islamic publications.",
+        "To support Islamic projects.",
+        "All above + all works to benefit Islam."
+      ],
+      "answer": 3,
+      "slides": [
+        9
+      ]
+    },
+    {
+      "prompt": "Are there many destitute people who need the Zakat fund?",
+      "choices": [
+        "Yes, quite a few.",
+        "No, hardly any.",
+        "Just a few.",
+        "So many."
+      ],
+      "answer": 0,
+      "slides": [
+        10
+      ]
+    },
+    {
+      "prompt": "Can you help in other ways other than giving Zakat?",
+      "choices": [
+        "Sadaqah.",
+        "Khums.",
+        "a and b above.",
+        "None of the above."
+      ],
+      "answer": 2,
+      "slides": [
+        11
+      ]
+    },
+    {
+      "prompt": "Being charitable is very good. How can you be charitable in the school?",
+      "choices": [
+        "By being helpful to others.",
+        "By teaching.",
+        "By learning well.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        12
+      ]
+    },
+    {
+      "prompt": "Give us some examples of charitable acts.",
+      "choices": [
+        "Kindness, courtesy, help, goodness of character.",
+        "Helping Dad and Mom.",
+        "Helping the sick + a and b.",
+        "Helping myself, + a and b."
+      ],
+      "answer": 2,
+      "slides": [
+        13
+      ]
+    },
+    {
+      "prompt": "Is it better to keep your good acts from being advertised?",
+      "choices": [
+        "Yes, since we want to please Allah.",
+        "No, since we want to put the credit where it belongs.",
+        "Yes, every once in a while.",
+        "Half and half."
+      ],
+      "answer": 0,
+      "slides": [
+        14
+      ]
+    },
+    {
+      "prompt": "What is the fourth pillar of Ibadat?",
+      "choices": [
+        "Haj, of course.",
+        "Salat, of course.",
+        "Saum, of course.",
+        "Khums, of course."
+      ],
+      "answer": 0,
+      "slides": [
+        15
+      ]
+    },
+    {
+      "prompt": "Is Haj an obligation on every Muslim capable?",
+      "choices": [
+        "No.",
+        "Yes, of course it is.",
+        "Nice option.",
+        "Occasionally."
+      ],
+      "answer": 1,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "prompt": "Is Haj done at certain times of the year?",
+      "choices": [
+        "Dhul-Qi'da.",
+        "Dhul-Hijjah.",
+        "Muharram.",
+        "Sha'ban."
+      ],
+      "answer": 1,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "prompt": "Mecca is the holy city of Islam. Where is it located?",
+      "choices": [
+        "Next to Jerusalem.",
+        "Next to Medina, in Iraq.",
+        "Close to Medina in Arabia.",
+        "In western part of Arabia."
+      ],
+      "answer": 2,
+      "slides": [
+        18
+      ]
+    },
+    {
+      "prompt": "If a person cannot afford to go to Mecca, is he or she still supposed to go to Haj?",
+      "choices": [
+        "No, of course not.",
+        "Yes, but of course he or she should try.",
+        "No, since Islam is the religion of mercy.",
+        "No, as long as he or she cannot afford it."
+      ],
+      "answer": 3,
+      "slides": [
+        19
+      ]
+    },
+    {
+      "prompt": "If a person is too old or very sick, is he or she obliged to do Haj?",
+      "choices": [
+        "Yes.",
+        "No, there is no obligation.",
+        "Maybe.",
+        "If he wants to."
+      ],
+      "answer": 1,
+      "slides": [
+        20
+      ]
+    },
+    {
+      "prompt": "If a person's life is endangered, is he still obliged to do the Haj?",
+      "choices": [
+        "Yes, of course.",
+        "No, he or she is excused.",
+        "Maybe, maybe not.",
+        "Even if the danger is mild, Haj shouldn't be done."
+      ],
+      "answer": 1,
+      "slides": [
+        21
+      ]
+    },
+    {
+      "prompt": "How many times do we have to do the Haj during our life time?",
+      "choices": [
+        "At least once.",
+        "Only once.",
+        "Two times.",
+        "Three or more times."
+      ],
+      "answer": 0,
+      "slides": [
+        22
+      ]
+    },
+    {
+      "prompt": "Which month do we go for Haj?",
+      "choices": [
+        "Dhul-Hijjah.",
+        "Dhul-Qi'da.",
+        "Muharram.",
+        "Ramadhan."
+      ],
+      "answer": 0,
+      "slides": [
+        23
+      ]
+    },
+    {
+      "prompt": "How many people usually go to Haj every year?",
+      "choices": [
+        "Millions in this day and age.",
+        "Thousands.",
+        "Hundreds of thousands.",
+        "Tens of thousands."
+      ],
+      "answer": 0,
+      "slides": [
+        24
+      ]
+    },
+    {
+      "prompt": "Where do people doing the Haj come from?",
+      "choices": [
+        "Every country in the world.",
+        "Most countries in the world.",
+        "Some countries only.",
+        "Usually some Middle Eastern countries."
+      ],
+      "answer": 1,
+      "slides": [
+        25
+      ]
+    },
+    {
+      "prompt": "Of what nationalities the people who go for Haj are?",
+      "choices": [
+        "Most nationalities of the world.",
+        "All nationalities of the world.",
+        "Arabians and some local countries.",
+        "Americans, Russians, and Middle Easterners."
+      ],
+      "answer": 0,
+      "slides": [
+        26
+      ]
+    },
+    {
+      "prompt": "What kind of people go to the Haj?",
+      "choices": [
+        "True believers in Islam.",
+        "True, as well as lukewarm Muslims.",
+        "Any Muslim who intends to do so.",
+        "Muslims as well as people of other faiths."
+      ],
+      "answer": 2,
+      "slides": [
+        27
+      ]
+    },
+    {
+      "prompt": "Do you see all kinds of people during Haj, be they black, white, or other colors?",
+      "choices": [
+        "Yes, we see all colors.",
+        "No, only one color.",
+        "Sometimes three colors.",
+        "Mostly blacks and whites."
+      ],
+      "answer": 0,
+      "slides": [
+        28
+      ]
+    },
+    {
+      "prompt": "Is it only the rich who go to do Haj?",
+      "choices": [
+        "No.",
+        "Yes, who else can afford it.",
+        "All people who can afford it.",
+        "Middle class."
+      ],
+      "answer": 2,
+      "slides": [
+        29
+      ]
+    },
+    {
+      "prompt": "How do people dress while doing the Haj?",
+      "choices": [
+        "All the same, plain manner.",
+        "Dress up in a fancy way for the occasion.",
+        "In shorts, since it is hot over there.",
+        "Very formal."
+      ],
+      "answer": 0,
+      "slides": [
+        30
+      ]
+    },
+    {
+      "prompt": "What do we learn from the Haj?",
+      "choices": [
+        "See Allah's glorious commands applied.",
+        "Feel brotherhood of man.",
+        "Experience true human equality.",
+        "all the above and more."
+      ],
+      "answer": 3,
+      "slides": [
+        31
+      ]
+    },
+    {
+      "prompt": "What is the brotherhood of man?",
+      "choices": [
+        "Feeling love and cooperation.",
+        "Community of Mu'mins (believers) in unity.",
+        "Good feelings through the love of Allah.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        32
+      ]
+    },
+    {
+      "prompt": "How do we learn a sense of equality during the Haj?",
+      "choices": [
+        "Because we dress alike + b and c.",
+        "In obedience to Allah, we practice the same rituals.",
+        "We feel awe and humility at the same time.",
+        "By signing official papers in Mecca, + all above."
+      ],
+      "answer": 0,
+      "slides": [
+        33
+      ]
+    },
+    {
+      "prompt": "Will your heart awaken to the spiritual call during the Haj?",
+      "choices": [
+        "Yes, very much so.",
+        "No, not as expected.",
+        "Some, but not that much.",
+        "a and c above."
+      ],
+      "answer": 3,
+      "slides": [
+        34
+      ]
+    },
+    {
+      "prompt": "Which is the biggest international meeting in one place on earth that takes place every year?",
+      "choices": [
+        "Pilgrimage in India.",
+        "Christmas in Jerusalem.",
+        "Haj in Mecca.",
+        "Conventions in Hawaii."
+      ],
+      "answer": 2,
+      "slides": [
+        35
+      ]
+    },
+    {
+      "prompt": "What do you sacrifice when you go to the Haj?",
+      "choices": [
+        "We leave family behind.",
+        "We leave business behind + a.",
+        "We put so much effort to go for the occasion.",
+        "All the above + the physical difficulties."
+      ],
+      "answer": 3,
+      "slides": [
+        36
+      ]
+    },
+    {
+      "prompt": "Other than the many advantages, do you feel closer to Prophet Muhammad and the Companions when you are doing the Haj?",
+      "choices": [
+        "Yes, very much so.",
+        "Yes, if I know the Islamic history well.",
+        "Yes, by simply being there.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        37
+      ]
+    },
+    {
+      "prompt": "What is Ihram?",
+      "choices": [
+        "A special day of fasting.",
+        "During Haj, a condition you enter into.",
+        "b above + you be the purest in conduct.",
+        "A Holy Book."
+      ],
+      "answer": 2,
+      "slides": [
+        38
+      ]
+    },
+    {
+      "prompt": "Why can you not even kill an insect during the state of Ihram?",
+      "choices": [
+        "You are in the purest of conduct.",
+        "Allah (swt) wanted it that way + a and c.",
+        "Muhammad (pbuh) also explained it that way.",
+        "It is inhuman to kill + a."
+      ],
+      "answer": 1,
+      "slides": [
+        39
+      ]
+    },
+    {
+      "prompt": "What is Tawaf?",
+      "choices": [
+        "Going around Ka'ba seven times during Haj.",
+        "a above but five times.",
+        "a above but three times.",
+        "Be by the Ka'ba."
+      ],
+      "answer": 0,
+      "slides": [
+        40
+      ]
+    },
+    {
+      "prompt": "What is Sa’iy?",
+      "choices": [
+        "Going between Safa and Marwa during Haj.",
+        "Going to Mecca.",
+        "Going around the Ka'ba seven times.",
+        "Visiting Safa and Marwa."
+      ],
+      "answer": 0,
+      "slides": [
+        41
+      ]
+    },
+    {
+      "prompt": "During Haj we sacrifice an animal. Why do we do that?",
+      "choices": [
+        "Symbolically, of Prophet Ibrahim's experience.",
+        "To feed the poor.",
+        "Part of the Haj rituals.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        42
+      ]
+    },
+    {
+      "prompt": "If Sa’iy is going between Safa and Marwa, how do we do it?",
+      "choices": [
+        "Run seven times.",
+        "Walk seven times.",
+        "Jog seven times.",
+        "Stroll seven times."
+      ],
+      "answer": 2,
+      "slides": [
+        43
+      ]
+    },
+    {
+      "prompt": "How long does the trip take to do the Haj?",
+      "choices": [
+        "About two weeks.",
+        "One month.",
+        "One week.",
+        "Five days."
+      ],
+      "answer": 0,
+      "slides": [
+        44
+      ]
+    },
+    {
+      "prompt": "What is Omrah?",
+      "choices": [
+        "Doing a mini Haj.",
+        "Doing Haj not at the designated time.",
+        "Doing the second Haj.",
+        "A companion of the Prophet (pbuh)."
+      ],
+      "answer": 1,
+      "slides": [
+        45
+      ]
+    },
+    {
+      "prompt": "What will people call a person who has done the Haj?",
+      "choices": [
+        "Honorable.",
+        "Hajji for a man, Hijjiya for a woman.",
+        "His excellency.",
+        "Esquire."
+      ],
+      "answer": 1,
+      "slides": [
+        46
+      ]
+    },
+    {
+      "prompt": "What is meant by Propagating the Virtue in Islam?",
+      "choices": [
+        "Encourage what is fit.",
+        "Encourage what is Islamicly good.",
+        "Encourage the decent and proper.",
+        "Encourage Islamic ethics + b and c."
+      ],
+      "answer": 3,
+      "slides": [
+        47
+      ]
+    },
+    {
+      "prompt": "Is Propagating the Virtue a fundamental duty on every Muslim?",
+      "choices": [
+        "Usually.",
+        "Yes, it certainly is.",
+        "Not so.",
+        "Maybe."
+      ],
+      "answer": 1,
+      "slides": [
+        48
+      ]
+    },
+    {
+      "prompt": "How will you try your best to be good?",
+      "choices": [
+        "Help others to do what Islam teaches.",
+        "Show others by actions what Islam teaches.",
+        "Hold to good actions all the time.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        49
+      ]
+    },
+    {
+      "prompt": "Will the family benefit from propagating virtue?",
+      "choices": [
+        "Yes it may.",
+        "Occasionally it will.",
+        "Mostly it will.",
+        "Always it will."
+      ],
+      "answer": 3,
+      "slides": [
+        50
+      ]
+    },
+    {
+      "prompt": "Will the whole community benefit from Encouraging the Good?",
+      "choices": [
+        "Of course it will.",
+        "Not necessarily.",
+        "It may.",
+        "At times."
+      ],
+      "answer": 0,
+      "slides": [
+        51
+      ]
+    },
+    {
+      "prompt": "If being kind, dependable, loving, and helpful are examples of good deeds, what other examples can you give?",
+      "choices": [
+        "Understanding and forgiving.",
+        "An eye for an eye.",
+        "Helping others in times of need.",
+        "a and c + assisting the sick."
+      ],
+      "answer": 3,
+      "slides": [
+        52
+      ]
+    },
+    {
+      "prompt": "Does work for Islam form a kind of good deeds?",
+      "choices": [
+        "It may be so.",
+        "It is the best kind.",
+        "It is one of the best kinds.",
+        "It is the only kind."
+      ],
+      "answer": 1,
+      "slides": [
+        53
+      ]
+    },
+    {
+      "prompt": "Is learning about Islam a form of good deed?",
+      "choices": [
+        "Yes and no.",
+        "Certainly, it teaches us about good deeds.",
+        "Islam teaches only worship.",
+        "Maybe."
+      ],
+      "answer": 1,
+      "slides": [
+        54
+      ]
+    },
+    {
+      "prompt": "Is explaining about Islam to your friends a form of good deeds?",
+      "choices": [
+        "Yes, but it is hard to do.",
+        "No.",
+        "Yes for sure.",
+        "Maybe."
+      ],
+      "answer": 2,
+      "slides": [
+        55
+      ]
+    },
+    {
+      "prompt": "When Islam is attacked by some people who are ignorant about it, and if you correct them, have you done a good deed then?",
+      "choices": [
+        "No.",
+        "Yes, to some extent.",
+        "Yes, it is one of the best deeds.",
+        "Maybe."
+      ],
+      "answer": 2,
+      "slides": [
+        56
+      ]
+    },
+    {
+      "prompt": "Being good and doing good deeds is a form of worship (Ibadah), how important is this form of worship?",
+      "choices": [
+        "Very important.",
+        "Probably the most important.",
+        "Not important.",
+        "Important."
+      ],
+      "answer": 1,
+      "slides": [
+        57
+      ]
+    },
+    {
+      "prompt": "What do we mean by prohibiting evil?",
+      "choices": [
+        "Preventing evil doing.",
+        "Discouraging trouble making.",
+        "Prohibiting bad things.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        58
+      ]
+    },
+    {
+      "prompt": "Why should we discourage vice?",
+      "choices": [
+        "It is religious duty.",
+        "Evil is very bad.",
+        "Vice can destroy.",
+        "all the above."
+      ],
+      "answer": 3,
+      "slides": [
+        59
+      ]
+    },
+    {
+      "prompt": "Is cheating, being cruel, hurting others a form of evil?",
+      "choices": [
+        "Yes, they probably are.",
+        "No.",
+        "Maybe.",
+        "Yes they are."
+      ],
+      "answer": 3,
+      "slides": [
+        60
+      ]
+    },
+    {
+      "prompt": "Is lying and being tricky a form of evil?",
+      "choices": [
+        "Yes they probably are.",
+        "No.",
+        "Maybe.",
+        "Yes they are."
+      ],
+      "answer": 3,
+      "slides": [
+        61
+      ]
+    },
+    {
+      "prompt": "Is being destructive a form of evil?",
+      "choices": [
+        "Destruction leads to losses. It is evil.",
+        "It often is evil.",
+        "It may become evil.",
+        "No."
+      ],
+      "answer": 1,
+      "slides": [
+        62
+      ]
+    },
+    {
+      "prompt": "Is discouraging evil an important religious duty?",
+      "choices": [
+        "Yes very important.",
+        "Not so.",
+        "So so.",
+        "Maybe."
+      ],
+      "answer": 0,
+      "slides": [
+        63
+      ]
+    }
+  ]
+}
