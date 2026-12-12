@@ -26,6 +26,7 @@
 import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
 import { writeFileSync } from 'node:fs';
+import { librarySample } from './library-sample.mjs';
 
 const PORT = process.env.PORT ?? '4500';
 const WIDTH = 1440;
@@ -36,6 +37,9 @@ const LIGHT = 0.70;
 const PAGES = [
   '/', '/our-story', '/program', '/calendar', '/enroll', '/faqs', '/give', '/contact', '/404',
 ];
+
+/* LIBRARY.md, Gate: a sample of library pages joins the measurement. */
+PAGES.push(...librarySample());
 
 /*
  * The 404 route has to be RESOLVED, not assumed.

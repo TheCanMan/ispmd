@@ -1,0 +1,108 @@
+---
+/**
+ * The contents of one section, built from its h2 and h3 headings.
+ *
+ * Rendered twice from the same list: as a sticky rail from 1024px, and as
+ * a <details> fold above the text below that. Only one is displayed at a
+ * time (library.css), and the fold is a native disclosure, so the contents
+ * work before any script runs. The script that follows only marks the
+ * heading currently in view.
+ */
+import type { MarkdownHeading } from 'astro';
+import Icon from '../Icon.astro';
+import { libraryCopy as c } from '../../data/library';
+
+interface Props {
+  headings: MarkdownHeading[];
+  lang?: 'en' | 'ar';
+}
+
+const { headings, lang = 'en' } = Astro.props;
+const items = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const rtl = lang === 'ar';
+---
+
+{
+  items.length > 0 && (
+    <>
+      <nav class="lib-contents lib-contents--rail" aria-label={c.contents} data-contents data-pagefind-ignore>
+        <p class="t-label">{c.contents}</p>
+        <ol class="lib-contents__list">
+          {items.map((h) => (
+            <li data-depth={h.depth}>
+              <a href={`#${h.slug}`} lang={rtl ? 'ar' : undefined} dir={rtl ? 'rtl' : undefined}>{h.text}</a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+
+      <details class="lib-contents lib-contents__fold" data-contents data-pagefind-ignore>
+        <summary class="t-ui">
+          <span>{c.onThisPage}</span>
+          <Icon name="arrow-down" />
+        </summary>
+        <ol class="lib-contents__list">
+          {items.map((h) => (
+            <li data-depth={h.depth}>
+              <a href={`#${h.slug}`} lang={rtl ? 'ar' : undefined} dir={rtl ? 'rtl' : undefined}>{h.text}</a>
+            </li>
+          ))}
+        </ol>
+      </details>
+    </>
+  )
+}
+
+<script>
+  /**
+   * Marks the heading nearest the top of the viewport as current in every
+   * contents list on the page. Progressive: the lists are complete links
+   * without this.
+   */
+  const lists = document.querySelectorAll<HTMLElement>('[data-contents]');
+  if (lists.length) {
+    const links = new Map<string, HTMLAnchorElement[]>();
+    for (const list of lists) {
+      for (const a of list.querySelectorAll<HTMLAnchorElement>('a[href^="#"]')) {
+        const id = decodeURIComponent(a.getAttribute('href')!.slice(1));
+        links.set(id, [...(links.get(id) ?? []), a]);
+      }
+    }
+
+    const headings = [...links.keys()]
+      .map((id) => document.getElementById(id))
+      .filter((el): el is HTMLElement => !!el);
+
+    const setCurrent = (id: string | null) => {
+      for (const [key, anchors] of links) {
+        for (const a of anchors) {
+          if (key === id) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        }
+      }
+    };
+
+    const update = () => {
+      const line = 120;   /* just under the fixed header */
+      let current: HTMLElement | null = null;
+      for (const h of headings) {
+        if (h.getBoundingClientRect().top <= line) current = h;
+        else break;
+      }
+      setCurrent(current?.id ?? null);
+    };
+
+    /* A rail taller than the space under the header cannot pin (library.css). */
+    const rail = document.querySelector<HTMLElement>('.lib-reader__rail');
+    const fit = () => {
+      if (!rail) return;
+      const room = window.innerHeight - 76 - 48;
+      rail.classList.toggle('is-long', rail.scrollHeight > room);
+    };
+
+    fit();
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', () => { fit(); update(); });
+  }
+</script>

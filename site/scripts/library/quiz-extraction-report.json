@@ -1,0 +1,866 @@
+{
+  "generatedAt": "2026-12-12T00:53:14.218Z",
+  "totals": {
+    "candidateSlides": 1845,
+    "included": 1760,
+    "agreements": 1760,
+    "disagreements": 0,
+    "excluded": 85
+  },
+  "decks": {
+    "que-iman-3": {
+      "id": "que-iman-3",
+      "title": "Questions, Iman, Part #3",
+      "candidateSlides": 41,
+      "included": 40,
+      "excluded": [
+        {
+          "slideNumber": 42,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 40,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-iman-2": {
+      "id": "que-iman-2",
+      "title": "Questions, Iman, Part #2",
+      "candidateSlides": 41,
+      "included": 40,
+      "excluded": [
+        {
+          "slideNumber": 42,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 40,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-iman-1": {
+      "id": "que-iman-1",
+      "title": "Questions, Iman, Part #1",
+      "candidateSlides": 41,
+      "included": 40,
+      "excluded": [
+        {
+          "slideNumber": 42,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 40,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-iman-5": {
+      "id": "que-iman-5",
+      "title": "Questions, Iman, Part #5",
+      "candidateSlides": 31,
+      "included": 30,
+      "excluded": [
+        {
+          "slideNumber": 32,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 30,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammad-one-1": {
+      "id": "que-muhammad-one-1",
+      "title": "Questions, Muhammad, Part #1",
+      "candidateSlides": 41,
+      "included": 40,
+      "excluded": [
+        {
+          "slideNumber": 42,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 40,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-iman-4": {
+      "id": "que-iman-4",
+      "title": "Questions, Iman, Part #4",
+      "candidateSlides": 40,
+      "included": 39,
+      "excluded": [
+        {
+          "slideNumber": 41,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 39,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammad-one-2": {
+      "id": "que-muhammad-one-2",
+      "title": "Questions, Muhammad, Part #2",
+      "candidateSlides": 42,
+      "included": 40,
+      "excluded": [
+        {
+          "slideNumber": 3,
+          "prompt": "How much participation in Fujjar War did Muhammad (pbuh) have? What did he do?",
+          "reason": "pptx: could not find a matching choices shape for verification"
+        },
+        {
+          "slideNumber": 43,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 40,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammad-one-4": {
+      "id": "que-muhammad-one-4",
+      "title": "Questions, Muhammad, Part #4",
+      "candidateSlides": 41,
+      "included": 19,
+      "excluded": [
+        {
+          "slideNumber": 2,
+          "prompt": "How did the disbelievers approach Abu Talib to influence and stop Muhammad (pbuh) from ridiculing their gods (idols)?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 3,
+          "prompt": "When the disbelievers offered to make Muhammad a king or anything he wished, what was his answer to Abu Talib?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 5,
+          "prompt": "After five years of persecution and inhumane treatment of the Muslims, two groups of Muslims decided to take a daring journey. Where did they go?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 6,
+          "prompt": "How was the treatment of Bilal?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 7,
+          "prompt": "Why did the disbelievers take advantage of Bilal?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 8,
+          "prompt": "Who finally bought Bilal from slavery and set him free?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 9,
+          "prompt": "Yasir and his wife, Sumieya, were repeatedly tortured by Abu Jahl until they lost their lives in a most cruel way. How was that?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 10,
+          "prompt": "How much abuse did Muhammad (pbuh) himself receive from the pagans in Mecca?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 11,
+          "prompt": "How did Hamza, the uncle of the Prophet (pbuh) convert to Islam?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 12,
+          "prompt": "Who is Hamza?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 13,
+          "prompt": "In dealing with Muhammad (pbuh), did pagan Quraish try diplomacy?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 14,
+          "prompt": "What did the Meccan disbelievers try to do to the Muslims in Abyssinia?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 15,
+          "prompt": "How did the king of Abyssinia react to the delegation of pagan Quraish?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 16,
+          "prompt": "What is the name of the king of Abyssinia?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 17,
+          "prompt": "How did Omar convert to Islam?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 18,
+          "prompt": "What did Omar discover in the house of his sister?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 19,
+          "prompt": "Being as angry as could be, Omar went with the intention to kill Muhammad (pbuh). What made Omar dramatically change his mind and become Muslim instead?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 20,
+          "prompt": "How did the Muslims receive the conversion of Omar to Islam?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 21,
+          "prompt": "The cruelest period for persecution of the Muslims was when the pagans of Quraish tried to boycott the clan of Benu Hashim. What happened?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 22,
+          "prompt": "For how long did the boycott of Muhammad (pbuh) and Benu Hashim last?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 23,
+          "prompt": "What happened during the boycott of Muhammad (pbuh) and Benu Hashim?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 42,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 19,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammad-one-3": {
+      "id": "que-muhammad-one-3",
+      "title": "Questions, Muhammad, Part #3",
+      "candidateSlides": 43,
+      "included": 42,
+      "excluded": [
+        {
+          "slideNumber": 44,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 42,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammad-one-5": {
+      "id": "que-muhammad-one-5",
+      "title": "Questions, Muhammad, Part #5",
+      "candidateSlides": 23,
+      "included": 22,
+      "excluded": [
+        {
+          "slideNumber": 24,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 22,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-khulafaa-abu-bakr": {
+      "id": "que-khulafaa-abu-bakr",
+      "title": "Questions, Khulafaa, Abu Bakr (r)",
+      "candidateSlides": 73,
+      "included": 72,
+      "excluded": [
+        {
+          "slideNumber": 74,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 72,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-khulafaa-omar": {
+      "id": "que-khulafaa-omar",
+      "title": "Questions, Khulafaa, Omar (r)",
+      "candidateSlides": 69,
+      "included": 68,
+      "excluded": [
+        {
+          "slideNumber": 70,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 68,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-khulafaa-uthman": {
+      "id": "que-khulafaa-uthman",
+      "title": "Questions, Khulafaa, Uthman (r)",
+      "candidateSlides": 63,
+      "included": 62,
+      "excluded": [
+        {
+          "slideNumber": 64,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 62,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammads-teaching-by-ahlul-bayt-part-1": {
+      "id": "que-muhammads-teaching-by-ahlul-bayt-part-1",
+      "title": "Muhammad's Teaching by Ahlul Bayt, #1",
+      "candidateSlides": 50,
+      "included": 48,
+      "excluded": [
+        {
+          "slideNumber": 50,
+          "prompt": "What is meant by predestination?",
+          "reason": "pptx: could not find a matching choices shape for verification"
+        },
+        {
+          "slideNumber": 51,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 48,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-khulafaa-ali": {
+      "id": "que-khulafaa-ali",
+      "title": "Questions, Khulafaa, Ali (a.s.)",
+      "candidateSlides": 63,
+      "included": 59,
+      "excluded": [
+        {
+          "slideNumber": 47,
+          "prompt": "How many men got killed during Siffin battle?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 59,
+          "prompt": "What kind of leader was Ali (a.s.)?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 63,
+          "prompt": "Did the authentic Khilaafah die when Mu'awiya took the rule of the Islamic nation?",
+          "reason": "pptx: could not find a matching choices shape for verification"
+        },
+        {
+          "slideNumber": 64,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 59,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammads-teaching-by-ahlul-bayt-part-2": {
+      "id": "que-muhammads-teaching-by-ahlul-bayt-part-2",
+      "title": "Muhammad's Teaching by Ahlul Bayt, #2",
+      "candidateSlides": 49,
+      "included": 48,
+      "excluded": [
+        {
+          "slideNumber": 50,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 48,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammads-teaching-by-ahlul-bayt-part-4": {
+      "id": "que-muhammads-teaching-by-ahlul-bayt-part-4",
+      "title": "Muhammad's Teaching by Ahlul Bayt, #4",
+      "candidateSlides": 52,
+      "included": 51,
+      "excluded": [
+        {
+          "slideNumber": 53,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 51,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammads-teaching-by-ahlul-bayt-part-3": {
+      "id": "que-muhammads-teaching-by-ahlul-bayt-part-3",
+      "title": "Muhammad's Teaching by Ahlul Bayt, #3",
+      "candidateSlides": 58,
+      "included": 57,
+      "excluded": [
+        {
+          "slideNumber": 59,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 57,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammads-teaching-by-ahlul-bayt-part-6-10": {
+      "id": "que-muhammads-teaching-by-ahlul-bayt-part-6-10",
+      "title": "Muhammad's Teaching by Ahlul Bayt, #5",
+      "candidateSlides": 52,
+      "included": 51,
+      "excluded": [
+        {
+          "slideNumber": 53,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 51,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ibadat-2": {
+      "id": "que-ibadat-2",
+      "title": "Questions, Ibadat, Part #2",
+      "candidateSlides": 40,
+      "included": 38,
+      "excluded": [
+        {
+          "slideNumber": 40,
+          "prompt": "Can you compensate for a missed Salat?",
+          "reason": "pptx: could not find a matching choices shape for verification"
+        },
+        {
+          "slideNumber": 41,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 38,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ibadat-1": {
+      "id": "que-ibadat-1",
+      "title": "Questions, Ibadat, Part #1",
+      "candidateSlides": 40,
+      "included": 39,
+      "excluded": [
+        {
+          "slideNumber": 41,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 39,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ibadat-3": {
+      "id": "que-ibadat-3",
+      "title": "Questions, Ibadat, Part #3",
+      "candidateSlides": 41,
+      "included": 40,
+      "excluded": [
+        {
+          "slideNumber": 42,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 40,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ibadat-4": {
+      "id": "que-ibadat-4",
+      "title": "Questions, Ibadat, Part #4",
+      "candidateSlides": 40,
+      "included": 38,
+      "excluded": [
+        {
+          "slideNumber": 10,
+          "prompt": "that help us be better Muslims later on?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 42,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 38,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ibadat-5": {
+      "id": "que-ibadat-5",
+      "title": "Questions, Ibadat, Part #5",
+      "candidateSlides": 63,
+      "included": 62,
+      "excluded": [
+        {
+          "slideNumber": 64,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 62,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammad-two-2": {
+      "id": "que-muhammad-two-2",
+      "title": "Questions, Muhammad, Part #7",
+      "candidateSlides": 41,
+      "included": 40,
+      "excluded": [
+        {
+          "slideNumber": 42,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 40,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammad-two-1": {
+      "id": "que-muhammad-two-1",
+      "title": "Questions, Muhammad, Part #6",
+      "candidateSlides": 41,
+      "included": 40,
+      "excluded": [
+        {
+          "slideNumber": 42,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 40,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammad-two-3": {
+      "id": "que-muhammad-two-3",
+      "title": "Questions, Muhammad, Part #8",
+      "candidateSlides": 41,
+      "included": 39,
+      "excluded": [
+        {
+          "slideNumber": 7,
+          "prompt": "How was the duel between Ali (a.s.) and Amr ibn Abdwid?",
+          "reason": "odp: 2 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 42,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 39,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammad-two-5": {
+      "id": "que-muhammad-two-5",
+      "title": "Questions, Muhammad, Part #10",
+      "candidateSlides": 19,
+      "included": 18,
+      "excluded": [
+        {
+          "slideNumber": 20,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 18,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-muhammad-two-4": {
+      "id": "que-muhammad-two-4",
+      "title": "Questions, Muhammad, Part #9",
+      "candidateSlides": 42,
+      "included": 41,
+      "excluded": [
+        {
+          "slideNumber": 43,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 41,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ethics-part-1": {
+      "id": "que-ethics-part-1",
+      "title": "Questions, Ethics and Hadith, Part #1",
+      "candidateSlides": 52,
+      "included": 51,
+      "excluded": [
+        {
+          "slideNumber": 53,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 51,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ethics-part-2": {
+      "id": "que-ethics-part-2",
+      "title": "Questions, Ethics and Hadith, Part #2",
+      "candidateSlides": 51,
+      "included": 50,
+      "excluded": [
+        {
+          "slideNumber": 52,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 50,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ethics-part-3": {
+      "id": "que-ethics-part-3",
+      "title": "Questions, Ethics and Hadith, Part #3",
+      "candidateSlides": 52,
+      "included": 51,
+      "excluded": [
+        {
+          "slideNumber": 53,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 51,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ethics-part-4": {
+      "id": "que-ethics-part-4",
+      "title": "Questions, Ethics and Hadith, Part #4",
+      "candidateSlides": 51,
+      "included": 50,
+      "excluded": [
+        {
+          "slideNumber": 52,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 50,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ali-hasan-husain-part-2": {
+      "id": "que-ali-hasan-husain-part-2",
+      "title": "Ali, Al-Hasan, and Al-Husain, #2",
+      "candidateSlides": 51,
+      "included": 45,
+      "excluded": [
+        {
+          "slideNumber": 5,
+          "prompt": "Recite 2 Hadiths Muhammad mentioned on behalf of Ali.",
+          "reason": "odp: 2 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 6,
+          "prompt": "Recite 2 Hadiths Muhammad mentioned on behalf of Ali.",
+          "reason": "odp: 2 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 49,
+          "prompt": "Quote a saying of Imam Ali about knowledge.",
+          "reason": "odp: 4 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 50,
+          "prompt": "Quote a saying of Imam Ali about goodness of character.",
+          "reason": "odp: 3 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 51,
+          "prompt": "Quote a saying of Imam Ali about children.",
+          "reason": "odp: 4 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 52,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 45,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ali-hasan-husain-part-1": {
+      "id": "que-ali-hasan-husain-part-1",
+      "title": "Ali, Al-Hasan, and Al-Husain, #1",
+      "candidateSlides": 54,
+      "included": 53,
+      "excluded": [
+        {
+          "slideNumber": 55,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 53,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ali-hasan-husain-part-3": {
+      "id": "que-ali-hasan-husain-part-3",
+      "title": "Ali, Al-Hasan, and Al-Husain, #3",
+      "candidateSlides": 51,
+      "included": 44,
+      "excluded": [
+        {
+          "slideNumber": 2,
+          "prompt": "Quote a saying of Imam Ali about worship.",
+          "reason": "odp: 4 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 23,
+          "prompt": "Mention a saying of Imam Ali about man's character.",
+          "reason": "odp: 4 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 24,
+          "prompt": "Mention a saying of Imam Ali about maturity in religion.",
+          "reason": "odp: 3 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 25,
+          "prompt": "Mention sayings of Imam Ali about learned men.",
+          "reason": "odp: 4 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 26,
+          "prompt": "Mention a saying of Imam Ali about teaching.",
+          "reason": "odp: 4 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 27,
+          "prompt": "Mention 4 more sayings of Imam Ali.",
+          "reason": "odp: 4 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 52,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 44,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ali-hasan-husain-part-5": {
+      "id": "que-ali-hasan-husain-part-5",
+      "title": "Ali, Al-Hasan, and Al-Husain, #5",
+      "candidateSlides": 53,
+      "included": 50,
+      "excluded": [
+        {
+          "slideNumber": 39,
+          "prompt": "Describe 2 points about the peace agreement between Imam Al-Hasan and Mu'awiya.",
+          "reason": "odp: 4 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 47,
+          "prompt": "What did the Quran and Hadith say about Ali?",
+          "reason": "odp: 4 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 54,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 50,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ali-hasan-husain-part-4": {
+      "id": "que-ali-hasan-husain-part-4",
+      "title": "Ali, Al-Hasan, and Al-Husain, #4",
+      "candidateSlides": 51,
+      "included": 48,
+      "excluded": [
+        {
+          "slideNumber": 4,
+          "prompt": "Mention 3 sayings of Ali about nobility of character.",
+          "reason": "odp: 3 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 38,
+          "prompt": "What initially happened at Siffin?",
+          "reason": "odp: 4 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 52,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 48,
+      "disagreements": 0,
+      "otherPresets": []
+    },
+    "que-ali-hasan-husain-part-6": {
+      "id": "que-ali-hasan-husain-part-6",
+      "title": "Ali, Al-Hasan, and Al-Husain, #6",
+      "candidateSlides": 58,
+      "included": 55,
+      "excluded": [
+        {
+          "slideNumber": 6,
+          "prompt": "Quote 3 Hadiths the Prophet said about Al-Hasan.",
+          "reason": "odp: 3 on-click animations on this slide"
+        },
+        {
+          "slideNumber": 33,
+          "prompt": "Who is Shimr?",
+          "reason": "odp: no on-click animation on this slide"
+        },
+        {
+          "slideNumber": 59,
+          "prompt": "End of quiz",
+          "reason": "odp: no on-click animation on this slide"
+        }
+      ],
+      "agreements": 55,
+      "disagreements": 0,
+      "otherPresets": []
+    }
+  }
+}

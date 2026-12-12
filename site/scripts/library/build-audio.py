@@ -41,8 +41,16 @@ def probe(path):
         return None
 
 
+# Commercial music by the singer Aziz Ali, hosted on the source site's Arabic
+# articles pages. Not the author's work and not ours to republish; excluded
+# by the school's decision (2026-12-12).
+EXCLUDE = re.compile(r"/H-24-Arabic/Aziz-Ali-", re.I)
+
 result, skipped = {}, []
 for r in sorted(audio, key=lambda r: r["url"]):
+    if EXCLUDE.search(r["url"]):
+        skipped.append({"url": r["url"], "reason": "excluded: commercial music (Aziz Ali)"})
+        continue
     src = os.path.join(mirror, r["file"])
     parts = urllib.parse.urlsplit(r["url"]).path.strip("/").split("/")
     folder, name = slug(parts[0]), parts[-1]

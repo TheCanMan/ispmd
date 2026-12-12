@@ -1,0 +1,515 @@
+{
+  "id": "que-ibadat-1",
+  "title": "Questions, Ibadat, Part #1",
+  "deck": "que-ibadat-1",
+  "sourceUrl": "https://islamicbooks.info/QUE-Ibadat-1.pps",
+  "questions": [
+    {
+      "prompt": "How do you declare the Shahaada?",
+      "choices": [
+        "By saying \"There is no deity but the one Allah\".",
+        "a above + \"Muhammad is the Messenger of Allah\".",
+        "Saying it in secret, to yourself.",
+        "Saying it loud, in front of people."
+      ],
+      "answer": 1,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "How does a person declare himself to have become a Muslim?",
+      "choices": [
+        "By believing in the pillars of Islam.",
+        "By declaring Shaitan is a devil.",
+        "By declaring the Day of Judgment will come.",
+        "By declaring the Shahaada."
+      ],
+      "answer": 3,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "What does declaring the Shahaada mean?",
+      "choices": [
+        "That Allah is the only Lord we worship.",
+        "That Allah is one and there is no trinity in Islam.",
+        "That the oneness of Allah is the basis of Muslim belief.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        4
+      ]
+    },
+    {
+      "prompt": "Is it enough to say the Shahaada without meaning it?",
+      "choices": [
+        "No, it is not.",
+        "No, since a Muslim must mean what he says.",
+        "Yes, it is acceptable in one school of thought.",
+        "Maybe."
+      ],
+      "answer": 1,
+      "slides": [
+        5
+      ]
+    },
+    {
+      "prompt": "Why is the oneness of Allah the Almighty the most important point in Islam?",
+      "choices": [
+        "Because Allah (swt) said so in the Holy Quran.",
+        "The Oneness of Allah is the basis of faith in Islam.",
+        "Prophet Muhammad said that in a Hadith + a and b.",
+        "So that we feel we are individualistic."
+      ],
+      "answer": 2,
+      "slides": [
+        6
+      ]
+    },
+    {
+      "prompt": "What does the Oneness of Allah (swt) mean?",
+      "choices": [
+        "Allah is the sole creator + b and c.",
+        "Allah is the ultimate authority.",
+        "Allah is the Supreme priority.",
+        "Allah's oneness to remind us of our oneness"
+      ],
+      "answer": 0,
+      "slides": [
+        7
+      ]
+    },
+    {
+      "prompt": "What are the attributes of Allah the Almighty?",
+      "choices": [
+        "The Sublime Qualities of Allah (swt).",
+        "The signs of Allah (swt).",
+        "The names of Allah (swt).",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        8
+      ]
+    },
+    {
+      "prompt": "The attributes of Allah the Almighty are thirteen, four of them are:",
+      "choices": [
+        "Mighty, Just, Limitless Knowledge, Omnipresent.",
+        "Merciful, Holy, Gracious, Distant.",
+        "May be in need of: sleep, food, water, rest.",
+        "Perceiver, Hearer, Helper."
+      ],
+      "answer": 0,
+      "slides": [
+        9
+      ]
+    },
+    {
+      "prompt": "Will you mention some of the attributes of Allah (swt)?",
+      "choices": [
+        "He is without beginning or end.",
+        "He is ever present, close and distant.",
+        "He is with the Supreme Will.",
+        "All the above + being eternal."
+      ],
+      "answer": 3,
+      "slides": [
+        10
+      ]
+    },
+    {
+      "prompt": "What does declaring that Muhammad is Allah's Messenger mean?",
+      "choices": [
+        "Muhammad (pbuh) as a Messenger of Allah + b.",
+        "Accept and follow Muhammad's teachings.",
+        "Muhammad (pbuh) as the only Prophet + b.",
+        "Muhammad is not only a Prophet but also our guide + b."
+      ],
+      "answer": 0,
+      "slides": [
+        11
+      ]
+    },
+    {
+      "prompt": "What does the Shahaada tell us?",
+      "choices": [
+        "The essence of Islam.",
+        "The covenant between Allah (swt) and us + a.",
+        "The declaration of accepting Islam + a.",
+        "To brag about Islam."
+      ],
+      "answer": 2,
+      "slides": [
+        12
+      ]
+    },
+    {
+      "prompt": "What are the basic beliefs?",
+      "choices": [
+        "The belief in Allah (swt).",
+        "a above + belief in human rights.",
+        "a and b above + belief in the Holy Books.",
+        "Allah, Prophets, Angels, Holy Books, and Qadr."
+      ],
+      "answer": 3,
+      "slides": [
+        13
+      ]
+    },
+    {
+      "prompt": "What are the basics of the Ibadat?",
+      "choices": [
+        "Salat, Saum, Zakat, Haj.",
+        "Propagating virtue, prohibiting vice.",
+        "a and b above.",
+        "Iman in Allah (swt) and Prophethood + Hereafter."
+      ],
+      "answer": 2,
+      "slides": [
+        14
+      ]
+    },
+    {
+      "prompt": "What is Halal?",
+      "choices": [
+        "Something not allowed in Islam.",
+        "Something allowed Islamicly.",
+        "Something allowed Islamicly only in Ramadhan.",
+        "Something encouraged in Islam."
+      ],
+      "answer": 1,
+      "slides": [
+        15
+      ]
+    },
+    {
+      "prompt": "What is Haram?",
+      "choices": [
+        "Something allowed in Islam.",
+        "Something frowned upon in Islam.",
+        "Something prohibited Islamicly.",
+        "Something prohibited Islamicly, sometimes."
+      ],
+      "answer": 2,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "prompt": "Whose justice is absolute?",
+      "choices": [
+        "Prophet Muhammad's (pbuh).",
+        "Allah's.",
+        "a and b above.",
+        "Man's."
+      ],
+      "answer": 1,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "prompt": "What is Salat?",
+      "choices": [
+        "Belief in Prayer.",
+        "Proscribed Islamic Prayer.",
+        "Judo-Christian Prayer.",
+        "Glorifying Allah day and night."
+      ],
+      "answer": 1,
+      "slides": [
+        18
+      ]
+    },
+    {
+      "prompt": "Why do we have to do Salat?",
+      "choices": [
+        "Obedience to Allah's orders.",
+        "The Prophet (pbuh) urged us to do.",
+        "All Muslims do it.",
+        "It is good to do + a and b above."
+      ],
+      "answer": 3,
+      "slides": [
+        19
+      ]
+    },
+    {
+      "prompt": "What does Salat remind us of the most?",
+      "choices": [
+        "Obedience to Allah's Commands.",
+        "Islam.",
+        "Cleanliness.",
+        "To continue to be good."
+      ],
+      "answer": 0,
+      "slides": [
+        20
+      ]
+    },
+    {
+      "prompt": "Does Allah (swt) need our Salat?",
+      "choices": [
+        "Of course not.",
+        "Of course yes.",
+        "Only sometimes.",
+        "Occasionally."
+      ],
+      "answer": 0,
+      "slides": [
+        21
+      ]
+    },
+    {
+      "prompt": "Who reaps the benefit of the Salat?",
+      "choices": [
+        "Myself.",
+        "My father.",
+        "My mother.",
+        "Islam."
+      ],
+      "answer": 0,
+      "slides": [
+        22
+      ]
+    },
+    {
+      "prompt": "Is Salat a great Islamic duty?",
+      "choices": [
+        "It is a pillar of Ibadah.",
+        "It is a pillar of Iman.",
+        "Sometimes it is a duty.",
+        "Maybe it is a duty."
+      ],
+      "answer": 0,
+      "slides": [
+        23
+      ]
+    },
+    {
+      "prompt": "How often do we have to do the Salat each day?",
+      "choices": [
+        "Three times.",
+        "Fifty one times.",
+        "Two times.",
+        "Five times."
+      ],
+      "answer": 3,
+      "slides": [
+        24
+      ]
+    },
+    {
+      "prompt": "Why do we have to do the Salat that often?",
+      "choices": [
+        "Because Allah wanted it that way.",
+        "To remind us of our obedience to Allah.",
+        "To keep us religiously clean.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        25
+      ]
+    },
+    {
+      "prompt": "What are the times of the Salat?",
+      "choices": [
+        "At noon.",
+        "Morning, sunset, and evening.",
+        "Afternoon and after sunset.",
+        "Morning, noon, afternoon, after sunset, night."
+      ],
+      "answer": 3,
+      "slides": [
+        26
+      ]
+    },
+    {
+      "prompt": "Is the Salat a pillar of Ibadat?",
+      "choices": [
+        "Yes, it is.",
+        "Maybe.",
+        "No.",
+        "It is a pillar of Iman."
+      ],
+      "answer": 0,
+      "slides": [
+        27
+      ]
+    },
+    {
+      "prompt": "For what reason do we bow to the Almighty in the Salat?",
+      "choices": [
+        "All bow in obedience to His Commands.",
+        "All bow to gain something from Him.",
+        "All bow because other Muslims do that too.",
+        "all bow because Muhammad (pbuh) said so."
+      ],
+      "answer": 0,
+      "slides": [
+        28
+      ]
+    },
+    {
+      "prompt": "How does Salat purify ourselves?",
+      "choices": [
+        "It purifies us with water.",
+        "It purifies us spiritually.",
+        "It does not purify us.",
+        "It purifies us with soap."
+      ],
+      "answer": 1,
+      "slides": [
+        29
+      ]
+    },
+    {
+      "prompt": "Do we perform the obligatory Salat alone or in a group?",
+      "choices": [
+        "Alone, sometimes.",
+        "Alone, often.",
+        "In a mosque, as a group.",
+        "Alone, all the time."
+      ],
+      "answer": 1,
+      "slides": [
+        30
+      ]
+    },
+    {
+      "prompt": "Is Friday Salat preferably done in a group?",
+      "choices": [
+        "Yes, in congregation.",
+        "No, alone always.",
+        "Yes, sometimes in congregation.",
+        "Yes, every once in a while."
+      ],
+      "answer": 0,
+      "slides": [
+        31
+      ]
+    },
+    {
+      "prompt": "How much merit is there in doing the Salat in a group with others?",
+      "choices": [
+        "Ten times.",
+        "Twenty times.",
+        "Twenty seven times.",
+        "c above, according to some schools of thought."
+      ],
+      "answer": 3,
+      "slides": [
+        32
+      ]
+    },
+    {
+      "prompt": "What will you think of when you are praying?",
+      "choices": [
+        "What is to be done next day.",
+        "Glorifying Allah (swt).",
+        "b above + feeling obedience to Allah (swt).",
+        "Muslim history + b and c above."
+      ],
+      "answer": 2,
+      "slides": [
+        33
+      ]
+    },
+    {
+      "prompt": "Should you move around when you do the Salat?",
+      "choices": [
+        "Yes, why not.",
+        "No, it will nullify the Salat.",
+        "You may to some extent.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        34
+      ]
+    },
+    {
+      "prompt": "Will the Salat remind you to avoid doing anything bad?",
+      "choices": [
+        "Yes, it prevents vice.",
+        "No it does not.",
+        "Every once in a while.",
+        "Maybe."
+      ],
+      "answer": 0,
+      "slides": [
+        35
+      ]
+    },
+    {
+      "prompt": "Will praying regularly remind you to do good things?",
+      "choices": [
+        "Always.",
+        "Often.",
+        "Sometimes.",
+        "Most of the time."
+      ],
+      "answer": 3,
+      "slides": [
+        36
+      ]
+    },
+    {
+      "prompt": "Will doing the Salat remind you of holding to the teachings of Allah (swt)?",
+      "choices": [
+        "Yes, if we are smart.",
+        "Always.",
+        "Never.",
+        "Occasionally."
+      ],
+      "answer": 0,
+      "slides": [
+        37
+      ]
+    },
+    {
+      "prompt": "Will Prayer remind you of the obedience to and love and mercy of Allah (swt)?",
+      "choices": [
+        "Sometimes.",
+        "Yes all the time.",
+        "Occasionally.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        38
+      ]
+    },
+    {
+      "prompt": "When we obey Allah the Almighty through doing the Salat, will that remind us of doing good to others?",
+      "choices": [
+        "Often.",
+        "Sometimes + a.",
+        "All the time + a and b.",
+        "No, not at all."
+      ],
+      "answer": 2,
+      "slides": [
+        39
+      ]
+    },
+    {
+      "prompt": "Will doing Salat teach us to be regular and responsible?",
+      "choices": [
+        "Often.",
+        "Always.",
+        "Sometimes.",
+        "None of the above. ."
+      ],
+      "answer": 0,
+      "slides": [
+        40
+      ]
+    }
+  ]
+}

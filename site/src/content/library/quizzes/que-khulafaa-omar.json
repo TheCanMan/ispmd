@@ -1,0 +1,892 @@
+{
+  "id": "que-khulafaa-omar",
+  "title": "Questions, Khulafaa, Omar (r)",
+  "deck": "que-khulafaa-omar",
+  "sourceUrl": "https://islamicbooks.info/QUE-Khulafaa,%20Omar.pps",
+  "questions": [
+    {
+      "prompt": "Why did Abu Bakr (r) appoint Omar (r) as a Khalifa?",
+      "choices": [
+        "Being too close to him.",
+        "Knew Omar (r) very well.",
+        "*a and b + Omar (r) gained tremendous experience.",
+        "a + b + Omar (r) was his son-in-law."
+      ],
+      "answer": 2,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "Was Omar (r) elected as a Khalifa?",
+      "choices": [
+        "*No, not through Shoora.",
+        "Yes by overwhelming majority.",
+        "Yes by Shoora.",
+        "Yes through majority pledges."
+      ],
+      "answer": 0,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "Which year of Hijrah was it when Abu Bakr (r) died?",
+      "choices": [
+        "10th.",
+        "*13th.",
+        "15th.",
+        "11th."
+      ],
+      "answer": 1,
+      "slides": [
+        4
+      ]
+    },
+    {
+      "prompt": "How did Khalifa Omar (r) gather vast experience during the Khilaafah of Abu Bakr (r)?",
+      "choices": [
+        "Being very close to Abu Bakr (r).",
+        "Being the indirect ruler, adviser about the national affairs.",
+        "*Actively involved in national affairs.",
+        "All the above."
+      ],
+      "answer": 2,
+      "slides": [
+        5
+      ]
+    },
+    {
+      "prompt": "How close was Omar (r) to Abu Bakr (r)?",
+      "choices": [
+        "Good and intimate friends.",
+        "Mutual admiration.",
+        "Close knowledge of each other.",
+        "*All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        6
+      ]
+    },
+    {
+      "prompt": "Did Omar (r) give a great deal of advice to Abu Bakr (r)?",
+      "choices": [
+        "*Yes, constantly during Abu Bakr's Khilaafah.",
+        "Yes, sometimes all through his life.",
+        "Only when Abu Bakr (r) asked.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        7
+      ]
+    },
+    {
+      "prompt": "What kind of past did Omar (r) have?",
+      "choices": [
+        "Tough and rough, perfectionist, too moody.",
+        "Very good Muslim.",
+        "*Muslim enthusiast + b.",
+        "All the above."
+      ],
+      "answer": 2,
+      "slides": [
+        8
+      ]
+    },
+    {
+      "prompt": "What kind of management did Khalifa Omar (r) have during his reign?",
+      "choices": [
+        "Very firm, ruled with iron fist.",
+        "Islamicly firm.",
+        "*b + disciplinarian.",
+        "Often used the stick."
+      ],
+      "answer": 2,
+      "slides": [
+        9
+      ]
+    },
+    {
+      "prompt": "Why did Khalifa Omar (r) want a different leader at Yarmuk than Khalid Ibnil Waleed?",
+      "choices": [
+        "*Khalid was almost hero-worshipped by the masses.",
+        "Khalid was too tough on the enemy.",
+        "Hated Khalid.",
+        "Loved Abu Ubaida."
+      ],
+      "answer": 0,
+      "slides": [
+        10
+      ]
+    },
+    {
+      "prompt": "When the Yarmuk battle was over, where did the Muslim forces go?",
+      "choices": [
+        "Syria.",
+        "Jerusalem.",
+        "Egypt + a above.",
+        "*a and b above."
+      ],
+      "answer": 3,
+      "slides": [
+        11
+      ]
+    },
+    {
+      "prompt": "How did the Muslims manage entering Damascus?",
+      "choices": [
+        "Severe, relentless and protracted fight + c.",
+        "Negotiations with the Romans (Byzantines).",
+        "Climbing the city wall by Khalid's group.",
+        "*b and c above."
+      ],
+      "answer": 3,
+      "slides": [
+        12
+      ]
+    },
+    {
+      "prompt": "What brave way did Khalid Ibnil Waleed use to enter the city of Damascus?",
+      "choices": [
+        "Brilliant military tactics + b.",
+        "*Trick, climbing the city wall and overwhelming the guards while they were drunk.",
+        "Negotiations + b.",
+        "A full scale attack."
+      ],
+      "answer": 1,
+      "slides": [
+        13
+      ]
+    },
+    {
+      "prompt": "How did Khalid Ibnil Waleed meet the other Muslim General when he entered Damascus?",
+      "choices": [
+        "*By surprise, in the middle of Damascus.",
+        "In a well-laid out plan.",
+        "Through previous agreement.",
+        "By accident at the city wall."
+      ],
+      "answer": 0,
+      "slides": [
+        14
+      ]
+    },
+    {
+      "prompt": "Jerusalem was under siege, how long did the siege take before it surrendered?",
+      "choices": [
+        "Only a few days.",
+        "Only a few weeks.",
+        "*Several months.",
+        "21 days."
+      ],
+      "answer": 2,
+      "slides": [
+        15
+      ]
+    },
+    {
+      "prompt": "What kind of demand did the Christians in Jerusalem want before they would surrender the town?",
+      "choices": [
+        "Safety and security of the people.",
+        "*Omar (r) to come in person for negotiations.",
+        "Omar (r) to be seen by the Patriarch of Jerusalem.",
+        "Safety of worship."
+      ],
+      "answer": 1,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "prompt": "Did Khalifa Omar (r) agree to the demand of the Christians?",
+      "choices": [
+        "No, he was too busy to do such a thing.",
+        "Yes, after some hesitation.",
+        "*Yes, he did immediately.",
+        "Only when urged by Ali (a.s.)"
+      ],
+      "answer": 2,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "prompt": "Describe the surrender of Jerusalem.",
+      "choices": [
+        "Omar (r) dressed up plainly, surrounded by the Generals.",
+        "Priests came in procession with hymns, in celebration.",
+        "People shouting, welcoming with cheers and Allaahu Akbar.",
+        "*a + Omar (r) negotiated terms of surrender."
+      ],
+      "answer": 3,
+      "slides": [
+        18
+      ]
+    },
+    {
+      "prompt": "How did the Christians feel when they saw Omar (r) coming?",
+      "choices": [
+        "Excited but very scared if not apprehensive.",
+        "Utter disbelief, because of his plain appearance.",
+        "*b + no pompous ceremony.",
+        "Welcoming with wide-open arms."
+      ],
+      "answer": 2,
+      "slides": [
+        19
+      ]
+    },
+    {
+      "prompt": "He was asked to pray in the church, but Omar (r) declined. Why did he decline?",
+      "choices": [
+        "Muslims may follow his example later on thus initiating an unusual and incorrect precedence.",
+        "Not Islamicly right.",
+        "*a + b above.",
+        "Didn't appeal to him + c above."
+      ],
+      "answer": 2,
+      "slides": [
+        20
+      ]
+    },
+    {
+      "prompt": "Where did Omar (r) build a mosque in Jerusalem?",
+      "choices": [
+        "Next to the right side of the church.",
+        "*At the Rock of Ascension in Jerusalem.",
+        "In the center of Jerusalem, the high class area.",
+        "In celebration of the Islamic triumph + a."
+      ],
+      "answer": 1,
+      "slides": [
+        21
+      ]
+    },
+    {
+      "prompt": "Does the mosque still exist today?",
+      "choices": [
+        "No, that was too long ago.",
+        "*Yes, in its entirety.",
+        "A different one exists at the site.",
+        "Only a trace of it still exists."
+      ],
+      "answer": 1,
+      "slides": [
+        22
+      ]
+    },
+    {
+      "prompt": "How did General Muthanna manage in Iraq?",
+      "choices": [
+        "Defeated the Persian forces in an astounding manner.",
+        "Numerous Persian soldiers drowned in the Euphrates.",
+        "Muthanna cut off the bridge.",
+        "*All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        23
+      ]
+    },
+    {
+      "prompt": "How did Muthanna die?",
+      "choices": [
+        "During the battle.",
+        "Through old age.",
+        "*After short sickness.",
+        "By accident after the battle."
+      ],
+      "answer": 2,
+      "slides": [
+        24
+      ]
+    },
+    {
+      "prompt": "Sa'd ibn Abi-Waqqas followed Muthanna, what is the famous battle he became known for?",
+      "choices": [
+        "Yarmuk.",
+        "*Qadisiya.",
+        "Battle of the chains.",
+        "Badr."
+      ],
+      "answer": 1,
+      "slides": [
+        25
+      ]
+    },
+    {
+      "prompt": "Where did Qadisiya take place?",
+      "choices": [
+        "In Syria.",
+        "In North of Iraq.",
+        "*In south of Iraq.",
+        "In Arabia, near Medina."
+      ],
+      "answer": 2,
+      "slides": [
+        26
+      ]
+    },
+    {
+      "prompt": "Who was the Persian General at Qadisiya?",
+      "choices": [
+        "Hormuz the governor.",
+        "Bahman the commander-in-chief.",
+        "Yazdajird the Persian king.",
+        "*Rustam the commander-in-chief."
+      ],
+      "answer": 3,
+      "slides": [
+        27
+      ]
+    },
+    {
+      "prompt": "How many days did the battle of Qadisiya take?",
+      "choices": [
+        "Ten days.",
+        "*Three.",
+        "Fourteen.",
+        "Twenty five."
+      ],
+      "answer": 1,
+      "slides": [
+        28
+      ]
+    },
+    {
+      "prompt": "Rustam was the commander-in-chief of the Persians at Qadisiya, what happened to him.",
+      "choices": [
+        "Taken a prisoner.",
+        "Wounded severely.",
+        "Negotiated surrender.",
+        "*Killed in battle."
+      ],
+      "answer": 3,
+      "slides": [
+        29
+      ]
+    },
+    {
+      "prompt": "Sa'ad ibn Abi-Waqqas was commander-in-chief of the Muslim forces. Why did he not participate at the Qadisiya battle?",
+      "choices": [
+        "*He was sick during that time.",
+        "Was indisposed.",
+        "Wanted only to supervise and direct.",
+        "b above + give managerial advise."
+      ],
+      "answer": 0,
+      "slides": [
+        30
+      ]
+    },
+    {
+      "prompt": "What was the role of the elephants during the early part of Qadisiya battle?",
+      "choices": [
+        "Massive, played havoc with the Muslim forces.",
+        "Seemed almost insurmountable, each representing a tank.",
+        "Muslim forces could only stand with difficulty.",
+        "*All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        31
+      ]
+    },
+    {
+      "prompt": "How did some of the camels become neurotic during the battle of Qadisiya?",
+      "choices": [
+        "Since the elephants were too big and scary.",
+        "*Elephants were a new sight + a above.",
+        "Elephants were quite aggressive + d below.",
+        "Too hungry, too noisy with too much turmoil."
+      ],
+      "answer": 1,
+      "slides": [
+        32
+      ]
+    },
+    {
+      "prompt": "Muslim reinforcements kept pouring in during the Qadisiya battle. How did the Muslims trick the Persians?",
+      "choices": [
+        "Show off.",
+        "Attack in groups in a most coordinated manner.",
+        "*Arrange for the reinforcement to show in long single line, thus affecting the psychology of the enemy.",
+        "Brag about the reinforcement + c above."
+      ],
+      "answer": 2,
+      "slides": [
+        33
+      ]
+    },
+    {
+      "prompt": "How was Rustam the Persian commander-in-chief killed?",
+      "choices": [
+        "By duel with Sa'd Ibn Abi-Waqqas.",
+        "Muslims bribing his guards and winning them to Islam.",
+        "*Zealous Muslims did away with his guards then him.",
+        "Done after his surrender."
+      ],
+      "answer": 2,
+      "slides": [
+        34
+      ]
+    },
+    {
+      "prompt": "How did the Muslims deal with the problem of the elephants during the battle of Qadisiya?",
+      "choices": [
+        "Piercing their eyes with spears.",
+        "*Cutting their trunks + a.",
+        "Putting them to fire.",
+        "Cutting them to pieces with the swords + a above."
+      ],
+      "answer": 1,
+      "slides": [
+        35
+      ]
+    },
+    {
+      "prompt": "Qadisiya was historically decisive. How is that?",
+      "choices": [
+        "*Qadisiya opened the way to Persia.",
+        "Destroyed the massive Persian army.",
+        "Few military engagement afterwards.",
+        "Persians gave up afterwards."
+      ],
+      "answer": 0,
+      "slides": [
+        36
+      ]
+    },
+    {
+      "prompt": "To which territory did the Muslims reach after the battle of Qadisiya?",
+      "choices": [
+        "Iraq.",
+        "*Persia, Turkistan and India.",
+        "Syria, and Egypt.",
+        "China, and Indonesia."
+      ],
+      "answer": 1,
+      "slides": [
+        37
+      ]
+    },
+    {
+      "prompt": "During the time of Qadisiya an epidemic of disease hit an Islamic territory, which one was that?",
+      "choices": [
+        "Turkey.",
+        "Iraq.",
+        "Persia.",
+        "*Syria."
+      ],
+      "answer": 3,
+      "slides": [
+        38
+      ]
+    },
+    {
+      "prompt": "After the epidemic of disease there followed a famine. Was Omar (r) harsh on himself during the famine?",
+      "choices": [
+        "*Yes, he treated himself like those affected.",
+        "He was very unhappy about it.",
+        "Couldn't change the famine + b.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        39
+      ]
+    },
+    {
+      "prompt": "The Romans (Byzantines) didn't sit still. They continued trying to defeat the Muslims from Egypt. Did they succeed?",
+      "choices": [
+        "Yes, their armies were still intact.",
+        "*No, they couldn't succeed.",
+        "Sometimes they did.",
+        "a and c above."
+      ],
+      "answer": 1,
+      "slides": [
+        40
+      ]
+    },
+    {
+      "prompt": "A force of four thousand Muslim fighters was dispatched to Egypt. Who was the leader?",
+      "choices": [
+        "Khalid Ibnil Waleed, the great General.",
+        "*Amr Ibn Aas.",
+        "Ibn-Waqqas.",
+        "Muthanna."
+      ],
+      "answer": 1,
+      "slides": [
+        41
+      ]
+    },
+    {
+      "prompt": "Did Amr ibn Aas succeed in his mission?",
+      "choices": [
+        "His force was too small, no, he did not succeed.",
+        "*Superbly, even though with 4000 Muslim fighters.",
+        "Was badly defeated and lost his life during the battle.",
+        "Ran away."
+      ],
+      "answer": 1,
+      "slides": [
+        42
+      ]
+    },
+    {
+      "prompt": "How long did Alexandria in Egypt take before it surrendered?",
+      "choices": [
+        "One month of siege.",
+        "Six months of siege.",
+        "Ten months of siege.",
+        "*Fourteen months of siege."
+      ],
+      "answer": 3,
+      "slides": [
+        43
+      ]
+    },
+    {
+      "prompt": "How long did this tremendous expansion of the Islamic world during the reign of Abu Bakr (r) and Omar (r) take?",
+      "choices": [
+        "25-35 years.",
+        "*A mere 10 years.",
+        "50-100 years.",
+        "Only 5 years."
+      ],
+      "answer": 1,
+      "slides": [
+        44
+      ]
+    },
+    {
+      "prompt": "How could the Muslims spread Islam at such a fast rate without having TV's, radios or the press?",
+      "choices": [
+        "Tremendous enthusiasm.",
+        "Supreme dedication.",
+        "Excellent Islamic molding.",
+        "*All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        45
+      ]
+    },
+    {
+      "prompt": "How did the indigent people of the new territories under Islam feel about the Muslim presence?",
+      "choices": [
+        "Some of them very mad.",
+        "Most of them happy.",
+        "Most of them curious.",
+        "*All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        46
+      ]
+    },
+    {
+      "prompt": "How was the rule of Khalifa Omar (r)?",
+      "choices": [
+        "Just and fair.",
+        "Too dictatorial.",
+        "Strict, strong, but just and fair.",
+        "*c + Islamic."
+      ],
+      "answer": 3,
+      "slides": [
+        47
+      ]
+    },
+    {
+      "prompt": "What kind of person was Khalifa Omar (r)?",
+      "choices": [
+        "Strong willed, strict even with himself.",
+        "Loving to his family.",
+        "Caring about the welfare of Islam.",
+        "*A good administrator + all above."
+      ],
+      "answer": 3,
+      "slides": [
+        48
+      ]
+    },
+    {
+      "prompt": "Was the great Islamic momentum started during the time of Muhammad (pbuh) continued during Omar's rule?",
+      "choices": [
+        "*Yes, well done.",
+        "Fairly well.",
+        "Only at the beginning + b above.",
+        "Only at the end + b above."
+      ],
+      "answer": 0,
+      "slides": [
+        49
+      ]
+    },
+    {
+      "prompt": "How was the spirit of the Muslims about the great expansion during Omar's rule?",
+      "choices": [
+        "Happy, excited and grateful.",
+        "Worried because of the new security problems.",
+        "Very high and determined to go further.",
+        "*a + c + how to teach the new Muslims Islam."
+      ],
+      "answer": 3,
+      "slides": [
+        50
+      ]
+    },
+    {
+      "prompt": "Did Ali (a.s.) help Omar (r) during his administration?",
+      "choices": [
+        "Not at all.",
+        "*Yes quite often, in Shoora (council of advisers).",
+        "Occasionally.",
+        "On rare occasions."
+      ],
+      "answer": 1,
+      "slides": [
+        51
+      ]
+    },
+    {
+      "prompt": "Did Khalifa Omar (r) have a council of advisers?",
+      "choices": [
+        "No, he did not need one.",
+        "Yes, in later years.",
+        "*Yes, Ali (a.s.) was one of its members.",
+        "Yes, only with Ali (a.s.)"
+      ],
+      "answer": 2,
+      "slides": [
+        52
+      ]
+    },
+    {
+      "prompt": "How was the Muslim world administered during the time of Omar (r)?",
+      "choices": [
+        "Governors were appointed at various territories.",
+        "Governors were helped by treasurers and Qadhis.",
+        "*Each governor was directly responsible to the strict Omar (r) himself + a and b.",
+        "Governors had full freedom in administration of their areas + a and b above."
+      ],
+      "answer": 2,
+      "slides": [
+        53
+      ]
+    },
+    {
+      "prompt": "What happened to the flow of money coming from the new Islamic territories?",
+      "choices": [
+        "The Khalifa used it for himself and where he saw fit.",
+        "Distributed well, to Muhaajirs and Ansaars, according to their level of nobility.",
+        "*b above + to others according to their needs.",
+        "Only to the poor, + general industrialization."
+      ],
+      "answer": 2,
+      "slides": [
+        54
+      ]
+    },
+    {
+      "prompt": "Omar (r) decreed that Companions of the Prophet (pbuh) not leave Medina or establish any businesses outside Medina. Why?",
+      "choices": [
+        "*There will be less chance of cult of personality.",
+        "Less chance of revolt + a.",
+        "Less chance for trouble against his rule.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        55
+      ]
+    },
+    {
+      "prompt": "Did inflation take place during the rule of Omar (r)?",
+      "choices": [
+        "No, no such thing then.",
+        "Yes, since there was lots of money.",
+        "*b above + labor shortage.",
+        "Only very mild inflation + c."
+      ],
+      "answer": 2,
+      "slides": [
+        56
+      ]
+    },
+    {
+      "prompt": "During Omar's time, the Islamic territory became the largest area in the world under one ruler. Did the people convert to Islam right away?",
+      "choices": [
+        "Yes, immediately; they were scared that the sword be used against them.",
+        "No, they embraced Islam for its superior qualities.",
+        "The population became Muslim at an accelerated rate.",
+        "*b + c + It took many many years."
+      ],
+      "answer": 3,
+      "slides": [
+        57
+      ]
+    },
+    {
+      "prompt": "How did people embrace Islam?",
+      "choices": [
+        "Islam was the best spiritually + b.",
+        "Islam was the fairest religion + c.",
+        "Islam made the most sense.",
+        "*Salvation was with Islam + above."
+      ],
+      "answer": 3,
+      "slides": [
+        58
+      ]
+    },
+    {
+      "prompt": "Without mass media, how could Islam be taught to the masses and spread in such an accelerated manner?",
+      "choices": [
+        "People were disgusted with their indigent religions.",
+        "Islam made good sense to anyone whose mind is open.",
+        "The new Muslims took great pride and were very eager to teach and spread Islam to any would-be convert.",
+        "*Spirit of dedication quite high + above."
+      ],
+      "answer": 3,
+      "slides": [
+        59
+      ]
+    },
+    {
+      "prompt": "What means did Islam spread during Omar's time?",
+      "choices": [
+        "Often, mouth to mouth teaching.",
+        "*Mosque being the focus + a + c + d.",
+        "Lectures and Friday prayers + d.",
+        "By example + c + a."
+      ],
+      "answer": 1,
+      "slides": [
+        60
+      ]
+    },
+    {
+      "prompt": "How did Khalifa Omar (r) die?",
+      "choices": [
+        "Severe protracted sickness.",
+        "In battle at Qadisiya + c below.",
+        "Killed by a disbeliever.",
+        "*c + by a knife that opened his abdomen."
+      ],
+      "answer": 3,
+      "slides": [
+        61
+      ]
+    },
+    {
+      "prompt": "How was the feeling in Medina when Omar was stabbed?",
+      "choices": [
+        "Great shock, great imminent loss of a good leader.",
+        "*Anguish and anger.",
+        "Need for immediate replacement.",
+        "c + avenge the killer's nation, Persia."
+      ],
+      "answer": 1,
+      "slides": [
+        62
+      ]
+    },
+    {
+      "prompt": "Could Omar (r) administer after he was mortally wounded?",
+      "choices": [
+        "*Yes, appointed a committee to elect a Khalifa + b.",
+        "Minimal administrative points of immediate urgency.",
+        "All the works needed of a Khalifa.",
+        "c + arresting the killer."
+      ],
+      "answer": 0,
+      "slides": [
+        63
+      ]
+    },
+    {
+      "prompt": "What did Imam Ali (a.s.) do during Omar's reign?",
+      "choices": [
+        "Being the encyclopedia of Islam, scholars came to him to solve their problems + b.",
+        "Helped Omar (r) in his administration, through the council of advisors or otherwise.",
+        "Concentrated on teaching Islam to the numerous scholars be it in the mosque of the Prophet (pbuh) or otherwise.",
+        "*Above + works on Fiqh."
+      ],
+      "answer": 3,
+      "slides": [
+        64
+      ]
+    },
+    {
+      "prompt": "Did Omar (r) marry one of the daughters of Imam Ali (a.s.)?",
+      "choices": [
+        "*Yes, one of them.",
+        "Yes, two of them.",
+        "No, he was too old for them.",
+        "No, Ali (a.s.) did not have daughters."
+      ],
+      "answer": 0,
+      "slides": [
+        65
+      ]
+    },
+    {
+      "prompt": "Was one of Omar's daughters married to the Prophet (pbuh)?",
+      "choices": [
+        "*Yes, Hafsa.",
+        "Yes, Hafsa then Asmaa.",
+        "No, he was too old for them.",
+        "No, Omar (r) did not have daughters."
+      ],
+      "answer": 0,
+      "slides": [
+        66
+      ]
+    },
+    {
+      "prompt": "How old was Khalifa Omar (r) when he died?",
+      "choices": [
+        "55 years.",
+        "61 years.",
+        "*63 years, as old as the Prophet (pbuh).",
+        "82 years, as old as Uthman."
+      ],
+      "answer": 2,
+      "slides": [
+        67
+      ]
+    },
+    {
+      "prompt": "To choose a Khalifa after him, Omar (r) wanted a certain arrangement. How was that?",
+      "choices": [
+        "Appointing Uthman (r).",
+        "*Choose from among 6 Companions that he named.",
+        "General elections.",
+        "An election committee."
+      ],
+      "answer": 1,
+      "slides": [
+        68
+      ]
+    },
+    {
+      "prompt": "How long did Omar (r) rule?",
+      "choices": [
+        "*10 years.",
+        "12 years.",
+        "15 years.",
+        "l3 1/2 years."
+      ],
+      "answer": 0,
+      "slides": [
+        69
+      ]
+    }
+  ]
+}

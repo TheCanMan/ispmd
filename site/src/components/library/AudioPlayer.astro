@@ -1,0 +1,110 @@
+---
+/**
+ * A styled player over a native <audio preload="none">.
+ *
+ * Without JavaScript the native controls render and work. With it, the
+ * native controls are hidden and a 44px play/pause button, a title, a
+ * timecode and a seek slider take over; the <audio> element stays in the
+ * DOM and does all the actual playing. Nothing is fetched until play.
+ */
+import { mediaUrl, formatDuration, libraryCopy as c } from '../../data/library';
+
+interface Props {
+  src: { key: string; title: string; mime: 'audio/mpeg' | 'audio/mp4'; durationSec: number };
+}
+
+const { src } = Astro.props;
+const url = mediaUrl(src.key);
+const duration = formatDuration(src.durationSec);
+---
+
+<div class="lib-audio" data-audio data-enhanced="false" data-playing="false" data-pagefind-ignore>
+  <audio preload="none" controls data-audio-el aria-label={src.title}>
+    <source src={url} type={src.mime} />
+  </audio>
+
+  <div class="lib-audio__row">
+    <button class="lib-audio__toggle" type="button" data-audio-toggle aria-label={`${c.play}: ${src.title}`} aria-pressed="false">
+      <svg class="play" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M3,2 L16,9 L3,16 Z" /></svg>
+      <svg class="pause" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M3,2 H7 V16 H3 Z M11,2 H15 V16 H11 Z" /></svg>
+    </button>
+    <div class="lib-audio__text">
+      <p class="lib-audio__title">{src.title}</p>
+      <p class="lib-audio__time"><span data-audio-current>0:00</span> / <span data-audio-duration>{duration}</span></p>
+    </div>
+  </div>
+
+  <input
+    class="lib-audio__seek"
+    type="range"
+    min="0"
+    max={Math.round(src.durationSec)}
+    step="1"
+    value="0"
+    aria-label={`Seek: ${src.title}`}
+    aria-valuetext={`0:00 of ${duration}`}
+    data-audio-seek
+  />
+</div>
+
+<script>
+  const fmt = (s: number) => {
+    const t = Math.round(s);
+    return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`;
+  };
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-audio]')) {
+    const audio = root.querySelector<HTMLAudioElement>('[data-audio-el]');
+    const toggle = root.querySelector<HTMLButtonElement>('[data-audio-toggle]');
+    const seek = root.querySelector<HTMLInputElement>('[data-audio-seek]');
+    const current = root.querySelector<HTMLElement>('[data-audio-current]');
+    const durationEl = root.querySelector<HTMLElement>('[data-audio-duration]');
+    if (!audio || !toggle || !seek || !current || !durationEl) continue;
+
+    audio.removeAttribute('controls');
+    root.dataset.enhanced = 'true';
+
+    const title = toggle.getAttribute('aria-label')?.replace(/^[^:]+: /, '') ?? '';
+    let scrubbing = false;
+
+    const setPlaying = (playing: boolean) => {
+      root.dataset.playing = String(playing);
+      toggle.setAttribute('aria-pressed', String(playing));
+      toggle.setAttribute('aria-label', `${playing ? 'Pause' : 'Play'}: ${title}`);
+    };
+
+    toggle.addEventListener('click', () => {
+      if (audio.paused) audio.play().catch(() => setPlaying(false));
+      else audio.pause();
+    });
+
+    audio.addEventListener('play', () => setPlaying(true));
+    audio.addEventListener('pause', () => setPlaying(false));
+    audio.addEventListener('ended', () => setPlaying(false));
+
+    audio.addEventListener('loadedmetadata', () => {
+      if (Number.isFinite(audio.duration)) {
+        seek.max = String(Math.round(audio.duration));
+        durationEl.textContent = fmt(audio.duration);
+      }
+    });
+
+    audio.addEventListener('timeupdate', () => {
+      if (scrubbing) return;
+      seek.value = String(Math.floor(audio.currentTime));
+      current.textContent = fmt(audio.currentTime);
+      seek.setAttribute('aria-valuetext', `${fmt(audio.currentTime)} of ${durationEl.textContent}`);
+    });
+
+    seek.addEventListener('input', () => {
+      scrubbing = true;
+      current.textContent = fmt(Number(seek.value));
+      seek.setAttribute('aria-valuetext', `${fmt(Number(seek.value))} of ${durationEl.textContent}`);
+    });
+
+    seek.addEventListener('change', () => {
+      scrubbing = false;
+      audio.currentTime = Number(seek.value);
+    });
+  }
+</script>

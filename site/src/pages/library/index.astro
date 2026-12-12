@@ -1,0 +1,132 @@
+---
+/**
+ * The Library landing. LIBRARY.md: what the library is, credit to the
+ * author and source, search, the collections.
+ *
+ * The one page in the section that carries the site's shader masthead.
+ * Rhythm: masthead -> paper (lead and search) -> warm (the shelf) -> paper
+ * (the collections).
+ */
+import LibraryPage from '../../components/library/LibraryPage.astro';
+import Masthead from '../../components/Masthead.astro';
+import Section from '../../components/Section.astro';
+import SectionHeader from '../../components/SectionHeader.astro';
+import SearchForm from '../../components/library/SearchForm.astro';
+import Shelf from '../../components/library/Shelf.astro';
+import ListRow from '../../components/library/ListRow.astro';
+import Button from '../../components/Button.astro';
+import {
+  getLibraryCollections,
+  getWorks,
+  collectionPath,
+  titleLang,
+  source,
+  libraryCopy as c,
+} from '../../data/library';
+
+const collections = await getLibraryCollections();
+const works = await getWorks();
+const books = works.filter((w) => w.data.collection === 'books');
+
+const countOf = (id: string) => works.filter((w) => w.data.collection === id).length;
+const countLabel = (id: string) => {
+  const n = countOf(id);
+  return `${n} ${n === 1 ? 'title' : 'titles'}`;
+};
+---
+
+<LibraryPage
+  title={c.landingTitle}
+  description={c.landingDescription}
+  sourceUrl={`${source.siteUrl}HomePage/homepage.htm`}
+>
+  <Masthead preset="faqs" label={c.title.toUpperCase()} lines={[...c.landingLines]} slot="head" />
+
+  <Section ground="paper" grid rhythm="sm">
+    <div class="landing__intro">
+      <p class="t-lead measure-lead" data-motion="body-rise">{c.landingLead}</p>
+    </div>
+    <div class="landing__search" data-motion="body-rise">
+      <SearchForm />
+    </div>
+  </Section>
+
+  <Section ground="warm">
+    <div class="landing__shelf">
+      <SectionHeader label={c.shelfHeading.toUpperCase()} headline={c.shelfLead} role="t-subtitle" />
+      <Shelf books={books} />
+      <Button href={collectionPath('books')} variant="quiet" icon="arrow-right">
+        See the series table
+      </Button>
+    </div>
+  </Section>
+
+  <Section ground="paper">
+    <SectionHeader label={c.collectionsHeading.toUpperCase()} />
+    <div class="lib-list lib-list--2col landing__collections" data-stagger-vector>
+      {
+        collections.map((col) => (
+          <ListRow
+            href={collectionPath(col.data.id)}
+            title={col.data.title}
+            lang={titleLang(col.data.title)}
+            meta={[col.data.summary, countLabel(col.data.id)]}
+          />
+        ))
+      }
+    </div>
+  </Section>
+</LibraryPage>
+
+<style>
+  .landing__intro,
+  .landing__search {
+    grid-column: 1 / -1;
+  }
+
+  @media (min-width: 1024px) {
+    .landing__intro {
+      grid-column: 1 / 7;
+    }
+    .landing__search {
+      grid-column: 1 / 6;
+    }
+  }
+
+  .landing__shelf {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--s-6);
+  }
+
+  .landing__shelf > :global(.lib-shelf) {
+    align-self: stretch;
+  }
+
+  .landing__collections {
+    margin-block-start: var(--s-5);
+  }
+
+  .landing__collections :global(.lib-list__row) {
+    align-content: start;
+  }
+
+  /* The summary is the source's own description of the collection, kept
+     readable rather than squeezed into a meta line. */
+  .landing__collections :global(.lib-list__meta) {
+    flex-direction: column;
+    gap: var(--s-1);
+  }
+
+  .landing__collections :global(.lib-list__meta > span:first-child) {
+    color: var(--text-soft);
+  }
+
+  .landing__collections :global(.lib-list__meta > span:last-child) {
+    font-family: var(--font-mono);
+    font-size: var(--fs-label);
+    letter-spacing: var(--tr-label);
+    text-transform: uppercase;
+  }
+</style>

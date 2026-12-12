@@ -1,0 +1,659 @@
+{
+  "id": "que-ethics-part-2",
+  "title": "Questions, Ethics and Hadith, Part #2",
+  "deck": "que-ethics-part-2",
+  "sourceUrl": "https://islamicbooks.info/QUE-Ethics-Part%202.pps",
+  "questions": [
+    {
+      "prompt": "Do we have to do everything for the sake of pleasing Allah?",
+      "choices": [
+        "*Yes, that is the ultimate goal.",
+        "No, we have our freedom of choice.",
+        "Only when feasible.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "Is kindness part of our faith?",
+      "choices": [
+        "Faith without kindness is weak.",
+        "Kindness without faith is almost meaningless.",
+        "*Kindness is a component of Islam.",
+        "All the above."
+      ],
+      "answer": 2,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "Does Allah favor those who are kind and loving?",
+      "choices": [
+        "Yes, all kinds of loving people.",
+        "Yes, the faithful, kind, and loving people.",
+        "*The kindness and love done for His sake.",
+        "All the above."
+      ],
+      "answer": 2,
+      "slides": [
+        4
+      ]
+    },
+    {
+      "prompt": "How essential is courtesy?",
+      "choices": [
+        "It means paying excessive attention to others' feelings.",
+        "*It is a gateway to good manners.",
+        "No need for courtesy, it is not important.",
+        "Courtesy means weakness."
+      ],
+      "answer": 1,
+      "slides": [
+        5
+      ]
+    },
+    {
+      "prompt": "Does the Holy Quran urge us to be courteous?",
+      "choices": [
+        "Yes, often.",
+        "The Quran singles out Muhammad (pbuh) as the best example, an example for",
+        "us to follow and imitate.",
+        "The Quran never mentions courtesy + b.",
+        "*a and b above."
+      ],
+      "answer": 4,
+      "slides": [
+        6
+      ]
+    },
+    {
+      "prompt": "What is wrong with being arrogant?",
+      "choices": [
+        "Arrogance is a form of conceit.",
+        "Arrogance hurts other peoples' feelings.",
+        "Arrogance puts excessive value to personal attitude.",
+        "*It is against kindness + all above."
+      ],
+      "answer": 3,
+      "slides": [
+        7
+      ]
+    },
+    {
+      "prompt": "How does it feel to be arrogant?",
+      "choices": [
+        "As if with a touch of temporary insanity.",
+        "Temporary bigness.",
+        "Being inconsiderate of others.",
+        "*Discourtesy + a and b above."
+      ],
+      "answer": 3,
+      "slides": [
+        8
+      ]
+    },
+    {
+      "prompt": "What are the protocols of greeting others?",
+      "choices": [
+        "Greet warmly; the young is to greet the old.",
+        "Say Hi to every man and woman in the street.",
+        "Greet with ASSALAAMU ALAIKUM according to the situation.",
+        "*a and c above."
+      ],
+      "answer": 3,
+      "slides": [
+        9
+      ]
+    },
+    {
+      "prompt": "What is nice about having good manners?",
+      "choices": [
+        "Having good manners is a mark of faith.",
+        "Respect people according to their eminence.",
+        "*Humility and courtesy are acts of piety + a & b.",
+        "b + respect parents."
+      ],
+      "answer": 2,
+      "slides": [
+        10
+      ]
+    },
+    {
+      "prompt": "Can a believer be a person with bad manners?",
+      "choices": [
+        "*He is not applying his faith well.",
+        "He is a poor believer.",
+        "He is flunky.",
+        "He is wishy washy."
+      ],
+      "answer": 0,
+      "slides": [
+        11
+      ]
+    },
+    {
+      "prompt": "Does Prophet Muhammad (pbuh) urge us to be modest?",
+      "choices": [
+        "*Yes, since modesty is the source of all virtue.",
+        "Yes, since humility and courtesy are acts of piety.",
+        "Yes, since Islam urges self-control.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        12
+      ]
+    },
+    {
+      "prompt": "Should we be humble for the sake of Allah?",
+      "choices": [
+        "*Yes, all the time if we remember.",
+        "For the sake of good manners.",
+        "For the sake of goodness of character.",
+        "b and c above."
+      ],
+      "answer": 0,
+      "slides": [
+        13
+      ]
+    },
+    {
+      "prompt": "What is so important about humility?",
+      "choices": [
+        "Good manners.",
+        "A form of worship.",
+        "Reaps advantages for us.",
+        "*Being humble for Allah's sake, Allah will exalt His eminence."
+      ],
+      "answer": 3,
+      "slides": [
+        14
+      ]
+    },
+    {
+      "prompt": "How important is self-control?",
+      "choices": [
+        "Fundamental Islamic teaching.",
+        "Inconsequential, of little importance + c.",
+        "Controls our wild wishes and desires.",
+        "*a and c above."
+      ],
+      "answer": 3,
+      "slides": [
+        15
+      ]
+    },
+    {
+      "prompt": "What is meant by \"Humility and Courtesy are acts of Piety\"?",
+      "choices": [
+        "To be pious a person reaches the heights of faith.",
+        "True humility is hard, that is why it is an act of piety.",
+        "Humility comes through inheritance + a.",
+        "*All the above except c above."
+      ],
+      "answer": 3,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "prompt": "Why is modesty the source of virtue?",
+      "choices": [
+        "*Because you lose your sense of conceit.",
+        "Because you lose your sense of identity.",
+        "Because modesty is humility.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "prompt": "\"Allah will exalt the person who has humility for Allah's sake.\" Why?",
+      "choices": [
+        "Because humility is done with Allah in mind.",
+        "It is the doorway for modesty.",
+        "*It is a form of Ibadah + a and b.",
+        "It is the Ibadah itself + a & b & c."
+      ],
+      "answer": 2,
+      "slides": [
+        18
+      ]
+    },
+    {
+      "prompt": "What is so important about trying to feel contented?",
+      "choices": [
+        "*Done through faith in Allah + b and c.",
+        "Gateway to happiness.",
+        "Islam is against greed.",
+        "It will make you poor + b."
+      ],
+      "answer": 0,
+      "slides": [
+        19
+      ]
+    },
+    {
+      "prompt": "Can you be happy without being contented?",
+      "choices": [
+        "Yes, often.",
+        "Yes, always.",
+        "*No, contentment is the gateway to happiness.",
+        "b and c above."
+      ],
+      "answer": 2,
+      "slides": [
+        20
+      ]
+    },
+    {
+      "prompt": "Prophet Muhammad (pbuh) said \"The riches are from the contentment of the heart.\"",
+      "choices": [
+        "When there is no greed, there is contentment.",
+        "Happiness is a state of mind, a feeling.",
+        "Often a materially rich person is worry-wart and unhappy.",
+        "*Riches can emanate from faith + above."
+      ],
+      "answer": 3,
+      "slides": [
+        21
+      ]
+    },
+    {
+      "prompt": "What is meant by \"Allah is gentle and loves gentleness.\"",
+      "choices": [
+        "Allah does not like meanness and hurts.",
+        "Allah likes what is tender, gentle and good.",
+        "We have to emulate that which is godly.",
+        "*Being gentle is a form of piety + the above."
+      ],
+      "answer": 3,
+      "slides": [
+        22
+      ]
+    },
+    {
+      "prompt": "How can we strive to be contented?",
+      "choices": [
+        "Control our greed.",
+        "Go to the psychiatrist.",
+        "Understand religion well + a above.",
+        "*Use our common sense + a and c above."
+      ],
+      "answer": 3,
+      "slides": [
+        23
+      ]
+    },
+    {
+      "prompt": "What are we to look for if we are to become contented?",
+      "choices": [
+        "Our fat pocket-book.",
+        "*To Islamic teachings, especially the Hadith.",
+        "To our budget.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        24
+      ]
+    },
+    {
+      "prompt": "What is wrong with greed?",
+      "choices": [
+        "Greed is a source of ambition and greatness.",
+        "Greed is a source of potential destruction of others.",
+        "Greed may have no limits.",
+        "*Often greed goes too far + b and c."
+      ],
+      "answer": 3,
+      "slides": [
+        25
+      ]
+    },
+    {
+      "prompt": "What troubles can a greedy person have?",
+      "choices": [
+        "Hurts others, sometimes very much.",
+        "*Hurts himself & others depending on kind of greed.",
+        "Hurts Islam.",
+        "Most people are greedy, no trouble at all."
+      ],
+      "answer": 1,
+      "slides": [
+        26
+      ]
+    },
+    {
+      "prompt": "Is greed a great source of dissatisfaction?",
+      "choices": [
+        "Greed is the only source of dissatisfaction.",
+        "*A major source of dissatisfaction.",
+        "No relationship.",
+        "A minor source."
+      ],
+      "answer": 1,
+      "slides": [
+        27
+      ]
+    },
+    {
+      "prompt": "A Muslim is urged to nurture compassion in his heart. Why?",
+      "choices": [
+        "Compassion is a fundamental of goodness of character.",
+        "Compassion often becomes reciprocal.",
+        "Much good comes out of compassion.",
+        "*Compassion for the sake of Allah + all above."
+      ],
+      "answer": 3,
+      "slides": [
+        28
+      ]
+    },
+    {
+      "prompt": "What are the good targets for showing compassion?",
+      "choices": [
+        "Compassion to the community.",
+        "Compassion to individuals.",
+        "Prevailing good feeling.",
+        "*All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        29
+      ]
+    },
+    {
+      "prompt": "Are Muslims to have compassion towards all creatures of Allah?",
+      "choices": [
+        "No, that is impossible.",
+        "*Ideally, yes, since compassion has to prevail.",
+        "Only if we can.",
+        "b and c above."
+      ],
+      "answer": 1,
+      "slides": [
+        30
+      ]
+    },
+    {
+      "prompt": "Who will benefit if we all have love and compassion?",
+      "choices": [
+        "We do.",
+        "Our families do.",
+        "*The whole community + the above.",
+        "The whole neighborhood."
+      ],
+      "answer": 2,
+      "slides": [
+        31
+      ]
+    },
+    {
+      "prompt": "Why not be cruel?",
+      "choices": [
+        "Cruelty makes us get ahead.",
+        "Cruelty hurts, sometimes greatly.",
+        "Cruelty usually is destructive.",
+        "*Islam is against cruelty + b and c above."
+      ],
+      "answer": 3,
+      "slides": [
+        32
+      ]
+    },
+    {
+      "prompt": "Should we sometimes encourage cruelty?",
+      "choices": [
+        "Cruelty is like conceit both are discouraged by Islam.",
+        "*Cruelty often comes from anger + a.",
+        "There is nothing wrong with cruelty, it should be encouraged.",
+        "To show how big we are, we should be cruel."
+      ],
+      "answer": 1,
+      "slides": [
+        33
+      ]
+    },
+    {
+      "prompt": "Prophet Muhammad (pbuh) said \"The best Jihad is when you stand up for the truth in the face of a malicious ruler.\" How is that?",
+      "choices": [
+        "It is easy to speak up in such a situation.",
+        "It is very hard to speak up in such a situation.",
+        "*It might be life threatening to do so.",
+        "All of the above."
+      ],
+      "answer": 2,
+      "slides": [
+        34
+      ]
+    },
+    {
+      "prompt": "Who is the most forgiving?",
+      "choices": [
+        "My aunt Sarah and my uncle Jedd.",
+        "*Allah Almighty.",
+        "The Prophets.",
+        "The Imams."
+      ],
+      "answer": 1,
+      "slides": [
+        35
+      ]
+    },
+    {
+      "prompt": "Who is the most merciful?",
+      "choices": [
+        "My mother and father.",
+        "My grandfather.",
+        "*Allah the Almighty.",
+        "The Prophets."
+      ],
+      "answer": 2,
+      "slides": [
+        36
+      ]
+    },
+    {
+      "prompt": "What does the Holy Quran say about forgiveness?",
+      "choices": [
+        "\"Hold to Forgiveness and Command to what is Right.\"",
+        "\"If you Forgive and Overlook, verily Allah is Compassionate.\"",
+        "\"Verily Allah is most forgiving and merciful.\"",
+        "*All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        37
+      ]
+    },
+    {
+      "prompt": "Why is forgiveness such a good quality?",
+      "choices": [
+        "Means high character quality.",
+        "Forgiveness leads to friendliness and good feeling.",
+        "a and b, but it is not mandatory.",
+        "*It is a Allah's quality + a and b above."
+      ],
+      "answer": 3,
+      "slides": [
+        38
+      ]
+    },
+    {
+      "prompt": "Which one is better, to retaliate or to forgive?",
+      "choices": [
+        "Retaliation is necessary but forgiveness is better.",
+        "Forgiveness is better on rare occasions.",
+        "*b above, but it is to be exercised whenever possible.",
+        "Retaliation shows strength and determination."
+      ],
+      "answer": 2,
+      "slides": [
+        39
+      ]
+    },
+    {
+      "prompt": "Why not revenge?",
+      "choices": [
+        "Revenge often is unwise.",
+        "Revenge is usually destructive.",
+        "*a and b above + better be avoided.",
+        "None of the above."
+      ],
+      "answer": 2,
+      "slides": [
+        40
+      ]
+    },
+    {
+      "prompt": "Often fighting results from revenge. Why is that bad?",
+      "choices": [
+        "Fighting does not establish a good relationship.",
+        "Fighting is destructive.",
+        "Rarely is fighting good.",
+        "*All the above + fighting to be avoided at all cost."
+      ],
+      "answer": 3,
+      "slides": [
+        41
+      ]
+    },
+    {
+      "prompt": "Self-control is a form of self conquest. Is it a form of Jihad?",
+      "choices": [
+        "*Self-control is hard, it often is a form of Jihad.",
+        "Yes it is on rare occasions.",
+        "No, it is not, why should it be?",
+        "Jihad is no more than self-control."
+      ],
+      "answer": 0,
+      "slides": [
+        42
+      ]
+    },
+    {
+      "prompt": "\"He will be rewarded he who will suppress his anger.\" Why did the Prophet (pbuh) say that?",
+      "choices": [
+        "You are less likely to do something rash when calm.",
+        "Thinking well leads to good planning or relationships.",
+        "Allah does not like angry people.",
+        "*Allah promised THAWAAB + a and b in such situations."
+      ],
+      "answer": 3,
+      "slides": [
+        43
+      ]
+    },
+    {
+      "prompt": "\"He is not strong or powerful he who runs people down.\" Why did Prophet (pbuh) say that?",
+      "choices": [
+        "Criticism is practiced more by psychologically weak people.",
+        "Running people down is cowardly in a way.",
+        "Criticism hurts peoples' feelings.",
+        "*All above + it leads to retaliation."
+      ],
+      "answer": 3,
+      "slides": [
+        44
+      ]
+    },
+    {
+      "prompt": "\"No person has taken a better drink than that of anger for the sake of Allah.\" Why did Prophet Muhammad (pbuh) mean?",
+      "choices": [
+        "You get angry if Allah's cause is abused out of love for Allah.",
+        "Means true faith + d.",
+        "Means love for Islam.",
+        "*A form of defense for Islam + a, b, and c."
+      ],
+      "answer": 3,
+      "slides": [
+        45
+      ]
+    },
+    {
+      "prompt": "Why is patience a virtue?",
+      "choices": [
+        "Enjoined by Islam.",
+        "Often leads to good unexpected results.",
+        "*Helps override difficulties + a and b.",
+        "Is the greatest mark of faith + a and b."
+      ],
+      "answer": 2,
+      "slides": [
+        46
+      ]
+    },
+    {
+      "prompt": "Does Islam discourage envy?",
+      "choices": [
+        "No, it encourages it.",
+        "*Generally it does, since envy can be harmful.",
+        "Envy is destructive, there should be no envy.",
+        "Be envious to your heart's content."
+      ],
+      "answer": 1,
+      "slides": [
+        47
+      ]
+    },
+    {
+      "prompt": "What is wrong with envy?",
+      "choices": [
+        "It can be destructive to the innocent envied.",
+        "Often makes the envier very disgruntled.",
+        "May lead to backbiting.",
+        "*All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        48
+      ]
+    },
+    {
+      "prompt": "\"Envy eats up good deeds.\" What did Prophet Muhammad mean by that?",
+      "choices": [
+        "Envy is destructive, will cost the person demerits.",
+        "Envy will reduce the value of the person.",
+        "*a and b above + yet not all envy is bad.",
+        "a and b above + all envy is bad."
+      ],
+      "answer": 2,
+      "slides": [
+        49
+      ]
+    },
+    {
+      "prompt": "In which situations is it good to be envious?",
+      "choices": [
+        "A well learned person in Islam.",
+        "a above + who reads the Quran well.",
+        "a above + who fights for Islam.",
+        "*a above + he who works for Islam valiantly."
+      ],
+      "answer": 3,
+      "slides": [
+        50
+      ]
+    },
+    {
+      "prompt": "The Holy Quran asks us to take refuge in Allah from the envier as he envies. Why is that?",
+      "choices": [
+        "To be shielded from possible trouble.",
+        "To gain heavenly protection through Allah's help.",
+        "*a and b + gain feeling of assurance.",
+        "To earn Allah's love and satisfaction + a."
+      ],
+      "answer": 2,
+      "slides": [
+        51
+      ]
+    }
+  ]
+}

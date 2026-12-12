@@ -1,0 +1,47 @@
+{
+  "id": "read-quran",
+  "title": "Read the Quran",
+  "sourceUrl": "https://islamicbooks.info/Read%20Quran.pps",
+  "slides": [
+    {
+      "key": "decks/read-quran/001.webp",
+      "width": 1600,
+      "height": 1200,
+      "text": ""
+    },
+    {
+      "key": "decks/read-quran/002.webp",
+      "width": 1600,
+      "height": 1200,
+      "text": "All you have to do is to read around\n     4.5 pages after each prayer"
+    },
+    {
+      "key": "decks/read-quran/003.webp",
+      "width": 1600,
+      "height": 1200,
+      "text": "Pages   Prayers/day       Days\n\n\n\n\n                      Number of Qur’an\n                          pages"
+    },
+    {
+      "key": "decks/read-quran/004.webp",
+      "width": 1600,
+      "height": 1200,
+      "text": "I never knew it was that easy to read the\n whole Qur’an each month, by spending few\n        minutes after each prayer\n\n\n\n\nIf you are in real hurry you can finish it once\n every two months by reading just 2 pages."
+    },
+    {
+      "key": "decks/read-quran/005.webp",
+      "width": 1600,
+      "height": 1200,
+      "text": "And remember, each letter you\nread in Qur'an counts 10 hasanat."
+    },
+    {
+      "key": "decks/read-quran/006.webp",
+      "width": 1600,
+      "height": 1200,
+      "text": "WHAT WILL YOU DO ABOUT IT?\n\n\nTHE LEAST YOU CAN DO IS LET\n        OTHERS KNOW\n   Send this to all you know.\n       Jazakallah Khair"
+    }
+  ],
+  "pdf": {
+    "key": "decks/read-quran/read-quran.pdf",
+    "bytes": 1590412
+  }
+}

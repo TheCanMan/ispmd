@@ -1,0 +1,35 @@
+---
+/**
+ * The library's search box. A plain GET form to /library/search/, so it
+ * works as a link before any script loads; the search page reads ?q=.
+ * Control styling per DESIGN.md 7.8.
+ */
+import Button from '../Button.astro';
+import { searchPath, libraryCopy as c } from '../../data/library';
+
+interface Props {
+  /** Prefill, on the search page itself. */
+  value?: string;
+  id?: string;
+  autofocus?: boolean;
+}
+
+const { value = '', id = 'lib-search', autofocus = false } = Astro.props;
+---
+
+<form class="lib-search" role="search" action={searchPath} method="get" data-pagefind-ignore>
+  <div class="lib-search__field">
+    <label class="t-label" for={id}>{c.searchLabel}</label>
+    <input
+      class="lib-search__input"
+      type="search"
+      id={id}
+      name="q"
+      value={value}
+      placeholder={c.searchPlaceholder}
+      autocomplete="off"
+      autofocus={autofocus}
+    />
+  </div>
+  <Button type="submit" variant="ghost">{c.searchButton}</Button>
+</form>
