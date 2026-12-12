@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-1-Iman/01-Allah.htm"
 summary: "About the Almighty and His attributes"
 ---
-Click one of the following topics:
-
 In the Beginning
 
 Allah Creates Man

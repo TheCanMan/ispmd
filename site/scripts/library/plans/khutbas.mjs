@@ -14,7 +14,7 @@
 import { loadPage, toUrl, lookup } from '../lib/source.mjs';
 import { indexRows, cellText, unlisted } from '../lib/index-table.mjs';
 import { visibleText, words } from '../lib/text.mjs';
-import { deshout } from '../lib/headings.mjs';
+import { deshout, hasShoutedWord } from '../lib/headings.mjs';
 import { slugify } from '../lib/slug.mjs';
 
 const TABLE = '/HomePage/Table-Khutbas.htm';
@@ -36,7 +36,7 @@ export function plan() {
   ];
   const taken = new Set();
   const tp = lookup(TITLE_PAGE)?.status === 200 ? loadPage(TITLE_PAGE) : null;
-  const title = tp ? deshout(firstLine(tp.$)) : "Khutba of Jumu'ah";
+  const title = workTitle(tp, $);
 
   return {
     collection: {
@@ -73,6 +73,28 @@ export function plan() {
       },
     ],
   };
+}
+
+/**
+ * The book's title.
+ *
+ * Its own title page reads "KHUTBA of jumu'ah" - half shouted, half
+ * lower-case, which is a typing accident rather than a style. Where the title
+ * page is cased like that, the index table's own name for the book is used
+ * instead: "Forty Khutbas (Sermons) of Friday Prayers", up to the colon that
+ * starts its description. Both are the author's words; the consistent one is
+ * the one a reader should see.
+ */
+function workTitle(tp, $table) {
+  const own = tp ? firstLine(tp.$) : '';
+  if (own && !hasShoutedWord(own)) return own;
+  for (const el of $table('p, td, h1, h2, b, center').toArray()) {
+    if ($table(el).find('p, table, div, td').length) continue;
+    const t = cellText($table, el);
+    const m = /^((?:Forty|40)\s+Khutbas?\b[^:]*)/i.exec(t);
+    if (m && !hasShoutedWord(m[1])) return m[1].trim();
+  }
+  return own ? deshout(own) : "Khutbas of Jumu'ah";
 }
 
 function summary($) {

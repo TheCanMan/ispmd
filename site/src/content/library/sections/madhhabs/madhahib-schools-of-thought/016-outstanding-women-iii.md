@@ -132,8 +132,6 @@ The book shows that the similarities between the two branches (the Shi’a and t
 
 The writer tried his best to present an evenhanded approach to this usually emotionally charged field.
 
-![Illustration: citsepa](./img/citsepa.gif)
-
 [^1]: Al-Saadiq and the 4 Madh’habs, Asad Haidar, Vol. 1, Page 612.
 
 [^2]: Al-Saadiq and the 4 Madh’habs, Asad Haidar, Vol. 1, Page 612.

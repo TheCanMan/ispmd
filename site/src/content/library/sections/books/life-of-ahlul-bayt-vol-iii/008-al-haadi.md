@@ -93,7 +93,7 @@ From the beginning Al-Haadi grew very attached to his father Imam Al-Jawaad, it 
 
 Of the many narrations of Traditionists and scholars who asked Al-Jawaad about the subsequent Imam after him, Ibn Dulf's narration stands out. He said that he had heard Al-Jawaad saying, “The Imam after me is my son Ali, his directives and sayings are the same as mine, and to obey him is to obey me. After him the Imamah will be in his son, Al-Hasan.” (Bihaar Al-Anwaar, Vol. 12, Page 127.) This is called Nass, meaning that every Imam specifically designates the subsequent one.
 
-## **221H:** At the Age of 7 years:
+## **221h:** At the Age of 7 years:
 
 Like his forefathers Al-Haadi displayed a remarkable capacity to learn and a very sharp memory. By an early age Al-Haadi had not only memorized the Holy Quran but also learned the meaning of its various parts, the historical background of some Ayahs, and many of their intricacies. Al-Haadi loved the explanations his father Imam Al-Jawaad gave.
 
@@ -133,7 +133,7 @@ Because Khalifa Al-Mu'tasim wanted to, a) escape the pressures of Benu Abbas' me
 
 One good thing though, Khalifa Al-Mu'tasim continued the policy of his brother (Al-Ma'Moon) to endorse Al-Mu'tazila and disfavor the bigoted As'haab Al-Hadith.” By that time the two had arrived at Surba and Al-Haadi said, “Thank you so much for your enlightenment. You have clarified for me about the source of our knowledge and the Islamic movements, and what you had to go through in Baghdad. May Allah bless you father and keep you for us and the Ummah.”
 
-## **224H:** At the Age of 10 years:
+## **224h:** At the Age of 10 years:
 
 Imam Al-Jawaad and Al-Haadi were sitting in the room alone, the sun was shining with its warm rays and the breeze was cool. Al-Haadi was very curious since he had heard that his father was about to leave to Baghdad with his first wife Umm Al-Fadhl.
 
@@ -272,7 +272,7 @@ When in Medina Imam Al-Haadi was vigorously active, enlightening students and ed
 
 The Golden Chain of Narration
 
-![Illustration: H 16 H6](./img/h-16-h6.jpg)
+![Golden Chain of Narration diagram from Muhammad through Ali and the Imams in succession down to Al-Haadi.](./img/h-16-h6.jpg)
 
 Imam Al-Haadi reflected on the devotees of Ahlul Bayt at the time. He knew that the Imamiyah-Shi'a (Imamah‑Asserters) were all over the vast Ummah, an organization called Wikaalah, with many ministers \[Naqeeb\] and representatives \[Wakeel\] who collected the Zakat and Khums funds, and distributed the funds to the needy and indigent. These representatives were also the means of communication between the Imam and the devotees, and they were in different regions in Egypt, Iraq, Persia, Yemen, and Syria among others.
 

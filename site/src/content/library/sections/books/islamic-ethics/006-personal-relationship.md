@@ -38,7 +38,7 @@ Hadith is presented in a story form whereby a scholarly father (Abdul Hamid) res
 
 SOME ISLAMIC DIRECTIVES
 
-## ABOUT Parents
+## About Parents
 
 MuhammadAli was in a reflective mood. "Dad," he said, "I am so glad I am in this family. I see so many troubled kids in school and grateful to the Almighty I am under Mom's and your guidance."
 
@@ -247,7 +247,7 @@ Our relatives command just as much love, respect, and mutual help as any member 
 2. our relatives come close to what we shall be with our brothers and sisters
 3. if such love and cooperation exist, the whole family will benefit.
 
-## ABOUT One's Spouse
+## About One's Spouse
 
 A number of days passed and MuhammadAli and his father couldn't get together. They were very busy, unusually so. Finally, having come from a neighbor's house, where the husband and wife were fighting like cats and dogs, MuhammadAli asked, "What does Islam say about wives?"
 
@@ -307,7 +307,7 @@ Married life of give and take and reasonable harmony has a tremendous influence 
 
 "You are right, MuhammadAli, but discord shows up every once in a while. Husband and wife should stand in the face of difficulty and try solve their problems after good analysis. Islam seeks the best for humanity, but human nature may fall short. You must try your best and Insha' Allah be successful."
 
-## ABOUT Marriage
+## About Marriage
 
 ## "There are a few other subjects I'd like to hear about. How does Islam view marriage?" MuhammadAli asked.
 
@@ -357,7 +357,7 @@ The devotion of a husband to his wife and vice versa, mutual support, understand
 
 Fights, discord, mistrust, disagreements, bad tempers, and the like are the seeds for unhappy relationships in which parents and children will suffer."
 
-## ABOUT Divorce
+## About Divorce
 
 MuhammadAli was thinking for a while. He has known many friends whose parents have divorced each other and become remarried. He was aware of the turmoil the children went through, and he wanted to see what Islam says if Muslims cannot live together.
 

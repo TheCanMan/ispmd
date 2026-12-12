@@ -7,8 +7,6 @@ order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-18-Qur2/H-18-Ahzaab-8.htm"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">إِنَّ اللَّهَ وَمَلائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ</p>
 
 <p lang="ar" dir="rtl">يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا</p>
@@ -59,7 +57,7 @@ AL‑AH'ZAAB (Surah 33)
 
 ### and a manifest sin.
 
-### AYAH: 56-58
+### Ayah: 56-58
 
 ## إِنَّ اللَّهَ وَمَلائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ
 

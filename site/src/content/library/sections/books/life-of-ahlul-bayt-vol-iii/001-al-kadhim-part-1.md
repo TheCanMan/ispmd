@@ -125,7 +125,7 @@ Al‑Kadhim had observed that there had developed by then many intellectual cent
 
 The Golden Chain of Narration
 
-![Illustration: H 16 K9](./img/h-16-k9.jpg)
+![Golden Chain of Narration diagram from Muhammad through Ali and the Imams in succession down to Al-Kadhim.](./img/h-16-k9.jpg)
 
 Al‑Kadhim often remembered how his father Imam Al‑Saadiq said that his narration was the same as that of his father who narrated from his father up to Prophet Muhammad (pbuh).
 

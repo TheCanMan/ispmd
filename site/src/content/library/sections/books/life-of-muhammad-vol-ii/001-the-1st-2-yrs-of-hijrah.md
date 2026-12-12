@@ -115,7 +115,7 @@ Therefore, at this early stage, Medina had consisted of the following elements:
 
 Each group had a special interest of its own. The situation was fluid, worrisome, and it needed a workable, appropriate solution.
 
-## THE PROPHET (pbuh) TAKES A BRILLIANT STEP
+## The Prophet (pbuh) Takes A Brilliant Step
 
 How would you manage such a flow of Muslims who had emigrated to Medina, along with the new Muslims of Medina itself? And all this along with the remaining pagans of Medina plus all the Jewish tribes? How would you manage when you are not familiar with the area or its people? Let us see the solution of Muhammad (pbuh).
 

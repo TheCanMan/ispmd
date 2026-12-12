@@ -22,7 +22,7 @@ Al-Saadiq and the four Madh'habs, Asad Haidar.
 
 Seerah of the Twelve Imams, H.M. Al-Hassani.
 
-## MUHAMMAD (pbuh) SPEAKS ABOUT AHLUL BAYT
+## Muhammad (pbuh) Speaks About Ahlul Bayt
 
 None of the Sahaaba had ever received as much recognition or was as highly credited in the Hadith as Ahlul Bayt, in particular Ali. To delve in the Hadith in search of these referrals the researcher finds several categories; some specify the status of Ahlul Bayt, others are general about Ahlul Bayt, yet others are specific about Ali, Al-Hasan, Al-Husain, among numerous others that fill volumes. Thus the referrals can roughly be categorized in the following fashion:
 
@@ -51,7 +51,7 @@ ABOUT AL-HASAN AND AL-HUSAIN:
 1. Hadith about status of Al-Hasan and Al-Husain
 2. Hadith about love toward Al-Hasan and Al-Husain
 
-### 1. HADITH AL-THAQALAIN: <span lang="ar" dir="rtl">حـديـث الثـقــــــلـين</span>
+### 1. Hadith Al-Thaqalain: <span lang="ar" dir="rtl">حـديـث الثـقــــــلـين</span>
 
 <p lang="ar" dir="rtl">إني أوشك أن أدعى فأجيب، وإني تارك فيكم الثقلين: كتاب الله عز وجل وعترتي،</p>
 
@@ -104,7 +104,7 @@ It could be concluded from this Hadith that the Prophet (pbuh) regarded Ahlul Ba
 
 - The security of the Ummah, against the Evil One.
 
-### 2. THE MEANS TO SALVATION: <span lang="ar" dir="rtl">سفـــــينه النـــجاه</span>
+### 2. The Means TO Salvation: <span lang="ar" dir="rtl">سفـــــينه النـــجاه</span>
 
 <p lang="ar" dir="rtl">ألا أن مثل أهل بيتي فيكم مثل سفينه نوح،</p>
 
@@ -138,7 +138,7 @@ they are the safeguard against discord in matters of religion.
 
 The community dissenting from their teachings on Divine Commands shall be split up by dissensions and become the party of Satan.[^4]
 
-### 3. GHADEER KHUM: <span lang="ar" dir="rtl">الغدير</span>
+### 3. Ghadeer Khum: <span lang="ar" dir="rtl">الغدير</span>
 
 <p lang="ar" dir="rtl">من كنت مولاه، فهذا علي مولاه</p>
 
@@ -559,8 +559,6 @@ I am in peace with the ones you are in peace with,
 and I am in battle with the ones whom you are in battle with.[^30]
 
 To be in harmony with Ahlul Bayt is to follow their teachings, to give them the proper degree of love, friendship, and devotion. They are our means of safety, they are our Ark; they had sacrificed for us so that Islam remains intact for us.
-
-![Illustration: citsepa](./img/citsepa.gif)
 
 Also Mus'nad Imam Ahmad Vol. 1, Page 119; and Vol. 4, Page 372. Also Sahih Muslim, Vol. 2, Page 262.)
 

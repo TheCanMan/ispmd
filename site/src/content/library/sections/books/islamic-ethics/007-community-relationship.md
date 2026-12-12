@@ -22,7 +22,7 @@ Hadith is presented in a story form whereby a scholarly father (Abdul Hamid) res
 
 SOME ISLAMIC DIRECTIVES
 
-## ABOUT Women
+## About Women
 
 MuhammadAli was occupied with what his father, Abdul-Rahman, said about parents, families, and spouses. He wondered about what noble things Islam says in regard to women. So he asked, "Dad, what does Islam recommend about women?"
 
@@ -77,7 +77,7 @@ A woman is a delicate person, with sensitivity that should be well guarded. Yet,
 3. That women are sensitive, be it emotionally or otherwise
 4. That the responsibility is mutual, women should do their share in the welfare of the family, as do men.
 
-## ABOUT Neighbors
+## About Neighbors
 
 MuhammadAli just returned home after helping the neighbors with many chores. He was wondering what Islam recommended about neighbors. "Dad, I am wondering what Islam says about being neighborly. I have just finished helping them."
 
@@ -132,7 +132,7 @@ Muslim
 3. That being neighborly is the beginning of good relationship
 4. That we should be particularly helpful if our neighbors are old, disabled, or needy."
 
-## ABOUT Widows and Orphans
+## About Widows and Orphans
 
 ## "How about widows and orphans? What does Islam say, Dad?" asked MuhammadAli curiously.
 
@@ -212,7 +212,7 @@ Muslims are to be very sensitive to the needs of the orphans and their support; 
 8. That our assistance should be available to the orphan until he is grown and able to care for himself
 9. That an orphan and his possessions are like an important trust in our hands, a trust to be taken seriously.
 
-## ABOUT The Sick
+## About The Sick
 
 "Dad," said MuhammadAli sadly, "My friend is in the hospital for an operation. He has appendicitis. I feel for him, and have just visited him."
 
@@ -255,7 +255,7 @@ Won't it be good, then, to visit and comfort the sick, be they in a hospital or 
 3. friendly words of encouragement can be of help
 4. the sick person will appreciate our visit.
 
-## ABOUT Indebtedness
+## About Indebtedness
 
 ## "Dad," asked MuhammadAli, "I am curious. What does Islam say about debts?"
 
@@ -298,7 +298,7 @@ The person who doesn't intend to pay back his debts deserves disgrace and a just
 3. That when a person returns his debt he also proves grateful to the ones who had lent him what he needed
 4. That it is good to lend money to friends and relatives if they are in need, but first make sure they can be trusted.
 
-## ABOUT Honest Work
+## About Honest Work
 
 "How about begging? Is it an evil thing too?" MuhammadAli asked, now that his store of Islamic knowledge has expanded so much.
 

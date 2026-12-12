@@ -130,7 +130,7 @@ The people and the priests were dumbfounded and in amazement, "How could this ev
 
 In spite of this miracle Ibrahim still did not have a large following. So, Allah Almighty gave him the orders to leave the area and go to the blessed land, what is now known as Palestine.
 
-## IBRAHIM (a.s) in Mesopotamia.
+## Ibrahim (a.s) in Mesopotamia.
 
 <table>
 <tbody>
@@ -198,7 +198,7 @@ Allah sent a special message to Ibrahim through a dream, and Ibrahim waited unti
 
 It was a few years later when Ibrahim traveled again, this time south to see his second wife Hajar and first son Isma'eel. He was delighted when he saw Isma'eel as a handsome lad of good character.
 
-## .IBRAHIM (a.s) in Arabia-I
+## .Ibrahim (a.s) in Arabia-I
 
 <table>
 <tbody>
@@ -236,7 +236,7 @@ They did not wait nor did they talk much as the time had come. With an understan
 
 It was a moment of obedience to an action nearly impossible to fulfill. Ibrahim gripped the knife with all his strength and raised it above his head. It was precisely at this moment, as the knife was about to swiftly fall upon the neck of Isma'eel that the two heard a commanding voice nearby. It broke the suspense of the moment and stopped Ibrahim as their hearts beat violently and fast. (Surah 37: Ayah 101-113.)
 
-## IBRAHIM (a.s) in Arabia-II.
+## Ibrahim (a.s) in Arabia-II.
 
 <table>
 <tbody>
@@ -264,7 +264,7 @@ Ibrahim was solid in his faith, concerned for the forthcoming generations and pr
 
 As you see, Prophet Ibrahim lived a long life full of many events. Above all, his faith in Allah was solid, and he never missed a moment's rest in calling for Allah's grand message. He gained thousands upon thousands of believers. The world became better so long as they complied to the Law of Allah Almighty.
 
-## IBRAHIM (a.s).
+## Ibrahim (a.s).
 
 <table>
 <tbody>

@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-19-Qur3/H-19-Ankaboot-3.htm"
 summary: "Salat, good character, and About how to communicate with the people of the Book"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">اتْلُ مَا أُوحِيَ إِلَيْكَ مِنَ الْكِتَابِ وَأَقِمِ الصَّلآةَ</p>
 
 <p lang="ar" dir="rtl">إِنَّ الصَّلآةَ تَنْهَى عَنِ الْفَحْشَاء وَالْمُنكَرِ</p>
@@ -60,7 +58,7 @@ Tell them: "We believe in what has been sent down to us and to you, our Lord and
 
 ### and none contradicts Our Signs except the disbelievers.
 
-### AYAH: 45‑47
+### Ayah: 45‑47
 
 ## اتْلُ مَا أُوحِيَ إِلَيْكَ مِنَ الْكِتَابِ وَأَقِمِ الصَّلآةَ
 

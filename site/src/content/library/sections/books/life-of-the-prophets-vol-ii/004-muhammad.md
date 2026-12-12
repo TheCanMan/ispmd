@@ -60,7 +60,7 @@ Muhammad (pbuh) grew into a charming, young adult. He continued to maintain high
 
 Muhammad (pbuh) was well-known for his kindness and love for people. He frequently visited the sick to comfort them and tended to their needs. He also cared for the disadvantaged and helped the poor both materially and by talking to them.
 
-## MUHAMMAD (pbuh): EARLY LIFE
+## Muhammad (pbuh): Early Life
 
 <table>
 <tbody>
@@ -84,7 +84,7 @@ As a result of his honest and fine character Khadijah loved him and they eventua
 
 When Muhammad (pbuh) was forty years old, Allah Almighty distinguished him to be the last Prophet. At that time, the people of Arabia lived in horrible and immoral ways. They used to steal, lie, hurt, and kill without thinking much of their actions. The people were promiscuous and women in general were unduly mistreated as if they were commodities. Many evil and unfair things were done to women, especially to baby girls.
 
-## MUHAMMAD (pbuh): ADULTHOOD IN MECCA
+## Muhammad (pbuh): Adulthood IN Mecca
 
 <table>
 <tbody>

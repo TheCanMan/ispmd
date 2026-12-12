@@ -32,7 +32,7 @@ It was customary for many ladies to visit Mecca to serve as wet-nurses with pay,
 
 Lineage
 
-![Illustration: 4 Muha11](./img/4-muha11.jpg)
+![Family tree: Muhammad's parents Abdullah and Amina, and grandparents Abdul Mut'talib and Wahab.](./img/4-muha11.jpg)
 
 ## Muhammad on the Way
 

@@ -7,8 +7,6 @@ order: 9
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-18-Qur2/H-18-Faatir-9.htm"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">وَإِن يُكَذِّبُوكَ فَقَدْ كُذِّبَتْ رُسُلٌ مِّن قَبْلِكَ</p>
 
 <p lang="ar" dir="rtl">وَإِلَى اللَّهِ تُرْجَعُ الأمُورُ</p>
@@ -71,7 +69,7 @@ FAATIR (Surah 35)
 
 ### there will be forgiveness and a great recompense.
 
-### AYAH: 4-7
+### Ayah: 4-7
 
 ## وَإِن يُكَذِّبُوكَ فَقَدْ كُذِّبَتْ رُسُلٌ مِّن قَبْلِكَ
 

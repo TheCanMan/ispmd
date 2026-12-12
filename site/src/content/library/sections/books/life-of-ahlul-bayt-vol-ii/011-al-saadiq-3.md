@@ -200,7 +200,7 @@ Al-Saadiq often said:
 
 "My Hadith is the Hadith of my father, Al-Baaqir, and his Hadith is the Hadith of his father, and so on up to Ali, who directly narrated the Hadith from Prophet Muhammad (pbuh)."
 
-![Illustration: H 15 S10](./img/h-15-s10.jpg)
+![Golden Chain of Narration diagram from Muhammad through Ali and the Imams in succession down to Al-Saadiq.](./img/h-15-s10.jpg)
 
 AL‑SAADIQ GETS MARRIED AGAIN
 

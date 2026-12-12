@@ -22,13 +22,15 @@ Likewise, there is one and only one Awaited Savior: The Christians believe he wi
 
 Let us tell you a little about this great personality: Imam al-Mahdi (عج) was born to the 11th Imam, Muhammed son of Hasan al-Askari, who is buried in Samurra, Iraq, in what is now known world-wide as the "Askari Shrine" which was bombed by Wahhabi Takfiri terrorists on Wednesday, February 22, 2006, an event which almost hurled the Iraqis into the inferno of civil war.
 
-<table>
-<tbody>
-<tr><td><p><img src="./img/1108562935.jpg" alt="Illustration: 1108562935"></p><p>As it used to be</p></td><td><p><img src="./img/0-270997-00.jpg" alt="Illustration: 0,,270997,00"></p><p>After the terrorist destruction 2006</p></td></tr>
-</tbody>
-</table>
+![The golden dome and twin minarets of the Al-Askari Shrine in Samarra, with crowds of visitors outside.](./img/1108562935.jpg)
 
-![Illustration: Rebuilding 1](./img/rebuilding-1.jpg)
+As it used to be
+
+![Rubble and a collapsed dome frame at the Al-Askari Shrine after the 2006 bombing.](./img/0-270997-00.jpg)
+
+After the terrorist destruction 2006
+
+![Scaffolding and a crane surround the shrine's dome and minarets, rebuilt in bare concrete with a green flag on top.](./img/rebuilding-1.jpg)
 
 Rebuilding, circa 2009
 

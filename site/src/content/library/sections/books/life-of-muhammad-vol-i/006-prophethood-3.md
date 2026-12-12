@@ -351,7 +351,7 @@ Of the numerous perilous moments in the history of Islam, this was the most peri
 
 Of all others, the Prophet (pbuh) had confided in Abu Bakr to wait for him at home. Abu Bakr, the good friend, was elated to have the honor in participating. He became part of this critical plan too.
 
-### A BIG PRIZE IF YOU FIND MUHAMMAD (pbuh)
+### A Big Prize IF You Find Muhammad (pbuh)
 
 1. For Quraish, the unexpected had happened, Muhammad the Prophet had escaped unharmed, and he had outmaneuvered them once more. What an unexpected feat! They were absolutely furious, because their failure was so unexpected, and so serious. The had thought that by this murder of Muhammad (pbuh) all their problems would be solved.
 2. Quraish wanted to lose no time. Muhammad couldn't be too far, they thought, and they wanted him desperately. So they offered a big award, financially very huge, for anyone who found Muhammad, dead or alive.

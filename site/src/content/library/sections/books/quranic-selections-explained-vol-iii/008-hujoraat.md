@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-19-Qur3/H-19-Hujoraat-7.htm"
 summary: "Some ethical injunctions"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُرْحَمُونَ</p>
 
 <p lang="ar" dir="rtl">يَا أَيُّهَا الَّذِينَ آمَنُوا لا يَسْخَرْ قَومٌ مِّن قَوْمٍ عَسَى أَن يَكُونُوا خَيْرًا مِّنْهُمْ</p>
@@ -82,7 +80,7 @@ AL‑HUJORAAT (Surah 49)
 
 ### and most merciful.
 
-### AYAH: 10‑12
+### Ayah: 10‑12
 
 ## إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُرْحَمُونَ
 

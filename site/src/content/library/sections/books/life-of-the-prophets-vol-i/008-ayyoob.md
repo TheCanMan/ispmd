@@ -58,7 +58,7 @@ Prophet Ayy'oob went back to town, and the people could hardly believe their eye
 
 Prophet Ayy'oob went to work again! He became well‑to‑do for a second time, became married and had many children. He worked tirelessly as a Prophet to guide, educate, and teach people Allah's Directives.
 
-## AYY'OOB (a.s)
+## Ayy'oob (a.s)
 
 <table>
 <tbody>

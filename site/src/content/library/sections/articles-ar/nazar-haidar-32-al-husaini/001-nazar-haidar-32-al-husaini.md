@@ -153,4 +153,4 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Nazar%20Haidar-32-Al-Husaini.h
 
 <p lang="ar" dir="rtl">يقول الله سبحانه؛ فبي حلفت لابعثن على اولئك فتنة تترك الحليم فيها حيران، وقد فعل، ونحن نستقيل الله عثرة الغفلة</p>
 
-![Illustration: Al Husain Inside 1](./img/al-husain-inside-1.jpg)
+![Imam Husain's golden lattice tomb chamber under a crystal chandelier, framed by an ornate mirrored doorway.](./img/al-husain-inside-1.jpg)

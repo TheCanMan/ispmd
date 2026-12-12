@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-14-Falah.htm"
 ---
-Click one of the following Links:
-
 I. What is happiness?
 
 II. Dimensions of Happiness:

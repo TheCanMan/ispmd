@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-25-Du'aas/Munajat-05-Expecting.htm"
 ---
-Click one of the following Links:
-
 Author: Imam Zainul Abideen
 
 Section One:

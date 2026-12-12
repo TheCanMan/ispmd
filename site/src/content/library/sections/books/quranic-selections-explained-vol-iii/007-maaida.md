@@ -60,7 +60,7 @@ Say (O Muhammad): "Who can then prevail against Allah, if He intends to destroy 
 
 ### and to Him is the final return (of all).
 
-### AYAH: 17‑18
+### Ayah: 17‑18
 
 ## لَّقَدْ كَفَرَ الَّذِينَ قَآلُواْ إِنَّ اللّهَ هُوَ الْمَسِيحُ ابْنُ مَرْيَم
 

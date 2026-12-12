@@ -22,7 +22,7 @@ Introduction to Hadith, A. Rahman Doi.
 
 Mish'kaat Al-Masabeeh, Translation by Fazlul Karim.
 
-## WHAT IS HADITH? <span lang="ar" dir="rtl">**الحــــــديـث**</span>
+## What IS Hadith? <span lang="ar" dir="rtl">**الحــــــديـث**</span>
 
 The Hadith is the record of the sayings of Prophet Muhammad (pbuh). The sayings and conduct of Prophet Muhammad (pbuh) constitute the Sunnah.
 
@@ -333,8 +333,6 @@ The collections and commentaries of Shi'a Traditions did not end with al‑Toosi
 <tr><td>Quoting various people whose narration went back to the Prophet’s companions, then to Muhammad (pbuh) himself.</td><td>Quoted from the Twelve Imams (Ahlul Bayt). Narration was straight through to Muhammad (pbuh) by way of Ali’s registration of Hadiths.</td></tr>
 </tbody>
 </table>
-
-![Illustration: citsepa](./img/citsepa.gif)
 
 \[1\] Introduction to the Hadith, A. Rahman Doe, Page 34.
 

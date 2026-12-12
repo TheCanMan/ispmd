@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-17-Qur-1/H-17-Noor-5.htm"
 summary: "God's Promise to the Faithful"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">لَيَسْتَخْلِفَنَّهُم فِي الأَرْضِ كَمَا اسْتَخْلَفَ الَّذِينَ مِن قَبْلِهِمْ</p>
 
 <p lang="ar" dir="rtl">وَلَيُمَكِّنَنَّ لَهُمْ دِينَهُمُ الَّذِي ارْتَضَى لَهُمْ</p>
@@ -72,7 +70,7 @@ AL-NOOR (Surah 24)
 
 ### Their abode is the Fire; a wretched destination it is.
 
-### AYAH: 55-57
+### Ayah: 55-57
 
 ## وَعَدَ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَعَمِلُوا الصَّالِحَاتِ
 

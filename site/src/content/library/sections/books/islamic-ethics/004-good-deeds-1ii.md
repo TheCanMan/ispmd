@@ -22,7 +22,7 @@ Hadith is presented in a story form whereby a scholarly father (Abdul Hamid) res
 
 SOME ISLAMIC DIRECTIVES
 
-## ABOUT Islamic Brotherhood
+## About Islamic Brotherhood
 
 One lovely Saturday morning, MuhammadAli and his father went for a walk. As they walked MuhammadAli brought up a question that had come to mind after their last talk. "If people carried out their Islamic responsibilities, there would be brotherhood, would not they?"
 
@@ -116,7 +116,7 @@ On a smaller scale, if two Muslims have a quarrel or a misunderstanding, it is t
 4. removing enmity among Muslims by trying to reduce differences will help promote a feeling of brotherhood
 5. making friends among Muslims opens the way toward better understanding and building a better Muslim Community."
 
-## ABOUT Charity
+## About Charity
 
 "I feel that you are doing me the biggest favor through the discussions we have. It is like a charity," said MuhammadAli to his father Abdul-Rahman.
 
@@ -218,7 +218,7 @@ The Good Charity Is To Give Of Your Wealth When You Are A Miser And You Hope To 
 4. charity must not be given to show off or brag about
 5. Allah will reward abundantly for our acts of charity."
 
-## ABOUT Moderation
+## About Moderation
 
 ## "Dad," said MuhammadAli, "I am told that Islam calls for moderation all the time."
 
@@ -289,7 +289,7 @@ The Best Of Dealings Are The Ones Done In Moderation.
 3. That a Muslim is to avoid being miserly, since it makes life miserable for all
 4. That money, as everything else in this world, ultimately belongs to Allah Almighty. Therefore, spending money wisely and in Allah's cause will be the correct thing to do and Allah will reward the act abundantly.
 
-## ABOUT Learning and Education
+## About Learning and Education
 
 MuhammadAli was reflecting upon what his father had told him. He had been learning so many quotations from the Holy Quran and Hadith. He was curious though, about the subject of learning. "Dad," he said at the kitchen table one after-noon, "My store of Islamic knowledge has expanded so much, thanks to you. Tell me what does Islam say about learning?"
 
@@ -387,7 +387,7 @@ One form of knowledge should be emphasize, it is the knowledge of Islam. The mor
 6. that the best thing man can do is learn about Islam, and put his knowledge into practice and then teach it to others. This is one of the noblest goals
 7. that the first revealed word of the Holy Quran was "Read" which is the foundation of knowledge.
 
-## ABOUT Etiquette
+## About Etiquette
 
 "MuhammadAli," Abdul-Rahman suddenly asked his son, "do you know of some of the finer points of etiquette Prophet Muhammad recommended?"
 

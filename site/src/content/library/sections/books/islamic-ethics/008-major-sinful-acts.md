@@ -10,7 +10,7 @@ summary: "Major sinful acts a person is urged to avoid"
 ---
 ## Islamic Directives About
 
-## Major SINFUL ACTS
+## Major Sinful Acts
 
 Hadith is presented in a story form whereby a scholarly father (Abdul Hamid) responds to his inquisitive son (MuhammadAli) by quoting Quran and Hadith about various subjects
 
@@ -22,7 +22,7 @@ Hadith is presented in a story form whereby a scholarly father (Abdul Hamid) res
 
 SOME ISLAMIC DIRECTIVES
 
-## ABOUT Stealing
+## About Stealing
 
 "If Islam deals so fairly with everything, how does it deal with stealing?" MuhammadAli asked when he and his father sat down for more discussion.
 
@@ -50,7 +50,7 @@ As To The Thief, Male Or Female, Cut Off His Or Her Hand; A Punishment \[By Way 
 4. decency dictates high integrity, which is against stealing
 5. stealing brings harm to numerous people including the innocent consumer. It is very damaging to the community.
 
-## ABOUT Usury
+## About Usury
 
 "I have heard of usury, Dad, and I am wondering what it is and why Islam prohibits it?" Asked MuhammadAli, now that he is so knowledgeable.
 
@@ -101,7 +101,7 @@ In this country, there are many savings and loan institutions that live on usury
 3. That Allah will deprive the usurer of blessings
 4. That it is better to lend your friend the money without charging him any interest.
 
-## ABOUT Alcohol
+## About Alcohol
 
 "Dad, you told me about many, many things, but not as of yet about alcohol. Everyone in this country drinks except for very few. How does Islam view drinking alcohol?"
 
@@ -181,7 +181,7 @@ We can always take soft drink, like Coke®, Pepsi®, 7-Up® or the like, and fol
 
 Abdul-Rahman continued, "Of course, it also follows that we should never take any drugs which also have an intoxicating effect such as heroine, cocaine, or opium. Such drugs can also destroy our personal and family life, and make it almost impossible to work. These drugs are very dangerous because they are highly addictive. They will destroy our physical, intellectual, and moral fiber."
 
-## ABOUT Adultery
+## About Adultery
 
 ## "MuhammadAli," Abdul-Rahman asked, "How would you like to hear about adultery and what the Islamic point view is?"
 
@@ -236,7 +236,7 @@ We must even go a step further and help prevent such a thing. To clean our minds
 3. That adultery opens the road to numerous problems
 4. That a good many people may suffer as a result, some for the rest of their lives.
 
-## ABOUT Murder
+## About Murder
 
 ## "Dad, there are a few other subjects I like to hear about. One of them is murder," stated MuhammadAli.
 

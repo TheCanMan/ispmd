@@ -13,8 +13,6 @@ audio:
     durationSec: 1640
     bytes: 26239578
 ---
-Click one of the following Links:
-
 As taught by Imam Ali
 
 1\. In the great Attributes of God:

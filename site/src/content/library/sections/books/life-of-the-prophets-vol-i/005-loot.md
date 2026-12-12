@@ -40,7 +40,7 @@ The houses and buildings fell on the people demolishing everything with no mercy
 
 Only Prophet Loot, his family, and the believers were saved. They left to Palestine, where Prophet Loot continued his call for the belief in Allah and to worship Him.
 
-## LOOT (a.s).
+## Loot (a.s).
 
 <table>
 <tbody>

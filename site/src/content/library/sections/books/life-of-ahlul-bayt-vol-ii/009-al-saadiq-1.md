@@ -52,7 +52,7 @@ Not unlike his grandfather Zainul Abideen, Al‑Saadiq's lineage came from the l
 
 Lineage
 
-![Illustration: H 15 S4](./img/h-15-s4.jpg)
+![Family tree: Al-Saadiq's parents Al-Baaqir and Umm Farwa, and grandparents Zainul Abideen and Al-Qasim.](./img/h-15-s4.jpg)
 
 Zainul Abideen was the grandson of Ali, while Al-Qasim was the grandson of Abu Bakr.
 

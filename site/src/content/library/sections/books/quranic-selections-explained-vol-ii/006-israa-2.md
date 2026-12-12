@@ -43,7 +43,7 @@ AL-ISRAA' (Surah 17)
 
 ### Sent a Messenger first (to inform them).
 
-### AYAH: 13-15
+### Ayah: 13-15
 
 ## وَكُلَّ إِنسَانٍ أَلْزَمْنَاهُ طَآئِرَهُ فِي عُنُقِهِ
 

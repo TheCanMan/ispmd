@@ -93,8 +93,6 @@ Abdullatif Aljibury. PhD
 
 Danville, CA USA
 
-![Illustration: citsepa](./img/citsepa.gif)
-
 --- On Thu, 11/26/09, ahsan hafeez wrote:
 
 ## Islam's arrested development
@@ -121,5 +119,3 @@ Danville, CA USA
 **Shia Islam, on the other hand, while politically assertive and insurrectionist, is less inclined towards pre-modern beliefs.** [ **Ayatollah Khomeini**](http://www.bbc.co.uk/history/historic_figures/khomeini_ayatollah.shtml) **was quite content to keep science and Islam in separate domains. He once remarked that there is no such thing as Islamic mathematics. Nor did he take a position against Darwinism. In fact, Iran is one of the rare Muslim countries where the theory of evolution is taught. Today it is a front-runner in stem-cell research – something which President George Bush and his neo-conservative administration had sought to ban from the United States.**\
 **But there is another side of the coin: Khomeini also developed the doctrine known as "guardianship of the clergy" (**[**vilayat-e-faqih**](http://en.wikipedia.org/wiki/Guardianship_of_the_Islamic_jurists)**) which gives mullahs much wider powers than they had generally exercised in the past. Instead of being simple religious leaders, in post-revolutionary Iran they became political leaders as well. This echoed the broader Islamic fusion of the spiritual and the temporal, something that science is acutely uncomfortable with.**\
 **To conclude: scientific progress in Muslim countries requires greater personal and intellectual freedom. Without this there can be no thinking, ideas, innovations, discoveries, or progress. The real challenge is not better equipment or faster internet connectivity. Instead, to move ahead in science, Muslims need freedom from dogmatic beliefs and a culture that questions rather than obeys.**
-
-![Illustration: citsepa](./img/citsepa.gif)

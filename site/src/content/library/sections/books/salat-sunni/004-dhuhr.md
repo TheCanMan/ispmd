@@ -28,15 +28,13 @@ SALAT OF DHUHR
 
 ## Noon Prayer
 
-<table>
-<tbody>
-<tr><td><img src="./img/salat0dhuhr-1-small2.jpg" alt="Illustration: Salat0Dhuhr 1 small2"></td><td></td><td><img src="./img/salat-dhuhr-2-small2.jpg" alt="Illustration: Salat Dhuhr 2 small2"></td></tr>
-</tbody>
-</table>
+![First and second Rak'a positions, ending in Tashah-hud, for a four-Rak'a Salat.](./img/salat0dhuhr-1-small2.jpg)
+
+![Third and fourth Rak'a positions ending in Tashah-hud and Tasleem for a four-Rak'a Salat.](./img/salat-dhuhr-2-small2.jpg)
 
 Salat of Dhuhr (Noon Prayer) consists of four Rak'as. It is performed in the following steps:
 
-I: The Intention
+## I: The Intention
 
 After saying the Iqaama, with hands open you place your thumbs on the lower part of each earlobe. You announce your intention to perform Salat of Dhuhr with your mind. This intention is as follows:
 

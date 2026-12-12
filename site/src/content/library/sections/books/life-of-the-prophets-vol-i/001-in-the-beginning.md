@@ -14,7 +14,7 @@ At first there was nothing in existence except Almighty God (Allah). There were 
 
 Allah Almighty (God) existed alone, completely by Himself.
 
-### THEN
+### Then
 
 Back then, Allah (swt) wanted Himself to be known. He created Angels to serve Him and glorify Him. The angels did their duty well and worshiped Allah and glorified Him.
 
@@ -72,7 +72,7 @@ No one knows how Allah (God) looks, it is simply too great and powerful for us t
 
 ► Allah will never die, He is and will always be alive since He is eternal. Everything needs Allah's help because without Allah and His help, all would perish. The whole universe, the earth, the moon, the sun, and the stars need Allah's help to be the way they are, otherwise they will perish. (Surah 2: Ayah 255.)
 
-## DOES ALLAH (swt) HAVE PARENTS?
+## Does Allah (swt) Have Parents?
 
 Almighty Allah does not have a mother or father, and He does not have any children. Allah made us in such a way that we must have parents, and perhaps brothers, sisters, and children, but He is so very different from us that He has no parents or children. (Surah 112: Ayah 1-4.) There is none who is like Allah or equal to Him because He is the Almighty, the Creator, the Originator.
 

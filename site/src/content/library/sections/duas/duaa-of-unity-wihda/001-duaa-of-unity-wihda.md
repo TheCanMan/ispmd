@@ -13,10 +13,6 @@ audio:
     durationSec: 171.5
     bytes: 1395962
 ---
-Click the following Links:
-
-Listen to Du'aa of Unity
-
 Du’aa of Unity
 
 <p lang="ar" dir="rtl">دُعاء الوحده</p>

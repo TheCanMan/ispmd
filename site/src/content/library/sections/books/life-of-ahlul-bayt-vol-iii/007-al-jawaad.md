@@ -45,7 +45,7 @@ EVENTS AND HAPPENINGS:
 
 Ø Al‑Haadi \[Al-Naqi\] is the Imam.
 
-## BIRTH
+## Birth
 
 **Year 195H:** Al‑Jawaad was born in Medina in the year 195H. It had been a long wait for him since his father Imam Al‑Ridha was married for a good many years but without an offspring. At the time of Al‑Jawaad's birth his father was about 45 yrs old. Al‑Ridha said the Athan in the baby's right ear and the Iqaama in the left, and performed the Aqeeqah as was done to every newborn in the family, in compliance with the Prophet's (pbuh) recommendation. Al‑Ridha became greatly attached to his young son who showed signs of exceptional intelligence. Al‑Jawaad grew up in a pious environment revered for its spirituality, virtue and righteousness, and he was cared for with love and tender care.
 
@@ -211,7 +211,7 @@ Imam Al‑Jawaad reflected back even further, about his early childhood and the 
 
 The Golden Chain of Narration
 
-![Illustration: H 16 J7](./img/h-16-j7.jpg)
+![Golden Chain of Narration diagram from Muhammad through Ali and the Imams in succession down to Al-Jawaad.](./img/h-16-j7.jpg)
 
 Imam Al‑Jawaad often remembered how his forefathers repeatedly said that their narration was the same as that of their fathers up to Prophet Muhammad (pbuh). Al-Jawaad knew he was a link in the continuation of the works for Islam as Muhammad (pbuh) had taught it. He knew people appreciated his excellent character, being the example to others in every respect, enjoining the good and prohibiting the corrupt and evil. Al‑Jawaad's mission was the same as his forefathers', explaining the Sunnah of Prophet Muhammad (pbuh) and quoting his Hadiths, explaining the Tafseer of the Holy Quran, the Fiqh and other Islamic sciences of Tradition (I'lm). He was the seat of knowledge, the one who extended the Chain of Golden Narration.
 
@@ -370,7 +370,7 @@ Imam Al-Jawaad was sick \[said with poison\], he grew weak and the weakness was 
 
 Al‑Jawaad was buried beside the burial site of his grandfather, Imam Al‑Kadhim.
 
-## SAMPLE SAYINGS OF IMAM Al-JAWAAD
+## Sample Sayings OF Imam Al-JAWAAD
 
 ► Delaying repentance is rash but deferring it \[for a time\] is helplessness. Looking for excuses with Allah can be disastrous to you; and persisting to commit sins means \[feeling\] secure against Allah's plan. Lo! None can feel secure from Allah's plan except the losers.
 

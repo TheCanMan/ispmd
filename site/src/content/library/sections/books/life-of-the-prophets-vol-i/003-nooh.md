@@ -70,7 +70,7 @@ After raining for a long time the skies began to clear, the rain stopped, and th
 
 Prophet Nooh lived to a very old age. The devoted believers built new homes and worked hard in the fields. They were good people since they practiced Allah's Guidance. They believed in His message and were righteous. They taught their children and their grandchildren about the Directives of Allah—and they taught them to do the good and avoid evil.
 
-## NOOH (a.s) Outline
+## Nooh (a.s) Outline
 
 1. Given the seat of Prophethood
 2. Delivers Allah's Directives to people

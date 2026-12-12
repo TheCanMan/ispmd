@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Yasin%20al-Jibouri-Duaa-4.htm"
 ---
-Click one of the following Links:
-
 **STAGES OR PHASES OF THE HEREAFTER:** **<span lang="ar" dir="rtl">منازل الآخرة</span>**
 
 Written by:

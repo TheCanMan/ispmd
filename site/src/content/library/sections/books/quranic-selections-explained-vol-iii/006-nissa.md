@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-19-Qur3/H-19-Nisaa-5.htm"
 summary: "Jesus Christ as the servant (and Messenger) of God)"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">لَّن يَسْتَنكِفَ الْمَسِيحُ أَن يَكُونَ عَبْداً لِّلّهِ</p>
 
 <p lang="ar" dir="rtl">وَمَن يَسْتَنكِفْ عَنْ عِبَادَتِهِ وَيَسْتَكْبِرْ فَسَيَحْشُرُهُمْ إِلَيهِ جَمِيعًا</p>
@@ -72,7 +70,7 @@ AL‑NISAA' (Surah 4)
 
 ### He will soon admit them to mercy and grace from Him, and guide them to Himself (by) the straight path.
 
-### AYAH: 172‑175
+### Ayah: 172‑175
 
 ## لَّن يَسْتَنكِفَ الْمَسِيحُ أَن يَكُونَ عَبْداً لِّلّهِ
 

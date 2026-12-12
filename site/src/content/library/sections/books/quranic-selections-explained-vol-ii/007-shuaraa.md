@@ -7,8 +7,6 @@ order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-18-Qur2/H-18-Shu'araa-7.htm"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">وَاجْعَل لِّي لِسَانَ صِدْقٍ فِي الآخِرِينَ</p>
 
 <p lang="ar" dir="rtl">وَاجْعَلْنِي مِن وَرَثَةِ جَنَّةِ النَّعِيمِ</p>
@@ -67,7 +65,7 @@ AL‑SHU'ARAA (Surah 26)
 
 ### while Hell shall be made manifest to those who went astray.
 
-### AYAH: 83-91
+### Ayah: 83-91
 
 <p lang="ar" dir="rtl">رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ<br>"O My Lord, grant me wisdom and join me with the righteous</p>
 

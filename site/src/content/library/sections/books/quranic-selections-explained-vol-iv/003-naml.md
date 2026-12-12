@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-20-Qur4/H-20-Naml-2.htm"
 summary: "The Disbelievers and the Rebirth of Man"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">لَقَدْ وُعِدْنَا هَذَا نَحْنُ وَآبَاؤُنَا مِن قَبْلُ إِنْ هَذَا إِلاّ أَسَاطِيرُ الأوَّلِينَ</p>
 
 <p lang="ar" dir="rtl">قُلْ سِيرُوا فِي الأرْضِ فَانظُرُوا كَيْفَ كَانَ عَاقِبَةُ الْمُجْرِمِينَ</p>

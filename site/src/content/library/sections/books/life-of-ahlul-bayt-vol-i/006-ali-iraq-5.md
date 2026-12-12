@@ -144,7 +144,7 @@ After weeks of travel they reached Basrah. Basrah was a fresh town well populate
 
 - As a result of these atrocities many Muslim families lost a father or a son (some say up to 400). These were innocent Muslims, killed by other Muslims, the killers were under the leadership of A'isha, Talha, and Zubair.
 
-## IMAM ALI (a.s.) TO BASRAH
+## Imam Ali (a.s.) TO Basrah
 
 Knowing that his preventive measures had not succeeded, and the rebellious were going to Basrah, Imam Ali (a.s.) was in a dilemma. It was a dilemma of the greatest extent. Being the Khalifa or the Head of the Islamic Nation, it was Ali's responsibility to put down any rebellion, the safety of the nation was paramount!
 
@@ -462,7 +462,7 @@ Being a master opportunist Mu'awiya took advantage of the new situation by sabot
 
 He sent missions of secret agents, spies, and gangs to intimidate, murder, steal, and pilfer. He did that in a) Iraq, then b) in Basrah, then c) in Hijaz, then in d) Yemen, and also e) in Egypt! The accountability of Mu'awiya to Allah seems to have been forgotten! Was all the havoc he played in the Ummah worth 20 more years of rule? But to Mu'awiya anything can be used and should be used, no matter what it is, just to attain the power, to be the Absolute Monarch, the Power and Authority over the Nation. Whatever the means is it will justify the end, Mu'awiya thought: be it unrighteous, indecent, or murderous, it makes no difference to him as long as each means brings him a step nearer to his dream to have the power to be the Absolute Monarch of the Islamic Nation.
 
-## IMAM ALI (a.s.) PREDICTS HIS END
+## Imam Ali (a.s.) Predicts His End
 
 Imam Ali (a.s.) was heard quoting a Hadith a number of times and on many occasions. He heard the Hadith 32 or 33 years back when Prophet Muhammad (pbuh) told him:
 

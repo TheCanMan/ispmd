@@ -73,7 +73,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Ridha%20Al-Attar-18-1-Islamic%
 
 <p lang="ar" dir="rtl">بعد ذلك انطلق بناء المساجد في العالم الاسلامي يزداد بأطراد و يتطور خطوة بعد خطوة عبر اربعة عشر قرنا متتالية حتى توج اخيرا ببناء المسجد النبوي الشريف بالمدينة المنورة في اواخر القرن العشرين وهو يمثل ذروة الفن في هندسة العمائر الاسلامية الحديثة مع المحافظة على الشكل والشخصية.</p>
 
-![Illustration: 02 Prophet](./img/02-prophet.jpg)
+![Multiple lit minarets and domes of the mosque against a dusk sky.](./img/02-prophet.jpg)
 
 <p lang="ar" dir="rtl">المسجد النبوي، 1430 للهجره ( ميلاديه 2009)</p>
 

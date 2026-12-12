@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-1-Multiple.htm"
 ---
-Click one of the following Links:
-
 Quotations of Verses:
 
 Take one common point

@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Yasin%20al-Jibouri-Siraat-5.htm"
 ---
-Click one of the following Links:
-
 AS-SIRĀT AL-MUSTAQEEM الصراط المستقيم
 
 Written by:

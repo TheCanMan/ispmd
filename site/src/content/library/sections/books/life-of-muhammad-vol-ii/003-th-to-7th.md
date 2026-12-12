@@ -240,7 +240,7 @@ Finally, however, it was learned that Uthman was safe, thanks to the Almighty, a
 
 Many Muslims reacted negatively to the treaty (particularly Omar), thought the Prophet was too lenient, too easy with Quraish, that he had given in too much. Many Muslims, especially Omar, thought that the Prophet was heading to a big loss. However, it did not take long before it proved them wrong, and that the treaty was a great success, one of the greatest victories to the Muslims. (Sahih Al-Bukhari, Tathkiratul Kareem wa Rowdhatul Ahbaab.)
 
-### WHY?
+### Why?
 
 Every once in a while, someone from Mecca would convert to Islam and become a Muslim. He would come to Muhammad (pbuh), asking to be beside him in Medina. But since his guardian (be it his father, uncle, or somebody else) would object to his staying at Medina, and because of the Hudaibiya treaty, and since the Prophet would never break an agreement, the Prophet (pbuh) would say to the new convert, "Try to be patient and Allah will find a way for you." Thus, the new convert was refused emigration to Medina.
 

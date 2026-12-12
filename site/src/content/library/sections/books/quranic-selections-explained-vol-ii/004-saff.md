@@ -7,8 +7,6 @@ order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-18-Qur2/H-18-Saff-4.htm"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">يَا أَيُّهَا الَّذِينَ آَمَنُوا هَلْ أَدُلُّكُمْ عَلَى تِجَارَةٍ</p>
 
 <p lang="ar" dir="rtl">تُنجِيكُم مِّنْ عَذَابٍ أَلِيمٍ</p>
@@ -61,7 +59,7 @@ AL-SAFF (Surah 61)
 
 And another (blessing He will give you) which you love—help from Allah and an early victory—so (O Muhammad) give the glad tidings to the believers.
 
-### AYAH: 10-13
+### Ayah: 10-13
 
 ## يَا أَيُّهَا الَّذِينَ آَمَنُوا هَلْ أَدُلُّكُمْ عَلَى تِجَارَةٍ
 

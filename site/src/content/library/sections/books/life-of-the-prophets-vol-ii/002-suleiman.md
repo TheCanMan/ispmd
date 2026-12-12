@@ -140,7 +140,7 @@ One of the greatest Prophets was to come later, to bless the people with Allah's
 
 Unlike the Christian views, we know Christ was only a great Prophet, whom Muhammad (pbuh) called a brother. Jesus was a Prophet like many others before him, and he is held in great reverence for his Prophethood. He was the exalted teacher, the outstanding one for he taught the substance religion, in its deep and pure meaning. Unfortunately, Christians twisted Jesus' teachings and ultimately deified him (made him into a God). Much confusion resulted from Christians until, by Allah's grace, Muhammad (pbuh) was distinguish with the Prophethood, to deliver Allah's final Message.
 
-## SULEIMAN (a.s.): Outline
+## Suleiman (a.s.): Outline
 
 <table>
 <tbody>

@@ -10,8 +10,6 @@ summary: "Unite, Oh Believers"
 ---
 s
 
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">يَا أَيُّهَا الَّذِينَ آمَنُواْ اتَّقُواْ اللّهَ حَقَّ تُقَاتِهِ</p>
 
 <p lang="ar" dir="rtl">وَلاَ تَمُوتُنَّ إِلاَّ وَأَنتُم مُّسْلِمُونَ</p>

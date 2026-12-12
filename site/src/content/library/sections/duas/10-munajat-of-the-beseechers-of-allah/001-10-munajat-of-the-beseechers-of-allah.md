@@ -13,8 +13,6 @@ audio:
     durationSec: 253.3
     bytes: 1775416
 ---
-Click one of the following Links:
-
 Author: Imam Zainul Abideen
 
 Section One:

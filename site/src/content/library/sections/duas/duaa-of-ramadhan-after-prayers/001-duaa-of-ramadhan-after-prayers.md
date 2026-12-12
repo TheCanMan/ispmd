@@ -13,10 +13,6 @@ audio:
     durationSec: 125.9
     bytes: 627478
 ---
-Click one of the following Links:
-
-Du’aa of Ramadhan After Prayers
-
 <p lang="ar" dir="rtl">دُعاء رمضان بعد الصلاة</p>
 
 Arabic by way of Mafateeh Al-Jinaan

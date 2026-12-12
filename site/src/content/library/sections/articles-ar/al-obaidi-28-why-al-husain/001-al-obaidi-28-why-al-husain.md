@@ -37,6 +37,6 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-28-Why%20Al-Husain.h
 
 <p lang="ar" dir="rtl">وبينما انا هنا حيث حرية الكلمة والقلم، قلت في نفسي والافكار تراودني، والحب لهذه الشخصية العظيمة التاريخية الفذة يؤججني، لربما اراد لي الله ان ادرك مقصدي، وان اكتب فيه هذه الكلمة الموجزة التي لا تفي حق قدره، فهو مكسب لي اكثر من أملك كنوز الدنيا كلها، فلك مني يا شهيد الطف في كربلاء المقدسة الحب والاعجاب والوفاء لكل خطوة مشيتها من مكة الى حيث العز والبقاءالخالد كربلاء، وكل مناصرة ناصرت فيها كل مظلوم.</p>
 
-<span lang="ar" dir="rtl">![Illustration: Al Husain Inside 2](./img/al-husain-inside-2.jpg)</span>
+<span lang="ar" dir="rtl">![Mirrored mosaic dome and a red-glass lattice screen inside Imam Husain's shrine in Karbala.](./img/al-husain-inside-2.jpg)</span>
 
 <p lang="ar" dir="rtl">فسلام عليك ياحسين يوم ولدت ويوم أستشهدت ويوم تعود، لتملأ الارض عدلا بعد ان مُلئت ظلماً وجوراً.</p>

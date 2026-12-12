@@ -20,7 +20,7 @@ Hadith is presented in a story form whereby a scholarly father (Abdul Hamid) res
 </tbody>
 </table>
 
-## ABOUT Self Purification
+## About Self Purification
 
 ## <span lang="ar" dir="rtl">البـر حسـن الخـلق</span>
 
@@ -110,7 +110,7 @@ When Allah (swt) refers to Himself as "WE" in the Holy Quran He is referring to 
 
 But as a start, we ought to have good intentions first and foremost. Good intentions should be the basis leading us to acts of goodness. That is why good intentions count very high in Islam."
 
-## ABOUT Intentions
+## About Intentions
 
 Good intentions lead to good deeds, and Allah Almighty knows what is in our hearts and He will reward us accordingly. You see, your salvation is living Islamicly and doing good deeds in this world. These good deeds come from good intentions. Yet, good intentions ought to come from a pure, honest, and virtuous heart; in other words you must mean well. For such an endeavor Allah will reward us for the acts of merits (Thawaab).
 
@@ -170,7 +170,7 @@ Mental and spiritual cleanliness should be associated with bodily cleanliness as
 6. to avoid hurting others in any manner
 7. to avoid polluting our Spirit."
 
-## ABOUT Truthfulness
+## About Truthfulness
 
 MuhammadAli liked what his father told him about the importance of intentions, so he lost no time in asking his father, Abdul-Rahman, about Truthfulness. "Dad," he said, "How important is Truthfulness and why?"
 
@@ -401,7 +401,7 @@ Quite often, the person who cheats or is fraudulent is the very one who loses in
 
 Being fraudulent will damage if not undermine others and we, as good Muslims, must fight such evil. For the sake of a healthy society, fraud and cheating should be resisted and if possible stopped. Islam wants a good and healthy society. Islam is against people who are fraudulent or who cheat. This applies to all people whether rich or poor, or whatever their position happens to be."
 
-## ABOUT Integrity
+## About Integrity
 
 The next day MuhammadAli had a sore throat. Even so he could hardly wait for evening time to ask his father about integrity. Once finished with dinner, MuhammadAli asked, "Dad, I'm wondering about the next point you put on the list. It is integrity. What does Islam say about it and why is it so important?"
 

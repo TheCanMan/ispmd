@@ -7,8 +7,6 @@ order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-20-Qur4/H-20-Anfaal-3.htm"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ إِذَا ذُكِرَ اللّهُ وَجِلَتْ قُلُوبُهُمْ</p>
 
 <p lang="ar" dir="rtl">وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا وَعَلَى رَبِّهِمْ يَتَوَكَّلُونَ</p>
@@ -47,7 +45,7 @@ AL-ANFAAL (Surah 8)
 
 ### with their Lord, forgiveness, and honorable sustenance.
 
-### AYAH: 2-4
+### Ayah: 2-4
 
 ## إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ إِذَا ذُكِرَ اللّهُ وَجِلَتْ قُلُوبُهُمْ
 

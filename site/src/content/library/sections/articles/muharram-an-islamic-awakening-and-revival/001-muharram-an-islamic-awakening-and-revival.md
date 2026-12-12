@@ -18,7 +18,7 @@ Similar to other existing calendars, the Islamic calendar is also composed of 12
 
 The first month of the Islamic calendar (which is also called the *Hijri* calendar), is Muharram. Since it is a lunar month, Muharram, along with other months of the Islamic calendar, moves annually coinciding with different days and months of the *Georgian* calendar. The word “Muharram” is derived from the word “haram”, meaning “unlawful,” and it is named so because this month is one of four months in which fighting is prohibited, based on the common pre-Islamic traditions in the Arabian Peninsula.
 
-![Illustration: Salam 5](./img/salam-5.jpg)
+![Grid of the 12 Hijri months, each card listing its notable births, martyrdoms and events.](./img/salam-5.jpg)
 
 **Figure 1.** Islamic (Hijri) calendar
 

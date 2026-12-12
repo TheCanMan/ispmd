@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-17-Qur-1/H-17-Mu'Minoon-4.htm"
 summary: "Winners are Men of Faith"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">قَدْ أَفْلَحَ الْمُؤْمِنُونَ</p>
 
 <p lang="ar" dir="rtl">الَّذِينَ هُمْ فِي صَلاتِهِمْ خَاشِعُونَ</p>
@@ -80,7 +78,7 @@ AL-MU'MINOON (Surah 23)
 
 ### Who inherit Paradise. There they shall abide (eternally).
 
-### AYAH: 1-11
+### Ayah: 1-11
 
 ## قَدْ أَفْلَحَ الْمُؤْمِنُونَ
 

@@ -13,8 +13,6 @@ audio:
     durationSec: 1926.2
     bytes: 15981577
 ---
-Click one of the following Links:
-
 Author: The Prophet (pbuh)
 
 1\. Glorifying Allah's Attributes:

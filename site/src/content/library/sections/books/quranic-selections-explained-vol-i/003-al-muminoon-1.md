@@ -8,8 +8,6 @@ lang: "en"
 sourceUrl: "https://islamicbooks.info/H-17-Qur-1/H-17-Mu'Minoon-2.htm"
 summary: "Creation of Man (Embryology)"
 ---
-Click one of the following topics:
-
 <p lang="ar" dir="rtl">وَلَقَدْ خَلَقْنَا الإِنسَانَ مِن سُلالَةٍ مِّن طِينٍ</p>
 
 <p lang="ar" dir="rtl">ثُمَّ جَعَلْنَاهُ نُطْفَةً فِي قَرَارٍ مَّكِينٍ</p>

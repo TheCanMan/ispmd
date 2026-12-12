@@ -54,7 +54,7 @@ As soon as able to travel, Yunus took to the road and returned to Nineveh. He pr
 
 Allah's Word spread through Nineveh and most people enjoyed being righteous and living a good life. They stopped living in an evil way and tried to follow the right path. (Surah 37: Ayah 147-148.)
 
-## YUNUS (a.s).
+## Yunus (a.s).
 
 <table>
 <tbody>

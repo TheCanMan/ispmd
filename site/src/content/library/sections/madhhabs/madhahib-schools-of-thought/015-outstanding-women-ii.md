@@ -164,8 +164,6 @@ Hafsa memorized the Quran by heart. The written copy of the Quran which was reco
 
 Hafsa lived with the Prophet for eight years, became widowed at the age of 28, and lived on for thirty four years after the Prophet’s death. She witnessed with joy the victories and expansion of Islam during her father's rule, and with sorrow the troubles that beset the Muslim community after the murder of Uthman. Her troubles were doubled when she witnessed the clashes initiated by A’isha, Talha, and Zubair, then by Mu’awiya against Imam Ali and the ensuing loss of numerous lives. She died in 47AH at the age of sixty-three.
 
-![Illustration: citsepa](./img/citsepa.gif)
-
 \[3\] (See Mish'kaat Al-Masabeeh, Translation by Fazlul Karim, Vol. 1, Page 63.)
 
 [^1]: (See Mushkil al‑Athar, by al‑Tahawi, Vol. 1, Page 336.)
