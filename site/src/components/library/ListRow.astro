@@ -10,14 +10,17 @@ interface Props {
   num?: string;
   meta?: string[];
   lang?: 'en' | 'ar';
+  /** One line under the title: the author's own theme for a chapter. */
+  summary?: string;
 }
 
-const { href, title, num, meta = [], lang = 'en' } = Astro.props;
+const { href, title, num, meta = [], lang = 'en', summary } = Astro.props;
 const rtl = lang === 'ar';
 ---
 
 <a class:list={['lib-list__row', { 'lib-list__row--plain': !num }]} href={href} data-motion="tile-in">
   {num && <span class="lib-list__num">{num}</span>}
   <span class="lib-list__title" lang={rtl ? 'ar' : undefined} dir={rtl ? 'rtl' : undefined}>{title}</span>
+  {summary && <span class="lib-list__summary">{summary}</span>}
   {meta.length > 0 && <span class="lib-list__meta">{meta.map((m) => <span>{m}</span>)}</span>}
 </a>
