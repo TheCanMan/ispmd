@@ -17,7 +17,12 @@ rm -rf dist
 echo "=== BUILD ==="; npm run build 2>&1 | grep -E "built|Complete|error|✗" | tail -3 || FAIL=1
 echo "=== CHECK ==="; npm run check 2>&1 | grep -E "errors|warnings" | head -2
 # Static checks first - these read files, not a server.
-for s in check:media check:palette; do echo "=== $s ==="; npm run "$s" 2>&1 | tail -2 || FAIL=1; done
+# The library: integrity and leaks (check:library), and word-for-word equality
+# with the source pages (check:fidelity; needs the crawl at
+# ~/Developer/islamicbooks-mirror, see LIBRARY.md).
+# check:library-pages starts from the content files and demands a built page for
+# each: content that fails to load does not fail the build (see the script).
+for s in check:media check:palette check:library check:fidelity check:library-pages; do echo "=== $s ==="; npm run "$s" 2>&1 | tail -2 || FAIL=1; done
 
 # THE SERVER COMES UP BEFORE ANYTHING BROWSER-BASED, AND IS PROVEN FRESH FIRST.
 #

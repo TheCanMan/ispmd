@@ -57,6 +57,15 @@ const calendar = defineCollection({
 
 const LIB = './src/content/library';
 
+/**
+ * Entry ids come from the file path, never from a `slug` field. The glob
+ * loader otherwise uses a `slug` property as the id, and section slugs repeat
+ * across works ("glossary", "introduction"): later files then OVERWRITE
+ * earlier ones with only a build warning, and 41 chapters vanished from the
+ * site that way. Routes still use `data.slug`; ids are just unique keys.
+ */
+const pathId = ({ entry }: { entry: string }) => entry.replace(/\.(md|json)$/, '');
+
 const collectionId = z.enum([
   'books', // Series of Islamic Books, 20 volumes
   'madhhabs', // Schools of Thought: A Shi'a-Sunni Dialogue
@@ -83,7 +92,7 @@ const audioRef = z.object({
 });
 
 const libraryCollections = defineCollection({
-  loader: glob({ pattern: '*.json', base: `${LIB}/collections` }),
+  loader: glob({ pattern: '*.json', base: `${LIB}/collections`, generateId: pathId }),
   schema: z.object({
     id: collectionId,
     title: z.string().min(1),
@@ -95,7 +104,7 @@ const libraryCollections = defineCollection({
 });
 
 const libraryWorks = defineCollection({
-  loader: glob({ pattern: '**/*.json', base: `${LIB}/works` }),
+  loader: glob({ pattern: '**/*.json', base: `${LIB}/works`, generateId: pathId }),
   schema: z.object({
     collection: collectionId,
     slug,
@@ -121,7 +130,7 @@ const libraryWorks = defineCollection({
 });
 
 const librarySections = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: `${LIB}/sections` }),
+  loader: glob({ pattern: '**/*.md', base: `${LIB}/sections`, generateId: pathId }),
   schema: z.object({
     collection: collectionId,
     /** slug of the owning work */
@@ -138,7 +147,7 @@ const librarySections = defineCollection({
 });
 
 const libraryDecks = defineCollection({
-  loader: glob({ pattern: '*.json', base: `${LIB}/decks` }),
+  loader: glob({ pattern: '*.json', base: `${LIB}/decks`, generateId: pathId }),
   schema: z.object({
     id: slug,
     title: z.string().min(1),
@@ -158,7 +167,7 @@ const libraryDecks = defineCollection({
 });
 
 const libraryQuizzes = defineCollection({
-  loader: glob({ pattern: '*.json', base: `${LIB}/quizzes` }),
+  loader: glob({ pattern: '*.json', base: `${LIB}/quizzes`, generateId: pathId }),
   schema: z.object({
     id: slug,
     title: z.string().min(1),
