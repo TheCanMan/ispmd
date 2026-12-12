@@ -1,0 +1,528 @@
+{
+  "id": "que-iman-1",
+  "title": "Questions, Iman, Part #1",
+  "deck": "que-iman-1",
+  "sourceUrl": "https://islamicbooks.info/QUE-Iman-1.pps",
+  "questions": [
+    {
+      "prompt": "Why do you call yourself a Muslim?",
+      "choices": [
+        "Because I believe in Allah as the Supreme Lord.",
+        "Because I believe in Muhammad (pbuh).",
+        "b above means he was the last Prophet.",
+        "All the above"
+      ],
+      "answer": 3,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "Which is the last religion of Allah the Almighty?",
+      "choices": [
+        "Christianity.",
+        "Judaism.",
+        "Islam.",
+        "Hindu."
+      ],
+      "answer": 2,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "Islam is the religion of Almighty Allah. What is a believer in Islam called?",
+      "choices": [
+        "Musliman.",
+        "Muslimoon.",
+        "Muslim.",
+        "Christian."
+      ],
+      "answer": 2,
+      "slides": [
+        4
+      ]
+    },
+    {
+      "prompt": "What do you call a Messenger of God?",
+      "choices": [
+        "Nabiy.",
+        "Al Rasool.",
+        "Rasool-ullah.",
+        "b and c above."
+      ],
+      "answer": 3,
+      "slides": [
+        5
+      ]
+    },
+    {
+      "prompt": "Who is the last Messenger of God?",
+      "choices": [
+        "Isa (Jesus the Messiah).",
+        "Muhammad (pbuh).",
+        "Musa (Moses).",
+        "Ibrahim (Abraham)."
+      ],
+      "answer": 1,
+      "slides": [
+        6
+      ]
+    },
+    {
+      "prompt": "Who is Allah's first Messenger?",
+      "choices": [
+        "Nooh (Noah).",
+        "Adam.",
+        "Ibrahim (Abraham).",
+        "Muhammad (pbuh)."
+      ],
+      "answer": 1,
+      "slides": [
+        7
+      ]
+    },
+    {
+      "prompt": "Who taught all about Islam to Prophet Muhammad (pbuh)?",
+      "choices": [
+        "Angel Jubra’eel.",
+        "Angel Israfeel.",
+        "Angel Izra'eel.",
+        "Angel Mika’il."
+      ],
+      "answer": 0,
+      "slides": [
+        8
+      ]
+    },
+    {
+      "prompt": "What is the name of the angel who revealed the message of Islam?",
+      "choices": [
+        "Adam.",
+        "Hawwa (Eve).",
+        "Jibreel.",
+        "Joseph."
+      ],
+      "answer": 2,
+      "slides": [
+        9
+      ]
+    },
+    {
+      "prompt": "The Guidance of Almighty Allah were written in a sacred Book, what is the name of that Book?",
+      "choices": [
+        "The Holy Quran.",
+        "The Bible.",
+        "The Zaboor.",
+        "The Gospels."
+      ],
+      "answer": 0,
+      "slides": [
+        10
+      ]
+    },
+    {
+      "prompt": "How does Islam make people good?",
+      "choices": [
+        "By following God's Commands.",
+        "By the Hadith.",
+        "By the example of the Prophet.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        11
+      ]
+    },
+    {
+      "prompt": "What is the most important Book in the world?",
+      "choices": [
+        "The encyclopedia.",
+        "The Holy Quran.",
+        "The Bible.",
+        "The Hadith."
+      ],
+      "answer": 1,
+      "slides": [
+        12
+      ]
+    },
+    {
+      "prompt": "What is the most sacred Book in the world?",
+      "choices": [
+        "The Holy Quran.",
+        "The Zaboor.",
+        "The Old Testament.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        13
+      ]
+    },
+    {
+      "prompt": "Are you happy you are Muslim?",
+      "choices": [
+        "Yes, because it is the Truth.",
+        "Yes, because it is fun.",
+        "Yes, because I like it.",
+        "Yes, because it is wonderful."
+      ],
+      "answer": 0,
+      "slides": [
+        14
+      ]
+    },
+    {
+      "prompt": "Nabiy means Prophet. Who chose Muhammad (pbuh) to be the Nabiy?",
+      "choices": [
+        "Gabriel.",
+        "Allah.",
+        "The people.",
+        "By majority vote."
+      ],
+      "answer": 1,
+      "slides": [
+        15
+      ]
+    },
+    {
+      "prompt": "A Muslim believes in many sacred things called elements of faith. Name these points.",
+      "choices": [
+        "Allah, Prophethood, Angels.",
+        "The Holy Books, the Day of Judgment.",
+        "a and b above + Qadr.",
+        "Humanitarian feelings."
+      ],
+      "answer": 2,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "prompt": "Who is the most important BEING to believe in?",
+      "choices": [
+        "Myself.",
+        "Allah, the creator.",
+        "Prophet Muhammad.",
+        "Jesus."
+      ],
+      "answer": 1,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "prompt": "Which religion is the complete religion of Almighty Allah?",
+      "choices": [
+        "Jewish.",
+        "Christian.",
+        "Muslim.",
+        "Hindu."
+      ],
+      "answer": 2,
+      "slides": [
+        18
+      ]
+    },
+    {
+      "prompt": "Which religion is the final religion of Almighty Allah?",
+      "choices": [
+        "Christianity.",
+        "Islam.",
+        "Japanese.",
+        "Indian."
+      ],
+      "answer": 1,
+      "slides": [
+        19
+      ]
+    },
+    {
+      "prompt": "What does Almighty Allah want from us?",
+      "choices": [
+        "To be good people obedient to Him.",
+        "To be nice people but care only about ourselves.",
+        "To worship Him and work for Paradise.",
+        "a and c above."
+      ],
+      "answer": 3,
+      "slides": [
+        20
+      ]
+    },
+    {
+      "prompt": "Almighty Allah created us and He loves us a great deal. What is His name in English?",
+      "choices": [
+        "Allah.",
+        "Khuda.",
+        "God.",
+        "Zen."
+      ],
+      "answer": 2,
+      "slides": [
+        21
+      ]
+    },
+    {
+      "prompt": "Almighty Allah is a Supreme Being. Can we see Him?",
+      "choices": [
+        "Yes, of course.",
+        "No, we cannot.",
+        "Sometimes.",
+        "Only if we try hard."
+      ],
+      "answer": 1,
+      "slides": [
+        22
+      ]
+    },
+    {
+      "prompt": "In the beginning Almighty Allah created the angels. What did He create afterwards?",
+      "choices": [
+        "Adam.",
+        "The earth.",
+        "The universe.",
+        "Mankind."
+      ],
+      "answer": 2,
+      "slides": [
+        23
+      ]
+    },
+    {
+      "prompt": "When almighty Allah created the universe, what else did He want to create?",
+      "choices": [
+        "Plants.",
+        "The animal kingdom.",
+        "Mankind.",
+        "all the above."
+      ],
+      "answer": 3,
+      "slides": [
+        24
+      ]
+    },
+    {
+      "prompt": "When Almighty Allah created man on earth, He wanted to guide him. Through what did God guide man?",
+      "choices": [
+        "Through man's thinking.",
+        "Through kings.",
+        "Through Prophets.",
+        "all the above."
+      ],
+      "answer": 2,
+      "slides": [
+        25
+      ]
+    },
+    {
+      "prompt": "How many periods did Almighty Allah take to create the universe?",
+      "choices": [
+        "Six long, long periods.",
+        "Five.",
+        "Three.",
+        "Ten."
+      ],
+      "answer": 0,
+      "slides": [
+        26
+      ]
+    },
+    {
+      "prompt": "How long were the periods God took to create the universe?",
+      "choices": [
+        "Human days.",
+        "God's days which are very long.",
+        "God's days may be billions of years.",
+        "b and c above."
+      ],
+      "answer": 3,
+      "slides": [
+        27
+      ]
+    },
+    {
+      "prompt": "What did Almighty Allah create Adam from?",
+      "choices": [
+        "Air.",
+        "Elements of the earth.",
+        "Plants & air.",
+        "Water & air."
+      ],
+      "answer": 1,
+      "slides": [
+        28
+      ]
+    },
+    {
+      "prompt": "Almighty Allah has always been in existence. Does He have a beginning?",
+      "choices": [
+        "Being the Supreme Lord, He has no beginning.",
+        "Yes, of course.",
+        "I don't know.",
+        "None of the above."
+      ],
+      "answer": 0,
+      "slides": [
+        29
+      ]
+    },
+    {
+      "prompt": "Almighty Allah will always be in existence. Does He have an end?",
+      "choices": [
+        "Yes, of course.",
+        "No, since He doesn't die.",
+        "I don't know.",
+        "None of the above."
+      ],
+      "answer": 1,
+      "slides": [
+        30
+      ]
+    },
+    {
+      "prompt": "Almighty Allah is eternal. What does that mean?",
+      "choices": [
+        "Constant.",
+        "Permanent.",
+        "Without a beginning or end.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        31
+      ]
+    },
+    {
+      "prompt": "We have a beginning. Does Almighty Allah have a beginning as we do?",
+      "choices": [
+        "Yes, since we are like Him.",
+        "No, since His essence is different from ours.",
+        "Maybe.",
+        "I don't know."
+      ],
+      "answer": 1,
+      "slides": [
+        32
+      ]
+    },
+    {
+      "prompt": "When we grow old we die, yet Almighty God doesn't die. How is that?",
+      "choices": [
+        "Being permanent, He doesn't die.",
+        "Having different essence than man's, He doesn't die.",
+        "a and b above.",
+        "I don't know."
+      ],
+      "answer": 2,
+      "slides": [
+        33
+      ]
+    },
+    {
+      "prompt": "Almighty Allah doesn't look like us. He gave us eyes to see with. Can we see Him?",
+      "choices": [
+        "No, we cannot see Him with our eyes.",
+        "We can perceive Him.",
+        "We can feel Him in our hearts.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        34
+      ]
+    },
+    {
+      "prompt": "Allah can see us, yet He doesn't have eyes like ours. How can He do that.?",
+      "choices": [
+        "Having different essence than ours, He can.",
+        "a above, but we don't know why.",
+        "He has different looking eyes than ours.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        35
+      ]
+    },
+    {
+      "prompt": "Almighty Allah is self-sufficient, does He need to rest or sleep?",
+      "choices": [
+        "Yes, of course.",
+        "Only when He gets very tired.",
+        "No, He does not.",
+        "All the above."
+      ],
+      "answer": 2,
+      "slides": [
+        36
+      ]
+    },
+    {
+      "prompt": "Almighty Allah doesn't get hungry or thirsty, is that why He is known to be self-sufficient?",
+      "choices": [
+        "No, this is not all the reason.",
+        "A self-sufficient Being needs nothing whatsoever.",
+        "c. a and b above.",
+        "Maybe."
+      ],
+      "answer": 2,
+      "slides": [
+        37
+      ]
+    },
+    {
+      "prompt": "Almighty Allah is a Supreme Being, is that why He doesn't become tired or sleepy?",
+      "choices": [
+        "No.",
+        "His essence is such that He does not tire.",
+        "Yes.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        38
+      ]
+    },
+    {
+      "prompt": "Almighty Allah does not need to eat, drink, breathe, or rest, why?",
+      "choices": [
+        "Because He is self-sufficient.",
+        "His essence is different than man's.",
+        "His needs are different.",
+        "a and b above."
+      ],
+      "answer": 3,
+      "slides": [
+        39
+      ]
+    },
+    {
+      "prompt": "Almighty Allah is one and is always one, does He have a father?",
+      "choices": [
+        "Are you crazy, of course no.",
+        "No, since His essence is different than ours.",
+        "a and b above.",
+        "Yes."
+      ],
+      "answer": 2,
+      "slides": [
+        40
+      ]
+    },
+    {
+      "prompt": "Almighty Allah is one and will always be one, does He have a child?",
+      "choices": [
+        "No.",
+        "Two children fighting all the time.",
+        "No, because His essence is different than man's essence.",
+        "Twelve children, five are troublesome."
+      ],
+      "answer": 2,
+      "slides": [
+        41
+      ]
+    }
+  ]
+}

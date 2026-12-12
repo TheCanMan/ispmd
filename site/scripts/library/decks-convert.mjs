@@ -4,52 +4,71 @@
  * a PDF, and a libraryDecks content file. See LIBRARY.md.
  *
  *   node scripts/library/decks-convert.mjs MIRROR_DIR STAGING_DIR DECK_ID...
+ *   node scripts/library/decks-convert.mjs MIRROR_DIR STAGING_DIR --collection=quizzes|slides|nahjul [--concurrency=N]
+ *   node scripts/library/decks-convert.mjs MIRROR_DIR STAGING_DIR --all [--concurrency=N]
  *
  * MIRROR_DIR is the raw crawl (manifest.jsonl, files/). Read-only.
  * STAGING_DIR mirrors R2 keys one to one; this script writes
  * STAGING_DIR/decks/<id>/NNN.webp and STAGING_DIR/decks/<id>/<id>.pdf.
- * DECK_ID... are ids from scripts/library/decks-manifest.json (run
- * decks-classify.mjs first). Each deck is looked up there for its title,
- * sourceUrl and collection.
+ * --all and --collection= read scripts/library/decks-manifest.json through
+ * decks-plan.mjs, so the Slide Show / Nahjul Balaaghah overlap is already
+ * resolved (see decks-plan.mjs). Explicit DECK_ID... bypasses the plan.
  *
  * Pipeline per deck: soffice --headless --convert-to pdf (own LO profile
- * per slot, so parallel runs do not collide), pdftoppm to PNG per page,
- * sharp to WebP at 1600px wide / q80, pdftotext -f N -l N for per-slide
- * text. Content file: src/content/library/decks/<id>.json.
+ * per concurrency slot, so parallel runs do not collide), pdftoppm to PNG
+ * per page, sharp to WebP at 1600px wide / q80, pdftotext -f N -l N for
+ * per-slide text. Content file: src/content/library/decks/<id>.json.
  */
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { mkdirSync, readFileSync, writeFileSync, statSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import sharp from 'sharp';
+import { loadManifest, getPublishPlan, allDecks } from './decks-plan.mjs';
 
 const run = promisify(execFile);
 
-const [mirror, stagingDir, ...deckIds] = process.argv.slice(2);
-if (!mirror || !stagingDir || deckIds.length === 0) {
-  console.error('usage: node decks-convert.mjs MIRROR_DIR STAGING_DIR DECK_ID...');
+const here = new URL('.', import.meta.url).pathname;
+const args = process.argv.slice(2);
+const [mirror, stagingDir, ...rest] = args.filter((a) => !a.startsWith('--'));
+const flags = Object.fromEntries(
+  args.filter((a) => a.startsWith('--')).map((a) => {
+    const [k, v] = a.slice(2).split('=');
+    return [k, v ?? true];
+  })
+);
+const concurrency = Number(flags.concurrency || 3);
+
+if (!mirror || !stagingDir || (!flags.all && !flags.collection && rest.length === 0)) {
+  console.error('usage: node decks-convert.mjs MIRROR_DIR STAGING_DIR (DECK_ID... | --collection=quizzes|slides|nahjul | --all) [--concurrency=N]');
   process.exit(1);
 }
 
-const here = new URL('.', import.meta.url).pathname;
-const manifestPath = join(here, 'decks-manifest.json');
-const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
+const manifest = loadManifest(here);
+const plan = getPublishPlan(manifest);
+
+let decks;
+if (flags.all) {
+  decks = allDecks(plan);
+} else if (flags.collection) {
+  if (!plan[flags.collection]) throw new Error(`unknown collection: ${flags.collection}`);
+  decks = plan[flags.collection].map((d) => ({ ...d, collection: flags.collection }));
+} else {
+  decks = rest.map((id) => {
+    for (const collection of ['quizzes', 'slides', 'nahjul']) {
+      const hit = plan[collection].find((d) => d.id === id);
+      if (hit) return { ...hit, collection };
+    }
+    throw new Error(`deck id not found in the publish plan: ${id}`);
+  });
+}
 
 const scratchBase = process.env.LIBRARY_DECKS_SCRATCH || '/private/tmp/claude-501/-Users-amin-Developer-ispmd-media/5355b8aa-82ea-4def-85a4-63bae3df3370/scratchpad/library-decks';
 const contentDir = join(here, '../../src/content/library/decks');
 mkdirSync(contentDir, { recursive: true });
 
-function findDeck(id) {
-  for (const collection of ['quizzes', 'slides', 'nahjul']) {
-    const hit = manifest[collection].find((d) => d.id === id);
-    if (hit) return { ...hit, collection };
-  }
-  throw new Error(`deck id not found in decks-manifest.json: ${id}`);
-}
-
 async function convertOne(deck, slot) {
   const { id, title, sourceUrl, file } = deck;
-  console.log(`[${id}] converting "${title}" (${file})`);
 
   const ppsPath = join(mirror, 'files', file);
   const workDir = join(scratchBase, id);
@@ -120,15 +139,55 @@ async function convertOne(deck, slot) {
   };
   writeFileSync(join(contentDir, `${id}.json`), JSON.stringify(deckJson, null, 2) + '\n');
 
-  console.log(`[${id}] ${slides.length} slides, pdf ${pdfBytes.length} bytes`);
-  return { id, slideCount: slides.length, workDir };
+  rmSync(workDir, { recursive: true, force: true });
+  return { id, slideCount: slides.length };
 }
 
-const results = [];
-for (let i = 0; i < deckIds.length; i++) {
-  const deck = findDeck(deckIds[i]);
-  results.push(await convertOne(deck, i));
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-console.log('\ndone:');
-for (const r of results) console.log(`  ${r.id}: ${r.slideCount} slides (work dir: ${r.workDir})`);
+/** soffice/pdftoppm occasionally fail transiently under load on a shared
+ * machine (resource contention, not a bad source file); one retry after a
+ * short pause clears the great majority without masking a real problem. */
+async function withRetry(fn, attempts = 2) {
+  let lastErr;
+  for (let i = 0; i < attempts; i++) {
+    try {
+      return await fn();
+    } catch (err) {
+      lastErr = err;
+      if (i < attempts - 1) await sleep(3000);
+    }
+  }
+  throw lastErr;
+}
+
+async function runPool(items, worker, size) {
+  const results = new Array(items.length);
+  const errors = [];
+  let next = 0;
+  async function slotLoop(slot) {
+    while (next < items.length) {
+      const i = next++;
+      try {
+        results[i] = await withRetry(() => worker(items[i], slot));
+        console.log(`[${i + 1}/${items.length}] ${results[i].id}: ${results[i].slideCount} slides`);
+      } catch (err) {
+        console.error(`[${i + 1}/${items.length}] ${items[i].id}: FAILED - ${err.message}`);
+        errors.push({ id: items[i].id, error: err.message });
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(size, items.length) }, (_, s) => slotLoop(s)));
+  return { results: results.filter(Boolean), errors };
+}
+
+console.log(`converting ${decks.length} deck(s) at concurrency ${concurrency}`);
+const { results, errors } = await runPool(decks, convertOne, concurrency);
+
+console.log(`\ndone: ${results.length} converted, ${errors.length} failed`);
+if (errors.length) {
+  console.log('failures:');
+  for (const e of errors) console.log(`  ${e.id}: ${e.error}`);
+}

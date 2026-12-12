@@ -1,0 +1,528 @@
+{
+  "id": "que-iman-3",
+  "title": "Questions, Iman, Part #3",
+  "deck": "que-iman-3",
+  "sourceUrl": "https://islamicbooks.info/QUE-Iman-3.pps",
+  "questions": [
+    {
+      "prompt": "If we follow Islam, will Almighty Allah like us?",
+      "choices": [
+        "Greatly.",
+        "He also will reward us Paradise.",
+        "He will also shield us from evil.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "If we follow the Shaitan, will Almighty Allah like us?",
+      "choices": [
+        "No, since we will be defying Him.",
+        "Maybe.",
+        "Not that much.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "Almighty Allah loves us a great deal, is that why He wants us not to follow the Shaitan?",
+      "choices": [
+        "Yes, because Shaitan destroys us.",
+        "Yes, because Shaitan hurts us.",
+        "Yes, because Shaitan tricks us.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        4
+      ]
+    },
+    {
+      "prompt": "Why is it better to follow the commands of Almighty Allah than to follow the Shaitan?",
+      "choices": [
+        "To follow God's commands will help us in this life.",
+        "We earn Paradise.",
+        "Pleasing God is the greatest thing we are after.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        5
+      ]
+    },
+    {
+      "prompt": "Who is your worst enemy?",
+      "choices": [
+        "Ourselves.",
+        "Shaitan.",
+        "Some friends.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        6
+      ]
+    },
+    {
+      "prompt": "How is the justice of Almighty Allah?",
+      "choices": [
+        "Absolute justice.",
+        "Very fair.",
+        "Quite fair.",
+        "All the above."
+      ],
+      "answer": 0,
+      "slides": [
+        7
+      ]
+    },
+    {
+      "prompt": "How is the forgiveness of Almighty Allah?",
+      "choices": [
+        "Quite forgiving.",
+        "Only if He so wishes, not according to our wishes.",
+        "a and b above.",
+        "According to our demands."
+      ],
+      "answer": 2,
+      "slides": [
+        8
+      ]
+    },
+    {
+      "prompt": "How is Almighty Allah's mercy and love?",
+      "choices": [
+        "Vast.",
+        "Inclusive.",
+        "Superb.",
+        "Of the highest level + all the above."
+      ],
+      "answer": 3,
+      "slides": [
+        9
+      ]
+    },
+    {
+      "prompt": "Why did Almighty Allah choose Prophets?",
+      "choices": [
+        "Give examples to humanity.",
+        "Deliver His message.",
+        "Execute His commands.",
+        "Lead humanity + all the above."
+      ],
+      "answer": 3,
+      "slides": [
+        10
+      ]
+    },
+    {
+      "prompt": "What is a Messenger of God?",
+      "choices": [
+        "Nabiy.",
+        "Rasool.",
+        "Companion.",
+        "Khalifa."
+      ],
+      "answer": 1,
+      "slides": [
+        11
+      ]
+    },
+    {
+      "prompt": "What is Nabiy?",
+      "choices": [
+        "A Prophet.",
+        "A messenger of God.",
+        "Companion.",
+        "Khalifa."
+      ],
+      "answer": 0,
+      "slides": [
+        12
+      ]
+    },
+    {
+      "prompt": "Who gave the message of Almighty Allah to the Prophets?",
+      "choices": [
+        "Allah.",
+        "Jibreel.",
+        "Israfeel.",
+        "Mika’il."
+      ],
+      "answer": 1,
+      "slides": [
+        13
+      ]
+    },
+    {
+      "prompt": "Does the message of Almighty Allah change?",
+      "choices": [
+        "No, not at all.",
+        "It may.",
+        "Sometimes.",
+        "Usually."
+      ],
+      "answer": 0,
+      "slides": [
+        14
+      ]
+    },
+    {
+      "prompt": "Did the people accept the message from the Prophets right away?",
+      "choices": [
+        "Never.",
+        "Usually, not at first.",
+        "Yes, eagerly.",
+        "Enthusiastically."
+      ],
+      "answer": 1,
+      "slides": [
+        15
+      ]
+    },
+    {
+      "prompt": "Did it take a lot of effort to change the people to the religion of Almighty Allah?",
+      "choices": [
+        "No, it was easy.",
+        "Yes, since it was the most difficult thing.",
+        "Some effort.",
+        "Fair."
+      ],
+      "answer": 1,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "prompt": "Were the Prophets patient, hard working and understanding?",
+      "choices": [
+        "Mostly.",
+        "Yes, all of them.",
+        "Some of them.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "prompt": "Did the Prophets succeed in their message?",
+      "choices": [
+        "Yes, permanently.",
+        "Yes, locally.",
+        "Yes, temporarily.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        18
+      ]
+    },
+    {
+      "prompt": "Who was the first Prophet?",
+      "choices": [
+        "Nooh.",
+        "Ibrahim.",
+        "Adam.",
+        "Ya'qoob."
+      ],
+      "answer": 2,
+      "slides": [
+        19
+      ]
+    },
+    {
+      "prompt": "Who was the last Prophet?",
+      "choices": [
+        "Yunus.",
+        "Muhammad (pbuh).",
+        "Isa (Jesus).",
+        "Musa (Moses)."
+      ],
+      "answer": 1,
+      "slides": [
+        20
+      ]
+    },
+    {
+      "prompt": "Name five Prophets?",
+      "choices": [
+        "Isma'eel, Ibrahim, Dawood, Suleiman.",
+        "a above + Husain.",
+        "a above + Abu Dhar.",
+        "a above + Yousuf."
+      ],
+      "answer": 3,
+      "slides": [
+        21
+      ]
+    },
+    {
+      "prompt": "Which Prophet was distinctively patient?",
+      "choices": [
+        "Yunus.",
+        "Ayy'oob.",
+        "Yousuf.",
+        "Dawood."
+      ],
+      "answer": 1,
+      "slides": [
+        22
+      ]
+    },
+    {
+      "prompt": "Which Prophet was swallowed by the whale?",
+      "choices": [
+        "Adam.",
+        "Suleiman.",
+        "Yunus.",
+        "Isa (Jesus)."
+      ],
+      "answer": 2,
+      "slides": [
+        23
+      ]
+    },
+    {
+      "prompt": "Which Prophet was given the power to produce miracles?",
+      "choices": [
+        "Yunus",
+        "Isa (Jesus).",
+        "Ishaq.",
+        "Muhammad (pbuh)."
+      ],
+      "answer": 1,
+      "slides": [
+        24
+      ]
+    },
+    {
+      "prompt": "Which Prophet crossed the Red sea?",
+      "choices": [
+        "Ya'qoob.",
+        "Musa (Moses).",
+        "Yousuf.",
+        "Muhammad (pbuh)."
+      ],
+      "answer": 1,
+      "slides": [
+        25
+      ]
+    },
+    {
+      "prompt": "Which Prophet had the Holy Quran?",
+      "choices": [
+        "Muhammad (pbuh).",
+        "Isa (Jesus).",
+        "Ibrahim.",
+        "Isma'eel."
+      ],
+      "answer": 0,
+      "slides": [
+        26
+      ]
+    },
+    {
+      "prompt": "Which Prophet sent his shirt to his father, and his father's eyes started to see again?",
+      "choices": [
+        "Suleiman.",
+        "Yousuf.",
+        "Musa.",
+        "Isa."
+      ],
+      "answer": 1,
+      "slides": [
+        27
+      ]
+    },
+    {
+      "prompt": "Which Prophet fought Taaloot (Goliath)?",
+      "choices": [
+        "Saul.",
+        "Dawood.",
+        "Ilias.",
+        "Musa."
+      ],
+      "answer": 1,
+      "slides": [
+        28
+      ]
+    },
+    {
+      "prompt": "Which Prophet built an ark?",
+      "choices": [
+        "Nooh (Noah).",
+        "Ibrahim.",
+        "Isma'eel.",
+        "Adam."
+      ],
+      "answer": 0,
+      "slides": [
+        29
+      ]
+    },
+    {
+      "prompt": "What did the Prophets teach?",
+      "choices": [
+        "Almighty Allah's religion (Islam).",
+        "The Bible.",
+        "The Torah.",
+        "What they pleased."
+      ],
+      "answer": 0,
+      "slides": [
+        30
+      ]
+    },
+    {
+      "prompt": "Did the Prophets want any gains for themselves?",
+      "choices": [
+        "Yes, of course.",
+        "Only some.",
+        "No, none whatsoever.",
+        "Most of them."
+      ],
+      "answer": 2,
+      "slides": [
+        31
+      ]
+    },
+    {
+      "prompt": "What kind of people were the Prophets?",
+      "choices": [
+        "Dedicated to Almighty Allah.",
+        "Geniuses, patient, superb, with immaculate behavior.",
+        "Shielded by God from religious error.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        32
+      ]
+    },
+    {
+      "prompt": "Were the Prophets very smart, and did they love their people?",
+      "choices": [
+        "Yes, most of them.",
+        "Yes, all of them.",
+        "Probably.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        33
+      ]
+    },
+    {
+      "prompt": "What is the miracle of the miracles?",
+      "choices": [
+        "The Holy Quran, through Muhammad (pbuh).",
+        "Raising from the dead by Isa.",
+        "Crossing the Red Sea by Musa.",
+        "Not burning in the fire by Ibrahim."
+      ],
+      "answer": 0,
+      "slides": [
+        34
+      ]
+    },
+    {
+      "prompt": "What do angels do?",
+      "choices": [
+        "Serve almighty Allah.",
+        "Each has own assignment.",
+        "Glorify Almighty Allah.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        35
+      ]
+    },
+    {
+      "prompt": "Were the angels created before or after the universe?",
+      "choices": [
+        "After.",
+        "Before.",
+        "At the same time.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        36
+      ]
+    },
+    {
+      "prompt": "Do angles worship and glorify Almighty Allah?",
+      "choices": [
+        "All the time.",
+        "When they have the time.",
+        "Their work reflects the glory of God.",
+        "Only if they so wish."
+      ],
+      "answer": 0,
+      "slides": [
+        37
+      ]
+    },
+    {
+      "prompt": "How many angels are there?",
+      "choices": [
+        "Hundreds.",
+        "Only God knows.",
+        "Thousands.",
+        "Billions."
+      ],
+      "answer": 1,
+      "slides": [
+        38
+      ]
+    },
+    {
+      "prompt": "Did all the angels bow to Adam?",
+      "choices": [
+        "Yes, they gave in to Adam as God wished.",
+        "No, only some of them.",
+        "Yes, most of them.",
+        "None."
+      ],
+      "answer": 0,
+      "slides": [
+        39
+      ]
+    },
+    {
+      "prompt": "Are angles created differently from man?",
+      "choices": [
+        "Yes, from energy of fire.",
+        "Yes, from energy of light.",
+        "Yes, from clay.",
+        "No."
+      ],
+      "answer": 1,
+      "slides": [
+        40
+      ]
+    },
+    {
+      "prompt": "Do the angels have a desire to disobey Almighty Allah?",
+      "choices": [
+        "No, they are created to completely obey.",
+        "Only sometimes.",
+        "Yes.",
+        "Only the archangels."
+      ],
+      "answer": 0,
+      "slides": [
+        41
+      ]
+    }
+  ]
+}

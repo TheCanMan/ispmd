@@ -1,0 +1,528 @@
+{
+  "id": "que-ibadat-3",
+  "title": "Questions, Ibadat, Part #3",
+  "deck": "que-ibadat-3",
+  "sourceUrl": "https://islamicbooks.info/QUE-Ibadat-3.pps",
+  "questions": [
+    {
+      "prompt": "What is a Qadhaa' Salat?",
+      "choices": [
+        "A Salat made only on Friday.",
+        "A Salat to compensate for a missed Prayer.",
+        "A Salat special for someone who dies.",
+        "The name of an angel in charge of Salats."
+      ],
+      "answer": 1,
+      "slides": [
+        2
+      ]
+    },
+    {
+      "prompt": "How old do you have to be when you are to do the praying regularly?",
+      "choices": [
+        "When your mother says so.",
+        "Upon reaching physical maturity.",
+        "The age of twenty one.",
+        "When you feel like it."
+      ],
+      "answer": 1,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "prompt": "Is it ok to pray before you are old enough for praying regularly?",
+      "choices": [
+        "Yes.",
+        "Never.",
+        "Sometimes.",
+        "Haram."
+      ],
+      "answer": 0,
+      "slides": [
+        4
+      ]
+    },
+    {
+      "prompt": "How will a girl dress when she wants to pray?",
+      "choices": [
+        "Put on her cleanest, best looking dress.",
+        "Covers everything, except face.",
+        "b above + hands and feet.",
+        "In shorts."
+      ],
+      "answer": 2,
+      "slides": [
+        5
+      ]
+    },
+    {
+      "prompt": "Will a girl pray the same way as a boy does?",
+      "choices": [
+        "Yes, exactly.",
+        "On some occasions only.",
+        "Yes, except for the dress.",
+        "c above + some other requirements."
+      ],
+      "answer": 3,
+      "slides": [
+        6
+      ]
+    },
+    {
+      "prompt": "Can you say a Salat in English?",
+      "choices": [
+        "Yes, why not.",
+        "No.",
+        "When you feel like it.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        7
+      ]
+    },
+    {
+      "prompt": "Can you pray with your parents?",
+      "choices": [
+        "No, until I am grown up.",
+        "Yes, it is a good idea.",
+        "Better wait.",
+        "Any of the above."
+      ],
+      "answer": 1,
+      "slides": [
+        8
+      ]
+    },
+    {
+      "prompt": "What is Saum?",
+      "choices": [
+        "The name of an angel.",
+        "The name of a Prophet.",
+        "The name of a Holy Book.",
+        "Fasting."
+      ],
+      "answer": 3,
+      "slides": [
+        9
+      ]
+    },
+    {
+      "prompt": "As Muslims we all fast, what is the name of the month during which we fast?",
+      "choices": [
+        "Dhul-Hijjah.",
+        "Safar.",
+        "Ramadhan.",
+        "Muharram."
+      ],
+      "answer": 2,
+      "slides": [
+        10
+      ]
+    },
+    {
+      "prompt": "Can we fast at other times of the year?",
+      "choices": [
+        "Yes, it is mandatory.",
+        "Yes, it is optional.",
+        "Yes, in Jamad-ul-Awwal.",
+        "Yes, only on Fridays."
+      ],
+      "answer": 1,
+      "slides": [
+        11
+      ]
+    },
+    {
+      "prompt": "What do we do when we fast?",
+      "choices": [
+        "Don't eat.",
+        "Don't drink.",
+        "a and b above + do our best to behave well.",
+        "All the above + avoid other desires."
+      ],
+      "answer": 3,
+      "slides": [
+        12
+      ]
+    },
+    {
+      "prompt": "Why do we fast?",
+      "choices": [
+        "Moses ordered the duty of fasting.",
+        "Muhammad (pbuh) ordered it.",
+        "Angel Jibreel ordered it.",
+        "Almighty Allah (swt) ordered it."
+      ],
+      "answer": 3,
+      "slides": [
+        13
+      ]
+    },
+    {
+      "prompt": "Is the month of Ramadhan holy?",
+      "choices": [
+        "Yes to Muslims and Christians.",
+        "Sometimes to Muslims but not to Christians.",
+        "Yes to all Muslims.",
+        "Yes to some Muslims."
+      ],
+      "answer": 2,
+      "slides": [
+        14
+      ]
+    },
+    {
+      "prompt": "How often does Ramadhan come a year?",
+      "choices": [
+        "Once a year.",
+        "Twice a year.",
+        "Three times a year.",
+        "Every third month."
+      ],
+      "answer": 0,
+      "slides": [
+        15
+      ]
+    },
+    {
+      "prompt": "Who is to fast during the month of Ramadhan?",
+      "choices": [
+        "Men and women of the proper age.",
+        "Black and white people.",
+        "The rich as well as the poor.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "prompt": "Is it males or females who are to fast during the month of Ramadhan?",
+      "choices": [
+        "Only males.",
+        "Only females.",
+        "All males and some females.",
+        "All males and females."
+      ],
+      "answer": 3,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "prompt": "Is it the rich or the poor who are to fast during the month of Ramadhan?",
+      "choices": [
+        "All the rich and all the poor.",
+        "All the poor but some of the rich.",
+        "All the rich and some of the poor.",
+        "None of the rich but some of the poor."
+      ],
+      "answer": 0,
+      "slides": [
+        18
+      ]
+    },
+    {
+      "prompt": "Is it the black or the white people who are to fast during the month of Ramadhan?",
+      "choices": [
+        "Blacks only.",
+        "All colors.",
+        "Whites only.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        19
+      ]
+    },
+    {
+      "prompt": "Does a child have to fast?",
+      "choices": [
+        "Yes, being a Muslim, he or she should.",
+        "No.",
+        "Yes if he or she wants to.",
+        "It is nice to do so."
+      ],
+      "answer": 2,
+      "slides": [
+        20
+      ]
+    },
+    {
+      "prompt": "Can a child try to fast?",
+      "choices": [
+        "No, he or she should not.",
+        "Yes if capable.",
+        "Yes if capable, on trial basis.",
+        "Only boys should, since fasting is manly."
+      ],
+      "answer": 2,
+      "slides": [
+        21
+      ]
+    },
+    {
+      "prompt": "Does Ramadhan come during winter or summer time?",
+      "choices": [
+        "Neither.",
+        "Summer.",
+        "All seasons depending.",
+        "Winter."
+      ],
+      "answer": 2,
+      "slides": [
+        22
+      ]
+    },
+    {
+      "prompt": "Does the holy month of Ramadhan keep advancing about eleven days every year?",
+      "choices": [
+        "Yes, because it is a lunar month.",
+        "No, because it is a lunar month.",
+        "Yes, because it is a solar month.",
+        "No, because it is a solar month."
+      ],
+      "answer": 0,
+      "slides": [
+        23
+      ]
+    },
+    {
+      "prompt": "What is a lunar month?",
+      "choices": [
+        "Month depending on the cycle of the moon + d.",
+        "Month related to the lunar geography.",
+        "A longer month than the solar month.",
+        "A month shorter than the solar month."
+      ],
+      "answer": 0,
+      "slides": [
+        24
+      ]
+    },
+    {
+      "prompt": "When people in North America fast during the winter months, will people in South America fast at the same time?",
+      "choices": [
+        "Yes, though it is summer over there.",
+        "No, they don't have too.",
+        "Sometimes.",
+        "Every once in a while."
+      ],
+      "answer": 0,
+      "slides": [
+        25
+      ]
+    },
+    {
+      "prompt": "As Ramadhan moves eleven days each year, we will have our share of fasting during winter and summer? What is the value?",
+      "choices": [
+        "Distributes fairness to all people.",
+        "People experience the occasion all seasons.",
+        "It treats the hemispheres equally.",
+        "All the above."
+      ],
+      "answer": 3,
+      "slides": [
+        26
+      ]
+    },
+    {
+      "prompt": "People will fast alike during all seasons because Ramadhan moves each year, why is that good?",
+      "choices": [
+        "This way Allah (swt) gives perfect justice.",
+        "Equally experiencing fasting means true justice.",
+        "Allah (swt) loves people, so He made it that way.",
+        "All the above."
+      ],
+      "answer": 1,
+      "slides": [
+        27
+      ]
+    },
+    {
+      "prompt": "Is Ramadhan a duty on each adult Muslim?",
+      "choices": [
+        "Yes, always.",
+        "Yes, on Muslims who qualify.",
+        "Yes, on every Muslim.",
+        "Yes, on some people."
+      ],
+      "answer": 1,
+      "slides": [
+        28
+      ]
+    },
+    {
+      "prompt": "Is Ramadhan one of the pillars of Ibadat?",
+      "choices": [
+        "Yes and no.",
+        "Yes, of course.",
+        "Mostly.",
+        "Usually."
+      ],
+      "answer": 1,
+      "slides": [
+        29
+      ]
+    },
+    {
+      "prompt": "When we fast we don't eat, drink or smoke. From what time to what time of the day do we have to do that?",
+      "choices": [
+        "Dawn to slightly after sunset.",
+        "Sunrise to sunset.",
+        "Dawn to late evening.",
+        "Dawn to mid-afternoon."
+      ],
+      "answer": 0,
+      "slides": [
+        30
+      ]
+    },
+    {
+      "prompt": "What do we call it when we break the fast?",
+      "choices": [
+        "Suhoor.",
+        "Iftaar.",
+        "Ibadat.",
+        "Iman."
+      ],
+      "answer": 1,
+      "slides": [
+        31
+      ]
+    },
+    {
+      "prompt": "Iftaar is a nice term, what do we do during Iftaar?",
+      "choices": [
+        "Break the fast, pray Maghrib, then eat.",
+        "Break the fast then eat.",
+        "Pray Maghrib then eat.",
+        "Break fast then sleep."
+      ],
+      "answer": 0,
+      "slides": [
+        32
+      ]
+    },
+    {
+      "prompt": "What is Suhoor?",
+      "choices": [
+        "Surah in the Holy Quran.",
+        "Hadith.",
+        "The last meal before the fast of the day.",
+        "The name of mid-Ramadhan prayer."
+      ],
+      "answer": 2,
+      "slides": [
+        33
+      ]
+    },
+    {
+      "prompt": "How many hours do we fast during the day?",
+      "choices": [
+        "Fourteen hours during day time.",
+        "Seventeen hours during summer time.",
+        "Both a and b above.",
+        "The length changes from day to day."
+      ],
+      "answer": 3,
+      "slides": [
+        34
+      ]
+    },
+    {
+      "prompt": "The long days of Ramadhan are during summer time, why is that?",
+      "choices": [
+        "The days are longer.",
+        "Lunar system.",
+        "Solar system.",
+        "above because it is summer."
+      ],
+      "answer": 3,
+      "slides": [
+        35
+      ]
+    },
+    {
+      "prompt": "What do we usually learn when we fast?",
+      "choices": [
+        "How to lose weight.",
+        "How to be better Muslims.",
+        "How to control ourselves.",
+        "How to sleep during daytime and be awake at night, + all the above."
+      ],
+      "answer": 1,
+      "slides": [
+        36
+      ]
+    },
+    {
+      "prompt": "Should we think of the poor when we fast?",
+      "choices": [
+        "Yes, since their hunger is like mine.",
+        "No, since I can only think of myself.",
+        "No, because I am too busy playing.",
+        "Yes, but I don't know why."
+      ],
+      "answer": 0,
+      "slides": [
+        37
+      ]
+    },
+    {
+      "prompt": "Will fasting teach us to be patient?",
+      "choices": [
+        "Yes, sometimes.",
+        "No.",
+        "Yes, often.",
+        "Yes, always."
+      ],
+      "answer": 0,
+      "slides": [
+        38
+      ]
+    },
+    {
+      "prompt": "Will fasting teach us to be good people, obedient to Allah's orders?",
+      "choices": [
+        "No.",
+        "Often it does.",
+        "Sometimes it does.",
+        "It always should if we are sincere."
+      ],
+      "answer": 3,
+      "slides": [
+        39
+      ]
+    },
+    {
+      "prompt": "Is fasting good to our health?",
+      "choices": [
+        "Yes.",
+        "Not at all.",
+        "Often it is good.",
+        "Occasionally."
+      ],
+      "answer": 0,
+      "slides": [
+        40
+      ]
+    },
+    {
+      "prompt": "What is Taraweeh Prayer?",
+      "choices": [
+        "A night Salat in Muharram.",
+        "A Salat done every night in Ramadhan.",
+        "A night in Dhul-Hijjah.",
+        "A prayer done by Ali (a.s.)."
+      ],
+      "answer": 1,
+      "slides": [
+        41
+      ]
+    }
+  ]
+}
