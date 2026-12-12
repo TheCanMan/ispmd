@@ -14,55 +14,6 @@
       "bytes": 87384,
       "sourceName": "Kawthar-108.mp3"
     },
-    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-alfan2.rm": {
-      "key": "audio/h-24-arabic/aziz-ali-alfan2.m4a",
-      "mime": "audio/mp4",
-      "durationSec": 577.3,
-      "bytes": 4748096,
-      "sourceName": "Aziz-Ali-alfan2.rm"
-    },
-    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-doktor.rm": {
-      "key": "audio/h-24-arabic/aziz-ali-doktor.m4a",
-      "mime": "audio/mp4",
-      "durationSec": 336.6,
-      "bytes": 2765184,
-      "sourceName": "Aziz-Ali-doktor.rm"
-    },
-    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-eshna_oo_shofna.rm": {
-      "key": "audio/h-24-arabic/aziz-ali-eshna-oo-shofna.m4a",
-      "mime": "audio/mp4",
-      "durationSec": 470.3,
-      "bytes": 3865647,
-      "sourceName": "Aziz-Ali-eshna_oo_shofna.rm"
-    },
-    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-kul_hal_yzool.rm": {
-      "key": "audio/h-24-arabic/aziz-ali-kul-hal-yzool.m4a",
-      "mime": "audio/mp4",
-      "durationSec": 421.3,
-      "bytes": 3463969,
-      "sourceName": "Aziz-Ali-kul_hal_yzool.rm"
-    },
-    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-mina.rm": {
-      "key": "audio/h-24-arabic/aziz-ali-mina.m4a",
-      "mime": "audio/mp4",
-      "durationSec": 477.0,
-      "bytes": 3935058,
-      "sourceName": "Aziz-Ali-mina.rm"
-    },
-    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-radio.rm": {
-      "key": "audio/h-24-arabic/aziz-ali-radio.m4a",
-      "mime": "audio/mp4",
-      "durationSec": 352.2,
-      "bytes": 2884509,
-      "sourceName": "Aziz-Ali-radio.rm"
-    },
-    "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-ya_arab.rm": {
-      "key": "audio/h-24-arabic/aziz-ali-ya-arab.m4a",
-      "mime": "audio/mp4",
-      "durationSec": 704.4,
-      "bytes": 5785090,
-      "sourceName": "Aziz-Ali-ya_arab.rm"
-    },
     "https://islamicbooks.info/H-25-Du'aas/Abu%20Hamza-Thamali.mp3": {
       "key": "audio/h-25-duaas/abu-hamza-thamali.mp3",
       "mime": "audio/mpeg",
@@ -450,6 +401,34 @@
     }
   },
   "skipped": [
+    {
+      "url": "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-alfan2.rm",
+      "reason": "excluded: commercial music (Aziz Ali)"
+    },
+    {
+      "url": "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-doktor.rm",
+      "reason": "excluded: commercial music (Aziz Ali)"
+    },
+    {
+      "url": "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-eshna_oo_shofna.rm",
+      "reason": "excluded: commercial music (Aziz Ali)"
+    },
+    {
+      "url": "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-kul_hal_yzool.rm",
+      "reason": "excluded: commercial music (Aziz Ali)"
+    },
+    {
+      "url": "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-mina.rm",
+      "reason": "excluded: commercial music (Aziz Ali)"
+    },
+    {
+      "url": "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-radio.rm",
+      "reason": "excluded: commercial music (Aziz Ali)"
+    },
+    {
+      "url": "https://islamicbooks.info/H-24-Arabic/Aziz-Ali-ya_arab.rm",
+      "reason": "excluded: commercial music (Aziz Ali)"
+    },
     {
       "url": "https://islamicbooks.info/H-25-Du'aas/Tuesday.ram",
       "reason": "pointer to external host: http://www.duas.org/realaudio/tuesday.ra"
