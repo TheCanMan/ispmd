@@ -7,6 +7,8 @@ Replaces an aging Squarespace site. Built as a design showcase: Astro 7 + GSAP +
 ## Layout
 
 - `site/` - the Astro site. See `site/DESIGN.md` for the design system and `site/COPY.md` for the copy deck.
+- `site/LIBRARY.md` - the Library (`/library`): Dr. A. S. Hashim's books and the rest of islamicbooks.info, carried over word for word. Contract, scope, exclusions and checks.
+- `site/functions/` - the Pages Function that serves library media (audio, slide images, PDFs) from the R2 bucket `ispmd-library`.
 - `research/` - legacy site content, the verified 2026-27 calendar transcription, image inventory
 - `.github/workflows/deploy.yml` - Cloudflare Pages deploy on push to `main`
 
@@ -28,10 +30,14 @@ npx wrangler pages deploy dist --project-name ispmd --branch main
 
 Requires `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
 
+Before any push, run `npm run gate` in `site/` and require `GATE: CLEAN`. The library checks in it need the source crawl at `~/Developer/islamicbooks-mirror` and the media staging folder at `~/Developer/islamicbooks-media` (see `site/LIBRARY.md`).
+
+Library media is not in git. After changing it, upload with `scripts/library/upload-media.sh` (idempotent).
+
 ## Status
 
-`ispmd.org` still points at Squarespace. This site deploys to a Cloudflare Pages preview URL only.
-**DNS cutover is a separate, explicitly approved step.**
+`www.ispmd.org` serves this site (Cloudflare Pages). The apex `ispmd.org` DNS is still at Squarespace.
+The Library is published with the school's confirmed permission (2026-12-12).
 
 ## Architecture in one line
 
