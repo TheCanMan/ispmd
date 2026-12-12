@@ -436,7 +436,7 @@
   --dur-fast:    0.22s;
   --dur-base:    0.32s;
   --dur-slow:    0.62s;
-  --dur-reveal:  0.90s;   /* standard entrance */
+  --dur-reveal:  0.60s;   /* standard entrance - fast enough that content never trails the scroll */
   --dur-draw:    1.90s;   /* the pattern drawing itself */
 
   --ease-out:      cubic-bezier(0.16, 1, 0.30, 1);   /* default; expo-out */
@@ -444,11 +444,10 @@
   --ease-in-out:   cubic-bezier(0.65, 0, 0.35, 1);   /* scrubbed / pinned */
   --ease-exit:     cubic-bezier(0.40, 0, 1, 1);
 
-  --stagger:       0.055s;   /* between siblings */
+  --stagger:       0.040s;   /* between siblings */
   --stagger-slow:  0.090s;   /* between large blocks */
   --rise:          24px;     /* standard entrance translate-Y */
   --rise-sm:       12px;
-  --lenis-lerp:    0.085;    /* documentation - pass to Lenis in JS */
 
   /* ==========================================================
      7  DEPTH
@@ -569,20 +568,7 @@
 
 html {
   -webkit-text-size-adjust: 100%;
-  scroll-behavior: auto;   /* Lenis owns smooth scrolling; see 5.1 */
-}
-
-html.lenis,
-html.lenis body {
-  height: auto;
-}
-
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
-}
-
-.lenis.lenis-stopped {
-  overflow: hidden;
+  scroll-behavior: auto;   /* native scrolling, no smoothing layer; see motion.ts */
 }
 
 body {

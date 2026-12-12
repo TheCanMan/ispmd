@@ -118,8 +118,7 @@ const menuLinks = [{ label: 'Home', href: '/' }, ...primaryNav, ...secondaryNav]
     background: var(--paper);
     border-block-end: var(--border-hair) solid transparent;
     transition: background-color var(--dur-base) var(--ease-out),
-                border-color var(--dur-base) var(--ease-out),
-                backdrop-filter var(--dur-base) var(--ease-out);
+                border-color var(--dur-base) var(--ease-out);
   }
 
   @media (min-width: 1024px) {
@@ -168,7 +167,9 @@ const menuLinks = [{ label: 'Home', href: '/' }, ...primaryNav, ...secondaryNav]
   .site-header.is-stuck {
     background: var(--paper);
     border-block-end-color: var(--rule);
-    backdrop-filter: blur(8px);
+    /* No backdrop-filter: the stuck header is opaque, so a blur behind it
+       showed nothing and cost a full re-blur of the content on every
+       scrolled frame. */
   }
 
   .site-header__inner {

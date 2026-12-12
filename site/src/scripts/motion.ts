@@ -1,8 +1,19 @@
 /**
  * The site's motion system. DESIGN.md 5.
  *
- * GSAP, ScrollTrigger, SplitText, DrawSVG and Lenis are registered exactly
- * once here and imported from here everywhere else.
+ * GSAP, ScrollTrigger, SplitText and DrawSVG are registered exactly once
+ * here and imported from here everywhere else.
+ *
+ * SCROLLING IS NATIVE. The site used Lenis (lerp 0.085) until 2026-12-12; it
+ * kept the page gliding for about one second after the wheel or trackpad
+ * stopped, on every page, and on macOS it stacked its easing on top of the
+ * system's own momentum. Measured in Chrome on a real GPU, that glide was
+ * the lag people felt - frames were already smooth. Native scrolling keeps
+ * the platform's momentum, find-in-page, anchors and keyboard scrolling
+ * exactly as the visitor's own device does them.
+ *
+ * Entrances fire as an element enters the viewport (top 92%) and run at
+ * DUR.reveal (0.6s): content must never visibly trail the scroll.
  *
  * Four named entrance patterns cover every animated element on this site and
  * nothing else is invented:
@@ -14,14 +25,13 @@
  *
  * Reduced motion is a second design, not a fallback (5.4). It is checked in
  * JS as well as CSS, and re-checked on change: a CSS-only implementation is
- * explicitly not acceptable, because it cannot stop Lenis or the render loop.
+ * explicitly not acceptable, because it cannot stop the render loop.
  */
 
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SplitText } from 'gsap/SplitText';
 import { DrawSVGPlugin } from 'gsap/DrawSVGPlugin';
-import Lenis from 'lenis';
 
 gsap.registerPlugin(ScrollTrigger, SplitText, DrawSVGPlugin);
 
@@ -33,7 +43,7 @@ export const DUR = {
   fast: 0.22,
   base: 0.32,
   slow: 0.62,
-  reveal: 0.9,
+  reveal: 0.6,
   draw: 1.9,
 } as const;
 
@@ -44,7 +54,7 @@ export const EASE = {
   exit: 'power2.in',
 } as const;
 
-export const STAGGER = 0.055;
+export const STAGGER = 0.04;
 export const STAGGER_SLOW = 0.09;
 export const RISE = 24;
 
@@ -55,12 +65,6 @@ const reduceQuery =
 
 export function prefersReducedMotion(): boolean {
   return reduceQuery?.matches ?? false;
-}
-
-let lenis: Lenis | null = null;
-
-export function getLenis(): Lenis | null {
-  return lenis;
 }
 
 /**
@@ -184,7 +188,7 @@ export function lineRise(target: HTMLElement, trigger?: Element) {
       duration: DUR.reveal,
       ease: EASE.out,
       stagger: STAGGER,
-      scrollTrigger: { trigger: trigger ?? target, start: 'top 78%', once: true },
+      scrollTrigger: { trigger: trigger ?? target, start: 'top 92%', once: true },
     }
   );
 }
@@ -201,7 +205,7 @@ export function bodyRise(targets: Element | Element[], trigger?: Element) {
       duration: DUR.reveal,
       ease: EASE.entrance,
       stagger: STAGGER,
-      scrollTrigger: { trigger: trigger ?? list[0], start: 'top 78%', once: true },
+      scrollTrigger: { trigger: trigger ?? list[0], start: 'top 92%', once: true },
     }
   );
 }
@@ -218,7 +222,7 @@ export function tileIn(targets: Element[], trigger?: Element) {
       duration: DUR.base,
       ease: EASE.out,
       stagger: STAGGER,
-      scrollTrigger: { trigger: trigger ?? ordered[0], start: 'top 78%', once: true },
+      scrollTrigger: { trigger: trigger ?? ordered[0], start: 'top 92%', once: true },
     }
   );
 }
@@ -244,7 +248,7 @@ export function strapDraw(paths: SVGElement[], origin: { x: number; y: number } 
       duration: DUR.draw,
       ease: EASE.out,
       stagger: STAGGER,
-      scrollTrigger: { trigger: trigger ?? ordered[0], start: 'top 78%', once: true },
+      scrollTrigger: { trigger: trigger ?? ordered[0], start: 'top 92%', once: true },
     }
   );
 }
@@ -252,7 +256,7 @@ export function strapDraw(paths: SVGElement[], origin: { x: number; y: number } 
 let started = false;
 
 /**
- * Wires every [data-motion] element on the page and starts Lenis.
+ * Wires every [data-motion] element on the page.
  *
  * Safe to call more than once; the second call is a no-op.
  */
@@ -264,16 +268,11 @@ export function initMotion(): void {
 
   if (prefersReducedMotion()) {
     /* 5.4 - the end state is SET, never skipped. Nothing is left hidden and
-       nothing animates. Lenis is not created at all. */
+       nothing animates. */
     reveal();
     wireDividersStatic();
     return;
   }
-
-  lenis = new Lenis({ lerp: 0.085, smoothWheel: true, syncTouch: false });
-  lenis.on('scroll', ScrollTrigger.update);
-  gsap.ticker.add((time) => lenis?.raf(time * 1000));
-  gsap.ticker.lagSmoothing(0);
 
   reveal();
 
@@ -310,8 +309,6 @@ export function initMotion(): void {
      gets the still site immediately rather than at the next navigation. */
   reduceQuery?.addEventListener('change', (event) => {
     if (!event.matches) return;
-    lenis?.destroy();
-    lenis = null;
     for (const trigger of ScrollTrigger.getAll()) trigger.kill();
     gsap.globalTimeline.progress(1);
   });
@@ -323,7 +320,7 @@ function wireDividers(): void {
     const rule = divider.querySelector<HTMLElement>('[data-divider-rule]');
 
     const tl = gsap.timeline({
-      scrollTrigger: { trigger: divider, start: 'top 78%', once: true },
+      scrollTrigger: { trigger: divider, start: 'top 92%', once: true },
     });
 
     if (rule) {

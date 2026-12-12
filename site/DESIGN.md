@@ -313,7 +313,7 @@ The risk with an all-green site is mud, so the range is deliberately wide - a ve
   --dur-fast:    0.22s;
   --dur-base:    0.32s;
   --dur-slow:    0.62s;
-  --dur-reveal:  0.90s;   /* standard entrance */
+  --dur-reveal:  0.60s;   /* standard entrance - fast enough that content never trails the scroll */
   --dur-draw:    1.90s;   /* the pattern drawing itself */
 
   --ease-out:      cubic-bezier(0.16, 1, 0.30, 1);   /* default; expo-out */
@@ -321,11 +321,10 @@ The risk with an all-green site is mud, so the range is deliberately wide - a ve
   --ease-in-out:   cubic-bezier(0.65, 0, 0.35, 1);   /* scrubbed / pinned */
   --ease-exit:     cubic-bezier(0.40, 0, 1, 1);
 
-  --stagger:       0.055s;   /* between siblings */
+  --stagger:       0.040s;   /* between siblings */
   --stagger-slow:  0.090s;   /* between large blocks */
   --rise:          24px;     /* standard entrance translate-Y */
   --rise-sm:       12px;
-  --lenis-lerp:    0.085;    /* documentation - pass to Lenis in JS */
 
   /* ==========================================================
      7  DEPTH
@@ -609,18 +608,18 @@ The rule that makes this look intentional rather than broken: a full-bleed eleme
 
 ## 5. Motion
 
-Stack: Lenis smooth scroll + GSAP with ScrollTrigger, SplitText and DrawSVG.
+Stack: native scrolling + GSAP with ScrollTrigger, SplitText and DrawSVG.
 Register once in a shared module.
 
 ### 5.1 Global rules
 
-- Lenis: `{ lerp: 0.085, smoothWheel: true, syncTouch: false }`.
+- Scrolling is native. No smoothing layer: Lenis (lerp 0.085) was removed on 2026-12-12 because it kept every page gliding for about a second after the wheel or trackpad stopped, which read as lag. The visitor's own device momentum is the only easing.
 - Transform and opacity only. Never animate `width`, `height`, `top`, `left`, `margin`, `filter` on scroll.
 - Nothing bounces. Nothing spins. Nothing overshoots. Things **propagate** - they arrive as the next cell of a pattern.
 - Default entrance: `--dur-reveal` with `--ease-out`, staggered by `--stagger`.
 - One orchestrated moment per section. If two things want to be the moment, one of them is decoration.
 - Every hover effect is inside `@media (hover: hover) and (pointer: fine)`. Touch gets the end state immediately.
-- ScrollTrigger defaults: `start: "top 78%"`, `once: true` for entrances; `scrub: 0.6` for pinned or parallax work.
+- ScrollTrigger defaults: `start: "top 92%"` (an element begins entering as it appears, so content never visibly trails the scroll), `once: true` for entrances; `scrub: 0.6` for pinned or parallax work.
 
 ### 5.2 The four named entrance patterns
 
@@ -664,7 +663,6 @@ DrawSVG `0% → 100%`, `--dur-draw`, `--ease-out`, ordered by each path's distan
 
 | | Motion | Reduced motion |
 |---|---|---|
-| Lenis | on, lerp 0.085 | destroyed; native scroll |
 | GSAP entrances | animate | `timeline.progress(1)` - end state set, never skipped |
 | WebGL | animation loop | exactly one frame at `uTime = 3.7`, then `renderer.setAnimationLoop(null)` |
 | `uConstruction` uniform | preset value (0.2 - 0.4) | **1.0 on every surface** |
