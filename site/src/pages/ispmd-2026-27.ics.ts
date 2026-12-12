@@ -95,7 +95,7 @@ function eventFor(session: Session, site: string): string[] {
 
 export const GET: APIRoute = async ({ site }) => {
   const { year, sessions } = await getCalendarYear();
-  const base = site ? site.href : 'https://ispmd.pages.dev/';
+  const base = site ? site.href : 'https://www.ispmd.org/';
 
   const lines = [
     'BEGIN:VCALENDAR',

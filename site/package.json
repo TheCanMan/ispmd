@@ -16,6 +16,7 @@
     "check:library": "node scripts/library/check-library.mjs",
     "check:fidelity": "node scripts/library/check-fidelity.mjs",
     "check:library-pages": "node scripts/library/check-library-pages.mjs",
+    "check:canonical": "node scripts/check-canonical.mjs",
     "gen:pattern": "node scripts/generate-pattern-assets.mjs",
     "check:palette": "node scripts/check-palette.mjs",
     "check:contrast": "node scripts/check-contrast.mjs",

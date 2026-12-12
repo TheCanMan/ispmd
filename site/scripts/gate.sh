@@ -22,7 +22,9 @@ echo "=== CHECK ==="; npm run check 2>&1 | grep -E "errors|warnings" | head -2
 # ~/Developer/islamicbooks-mirror, see LIBRARY.md).
 # check:library-pages starts from the content files and demands a built page for
 # each: content that fails to load does not fail the build (see the script).
-for s in check:media check:palette check:library check:fidelity check:library-pages; do echo "=== $s ==="; npm run "$s" 2>&1 | tail -2 || FAIL=1; done
+# check:canonical: every page names its own https://www.ispmd.org URL (canonical,
+# og:url, og:image, JSON-LD, .ics) - never the Pages hostname.
+for s in check:media check:palette check:library check:fidelity check:library-pages check:canonical; do echo "=== $s ==="; npm run "$s" 2>&1 | tail -2 || FAIL=1; done
 
 # THE SERVER COMES UP BEFORE ANYTHING BROWSER-BASED, AND IS PROVEN FRESH FIRST.
 #

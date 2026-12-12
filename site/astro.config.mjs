@@ -6,14 +6,16 @@ import { satteri } from '@astrojs/markdown-satteri';
  * `site` is required for canonical URLs, Open Graph tags, and the absolute
  * URL embedded in the generated .ics file.
  *
- * Today this builds for the Cloudflare Pages project while ispmd.org still
- * points at Squarespace. Emitting canonical tags for ispmd.org before cutover
- * would point search engines at a different site, so the default is the Pages
- * URL and cutover is a single environment variable:
+ * The site is served at https://www.ispmd.org (a CNAME to the Pages project);
+ * the bare ispmd.org is still on Squarespace DNS and redirects to www with
+ * the path kept, so www is the one canonical host. ispmd.pages.dev serves the
+ * same build and must never be the canonical: search engines would index the
+ * Pages hostname instead of the school's domain.
  *
- *   SITE_URL=https://ispmd.org npm run build
+ * The deploy workflow sets SITE_URL explicitly; the default matches it so a
+ * local build (and `npm run gate`) emits exactly what production does.
  */
-const SITE = process.env.SITE_URL ?? 'https://ispmd.pages.dev';
+const SITE = process.env.SITE_URL ?? 'https://www.ispmd.org';
 
 // https://astro.build/config
 export default defineConfig({

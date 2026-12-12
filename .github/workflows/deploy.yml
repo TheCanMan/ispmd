@@ -28,6 +28,10 @@ jobs:
 
       - name: Build
         run: npm run build
+        env:
+          # The one canonical host: canonical, og:url, og:image, JSON-LD and
+          # the .ics all derive from it (astro.config.mjs).
+          SITE_URL: https://www.ispmd.org
 
       - name: Deploy to Cloudflare Pages
         run: npx wrangler pages deploy dist --project-name ispmd --branch main

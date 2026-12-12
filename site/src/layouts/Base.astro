@@ -29,6 +29,11 @@ interface Props {
   ogImage?: string;
   /** Keeps the page out of search engines. The library sets this from one flag. */
   noindex?: boolean;
+  /**
+   * An error page (404) is served at whatever URL was missing, so it has no
+   * address of its own: no canonical, no og:url, and noindex.
+   */
+  errorPage?: boolean;
 }
 
 const {
@@ -39,6 +44,7 @@ const {
   bodyClass = '',
   ogImage = '/img/og-default.jpg',
   noindex = false,
+  errorPage = false,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -56,8 +62,8 @@ const bodyClasses = [bodyClass, transparentHeader ? 'has-transparent-header' : '
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical.href} />
-    {noindex && <meta name="robots" content="noindex" />}
+    {!errorPage && <link rel="canonical" href={canonical.href} />}
+    {(noindex || errorPage) && <meta name="robots" content="noindex" />}
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="theme-color" content="#F8FAF7" />
@@ -70,7 +76,7 @@ const bodyClasses = [bodyClass, transparentHeader ? 'has-transparent-header' : '
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical.href} />
+    {!errorPage && <meta property="og:url" content={canonical.href} />}
     <meta property="og:image" content={ogImageUrl.href} />
     <meta property="og:site_name" content="Islamic School of Potomac" />
     <meta property="og:locale" content="en_US" />
