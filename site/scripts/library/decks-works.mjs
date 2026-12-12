@@ -12,10 +12,12 @@
  * three index tables name a different author for any deck. lang is always
  * "en": none of these three collections are Arabic-primary works, even
  * where a slide pairs an Arabic quotation with its English translation.
- * summary is left unset - the tables' own descriptions do not map cleanly
- * one-to-one onto individual decks (the quiz table's descriptions are
- * shared across a whole group of parts via rowspan), so nothing is
- * invented in their place.
+ * summary comes from decks-classify.mjs, which reads each table's own
+ * Description/Subject column (the quiz table's descriptions are shared
+ * across a whole rowspan group of parts; that shared text is still each
+ * part's own description, so it is copied onto every part in the group).
+ * The Nahjul Balaaghah table has no description column, so nahjul works
+ * have no summary.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -72,6 +74,7 @@ for (const collection of ['quizzes', 'slides', 'nahjul']) {
       order: entry.order,
       sourceUrl: entry.sourceUrl,
       deck: entry.id,
+      ...(entry.summary ? { summary: entry.summary } : {}),
     };
 
     if (collection === 'quizzes') {
