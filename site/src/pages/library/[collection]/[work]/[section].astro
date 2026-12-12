@@ -68,7 +68,9 @@ const crumbs = [
 const link = (s?: typeof section) =>
   s ? { title: s.data.title, href: sectionPath(w.collection, w.slug, s.data.slug), lang: titleLang(s.data.title) } : undefined;
 
-const noun = w.collection === 'khutbas' ? 'Khutba' : w.collection === 'books' || w.collection === 'madhhabs' ? 'Chapter' : 'Section';
+// The khutbas work also holds an introduction and a sample du'aa, so a
+// running count is of parts, not of khutbas ("Khutba 2 of 42" sat above "Khutba #1").
+const noun = w.collection === 'khutbas' ? 'Part' : w.collection === 'books' || w.collection === 'madhhabs' ? 'Chapter' : 'Section';
 const marker = `${noun} ${index + 1} of ${count}`;
 ---
 

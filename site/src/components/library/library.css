@@ -104,8 +104,9 @@
 }
 
 /* The separator is a hairline rotated to the pattern's own angle, not a
-   slash: 36 degrees off vertical. */
-.lib-crumb li + li::before {
+   slash: 36 degrees off vertical. It trails its item, so a crumb trail that
+   wraps on a phone starts its second line with a name, not a separator. */
+.lib-crumb li:not(:last-child)::after {
   content: "";
   width: var(--border-hair);
   height: 0.9em;
@@ -379,6 +380,13 @@
 .lib-prose ul,
 .lib-prose ol {
   padding-inline-start: 1.5em;
+}
+
+/* Inside a table cell the type is a step smaller, so 1.5em no longer clears
+   a mono "1." marker and it clipped at the cell edge. */
+.lib-prose td ol,
+.lib-prose th ol {
+  padding-inline-start: 2.25em;
 }
 
 .lib-prose ul { list-style: disc; }
