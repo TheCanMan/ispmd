@@ -62,6 +62,22 @@ for (const [k] of sections) {
   if (!existsSync(join(LIB, 'works', c, `${w}.json`))) missing.push(`${k}  (sections with no work file)`);
 }
 
+// Every image a library page shows must resolve. An <img> written as raw HTML
+// inside Markdown is not processed by Astro, so a relative ./img/ path reaches
+// the browser unchanged and breaks; this caught 42 of them.
+const badImg = new Map();
+for (const f of globSync(`${DIST}/**/index.html`)) {
+  const html = readFileSync(f, 'utf8');
+  for (const [, src] of html.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)) {
+    const ok =
+      src.startsWith('/library/media/') || // R2, checked by check:library against the staging folder
+      src.startsWith('https://i.ytimg.com/') || // YouTube facade thumbnails
+      (src.startsWith('/') && existsSync(join('dist', decodeURIComponent(src.split('?')[0]))));
+    if (!ok) badImg.set(src, (badImg.get(src) ?? 0) + 1);
+  }
+}
+for (const [src, n] of badImg) missing.push(`img ${src}  (${n}x, does not resolve)`);
+
 if (missing.length) {
   console.log(`check:library-pages FAILED: ${missing.length} of ${pages} expected pages missing`);
   for (const m of missing.slice(0, 40)) console.log('  ' + m);
