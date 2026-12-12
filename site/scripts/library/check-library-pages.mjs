@@ -79,7 +79,7 @@ for (const f of globSync(`${DIST}/**/index.html`)) {
 for (const [src, n] of badImg) missing.push(`img ${src}  (${n}x, does not resolve)`);
 
 if (missing.length) {
-  console.log(`check:library-pages FAILED: ${missing.length} of ${pages} expected pages missing`);
+  console.log(`check:library-pages FAILED: ${missing.length} problem(s) across ${pages} expected pages`);
   for (const m of missing.slice(0, 40)) console.log('  ' + m);
   process.exit(1);
 }
