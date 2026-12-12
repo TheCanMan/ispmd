@@ -32,8 +32,24 @@ export const EXCLUDED_PAGES = [
   {
     id: 'page/book-contents-frame',
     reason:
-      'Per-book table-of-contents frame (toc.htm) and its running-head frame. The reader builds contents from the work itself.',
-    test: (p) => /\/(toc|series_of_islamic_books|header)\.htm$/i.test(p),
+      "Per-book table-of-contents frame and its running-head frame: toc.htm, tbc.htm, 'Series of Islamic Books.htm', 'top-<book>.htm'. These are read to recover the author's chapter order and are not pages of their own; the reader builds its contents from the work itself.",
+    test: (p) =>
+      /\/(toc|tbc|series_of_islamic_books|series of (islamic )?books|header)\.html?$/i.test(p) ||
+      /\/top-[^/]+\.html?$/i.test(p),
+  },
+  {
+    id: 'page/index-table',
+    reason:
+      "An index table (Table-*.htm, and the Title.htm of a collection whose works are separate pieces). Read for the order, titles, authors and descriptions it gives, and not published: the collection page replaces it.",
+    test: (p) =>
+      /\/table-[^/]*\.html?$/i.test(p) ||
+      /^\/(H-23-Interesting Articles|H-24-Arabic|H-25-Du'aas)\/Title\.html?$/i.test(p),
+  },
+  {
+    id: 'page/old-home',
+    reason:
+      "The old site's home page and its 'There are nine major links in this site' guide. Both are navigation for a site that no longer exists, and LIBRARY.md excludes the home page's lists of external links, FAQ stub, search box and hit counters. The library's own landing page replaces them.",
+    test: (p) => /^\/(index\.html?)?$/i.test(p) || /\/(homepage|ThisSite)\.html?$/i.test(p),
   },
   {
     id: 'page/stats',

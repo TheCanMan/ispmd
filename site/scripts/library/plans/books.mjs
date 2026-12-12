@@ -111,9 +111,17 @@ function chapters(dir) {
     }
     if (order.length) break;
   }
-  if (!order.length) {
-    for (const p of navChain(dir)) add(p, undefined);
-  }
+  /**
+   * A book's contents page is not always complete.
+   *
+   * H-13-Teachings has fifteen chapters and a toc.htm that links two of them;
+   * H-18-Qur2 leaves its introduction out. Trusting the contents page alone
+   * dropped sixteen chapters of the series without a word. So whatever the
+   * contents page lists comes first, in its order, and every other chapter
+   * page in the book's directory follows in the order the Back/Next
+   * navigation chain gives.
+   */
+  for (const p of navChain(dir)) add(p, undefined);
   return order.map((p) => ({ path: p, tocName: seen.get(p) }));
 }
 
