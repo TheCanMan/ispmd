@@ -1,0 +1,52 @@
+---
+/**
+ * Previous and next section at the foot of the reader. Either side may be
+ * absent; the grid keeps "next" on the right even when "previous" is gone.
+ */
+import Icon from '../Icon.astro';
+import { libraryCopy as c } from '../../data/library';
+
+interface Link {
+  title: string;
+  href: string;
+  lang?: 'en' | 'ar';
+}
+
+interface Props {
+  prev?: Link;
+  next?: Link;
+}
+
+const { prev, next } = Astro.props;
+---
+
+{
+  (prev || next) && (
+    <nav class="lib-turn" aria-label="Previous and next" data-pagefind-ignore>
+      {prev && (
+        <a class="lib-turn__link lib-turn__link--prev" href={prev.href} rel="prev">
+          <span class="t-label">{c.previous}</span>
+          <span class="lib-turn__title t-subtitle" lang={prev.lang === 'ar' ? 'ar' : undefined} dir={prev.lang === 'ar' ? 'rtl' : undefined}>
+            <Icon name="arrow-right" class="lib-turn__back" />
+            {prev.title}
+          </span>
+        </a>
+      )}
+      {next && (
+        <a class="lib-turn__link lib-turn__link--next" href={next.href} rel="next">
+          <span class="t-label">{c.next}</span>
+          <span class="lib-turn__title t-subtitle" lang={next.lang === 'ar' ? 'ar' : undefined} dir={next.lang === 'ar' ? 'rtl' : undefined}>
+            {next.title}
+            <Icon name="arrow-right" />
+          </span>
+        </a>
+      )}
+    </nav>
+  )
+}
+
+<style>
+  :global(.lib-turn__back) {
+    transform: rotate(180deg);
+  }
+</style>

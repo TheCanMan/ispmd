@@ -106,11 +106,12 @@ export const epigraph = {
 
 export type NavLink = { label: string; href: string };
 
-/** DESIGN.md 7.1. Five links plus one CTA at >=1024px. */
+/** DESIGN.md 7.1 named five links plus one CTA; the Library (LIBRARY.md) makes six. */
 export const primaryNav: NavLink[] = [
   { label: 'Our Story', href: '/our-story' },
   { label: 'Program', href: '/program' },
   { label: 'Calendar', href: '/calendar' },
+  { label: 'Library', href: '/library' },
   { label: 'FAQs', href: '/faqs' },
   { label: 'Give', href: '/give' },
 ];

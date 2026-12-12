@@ -1,0 +1,42 @@
+---
+/**
+ * The typographic head of every library page but the landing: breadcrumb,
+ * an optional small line above the title (a chapter count, a collection
+ * name), the title, and whatever the page slots beneath it (metadata, a
+ * lead, an audio player).
+ *
+ * No shader band. A reader moving through forty khutbas should not meet
+ * a 52svh overture on each one; the landing page carries the band for the
+ * whole section.
+ */
+import Breadcrumb, { type Crumb } from './Breadcrumb.astro';
+
+interface Props {
+  crumbs: Crumb[];
+  title: string;
+  /** 'display' for a collection or work, 'title' for a section. */
+  role?: 'display' | 'title';
+  /** Set when the title itself is Arabic. */
+  lang?: 'en' | 'ar';
+  /** A mono line above the title: "Chapter 3 of 7", "Book 1". */
+  marker?: string;
+}
+
+const { crumbs, title, role = 'display', lang = 'en', marker } = Astro.props;
+const titleClass = role === 'display' ? 't-display' : 't-title';
+---
+
+<header class="lib-head">
+  <div class="container lib-head__inner" data-motion-group>
+    <Breadcrumb crumbs={crumbs} />
+    {marker && <p class="t-label">{marker}</p>}
+    <h1
+      class:list={[titleClass, 'lib-head__title', { 'lib-head__title--section': role === 'title' }]}
+      lang={lang === 'ar' ? 'ar' : undefined}
+      dir={lang === 'ar' ? 'rtl' : undefined}
+    >
+      {title}
+    </h1>
+    <slot />
+  </div>
+</header>

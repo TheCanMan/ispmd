@@ -1,0 +1,133 @@
+---
+/**
+ * The slide viewer: a scroll-snap track of the deck's images, so swiping
+ * is the browser's own, plus buttons, a counter and arrow keys that only
+ * move the scroll position. Images lazy-load; the first is eager. The
+ * original deck is one click away as a PDF.
+ *
+ * Each image's alt is the text read off the slide, so the deck is also
+ * readable without the images.
+ */
+import Icon from '../Icon.astro';
+import Button from '../Button.astro';
+import { mediaUrl, formatBytes, libraryCopy as c, type LibDeck } from '../../data/library';
+
+interface Props {
+  deck: LibDeck;
+  /** Heading level for the deck title, when the page's h1 is already the deck. */
+  heading?: boolean;
+}
+
+const { deck, heading = false } = Astro.props;
+const slides = deck.data.slides;
+const first = slides[0];
+const ratio = `${first.width} / ${first.height}`;
+---
+
+<section class="lib-slides" data-slides aria-label={deck.data.title}>
+  {heading && <h2 class="t-subtitle">{deck.data.title}</h2>}
+
+  <div
+    class="lib-slides__track"
+    data-slides-track
+    tabindex="0"
+    role="group"
+    aria-roledescription="slide show"
+    aria-label={`${deck.data.title}, ${slides.length} slides. Use the arrow keys to move between slides.`}
+    style={`--slide-ratio: ${ratio}`}
+  >
+    {
+      slides.map((s, i) => (
+        <figure class="lib-slides__slide" data-slide={i + 1} aria-label={`${c.slide} ${i + 1} ${c.of} ${slides.length}`}>
+          <img
+            src={mediaUrl(s.key)}
+            width={s.width}
+            height={s.height}
+            alt={s.text || `${c.slide} ${i + 1}`}
+            loading={i < 2 ? 'eager' : 'lazy'}
+            decoding="async"
+          />
+        </figure>
+      ))
+    }
+  </div>
+
+  <div class="lib-slides__bar">
+    <div class="lib-slides__nav">
+      <button class="lib-slides__btn" type="button" data-slides-prev aria-label={c.previousSlide} disabled>
+        <Icon name="arrow-right" class="lib-slides__back" />
+      </button>
+      <button class="lib-slides__btn" type="button" data-slides-next aria-label={c.nextSlide} disabled={slides.length < 2}>
+        <Icon name="arrow-right" />
+      </button>
+      <p class="lib-slides__count" aria-live="polite" data-slides-count>
+        {c.slide} <span data-slides-current>1</span> {c.of} {slides.length}
+      </p>
+    </div>
+
+    <Button href={mediaUrl(deck.data.pdf.key)} variant="quiet" icon="download" download>
+      {c.downloadPdf} ({formatBytes(deck.data.pdf.bytes)})
+    </Button>
+  </div>
+</section>
+
+<style>
+  :global(.lib-slides__back) {
+    transform: rotate(180deg);
+  }
+</style>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-slides]')) {
+    const track = root.querySelector<HTMLElement>('[data-slides-track]');
+    const prev = root.querySelector<HTMLButtonElement>('[data-slides-prev]');
+    const next = root.querySelector<HTMLButtonElement>('[data-slides-next]');
+    const current = root.querySelector<HTMLElement>('[data-slides-current]');
+    if (!track || !prev || !next || !current) continue;
+
+    const slides = [...track.querySelectorAll<HTMLElement>('[data-slide]')];
+    let index = 0;
+
+    const reduce = () => document.documentElement.classList.contains('reduce-motion');
+
+    const go = (i: number) => {
+      index = Math.max(0, Math.min(slides.length - 1, i));
+      slides[index].scrollIntoView({
+        behavior: reduce() ? 'auto' : 'smooth',
+        block: 'nearest',
+        inline: 'start',
+      });
+    };
+
+    const sync = () => {
+      current.textContent = String(index + 1);
+      prev.disabled = index === 0;
+      next.disabled = index === slides.length - 1;
+    };
+
+    prev.addEventListener('click', () => go(index - 1));
+    next.addEventListener('click', () => go(index + 1));
+
+    track.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); go(index + 1); }
+      else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(index - 1); }
+      else if (e.key === 'Home') { e.preventDefault(); go(0); }
+      else if (e.key === 'End') { e.preventDefault(); go(slides.length - 1); }
+    });
+
+    /* The counter follows whatever the reader swiped to, not only the buttons. */
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.intersectionRatio >= 0.6) {
+            index = slides.indexOf(entry.target as HTMLElement);
+            sync();
+          }
+        }
+      },
+      { root: track, threshold: [0.6] }
+    );
+    for (const s of slides) observer.observe(s);
+    sync();
+  }
+</script>

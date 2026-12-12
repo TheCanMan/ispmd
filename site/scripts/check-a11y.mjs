@@ -7,6 +7,7 @@
  */
 import { chromium } from 'playwright';
 import { createRequire } from 'node:module';
+import { librarySample } from './library-sample.mjs';
 
 const require = createRequire(import.meta.url);
 const AXE_PATH = require.resolve('axe-core');
@@ -15,6 +16,9 @@ const WIDTHS = [360, 1440];
 const PAGES = [
   '/', '/our-story', '/program', '/calendar', '/enroll', '/faqs', '/give', '/contact', '/404',
 ];
+
+/* LIBRARY.md, Gate: a sample of library pages joins the measurement. */
+PAGES.push(...librarySample());
 
 /*
  * The 404 route has to be RESOLVED, not assumed.

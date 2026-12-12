@@ -1,0 +1,103 @@
+---
+/**
+ * Full-text search over the library, with Pagefind. The index is built after
+ * `astro build` (package.json) from dist/library/** only, so nothing else on
+ * the site is searchable here. This page uses Pagefind's JS API with the
+ * site's own markup rather than the default UI.
+ *
+ * In the dev server there is no index; the page says so instead of failing.
+ */
+import LibraryPage from '../../components/library/LibraryPage.astro';
+import LibraryHead from '../../components/library/LibraryHead.astro';
+import Section from '../../components/Section.astro';
+import SearchForm from '../../components/library/SearchForm.astro';
+import { libraryRoot, source, libraryCopy as c } from '../../data/library';
+---
+
+<LibraryPage
+  title={`${c.searchTitle} - Library - Islamic School of Potomac`}
+  description="Search every book, khutba, article and du'aa in the library."
+  sourceUrl={source.siteUrl}
+  unindexed
+>
+  <LibraryHead slot="head" crumbs={[{ label: c.title, href: libraryRoot }]} title={c.searchTitle} />
+
+  <Section ground="paper" rhythm="sm" container="narrow">
+    <div class="stack stack-6">
+      <SearchForm id="lib-search-page" autofocus />
+
+      <div class="lib-results" data-results aria-live="polite">
+        <p class="t-small" data-results-status hidden></p>
+        <ol data-results-list></ol>
+      </div>
+    </div>
+  </Section>
+</LibraryPage>
+
+<script>
+  const input = document.querySelector<HTMLInputElement>('#lib-search-page');
+  const status = document.querySelector<HTMLElement>('[data-results-status]');
+  const list = document.querySelector<HTMLElement>('[data-results-list]');
+
+  if (input && status && list) {
+    const params = new URLSearchParams(location.search);
+    const q = (params.get('q') ?? '').trim();
+    input.value = q;
+
+    const say = (text: string) => {
+      status.textContent = text;
+      status.hidden = false;
+    };
+
+    const run = async () => {
+      if (!q) return;
+      let pagefind: any;
+      try {
+        /* Built by `pagefind` after `astro build`; absent in the dev server.
+           Vite must not try to resolve it, hence the computed specifier. */
+        const spec = '/pagefind/pagefind.js';
+        pagefind = await import(/* @vite-ignore */ spec);
+        await pagefind.init();
+      } catch {
+        say('Search works on the published site. Build the site to try it.');
+        return;
+      }
+
+      const search = await pagefind.search(q);
+      const total = search.results.length;
+      if (total === 0) {
+        say(`No results for "${q}".`);
+        return;
+      }
+      say(`${total} ${total === 1 ? 'result' : 'results'} for "${q}".`);
+
+      const first = await Promise.all(search.results.slice(0, 30).map((r: any) => r.data()));
+      list.innerHTML = '';
+      for (const r of first) {
+        const li = document.createElement('li');
+        li.className = 'lib-result';
+
+        const crumb = document.createElement('p');
+        crumb.className = 'lib-result__crumb';
+        crumb.textContent = decodeURIComponent(
+          r.url.replace(/^\/library\//, '').replace(/\/$/, '').split('/').slice(0, -1).join(' / ')
+        );
+
+        const a = document.createElement('a');
+        a.className = 'lib-result__title';
+        a.href = r.url;
+        a.textContent = r.meta?.title ?? r.url;
+
+        const ex = document.createElement('p');
+        ex.className = 'lib-result__excerpt t-small';
+        ex.innerHTML = r.excerpt;   /* Pagefind's excerpt: text with <mark> only */
+
+        if (crumb.textContent) li.append(crumb);
+        li.append(a, ex);
+        list.append(li);
+      }
+    };
+
+    run();
+  }
+</script>

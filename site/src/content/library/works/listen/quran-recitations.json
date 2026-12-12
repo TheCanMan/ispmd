@@ -1,0 +1,19 @@
+{
+  "collection": "listen",
+  "slug": "quran-recitations",
+  "title": "Quran recitations",
+  "author": "Dr. A. S. Hashim",
+  "lang": "ar",
+  "order": 1,
+  "sourceUrl": "https://islamicbooks.info/Listen-YouTube/Table-Listen-YouTube.htm",
+  "video": [
+    {
+      "youtubeId": "dQw4w9WgXcQ",
+      "title": "Surah Al-Fatiha"
+    },
+    {
+      "youtubeId": "ysz5S6PUM-U",
+      "title": "Surah Al-Ikhlaas"
+    }
+  ]
+}

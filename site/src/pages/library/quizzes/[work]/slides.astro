@@ -1,0 +1,60 @@
+---
+/**
+ * The original slides behind a quiz. The quiz page links here; this page
+ * links back. A static segment under the dynamic [collection]/[work] route,
+ * which Astro prefers over the [section] route at the same depth.
+ */
+import LibraryPage from '../../../../components/library/LibraryPage.astro';
+import LibraryHead from '../../../../components/library/LibraryHead.astro';
+import Section from '../../../../components/Section.astro';
+import SlideViewer from '../../../../components/library/SlideViewer.astro';
+import {
+  getLibraryCollections,
+  getWorks,
+  getDeck,
+  libraryRoot,
+  collectionPath,
+  workPath,
+  source,
+  libraryCopy as c,
+  type LibWork,
+  type LibDeck,
+  type LibCollection,
+} from '../../../../data/library';
+
+export async function getStaticPaths() {
+  const col = (await getLibraryCollections()).find((k) => k.data.id === 'quizzes')!;
+  const works = await getWorks('quizzes');
+  const paths: { params: { work: string }; props: { work: LibWork; deck: LibDeck; col: LibCollection } }[] = [];
+  for (const work of works) {
+    const deck = work.data.deck ? await getDeck(work.data.deck) : undefined;
+    if (deck) paths.push({ params: { work: work.data.slug }, props: { work, deck, col } });
+  }
+  return paths;
+}
+
+const { work, deck, col } = Astro.props;
+const w = work.data;
+---
+
+<LibraryPage
+  title={`Slides - ${w.title} - Library - Islamic School of Potomac`}
+  description={`The original slides of ${w.title}. ${c.firstPublished} ${source.site}.`}
+  sourceUrl={deck.data.sourceUrl}
+  author={w.author}
+>
+  <LibraryHead
+    slot="head"
+    crumbs={[
+      { label: c.title, href: libraryRoot },
+      { label: col.data.title, href: collectionPath('quizzes') },
+      { label: w.title, href: workPath('quizzes', w.slug) },
+    ]}
+    title="The original slides"
+    role="title"
+  />
+
+  <Section ground="paper" rhythm="sm">
+    <SlideViewer deck={deck} />
+  </Section>
+</LibraryPage>
