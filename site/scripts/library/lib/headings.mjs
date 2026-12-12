@@ -8,10 +8,56 @@
  * `text-transform`. The fidelity check compares case-insensitively, so this is
  * invisible to it - which is exactly why it is written down here.
  *
+ * Two sources of casing, in this order:
+ *
+ *  1. The author's own mixed-case form. Every chapter page opens with a
+ *     "Click one of the following topics" list of in-page links, and those
+ *     link texts are the same headings written in mixed case: the body says
+ *     "ALLAH CREATES MAN", the list says "Allah Creates Man". That list is
+ *     excluded from the page as navigation, but its casing is harvested first,
+ *     so the heading that ships is the one the author typed.
+ *  2. `deshout` below, when the page offers no mixed-case form.
+ *
  * Set LIBRARY_KEEP_CAPS=1 to ship the source's capitals verbatim instead.
  */
+import { words as wordsOf, visibleText } from './text.mjs';
 
 export const KEEP_CAPS = process.env.LIBRARY_KEEP_CAPS === '1';
+
+/**
+ * Harvest `bookmark name -> the author's mixed-case wording`.
+ *
+ * Call this on the parsed page BEFORE lib/rules.mjs removes the link list.
+ * Keys are the raw `href="#..."` targets, which match the `<a name="...">`
+ * bookmarks on the headings themselves.
+ */
+export function buildCaseMap($) {
+  const map = new Map();
+  for (const a of $('a[href^="#"]').toArray()) {
+    const href = (a.attribs.href ?? '').slice(1);
+    if (!href || href === 'top') continue;
+    const text = visibleText($, a).replace(/\s+/g, ' ').trim();
+    if (!text || !wordsOf(text).length) continue;
+    const key = decodeURIComponent(href);
+    // First one wins: the contents list comes before the headings themselves.
+    if (!map.has(key) && /\p{Ll}/u.test(text)) map.set(key, text);
+  }
+  return map;
+}
+
+/**
+ * The author's own wording for a bookmarked heading, when the harvested link
+ * text is the same words as the heading. Returns null otherwise, including
+ * when the link text is a truncated version of the heading.
+ */
+export function authorCase(caseMap, anchorName, headingText) {
+  if (KEEP_CAPS || !caseMap || !anchorName) return null;
+  const candidate = caseMap.get(anchorName) ?? caseMap.get(decodeURIComponent(anchorName));
+  if (!candidate) return null;
+  const a = wordsOf(candidate).join(' ');
+  const b = wordsOf(headingText).join(' ');
+  return a && a === b ? candidate : null;
+}
 
 /**
  * Tokens that are capitals for a reason, not for emphasis: honorifics the

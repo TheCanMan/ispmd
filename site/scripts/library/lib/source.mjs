@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import iconv from 'iconv-lite';
 import * as cheerio from 'cheerio';
+import { repair } from './repair.mjs';
 
 export const MIRROR =
   process.env.LIBRARY_MIRROR ?? '/Users/amin/Developer/islamicbooks-mirror';
@@ -69,11 +70,18 @@ export function readHtml(sitePath) {
   return iconv.decode(readBytes(sitePath), 'win1252');
 }
 
-/** Parse a crawled page. `sitePath` is kept for resolving relative links. */
+/**
+ * Parse a crawled page. `sitePath` is kept for resolving relative links.
+ *
+ * Every reader goes through here, and every reader gets the repaired tree:
+ * the converter and check:fidelity must never be looking at two different
+ * shapes of the same page. See lib/repair.mjs.
+ */
 export function loadPage(sitePath) {
   const html = readHtml(sitePath);
   const $ = cheerio.load(html, { decodeEntities: true });
-  return { $, html, sitePath, url: toUrl(sitePath) };
+  const repairs = repair($);
+  return { $, html, sitePath, url: toUrl(sitePath), repairs };
 }
 
 /** The real islamicbooks.info URL of a site-absolute path, as manifest.jsonl spells it. */

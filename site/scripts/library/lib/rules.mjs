@@ -32,13 +32,35 @@ export const EXCLUDED_PAGES = [
   {
     id: 'page/book-contents-frame',
     reason:
-      'Per-book table-of-contents frame (toc.htm) and its running-head frame. The reader builds contents from the work itself.',
-    test: (p) => /\/(toc|series_of_islamic_books|header)\.htm$/i.test(p),
+      "Per-book table-of-contents frame and its running-head frame: toc.htm, tbc.htm, 'Series of Islamic Books.htm', 'top-<book>.htm'. These are read to recover the author's chapter order and are not pages of their own; the reader builds its contents from the work itself.",
+    test: (p) =>
+      /\/(toc|tbc|series_of_islamic_books|series of (islamic )?books|header)\.html?$/i.test(p) ||
+      /\/top-[^/]+\.html?$/i.test(p),
+  },
+  {
+    id: 'page/index-table',
+    reason:
+      "An index table (Table-*.htm, and the Title.htm of a collection whose works are separate pieces). Read for the order, titles, authors and descriptions it gives, and not published: the collection page replaces it.",
+    test: (p) =>
+      /\/table-[^/]*\.html?$/i.test(p) ||
+      /^\/(H-23-Interesting Articles|H-24-Arabic|H-25-Du'aas)\/Title\.html?$/i.test(p),
+  },
+  {
+    id: 'page/old-home',
+    reason:
+      "The old site's home page and its 'There are nine major links in this site' guide. Both are navigation for a site that no longer exists, and LIBRARY.md excludes the home page's lists of external links, FAQ stub, search box and hit counters. The library's own landing page replaces them.",
+    test: (p) => /^\/(index\.html?)?$/i.test(p) || /\/(homepage|ThisSite)\.html?$/i.test(p),
   },
   {
     id: 'page/stats',
     reason: '2008-2009 traffic statistics of the old site.',
     test: (p) => /^\/Stats(-Yearly)?\//.test(p),
+  },
+  {
+    id: 'page/aziz-ali-songs',
+    reason:
+      'The page presenting the songs of the singer Aziz Ali (H-24 "\u0627\u0644\u0641\u0646\u0627\u0646 \u0639\u0632\u064a\u0632 \u0639\u0644\u064a"). Third-party recordings; the school decided on 2026-12-12 not to republish them, and they are out of the media manifest and out of R2. Its page exists only to present them, so the page goes.',
+    test: (p) => /\/V-Various-Aziz ?Ali\.htm$/i.test(p),
   },
   {
     id: 'page/comments-form',
@@ -57,6 +79,27 @@ export function excludedPage(sitePath, $) {
  * ------------------------------------------------------------------ */
 
 const text = ($, el) => visibleText($, el).replace(/\s+/g, ' ').trim();
+
+/**
+ * An email address, including the forms this source writes by hand. One
+ * Arabic article spells its address "ridhaalattar@yahoo، com", with an Arabic
+ * comma where the dot belongs and a space after it; a dot-only pattern walks
+ * straight past it.
+ */
+const EMAIL = /[\w.+-]+\s?@\s?[\w-]+\s*[.,\u060c\u066b\u06d4]\s*[\w.-]{2,}/;
+
+/** Every text node in the document, for rules that edit text rather than nodes. */
+function textNodes($) {
+  const out = [];
+  const walk = (el) => {
+    for (const c of $(el).contents().toArray()) {
+      if (c.type === 'text') out.push(c);
+      else if (c.type === 'tag') walk(c);
+    }
+  };
+  walk($.root()[0]);
+  return out;
+}
 
 export const NODE_RULES = [
   {
@@ -93,7 +136,7 @@ export const NODE_RULES = [
         .filter((a) => {
           const t = text($, a).toLowerCase().replace(/\s+/g, ' ');
           return (
-            /^(back to (the )?(book list|home ?page|list of books|books)|back to list|home page|back to homepage|back to islamic books)$/.test(
+            /^(back to (the )?(book ?list|home ?page|home|list of books|books|index|top|contents|table of contents|islamic ?books|main page|subject-? ?page|article ?list|list)|back to list|home page|to home|to subject-? ?page)$/.test(
               t
             ) ||
             /^(back|home|next|previous|up)$/.test(t)
@@ -117,29 +160,85 @@ export const NODE_RULES = [
       'The "Click one of the following topics" list of in-page links. It only repeats the page\'s own headings; the reader builds its contents list from them.',
     apply: ($) => {
       const out = [];
-      // The whole table cell that holds the list, when the cell is nothing but
-      // the prompt plus in-page links.
-      $('td, div').each((_, cell) => {
+      const isPrompt = (t) => /^click (on )?one of the following/i.test(t);
+      /**
+       * The links such a list is built from: in-page jumps to the page's own
+       * headings, and links straight to a recitation. Both only repeat what
+       * the page already offers - the reader's contents list is built from
+       * the headings, and the recitations are attached to the section itself
+       * under the author's own labels for them.
+       */
+      const LIST_LINK =
+        'a[href^="#"], a[href$=".mp3"], a[href$=".rm"], a[href$=".ram"], a[href$=".wma"], a[href$=".m4a"], a[href$=".wav"]';
+      /** A block that is nothing but those links. */
+      const isLinkOnly = (el) => {
+        const links = $(el).find(LIST_LINK);
+        if (!links.length) return false;
+        const whole = words(text($, el));
+        const linked = words(links.toArray().map((a) => text($, a)).join(' '));
+        if (!whole.length) return false;
+        const rest = [...whole];
+        for (const w of linked) {
+          const i = rest.indexOf(w);
+          if (i >= 0) rest.splice(i, 1);
+        }
+        return rest.length === 0;
+      };
+
+      // The whole cell, when the cell holds the prompt and nothing but links.
+      for (const cell of $('td, div').toArray()) {
         const t = text($, cell);
-        if (!/^click (on )?one of the following/i.test(t)) return;
-        const links = $(cell).find('a[href^="#"]');
-        if (links.length < 2) return;
-        // Only if the cell is link list and nothing else: strip the links and
-        // the prompt, and what is left must be empty.
-        const rest = t
-          .replace(/^click (on )?one of the following[^:]*:?/i, '')
-          .replace(/\s+/g, ' ')
-          .trim();
-        const linkText = links
-          .toArray()
-          .map((a) => text($, a))
-          .join(' ');
-        const restWords = words(rest).filter((w) => !words(linkText).includes(w));
-        if (restWords.length > 0) return;
-        out.push(cell);
-      });
+        if (!isPrompt(t)) continue;
+        const links = $(cell).find(LIST_LINK);
+        if (links.length < 2) continue;
+        const rest = t.replace(/^click (on )?one of the following[^:]*:?/i, '');
+        const restWords = words(rest);
+        const linked = words(links.toArray().map((a) => text($, a)).join(' '));
+        const left = [...restWords];
+        for (const w of linked) {
+          const i = left.indexOf(w);
+          if (i >= 0) left.splice(i, 1);
+        }
+        if (left.length === 0) out.push(cell);
+      }
+
+      // Otherwise the prompt paragraph and the run of link-only blocks after
+      // it. Several books lay the list out as loose paragraphs beside the
+      // chapter's own text, so there is no cell to take.
+      for (const el of $('p, div, center').toArray()) {
+        if (!isPrompt(text($, el))) continue;
+        if ($(el).find('p, div, td, table').length) continue;
+        let n = $(el).next();
+        let taken = 0;
+        while (n.length) {
+          const node = n[0];
+          const t = text($, node);
+          if (!words(t).length) {
+            const after = n.next();
+            out.push(node);
+            n = after;
+            continue;
+          }
+          if (!isLinkOnly(node)) break;
+          const after = n.next();
+          out.push(node);
+          n = after;
+          taken++;
+        }
+        if (taken >= 2) out.push(el);
+      }
       return out;
     },
+  },
+
+  {
+    id: 'footnote-markers',
+    content: false,
+    mode: 'empty',
+    reason:
+      'The bracketed numbers Word prints for an endnote reference and beside its definition. They are the apparatus of a footnote, not prose: GFM draws its own from [^n], so counting the source\'s copy would read every one as a word the section had lost. The note\'s own text is kept.',
+    apply: ($) =>
+      $('a[href^="#_ftn"], a[href^="#_edn"], a[name^="_ftn"], a[name^="_edn"]').toArray(),
   },
 
   {
@@ -169,19 +268,52 @@ export const NODE_RULES = [
 
   {
     id: 'email-address',
-    reason: "Author and contributor email addresses. Not republished.",
+    reason:
+      "Author and contributor email addresses. Not republished. One article (H-23 'Is Islam compatible with science?') carries a forwarded message with a reader's personal Hotmail address in it, so the smallest block holding an address goes, not just the address.",
     apply: ($) => {
       const out = [];
-      const EMAIL = /[\w.+-]+@[\w-]+\.[\w.-]+/;
       $('a[href^="mailto:"]').each((_, a) => out.push(a));
-      $('p, td, font, span, div, b, i, center').each((_, el) => {
+      for (const el of $('p, td, li, div, center, b, i, span').toArray()) {
         const t = text($, el);
-        if (!EMAIL.test(t)) return;
-        // Smallest element whose whole text is the address (plus a label).
-        if ($(el).find('p, td, div, table').length > 0) return;
-        const without = t.replace(new RegExp(EMAIL.source, 'g'), '').trim();
-        if (/^(e-?mail|contact|write to|author)?\s*:?\s*$/i.test(without)) out.push(el);
-      });
+        if (!EMAIL.test(t)) continue;
+        if ($(el).find('p, td, div, table, li').length > 0) continue;
+        // Take the whole block only when the address is all it says, give or
+        // take a label. Several Arabic articles put the writer's byline on the
+        // same line as his address - "د. أحمد صبحي منصور Ahmed Mansour
+        // <address>" - and taking the line would take his name with it. Those
+        // keep the byline and lose the address (see email-address-in-text).
+        const residue = words(t.replace(new RegExp(EMAIL.source, 'g'), ' ')).length;
+        if (residue <= 2) out.push(el);
+      }
+      return out;
+    },
+  },
+
+  {
+    id: 'email-address-in-text',
+    mode: 'scrub',
+    reason: 'An email address inside a paragraph of prose. The address goes, the prose stays.',
+    apply: ($) => textNodes($).filter((n) => EMAIL.test(n.data ?? '')),
+    scrub: (data) => data.replace(new RegExp(EMAIL.source, 'g'), '').replace(/<\s*>/g, ''),
+  },
+
+  {
+    id: 'forwarded-email',
+    reason:
+      'The apparatus of a forwarded email that was pasted into an article: its From/To/Subject headers, the "On <date>, <name> wrote:" attribution, and the mail provider\'s advertising footer. The article itself is content; the envelope around it is not, and it carries a third party\'s name and address.',
+    apply: ($) => {
+      const out = [];
+      const HEADERS = /^\s*(from|to|sent|date|subject|cc|bcc|reply-to)\s*:/i;
+      const ATTRIB = /^[\s-]*on\s+.{0,80}\bwrote\s*:\s*$/i;
+      const PROVIDER = /^(hotmail|windows live|yahoo! mail|gmail)\s*:|trusted email with powerful spam protection|get your (new|free) email account/i;
+      for (const el of $('p, td, li, div, center').toArray()) {
+        if ($(el).find('p, td, div, table, li').length > 0) continue;
+        const t = text($, el);
+        if (!t) continue;
+        if (HEADERS.test(t) && t.length <= 200) out.push(el);
+        else if (ATTRIB.test(t)) out.push(el);
+        else if (PROVIDER.test(t) && t.length <= 200) out.push(el);
+      }
       return out;
     },
   },
@@ -232,7 +364,17 @@ export function clean($) {
       if (w.length && samples.length < 3) {
         samples.push(text($, el).slice(0, 80));
       }
-      $(el).remove();
+      // `mode: 'empty'` keeps the element and drops only its text. Footnote
+      // anchors have to stay: the converter reads their href to number the
+      // GFM footnote, and finds the definitions by their name.
+      if (rule.mode === 'empty') $(el).empty();
+      else if (rule.mode === 'scrub') {
+        const before = el.data ?? '';
+        const after = rule.scrub(before);
+        count -= w.length;
+        count += Math.max(0, w.length - words(after).length);
+        el.data = after;
+      } else $(el).remove();
     }
     removed.push({
       id: rule.id,

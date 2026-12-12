@@ -24,7 +24,7 @@ When Allah created Adam, He wanted all the angels to bow and submit to him. Ther
 
 Almighty Allah wanted all the Angels to bow in respect to this man, the man with the mind whom He called Adam.
 
-## Did They Bow?
+## Did they bow??
 
 Angels were created from the energy of light. Allah created them in such a way that they always obeyed Him.
 
@@ -40,7 +40,7 @@ But, alone there stood Iblees (Sheitan). He was a Jinn among the angels, he defi
 
 Too proud, Sheitan (Satan) felt superior to Adam, and felt that Adam did not deserve much, let alone being bowed to. After all Adam was a mere human. Allah had made Iblees (Sheitan) from the energy of fire, a far superior way to what Adam was made from.
 
-## What Did Allah Do to Iblees?
+## What did Allah do to Iblees??
 
 The angels, as you know, were made in such a way as to have no desire to disobey Allah. Though not an angel, Iblees was among them. Iblees, the terrible, not only defied Allah, but he was full of himself, proud and arrogant.
 
@@ -54,7 +54,7 @@ Innocently, Adam and Hawwa listened to Sheitan and his ideas, and their desire b
 
 You see, when they approached the tree, they suddenly were able to sense things they had never been aware of before. Things seemed so different now. How bad it had been to listen to Sheitan, and to follow their desires! How sinful it was! They felt let down, deceived and cheated, by Sheitan!
 
-## What Happened to Them Afterwards?
+## What happened to them afterwards??
 
 Adam, along with his wife Hawwa (Eve,) felt very guilty, very sorry. They begged Allah and they kept begging Him to forgive them. Allah, being forgiving and compassionate, did forgive them their sin. But He forgave them with a condition. This condition changed everything for Adam and his wife, and for mankind, from then on. What a drastic change it was!
 
@@ -64,7 +64,7 @@ From that time on, both Adam and his wife were not to be living in the Garden of
 
 So, during life on earth, Sheitan had promised to bring mischief, do numerous evil things, enticing everyone possible. Sheitan was a powerful Jinn, but after disobeying Allah, Sheitan became an absolute terror. He is the one who makes us want to be sneaky and dishonest, to lie and cheat and to do many bad deceitful things. Sheitan fools us in devious ways to disobey our Creator, Allah. He tries to make us do bad things. In other words, Sheitan leads us to follow our wild desires, to disobey Allah, or the teachings of Allah. If we follow what Sheitan tempts us to, we will certainly lose. However, if we resist the temptations of Sheitan, and obey Allah, we will be the ones who have gained. We know this even though we cannot see Sheitan since he is invisible.
 
-## Can We See the Angels?
+## Can we see the Angels??
 
 We cannot see the angels at all. Allah Almighty made them in such a way that we simply cannot see them. This is like this. We cannot see electricity but we know it is there. We cannot see magnetism either. In the same way, we cannot see the angels either.
 
@@ -80,7 +80,7 @@ Some angels have "wings", meaning degrees of importance. Some have a pair of win
 
 <div class="lib-pair"><p lang="ar" dir="rtl">الْحَمْدُ لِلَّهِ فَاطِرِ السَّمَاوَاتِ وَالارْضِ جَاعِلِ الْمَلائِكَةِ رُسلا أُولِي أَجْنِحَةٍ مَّثْنَى وَثُلاثَ وَرُبَاعَ يَزِيدُ فِي الْخَلْقِ مَا يَشَاء إِنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ</p><p>"PRAISE BE TO ALLAH, CREATOR OF THE HEAVENS AND EARTH, WHO MADE THE ANGELS: MESSENGERS WITH WINGS, TWO, THREE, OR FOUR (PAIRS). . ."</p></div>
 
-## Tell Me More About Angels:
+## Tell me more about Angels::
 
 The Angels, as we said, are invisible to us. Allah Almighty made them that way.
 
@@ -100,7 +100,7 @@ People, however, do have many desires. We want to do things that please us. Alla
 
 If we follow the call of Sheitan through our desires then we end up as losers. Our biggest enemy on earth is the treacherous Sheitan (Satan). who cheats us out of our rewards.
 
-## Four Angels Stand Out
+## Four Angels Stand out
 
 There are four Archangels who stand out as most important. They areas follows:
 

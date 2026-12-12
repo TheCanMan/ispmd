@@ -2,12 +2,60 @@
 collection: "books"
 work: "iman"
 slug: "allah-almighty"
-title: "(God Almighty)"
+title: "Allah Almighty"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-1-Iman/01-Allah.htm"
 ---
-<div class="lib-pair"><p lang="ar" dir="rtl">الله</p><p>ALLAH THE ALMIGHTY</p></div>
+Click one of the following topics:
+
+In the Beginning
+
+Allah Creates Man
+
+Allah's 13 Attributes
+
+Allah has always been
+
+Allah has no Beginning
+
+Allah has no End
+
+What does Allah look like?
+
+Does Allah need anything?
+
+Allah is One
+
+Allah is One and Only
+
+Allah has Power
+
+Allah's Will
+
+Allah's Knowledge
+
+Allah hears us all the time
+
+Allah sees us all the time
+
+Allah also speaks to us
+
+Allah's Attributes in Brief
+
+## What does Allah want from us?
+
+We Love Allah and Follow Islam
+
+### More about Allah's Justice
+
+Questions
+
+<p lang="ar" dir="rtl">الله</p>
+
+ALLAH THE ALMIGHTY
+
+(GOD ALMIGHTY)
 
 <table>
 <tbody>
@@ -48,7 +96,7 @@ Allah (swt) created all these wonderful things over long periods. It took six ve
 
 ## Allah's 13 Attributes
 
-## 1. Allah has Always Been
+### 1. Allah has always been
 
 Allah Almighty has always existed. Allah (swt) has existed long, long before He created us. He existed long before He created the earth and all living things on it. Allah existed long before He created the sun and the moon, and before He created the stars and the Angels.
 
@@ -60,17 +108,17 @@ You see, Allah has always existed and He will always exist. Allah has no beginni
 
 - there will always be Allah.
 
-## 2. Allah has no Beginning
+### 2. Allah has no Beginning
 
 When we are born, we begin our lives from that moment. So, as you can see, we have a beginning. Everything created by Allah Almighty has a beginning.
 
 But Allah Himself does not have a beginning. Allah has always been, long before the universe was created by Him. Allah is constant, and He has always been and will always be.
 
-## 3. Allah has no End
+### 3. Allah has no End
 
 When we grow old, we eventually die, and that is the end of us on earth. Some of us will die even before we get old. This also happens to the trees and the animals. There is an end to everything. But Allah Almighty is different from us and He has no end. Allah (swt) does not die. Allah continues as He is and as He has been, without any change. That is why Allah is constant. Allah is Eternal, He is the Creator, the Powerful, the Mighty. Allah Almighty never dies. He has no end.
 
-## 4. What Does Allah Look Like?
+### 4. What does Allah look like??
 
 No one knows how Allah Almighty looks. Allah is very different from us. He does not look like us and we don't look like Him. He created us to need eyes
 
@@ -88,7 +136,7 @@ to see with, and ears to hear with. But He is very different from us, and none k
 
 Allah Almighty can always see us, even though He does not have eyes like ours. He can always hear us, even though He does not have ears like ours.
 
-## 5. Does Allah Need Anything?
+### 5. Does Allah need anything??
 
 Allah (swt) does not need anything whatsoever. He is Self‑Sufficient.
 
@@ -106,7 +154,7 @@ Allah (swt) does not need anything whatsoever. He is Self‑Sufficient.
 
 We need to eat and sleep, to drink and rest because we have been created by Allah Almighty in such a way that we need these many things. But, God the Creator, needs no help whatsoever. Yet everything needs Him and needs His constant care. That is what is meant by saying that Allah is: self‑sufficient.
 
-## 6. Allah is One
+### 6. Allah is One
 
 Allah (swt) has always been One, and He will always be One. Allah confirmed His Oneness in His Holy Book, the Holy Quran, on numerous occasions. Prophet Muhammad (pbuh) has taught us about that point in detail too. The Oneness of Allah is the most fundamental point, it is called Tawhid. Islam is a strict Monotheistic Religion. This means we believe in One God and One God only.
 
@@ -118,7 +166,7 @@ Allah (swt) has always been One, and He will always be One. Allah confirmed His 
 
 Ø Allah has no relatives whatsoever.
 
-## 7. Allah is One and Only One
+### 7. Allah is One and Only One
 
 As we were created, Allah (God) made us in such a way that we have to have mothers and father. If we don't have mothers or fathers, we won't be born. As we grow up, we get married and we will have children of our own. This is the way Allah (God) made us.
 
@@ -126,7 +174,9 @@ But, Allah Almighty is fundamentally different from us. He is so Self-Sufficient
 
 See what Allah says in His Book, the Holy Quran in Surah 112: Ayahs 1-4:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ</p><p>"SAY HE IS ALLAH THE ONE, ALLAH NEEDED BY ALL</p></div>
+<p lang="ar" dir="rtl">قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ</p>
+
+"SAY HE IS ALLAH THE ONE, ALLAH NEEDED BY ALL
 
 HE BEGETS NOT NOR IS HE BEGOTTEN
 
@@ -134,13 +184,13 @@ AND THERE IS NONE THE LIKE OF HIM."
 
 Allah (swt) made us to have parents, brothers, and sisters so that we enjoy our family and learn from each other, to respond to each other's needs within the family. But Allah does not have a family and He does not need one.
 
-## 8. Allah's Power
+### 8. Allah's Power
 
 Allah Almighty is very great. Allah (God) is the greatest by far. He is Supreme, and He can do anything He wishes to. As can be seen, Allah Almighty has already created all of us including everything on earth. Allah is very, very powerful. He is the most powerful Being ever. Everything lies at the mercy of His gentle hands and at His own wish.
 
 Allah (swt) had made all the mountains as high as they are. He made all the oceans as huge as they are. He made the large animals, elephants, and He made the small ones, tiny worms and little bugs. All this comes through the Power of Allah Almighty and through His ability. Allah is able to do anything He wishes, and He has created as He wished. Also Allah maintains everything in His own superb way. He is constantly maintaining the universe.
 
-## 9. Allah's Will
+### 9. Allah's Will
 
 It is through Allah's Will that the universe was created in such a perfect manner. When Allah Almighty wants to bring about something:
 
@@ -156,7 +206,7 @@ We, as Muslims, accept the Will of Allah and bow to it. We as Muslims, go by the
 
 It was through Allah's Will that He wanted to create the universe. He did not have to, but it was Allah Himself who wished to do so, and so He did.
 
-## 10. Allah's Knowledge
+### 10. Allah's Knowledge
 
 Allah Almighty knows everything, and His knowledge involves everything. Allah's knowledge is so vast that He created us all. That was easy for Him. Allah knows much more than all of us put together.
 
@@ -168,13 +218,13 @@ Allah (swt) not only knows how to create so many things but He also knows all ab
 
 We cannot hide anything from Allah Almighty because He knows all about our secrets, including what we think. Allah knows what is in our minds, our thoughts, and anything we hide!
 
-## 11. Allah Hears Us All the Time
+### 11. Allah hears us all the time
 
 Allah (swt) does not have any ears like our ears, yet He can hear all of us, at the same time, all the time. He can hear everyone, all over the world, all at the same time. Allah can hear everything happening in the world, all at the same time. See how great Allah Almighty is! Imagine He can hear everyone, at the same time, all over the world. He knows how everyone feels, and He also knows the secret thoughts in our minds and people's minds all at the same time.
 
 Our creator can do all that, yet He has no ears like ours, because He is very different from us.
 
-## 12. Allah Sees Us All the Time
+### 12. Allah sees us all the time
 
 Not only can Allah hear us all the time, but He can see us all the time too. Allah (swt) can see all that we do, all the time. Allah can also see everything in the world at the same time.
 
@@ -182,7 +232,7 @@ Allah can see us wherever we go, wherever we hide. He can see whatever we do. So
 
 Allah can see us, but we cannot see Him. He is always by us all the time, yet we cannot see Him. Allah is just too powerful for anyone to be able to see. Prophet Musa (Moses) once wanted to see Allah. When Allah showed the reflection of His glory, Prophet Musa fell down immediately, faint. It was too much for Musa to see Allah. Allah, through His mercy, made us know about Him indirectly, through His religion, and we know He is with us and around us all of the time.
 
-## 13. Allah Also Speaks to Us
+### 13. Allah also speaks to us
 
 Allah speaks to us too, but He does not have a tongue like ours, and unlike us He does not have a mouth to speak with. He Himself is vastly different from us, so He speaks without any need for a mouth or tongue. Allah (swt) spoke to Prophet Musa on Mount Toor. He sent Angel Jubra'eel (Gabriel) to speak to the Prophets, delivering His Message. Angel Jubra'eel taught all the Prophets the guidance (directives) of Allah.
 
@@ -210,7 +260,7 @@ Allah is extremely good to us, He is very loving. He is Just and He is Fair. His
 
 (The Muslim world is divided into many Schools of Thought. The above is the categorization of Shafi'i and Hanafi (Sunni) thoughts. The Shi'a categorization is essentially similar, though slightly different (see book: Way of Ahlul Bayt)
 
-## What Does Allah Want from Us?
+## What does Allah want from us??
 
 Allah (swt) wants us to be pure and good. If we are good Muslims, we do good deeds and stop evil, and we therefore become good pious people. Allah wants us to know about Him accurately. That is why He has a religion called Islam. Through Islam, Allah taught us to purify ourselves and become good people. Through Islam, Allah wants us to remember Him at all times. Through Islam, Allah taught us to pray to Him and worship Him.
 
@@ -248,13 +298,15 @@ Allah (swt) has ninety-nine majestic names, all are Sublime and Descriptive. Eac
 
 See the end of this chapter for the Ninety-Nine Names in Arabic, the meaning and transliteration.
 
-## More About Allah's Justice
+## More about Allah's Justice
 
 Allah's justice is perfect and absolute. He is Fair in His judgment. This means He is never unjust to anyone. The Justice of Allah is an extremely important attribute. Let us see how the Almighty describes Himself in His Book, the Holy Quran in Surah 4: Ayah 40
 
 <p lang="ar" dir="rtl">إِنَّ اللّهَ لاَ يَظْلِمُ مِثْقَالَ ذَرَّةٍ وَإِن تَكُ حَسَنَةً يُضَاعِفْهَا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَيُؤْتِ مِن لَّدُنْهُ أَجْرًا عَظِيمًا</p><p>"ALLAH CAUSES NOT ANY INJUSTICE, EVEN TO THE SLIGHTEST EXTENT.</p></div>
+<p lang="ar" dir="rtl">وَيُؤْتِ مِن لَّدُنْهُ أَجْرًا عَظِيمًا</p>
+
+"ALLAH CAUSES NOT ANY INJUSTICE, EVEN TO THE SLIGHTEST EXTENT.
 
 IF A GOOD DEED IS DONE, ALLAH WILL DOUBLE ITS MERIT,
 
@@ -266,7 +318,9 @@ Because Allah is very just, the following points are important:
 
 <p lang="ar" dir="rtl">لاَ يُكَلِّفُ اللّهُ نَفْسًا إِلاَّ وُسْعَهَا لَهَا مَا كَسَبَتْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَعَلَيْهَا مَا اكْتَسَبَتْ</p><p>"ALLAH WILL NOT PLACE A BURDEN ON A PERSON UNLESS HE IS ABLE TO BEAR IT......."</p></div>
+<p lang="ar" dir="rtl">وَعَلَيْهَا مَا اكْتَسَبَتْ</p>
+
+"ALLAH WILL NOT PLACE A BURDEN ON A PERSON UNLESS HE IS ABLE TO BEAR IT......."
 
 2\. He will only hold us responsible for our actions, and nothing else.
 

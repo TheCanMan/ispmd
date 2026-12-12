@@ -26,7 +26,7 @@ Revelation. A Revelation is when a Prophet sees Angel Jubra'eel who has a Messag
 
 form of a book. The book is called the Holy Quran. The Holy Quran is our Book of Guidance.
 
-## How Many Holy Books are There?
+## How many Holy Books are there??
 
 As we have just said, the Holy Quran is our Holy Book. It was revealed to Muhammad (pbuh) while he was a Prophet. It took a period of twenty‑three years for the Prophet to receive the complete Message. The Holy Quran names the five Prophets and their Books as follows:
 
@@ -87,7 +87,7 @@ The Holy Quran is divided into thirty divisions, each of which is called Juzu. T
 
 Almost three‑fourths of the Surahs were revealed in Mecca, while about one‑fourth were revealed in Medina. These were the two cities the Prophet (pbuh) lived in during his life.
 
-## What Does the Quran Tell Us?
+## What does the Quran Tell us??
 
 The Holy Quran is the supreme book of guidance in the world. It is the most important Book to all of us. It tells us about:
 

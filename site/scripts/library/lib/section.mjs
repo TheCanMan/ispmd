@@ -89,16 +89,38 @@ export function bodyText(body) {
   s = s.replace(/!\[[^\]]*\]\([^)]*\)/g, ' ');            // images: alt is not visible text
   s = s.replace(/\[\^[^\]]+\]:/g, ' ');                   // footnote definition labels
   s = s.replace(/\[\^[^\]]+\]/g, ' ');                    // footnote references
-  s = s.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1');          // links: keep the text
+  // Link text can itself contain escaped brackets - a footnote citation comes
+  // out as `[\[1\]](http://...)` - so the text group has to allow them, or
+  // the match fails and the URL is read as words on the page.
+  s = s.replace(/!\[(?:\\.|[^\]\\])*\]\([^)]*\)/g, ' ');
+  s = s.replace(/\[((?:\\.|[^\]\\])*)\]\([^)]*\)/g, '$1');
   s = s.replace(/<!--[\s\S]*?-->/g, ' ');
   s = s.replace(/<[^>]+>/g, (tag) => (INLINE_TAG.test(tag) ? '' : ' '));
+  // Emphasis markers come off before the escapes do. Word italicises part of
+  // a word all the time - `o*bedience*` is one word in the source - and an
+  // asterisk left in the middle of it would split it in two.
+  const HOLD = '\u0000';
+  s = s.replace(/\\\*/g, HOLD).replace(/\*/g, '').split(HOLD).join('\\*');
   s = s.replace(/\\([\\`*_[\]<>|#=+.)-])/g, '$1');        // our own escapes
   s = decodeEntities(s);
   return normalizeChars(s);
 }
 
-/** Every word a reader of this section sees, title included. */
+/** Every word a reader of this section's body sees. */
 export function sectionWords(section) {
-  const title = section.frontmatter.title ?? '';
-  return [...words(title), ...words(bodyText(section.body))];
+  return words(bodyText(section.body));
+}
+
+/**
+ * The title's words.
+ *
+ * The title is counted asymmetrically, and deliberately. It can cover a
+ * source word the body does not have - when a page's masthead is the same
+ * words as the title, the masthead is dropped from the body and the title is
+ * what the reader sees in its place. It can never satisfy the other
+ * direction: a word in the title is not evidence that the body may contain an
+ * extra one. So it forgives omissions and is ignored for additions.
+ */
+export function titleWords(section) {
+  return words(section.frontmatter.title ?? '');
 }
