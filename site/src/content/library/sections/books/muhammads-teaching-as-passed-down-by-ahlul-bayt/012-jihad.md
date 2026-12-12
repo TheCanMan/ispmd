@@ -6,6 +6,7 @@ title: "Jihad"
 order: 12
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Ahlul-Jihad-6.htm"
+summary: "6. Jihad, Striving for the Cause of God"
 ---
 ## Al-Jihad
 

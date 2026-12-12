@@ -6,6 +6,7 @@ title: "Maa'ida"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-19-Qur3/H-19-Maa'ida-6.htm"
+summary: "Negation of the deification of Jesus Christ"
 ---
 <p lang="ar" dir="rtl">وَقَالَتِ الْيَهُودُ وَالنَّصَارَى نَحْنُ أَبْنَاء اللّهِ وَأَحِبَّاؤُهُ</p>
 

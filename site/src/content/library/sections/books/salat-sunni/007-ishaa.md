@@ -6,6 +6,7 @@ title: "Ishaa'"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-11-Salat-Sunni/H-11-Salat-Ishaa.htm"
+summary: "Detail of Salat Ishaa' (Late Evening Salat)"
 audio:
   - key: "audio/h-3-surahs/fatiha-001.mp3"
     title: "Listen to Surah Al-Fatiha"

@@ -6,6 +6,7 @@ title: "Dawood"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-9-Prophets-2/H-9-Prophets-1.htm"
+summary: "Life of Prophet Dawood (David)"
 ---
 PROPHET DAWOOD
 

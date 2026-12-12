@@ -6,6 +6,7 @@ title: "Introduction"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Introduction.htm"
+summary: "About the book of 40 Khutbas"
 ---
 Everlasting thanks to Allah, who has bestowed His Guidance and granted us the love of His Messenger Muhammad (pbuh) and the devotion to his Sunnah, and our gratitude to Allah for making it possible to present this works; all praise is due Him.
 

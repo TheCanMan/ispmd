@@ -6,6 +6,7 @@ title: "Outstanding Women II"
 order: 15
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Outstanding%20Women%20II-2.htm"
+summary: "Life of Umm Salama, A'isha, and Hafsa, other wives of the Prophet (pbuh)"
 ---
 e
 

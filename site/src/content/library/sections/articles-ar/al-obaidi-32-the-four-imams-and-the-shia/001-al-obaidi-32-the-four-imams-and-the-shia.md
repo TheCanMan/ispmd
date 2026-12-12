@@ -15,7 +15,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-32-The%20Four%20Imam
 
 <p lang="ar" dir="rtl">ورابع عظمائهم الامام الفذ موسى بن جعفر الصادق،</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">الأئمة الأربعة العِظام وشيعة العراق</p>
 

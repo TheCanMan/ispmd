@@ -6,6 +6,7 @@ title: "Kafiroon"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-3-Surahs/3-Kafiroon.htm"
+summary: "Surah about the Infidels"
 audio:
   - key: "audio/h-3-surahs/kafiroon-109.mp3"
     title: "Listen to Surah Al-Kafiroon"

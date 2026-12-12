@@ -6,6 +6,7 @@ title: "Kawthar"
 order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-3-Surahs/3-Kawthar.htm"
+summary: "Surah about Giving Abundance"
 audio:
   - key: "audio/h-3-surahs/kawthar-108.mp3"
     title: "Listen to Surah Al-Kawthar"

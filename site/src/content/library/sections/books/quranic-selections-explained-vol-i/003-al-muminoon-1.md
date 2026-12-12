@@ -6,6 +6,7 @@ title: "Al-Mu'Minoon-1"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-17-Qur-1/H-17-Mu'Minoon-2.htm"
+summary: "Creation of Man (Embryology)"
 ---
 Click one of the following topics:
 

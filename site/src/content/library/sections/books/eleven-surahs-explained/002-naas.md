@@ -6,6 +6,7 @@ title: "Naas"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-3-Surahs/3-Naas.htm"
+summary: "Surah about Taking Refuge in the Lord of Mankind"
 audio:
   - key: "audio/h-3-surahs/naas-114.mp3"
     title: "Listen to Surah Al-Naas"

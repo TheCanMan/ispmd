@@ -6,6 +6,7 @@ title: "Khutba #32"
 order: 33
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-32.htm"
+summary: "Islam and Equality"
 ---
 ## Islam and Equality
 

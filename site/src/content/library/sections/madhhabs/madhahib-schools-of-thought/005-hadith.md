@@ -6,6 +6,7 @@ title: "Hadith"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Hadith-4.htm"
+summary: "Development of Hadith narration by the Shi'a and the Sunni"
 ---
 An Overview of Hadith
 

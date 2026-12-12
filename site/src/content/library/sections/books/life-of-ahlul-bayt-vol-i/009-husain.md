@@ -6,6 +6,7 @@ title: "Husain"
 order: 9
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-14-Ahlul-1/H-14-Husain-8.htm"
+summary: "A brief account of Al-Husain's life time, including Karbala."
 ---
 AL-HUSAIN
 

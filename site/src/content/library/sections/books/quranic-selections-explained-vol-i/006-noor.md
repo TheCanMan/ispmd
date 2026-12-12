@@ -6,6 +6,7 @@ title: "Noor"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-17-Qur-1/H-17-Noor-5.htm"
+summary: "God's Promise to the Faithful"
 ---
 Click one of the following topics:
 

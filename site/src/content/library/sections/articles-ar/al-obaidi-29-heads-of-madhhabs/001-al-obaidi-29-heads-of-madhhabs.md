@@ -13,7 +13,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-29-Heads%20of%20Madh
 
 <p lang="ar" dir="rtl">لقد كان من نتيجة هذا التوجه الاستبدادي في حكم الناس</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">رأي في اقوال الأئمة علماء الشريعة</p>
 

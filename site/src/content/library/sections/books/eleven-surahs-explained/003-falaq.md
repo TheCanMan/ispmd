@@ -6,6 +6,7 @@ title: "Falaq"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-3-Surahs/3-Falaq.htm"
+summary: "Surah about Taking Refuge in the Lord of Dawn"
 audio:
   - key: "audio/h-3-surahs/falaq-113.mp3"
     title: "Listen to Surah Al-Falaq"

@@ -6,6 +6,7 @@ title: "Khutba #3"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-3.htm"
+summary: "In Pursuit of integrity and justice"
 ---
 ## In Pursuit of integrity and justice
 

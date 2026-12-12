@@ -6,6 +6,7 @@ title: "Khutba #2"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-2.htm"
+summary: "In Pursuit of Knowledge"
 ---
 ## In Pursuit of Knowledge
 

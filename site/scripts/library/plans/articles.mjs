@@ -116,6 +116,7 @@ export function plan() {
       order: 4,
       kind: 'text',
       sourceUrl: toUrl(lookup(TITLE_PAGE)?.status === 200 ? TITLE_PAGE : TABLES[2]),
+      indexPaths: [...TABLES, TITLE_PAGE, `${DIR}/toc.htm`, `${DIR}/index.htm`],
     },
     works,
   };

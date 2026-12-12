@@ -6,6 +6,7 @@ title: "Maa'ida"
 order: 9
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-20-Qur4/H-20-Maa'ida-8.htm"
+summary: "Trinity Is Excess in Religion"
 ---
 Click one of the following topics:
 

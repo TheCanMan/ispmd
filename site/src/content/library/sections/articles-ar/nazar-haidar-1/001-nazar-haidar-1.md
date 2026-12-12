@@ -29,7 +29,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Nazar%20Haidar-1.htm"
 
 <p lang="ar" dir="rtl">وأقولها بصراحة، فلولا استباحة الإرهابيين</p>
 
-me
+[me](/library/)
 
 <p lang="ar" dir="rtl">عاشوراء: جوهر الديمقراطية</p>
 

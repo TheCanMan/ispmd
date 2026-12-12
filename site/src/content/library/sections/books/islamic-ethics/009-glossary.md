@@ -6,6 +6,7 @@ title: "Glossary"
 order: 9
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-7-Ethics/7-Ethics-Glossary.htm"
+summary: "Definition of various terms that appear on this book"
 ---
 <table>
 <tbody>

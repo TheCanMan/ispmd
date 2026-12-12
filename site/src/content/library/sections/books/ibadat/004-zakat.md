@@ -6,6 +6,7 @@ title: "Zakat"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-2-Ibadat/2-Zakat.htm"
+summary: "Poor due and its specifics"
 ---
 Poor's Due
 

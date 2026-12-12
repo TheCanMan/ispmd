@@ -6,6 +6,7 @@ title: "Yunus"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-8-Prophets-1/8-Prophets-7.htm"
+summary: "Life of Prophet Yunus (Jonah)"
 ---
 (JONAH)
 

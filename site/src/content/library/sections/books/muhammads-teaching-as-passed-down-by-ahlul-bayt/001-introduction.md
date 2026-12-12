@@ -6,6 +6,7 @@ title: "Introduction"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Ahlul-Intro-1.htm"
+summary: "Introduction to how the teaching of Muhammad was carried out by his family (Ahlul Bayt) over a period of 329 years,"
 ---
 AHLUL BAYT
 

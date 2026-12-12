@@ -6,6 +6,7 @@ title: "Furqaan"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-20-Qur4/H-20-Furqaan-4.htm"
+summary: "The Day of Judgment and the Arrogant Disbelievers"
 ---
 <p lang="ar" dir="rtl">وأَصْحَابُ الْجَنَّةِ يَوْمَئِذٍ خَيْرٌ مُّسْتَقَرًّا وَأَحْسَنُ مَقِيلا</p>
 

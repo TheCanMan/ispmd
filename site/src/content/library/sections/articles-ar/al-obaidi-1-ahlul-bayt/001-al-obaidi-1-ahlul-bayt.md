@@ -131,4 +131,4 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-1-Ahlul%20Bayt.htm"
 
 <p lang="ar" dir="rtl">يبقى حب آل البيت فينا مثل صفحة كربلاء الخالدة التي ما تنطوي .</p>
 
-Back to HomBack to Home
+[Back to HomBack to Home](/library/)

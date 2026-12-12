@@ -6,6 +6,7 @@ title: "Ali-in-Medina-1"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-14-Ahlul-1/H-14-Ali-Medina-1.htm"
+summary: "Ali during the 1st 6 years of Hijrah"
 ---
 ALI IN MEDINA (Part One)
 

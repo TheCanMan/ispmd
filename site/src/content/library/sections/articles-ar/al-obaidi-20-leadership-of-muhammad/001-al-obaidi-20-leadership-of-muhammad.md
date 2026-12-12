@@ -21,7 +21,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-20-Leadership%20of%2
 
 <p lang="ar" dir="rtl">فرق بين الحق والباطل، وبين من يؤمنون بالوطن وبين من لا يؤمنون</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">قيادة الرسول (ص) للامة وقيادات اليوم الى أين؟\ آراء الكاتب</p>
 

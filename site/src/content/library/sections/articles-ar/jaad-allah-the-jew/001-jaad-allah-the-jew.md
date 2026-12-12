@@ -21,7 +21,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/V-Jaad-Allah-the%20Jew.htm"
 
 <p lang="ar" dir="rtl"><strong>ولكن، لماذا أسلم ؟</strong></p>
 
-B
+[B](/library/)
 
 <p lang="ar" dir="rtl">قصة جاد الله القرآني في فيلم سينمائي</p>
 

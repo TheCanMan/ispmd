@@ -6,6 +6,7 @@ title: "Khutba #39"
 order: 40
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-39.htm"
+summary: "Status of Women in Islam"
 ---
 ## Status of Women in Islam
 

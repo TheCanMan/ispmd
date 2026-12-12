@@ -6,6 +6,7 @@ title: "Khutba #8"
 order: 9
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-8.htm"
+summary: "Implementing Allah's Will"
 ---
 ## Implementing Allah’s Will
 

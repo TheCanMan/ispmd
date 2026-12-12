@@ -6,6 +6,7 @@ title: "Dhuhr"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/Shii-Salat/H-12-Salat-Dhuhr-SH-5.htm"
+summary: "Detail of Salat Dhuhr (Noon Salat)"
 audio:
   - key: "audio/h-3-surahs/fatiha-001.mp3"
     title: "Listen to Surah Al-Fatiha"

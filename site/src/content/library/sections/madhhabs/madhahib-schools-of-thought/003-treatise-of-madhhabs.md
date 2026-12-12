@@ -6,6 +6,7 @@ title: "Treatise of Madh'habs"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Treatise-2.htm"
+summary: "The remarkable similarities and variations among the Madh'habs"
 ---
 Treasures of the Madh'habs
 

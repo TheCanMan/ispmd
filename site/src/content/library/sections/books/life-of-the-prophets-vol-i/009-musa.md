@@ -6,6 +6,7 @@ title: "Musa"
 order: 9
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-8-Prophets-1/8-Prophets-9.htm"
+summary: "Life of Prophet Musa (Moses)"
 ---
 (MOSES)
 

@@ -6,6 +6,7 @@ title: "Khutba #24"
 order: 25
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-24.htm"
+summary: "The Quran: the Everlasting Miracle of the Prophet"
 ---
 ## The Quran: the Everlasting Miracle of the Prophet
 

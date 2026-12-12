@@ -6,6 +6,7 @@ title: "Al-Saadiq-4"
 order: 12
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-15-Ahlul-2/H-15-Saadiq-4.htm"
+summary: "Al-Saadiq's Educational Expertise"
 ---
 Educational Expertise
 

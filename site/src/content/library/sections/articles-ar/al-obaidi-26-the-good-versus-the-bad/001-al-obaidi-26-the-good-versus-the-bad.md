@@ -17,7 +17,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-26-The%20Good%20vers
 
 <p lang="ar" dir="rtl">لذا وقف التاريخ منه موقف الايجاب والحث على اتباعه،</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">الخير والشر من وجهة نظر التاريخ – نصيحة للحاكمين؟</p>
 

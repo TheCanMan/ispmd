@@ -6,6 +6,7 @@ title: "Glossary"
 order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-11-Salat-Sunni/H-11-Glossary-11.htm"
+summary: "Definition of various terms that appear on this book"
 ---
 <table>
 <tbody>

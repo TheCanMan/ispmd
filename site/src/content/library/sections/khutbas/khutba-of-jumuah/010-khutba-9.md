@@ -6,6 +6,7 @@ title: "Khutba #9"
 order: 10
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-9.htm"
+summary: "Sacred Duties of Muslims"
 ---
 ## Sacred Duties of Muslims
 

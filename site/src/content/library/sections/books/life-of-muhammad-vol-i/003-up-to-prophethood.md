@@ -6,6 +6,7 @@ title: "Up to Prophethood"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-4-Muhammad/4-Muhammad-3.htm"
+summary: "During his manhood up to becoming a Prophet (at 40 years)"
 ---
 ## Muhammad:
 

@@ -6,6 +6,7 @@ title: "Nooh"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-8-Prophets-1/8-Prophets-3.htm"
+summary: "Life of Prophet Nooh (Noah)"
 ---
 (NOAH)
 

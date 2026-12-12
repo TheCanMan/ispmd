@@ -6,6 +6,7 @@ title: "Khutba #18"
 order: 19
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-18.htm"
+summary: "Comparative Study about Tawhid"
 ---
 ## Comparative Study about Tawhid
 

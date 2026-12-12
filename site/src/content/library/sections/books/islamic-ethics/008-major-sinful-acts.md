@@ -6,6 +6,7 @@ title: "Major Sinful Acts"
 order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-7-Ethics/7-Ethics-8.htm"
+summary: "Major sinful acts a person is urged to avoid"
 ---
 ## Islamic Directives About
 

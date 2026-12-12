@@ -6,6 +6,7 @@ title: "Ayy'oob"
 order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-8-Prophets-1/8-Prophets-8.htm"
+summary: "Life of Prophet Ayy'oob (Job)"
 ---
 (JOB)
 

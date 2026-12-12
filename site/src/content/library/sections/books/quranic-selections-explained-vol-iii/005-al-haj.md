@@ -6,6 +6,7 @@ title: "Al-Haj"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-19-Qur3/H-19-Haj-4.htm"
+summary: "The Quran and the reaction of the Disbelievers"
 ---
 Click one of the following topics:
 

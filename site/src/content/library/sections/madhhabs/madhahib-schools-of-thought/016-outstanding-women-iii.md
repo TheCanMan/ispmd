@@ -6,6 +6,7 @@ title: "Outstanding Women III"
 order: 16
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Outstanding%20Women%20III-3.htm"
+summary: "Maymuna, Umm Habiba and Zainab bint Jahsh, other wives of the Prophet (pbuh)"
 ---
 OUTSTANDING WOMEN Part III
 

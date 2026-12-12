@@ -6,6 +6,7 @@ title: "Nam'l"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-20-Qur4/H-20-Naml-2.htm"
+summary: "The Disbelievers and the Rebirth of Man"
 ---
 Click one of the following topics:
 

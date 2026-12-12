@@ -6,6 +6,7 @@ title: "Outstanding Women I"
 order: 14
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Outstanding%20Women%20I-1.htm"
+summary: "Life of Khadija wife of, Fatima daughter of , and Zainab granddaughter of the Prophet (pbuh)"
 ---
 OUTSTANDING WOMEN Part I
 

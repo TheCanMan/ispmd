@@ -6,6 +6,7 @@ title: "In the Beginning"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-8-Prophets-1/8-Prophets-1.htm"
+summary: "Narration about the creation"
 ---
 ## In the Beginning
 

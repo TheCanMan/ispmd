@@ -15,7 +15,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-17-Intellect.htm"
 
 <p lang="ar" dir="rtl">من هنا على المرجعيات الدينية الكبرى وهي المطاعة في المجتمع والدولة،</p>
 
-Back to Subject-Pagge
+[Back to Subject-Pag](/library/articles-ar/)[ge](/library/)
 
 <p lang="ar" dir="rtl">العقل ومكانته في التاريخ، نعمة لمن يعيها؟</p>
 
@@ -63,4 +63,4 @@ Back to Subject-Pagge
 
 <p lang="ar" dir="rtl">والله الموفق الى كل رشاد.</p>
 
-Back to Subject-Pagge
+[Back to Subject-Pag](/library/articles-ar/)[ge](/library/)

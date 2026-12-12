@@ -23,7 +23,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-16-Multiplicity%20of
 
 <p lang="ar" dir="rtl">المصادر المعتمدة</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">لماذا تعددت رسالات السماء.....؟\ آراء الكاتب</p>
 

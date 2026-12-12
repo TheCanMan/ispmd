@@ -6,6 +6,7 @@ title: "Nahy Unn Mankar"
 order: 14
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Ahlul-Nahy-8.htm"
+summary: "8. Forbidding from what is evil"
 ---
 AL-NAHIYU UNN AL-MUNKAR
 

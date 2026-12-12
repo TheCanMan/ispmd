@@ -6,6 +6,7 @@ title: "Some Mischievous Acts"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-7-Ethics/7--Ethics-5.htm"
+summary: "About mischievous deeds a person is cautioned from committing"
 ---
 ## ISLAMIC DIRECTIVES About
 

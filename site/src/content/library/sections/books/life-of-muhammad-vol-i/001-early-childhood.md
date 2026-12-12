@@ -6,6 +6,7 @@ title: "Early Childhood"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-4-Muhammad/4-Muhammad-1.htm"
+summary: "Early years of his life"
 ---
 ## Muhammad:
 

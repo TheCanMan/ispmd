@@ -6,6 +6,7 @@ title: "Saum"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-2-Ibadat/2-Saum.htm"
+summary: "Some detail about fasting the month of Ramadhan"
 ---
 Fasting Ramadhan
 

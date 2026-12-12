@@ -6,6 +6,7 @@ title: "Glossary"
 order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/Shii-Salat/H-12-Salat-SH-Glossary.htm"
+summary: "Definition of various terms that appear on this book"
 ---
 BackBack to Book List
 

@@ -6,6 +6,7 @@ title: "Glossary"
 order: 17
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Ahlul-Glossary.htm"
+summary: "Definition of various terms"
 ---
 <table>
 <tbody>

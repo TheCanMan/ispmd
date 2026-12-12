@@ -6,6 +6,7 @@ title: "th to 7th"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-5-Muhammad/5-Muhammad-3.htm"
+summary: "Muhammad from the 6th to the 7th year of Hijrah"
 ---
 MUHAMMAD:
 

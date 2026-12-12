@@ -6,6 +6,7 @@ title: "Nasr"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-3-Surahs/3-Nasr.htm"
+summary: "Surah about Granting Victory"
 audio:
   - key: "audio/h-3-surahs/nasr-110.mp3"
     title: "Listen to Surah Al-Nasr"

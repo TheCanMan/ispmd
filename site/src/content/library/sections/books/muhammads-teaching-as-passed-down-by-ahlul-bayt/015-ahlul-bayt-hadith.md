@@ -6,6 +6,7 @@ title: "Ahlul Bayt: Hadith"
 order: 15
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Ahlul-Hadith.htm"
+summary: "Hadith of the Prophet and the 12 Imams"
 ---
 MUSLIM CHARACTER
 

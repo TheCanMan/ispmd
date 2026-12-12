@@ -6,6 +6,7 @@ title: "Khutba #12"
 order: 13
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-12.htm"
+summary: "Imamah and Wilaayah"
 ---
 ## Imamah and Wilaayah
 

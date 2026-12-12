@@ -6,6 +6,7 @@ title: "Ma'ruf"
 order: 13
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Ahlul-Maruf-7.htm"
+summary: "7. Enjoining to what is Good,"
 ---
 AL-AMRU BIL MA'RUF
 

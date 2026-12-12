@@ -6,6 +6,7 @@ title: "As a Youth"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-4-Muhammad/4-Muhammad-2.htm"
+summary: "Muhammad in his youthful years"
 ---
 ## Muhammad:
 

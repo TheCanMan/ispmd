@@ -6,6 +6,7 @@ title: "Sayings-6"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-14-Ahlul-1/H-14-Ali-Sayings-6.htm"
+summary: "Sayings and advice of Imam Ali"
 ---
 ## Sayings of Ali
 

@@ -6,6 +6,7 @@ title: "Ahzaab"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-17-Qur-1/H-17-Ahzaab-6.htm"
+summary: "Muhammad Status"
 ---
 Click one of the following topics:
 

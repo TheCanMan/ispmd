@@ -6,6 +6,7 @@ title: "Khutba #17"
 order: 18
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-17.htm"
+summary: "Justice and Fairness"
 ---
 ## Justice and Fairness
 

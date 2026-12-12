@@ -6,6 +6,7 @@ title: "Al-Baaqir-4"
 order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-15-Ahlul-2/H-15-Baaqir-4.htm"
+summary: "Al-Baaqir's Educational Expertise"
 ---
 Educational Expertise
 

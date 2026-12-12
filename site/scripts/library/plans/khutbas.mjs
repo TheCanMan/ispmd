@@ -31,8 +31,8 @@ export function plan() {
   const extra = unlisted(DIR, claimed);
 
   const ordered = [
-    ...entries.map((e) => ({ path: e.path, name: e.name })),
-    ...extra.map((p) => ({ path: p, name: undefined })),
+    ...entries.map((e) => ({ path: e.path, name: e.name, summary: e.description })),
+    ...extra.map((p) => ({ path: p, name: undefined, summary: undefined })),
   ];
   const taken = new Set();
   const tp = lookup(TITLE_PAGE)?.status === 200 ? loadPage(TITLE_PAGE) : null;
@@ -46,6 +46,7 @@ export function plan() {
       order: 3,
       kind: 'text',
       sourceUrl: toUrl(TABLE),
+      indexPaths: [TABLE, TITLE_PAGE, `${DIR}/toc.htm`, `${DIR}/index.htm`],
     },
     works: [
       {
@@ -64,6 +65,7 @@ export function plan() {
           sitePath: s.path,
           tocName: s.name,
           slugHint: s.name,
+          summary: s.summary,
           order: i + 1,
           lang: 'en',
           taken,

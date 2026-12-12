@@ -15,7 +15,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-31-Taqwa%20and%20Jus
 
 <p lang="ar" dir="rtl">اما العهد،</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">التقوى والعدالة وألتزام العهد من متطلبات تخطي العقبات</p>
 

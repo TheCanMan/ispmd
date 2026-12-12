@@ -6,6 +6,7 @@ title: "Khutba #1"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-1.htm"
+summary: "Jumu'ah Prayer"
 ---
 ## Salat Al-Jumu’ah
 

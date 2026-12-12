@@ -6,6 +6,7 @@ title: "Fuss'lat"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-20-Qur4/H-20-Fussilat-1.htm"
+summary: "The Faithful and their Expectation"
 ---
 <p lang="ar" dir="rtl">وَلا تَسْتَوِي الْحَسَنَةُ وَلا السَّيِّئَةُ ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ فَإِذَا الَّذِي بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَأَنَّهُ وَلِيٌّ حَمِيمٌ</p>
 

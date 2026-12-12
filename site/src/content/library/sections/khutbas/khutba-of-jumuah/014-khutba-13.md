@@ -6,6 +6,7 @@ title: "Khutba #13"
 order: 14
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-13.htm"
+summary: "Eid al-Adha"
 ---
 ## Eid al-Adha
 

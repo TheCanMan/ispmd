@@ -6,6 +6,7 @@ title: "Prophet & Ahlul Bayt"
 order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Prophet-Ahlul-7.htm"
+summary: "Prophet Muhammad about Ahlul Bayt"
 ---
 THE PROPHET (pbuh)
 

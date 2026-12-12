@@ -6,6 +6,7 @@ title: "Khutba #30"
 order: 31
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-30.htm"
+summary: "The Basic Principles of Islamic Social Life"
 ---
 ## The Basic Principles of Islamic Social Life
 

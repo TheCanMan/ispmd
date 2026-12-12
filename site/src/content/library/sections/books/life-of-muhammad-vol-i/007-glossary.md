@@ -6,6 +6,7 @@ title: "Glossary"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-4-Muhammad/4-Muhammad-Glossary.htm"
+summary: "Definition of various terms that appear on this book"
 ---
 <table>
 <tbody>

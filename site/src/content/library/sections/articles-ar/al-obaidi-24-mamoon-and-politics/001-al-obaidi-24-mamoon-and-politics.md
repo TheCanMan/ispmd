@@ -17,7 +17,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-24-MaMoon%20and%20Po
 
 <p lang="ar" dir="rtl">نستخلص من هذا كله:<br>المصادر المعتمدة</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">الخليفة المآمون العباسي وولاية العهد، درس من التاريخ لمن يتعض؟</p>
 

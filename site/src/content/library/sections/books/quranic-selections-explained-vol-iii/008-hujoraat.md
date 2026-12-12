@@ -6,6 +6,7 @@ title: "Hujoraat"
 order: 8
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-19-Qur3/H-19-Hujoraat-7.htm"
+summary: "Some ethical injunctions"
 ---
 Click one of the following topics:
 

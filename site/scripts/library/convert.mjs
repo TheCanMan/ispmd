@@ -79,7 +79,58 @@ for (const p of plans) {
       linkMap.set(s.sitePath, single ? workUrl : `${workUrl}${s.slug}/`);
     });
   }
-  linkMap.set(p.collection.sourceUrlPath ?? pathOf(p.collection.sourceUrl), `/library/${p.id}/`);
+  // The collection's own index pages. A link to one of them - "Back to
+  // Subject-Page", or a cross-reference between two of the Arabic tables -
+  // means "the list of these", which is now the collection page.
+  for (const ip of [
+    p.collection.sourceUrlPath ?? pathOf(p.collection.sourceUrl),
+    ...(p.collection.indexPaths ?? []),
+  ]) {
+    linkMap.set(ip, `/library/${p.id}/`);
+  }
+}
+
+/**
+ * The old site's home page, which is excluded, points at what the library
+ * landing page now is. Both spellings: pages write the href as
+ * "/homepage/index.htm" where the crawl has "/HomePage/index.htm".
+ */
+for (const home of [
+  '/HomePage/index.htm',
+  '/homepage/index.htm',
+  '/HomePage/homepage.htm',
+  '/homepage/homepage.htm',
+  '/index.htm',
+  '/index.html',
+  '/',
+]) {
+  linkMap.set(home, '/library/');
+}
+
+/**
+ * The slide decks, built by the slide pipeline.
+ *
+ * Text pages link to the .pps decks constantly - "see the slide show about
+ * Muhammad" - and those links had nowhere to point while the decks did not
+ * exist yet, so they kept their text and lost the link. Now that the deck
+ * works are in the repository, each one's own `sourceUrl` names the .pps file
+ * it was built from, which is exactly what those links point at. Matching on
+ * that rather than on a slug guessed here means a deck that was never
+ * published (an orphan, a 403, one of the corrupt files) simply has no entry,
+ * and its links keep their text with no link, as before.
+ */
+const deckLinks = new Map();
+for (const collection of ['quizzes', 'slides', 'nahjul']) {
+  const dir = path.join(ROOT, 'works', collection);
+  if (!fs.existsSync(dir)) continue;
+  for (const file of fs.readdirSync(dir)) {
+    if (!file.endsWith('.json')) continue;
+    const work = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
+    if (!work.sourceUrl || !work.slug) continue;
+    const url = `/library/${collection}/${work.slug}/`;
+    deckLinks.set(pathOf(work.sourceUrl), url);
+    linkMap.set(pathOf(work.sourceUrl), url);
+  }
 }
 
 function pathOf(url) {
@@ -88,11 +139,18 @@ function pathOf(url) {
 
 const unresolved = new Map();
 
+const deckHits = new Map();
+
 function linkFor(href, fromPath) {
   const target = resolveHref(fromPath, href);
   if (!target) return href && /^https?:\/\//i.test(href) ? href : null;
   const mapped = linkMap.get(target.path);
-  if (mapped) return mapped + (target.hash && !mapped.endsWith('/') ? target.hash : '');
+  if (mapped) {
+    if (deckLinks.has(target.path)) {
+      deckHits.set(target.path, (deckHits.get(target.path) ?? 0) + 1);
+    }
+    return mapped + (target.hash && !mapped.endsWith('/') ? target.hash : '');
+  }
   // An islamicbooks.info page with no home in the library. The old site is
   // gone, so linking to it would be a dead link: the text stays, the link goes.
   unresolved.set(target.path, (unresolved.get(target.path) ?? 0) + 1);
@@ -193,6 +251,7 @@ for (const p of plans) {
         order: s.order,
         lang: s.lang,
         sourceUrl: toUrl(s.sitePath),
+        summary: s.summary && s.summary.trim() ? s.summary.trim() : undefined,
         audio,
       }) + '\n' + body.trim() + '\n');
 
@@ -223,7 +282,7 @@ for (const p of plans) {
 
   fs.mkdirSync(path.join(ROOT, 'collections'), { recursive: true });
   for (const c of [p.collection, ...(p.extraCollections ?? [])]) {
-    const { sourceUrlPath, ...collection } = c;
+    const { sourceUrlPath, indexPaths, ...collection } = c;
     fs.writeFileSync(
       path.join(ROOT, 'collections', `${collection.id}.json`),
       JSON.stringify(clean0(collection), null, 2) + '\n'
@@ -484,6 +543,19 @@ console.log('  not content (never rendered)');
 for (const [id, e] of exclusions) {
   if (e.content !== false) continue;
   console.log(`  ${id.padEnd(24)} ${String(e.words).padStart(7)} words  ${String(e.nodes).padStart(5)} nodes  ${e.pages} pages`);
+}
+
+{
+  const total = [...deckHits.values()].reduce((a, b) => a + b, 0);
+  const orphanDecks = [...unresolved].filter(([p]) => /\.pp[st]$/i.test(p));
+  const orphanCount = orphanDecks.reduce((a, [, n]) => a + n, 0);
+  console.log(
+    `\ndeck links: ${total} rewritten to ${deckHits.size} deck works; ` +
+      `${orphanCount} left as text on ${orphanDecks.length} decks that were not published`
+  );
+  for (const [p, n] of orphanDecks.sort((a, b) => b[1] - a[1])) {
+    console.log(`  ${String(n).padStart(3)}x ${p}`);
+  }
 }
 
 if (unresolved.size) {

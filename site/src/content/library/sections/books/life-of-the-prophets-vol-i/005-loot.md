@@ -6,6 +6,7 @@ title: "Loot"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-8-Prophets-1/8-Prophets-5.htm"
+summary: "Life of Prophet Loot (Lot)"
 ---
 (LOT)
 

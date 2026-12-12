@@ -6,6 +6,7 @@ title: "Subh"
 order: 3
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-11-Salat-Sunni/H-11-Salat-3.htm"
+summary: "Detail of Salat Subh (Morning Salat)"
 audio:
   - key: "audio/h-3-surahs/fatiha-001.mp3"
     title: "Listen to Surah Al-Fatiha"

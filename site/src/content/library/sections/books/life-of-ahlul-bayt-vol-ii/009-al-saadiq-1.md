@@ -6,6 +6,7 @@ title: "Al-Saadiq-1"
 order: 9
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-15-Ahlul-2/H-15-Saadiq-1.htm"
+summary: "Up to Al-Saadiq's Imamah"
 ---
 Before his Imamah
 

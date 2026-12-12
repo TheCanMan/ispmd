@@ -6,6 +6,7 @@ title: "Khutba #27"
 order: 28
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-27.htm"
+summary: "Belief in the Unseen (Ghayb)"
 ---
 ## Belief in the Unseen (Ghayb)
 

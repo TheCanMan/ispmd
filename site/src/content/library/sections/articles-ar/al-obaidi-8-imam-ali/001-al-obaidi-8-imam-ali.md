@@ -27,7 +27,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-8-Imam%20Ali.htm"
 
 <p lang="ar" dir="rtl">ويقول عن الظالم:</p>
 
-ge
+[ge](/library/)
 
 <p lang="ar" dir="rtl">قراءة في شخصية الامام علي بن ابي طالب (ع)\ بمناسبة يوم استشهاده بالكوفة<br>آراء الكاتب</p>
 

@@ -6,6 +6,7 @@ title: "Khutba #22"
 order: 23
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-22.htm"
+summary: "Human Societies According to Islamic Teachings"
 ---
 ## Human Societies According to Islamic Teachings
 

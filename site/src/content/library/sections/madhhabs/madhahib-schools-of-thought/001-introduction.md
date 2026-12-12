@@ -6,6 +6,7 @@ title: "Introduction"
 order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Introduction.htm"
+summary: "An introduction about the Schools of Thought in Islam"
 ---
 May we express our everlasting thanks to Allah for His Guidance and for granting us the love of His Messenger Muhammad (pbuh) and the devotion to his Sunnah! Our gratitude is to Allah for making it possible to present this works to be of service to the Ummah.
 

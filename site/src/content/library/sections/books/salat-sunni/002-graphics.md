@@ -6,6 +6,7 @@ title: "Graphics"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-11-Salat-Sunni/H-11-Salat-2.htm"
+summary: "Graphic representations of the daily Salats"
 ---
 <p lang="ar" dir="rtl">RAK'A................... ركْعـه</p>
 

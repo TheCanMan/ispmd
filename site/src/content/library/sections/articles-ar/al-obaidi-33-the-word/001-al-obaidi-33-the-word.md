@@ -17,7 +17,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-33-The%20Word.htm"
 
 <p lang="ar" dir="rtl">ستبقى الكلمة الحقة التي نزلت بها رسالات السماء</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">الكلمة بحاجة الى تغيير</p>
 

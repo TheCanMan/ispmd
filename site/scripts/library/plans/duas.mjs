@@ -144,6 +144,7 @@ export function plan() {
       order: 5,
       kind: 'text',
       sourceUrl: toUrl(TABLE),
+      indexPaths: [TABLE, TITLE_PAGE, `${DIR}/toc.htm`, `${DIR}/index.htm`],
     },
     works,
   };

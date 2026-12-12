@@ -6,6 +6,7 @@ title: "Shoora"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-20-Qur4/H-20-Shoora-5.htm"
+summary: "About the Faithful"
 ---
 <p lang="ar" dir="rtl">وَالَّذِينَ اسْتَجَابُوا لِرَبِّهِمْ وَأَقَامُوا الصَّلاةَ وَأَمْرُهُمْ شُورَى بَيْنَهُمْ وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ</p>
 

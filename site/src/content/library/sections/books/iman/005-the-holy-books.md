@@ -6,6 +6,7 @@ title: "The Holy Books"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-1-Iman/01-HolyBks.htm"
+summary: "Discussion about the Holy Books (Quran, Bible, and Torah)"
 ---
 <table>
 <tbody>

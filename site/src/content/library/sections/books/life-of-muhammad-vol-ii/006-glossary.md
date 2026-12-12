@@ -6,6 +6,7 @@ title: "Glossary"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-5-Muhammad/5-Muhammad-Glossary.htm"
+summary: "Definition of various terms that appear on this book"
 ---
 <table>
 <tbody>

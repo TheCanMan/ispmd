@@ -6,6 +6,7 @@ title: "Community Relationship"
 order: 7
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-7-Ethics/7--Ethics-7.htm"
+summary: "Dealing in community matters"
 ---
 ## Islamic Directives About
 

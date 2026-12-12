@@ -6,6 +6,7 @@ title: "Khutba #23"
 order: 24
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-23.htm"
+summary: "Islam as the Complete Way of Life"
 ---
 ## Islam as the Complete Way of Life
 

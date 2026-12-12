@@ -6,6 +6,7 @@ title: "Ma'oon"
 order: 9
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-3-Surahs/3-Ma'oon.htm"
+summary: "Surah about helping the disadvantaged"
 audio:
   - key: "audio/h-3-surahs/maaon-107.mp3"
     title: "Listen to Surah Al-Ma'oon"

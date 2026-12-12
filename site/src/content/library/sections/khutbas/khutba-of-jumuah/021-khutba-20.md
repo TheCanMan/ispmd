@@ -6,6 +6,7 @@ title: "Khutba #20"
 order: 21
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-20.htm"
+summary: "Islam as a Universal Divine Religion"
 ---
 ## Islam as a Universal Divine Religion
 

@@ -6,6 +6,7 @@ title: "Zakat"
 order: 9
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Ahlul-Zakat-3.htm"
+summary: "3. Zakat, Poor's Due"
 ---
 ## Al-Zakat
 

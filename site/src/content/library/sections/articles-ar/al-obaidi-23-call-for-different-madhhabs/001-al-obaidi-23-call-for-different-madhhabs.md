@@ -17,7 +17,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-23-Call%20for%20Diff
 
 <p lang="ar" dir="rtl">لذا علينا نحن العراقيون بالذات ان نبعد العاطفة</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">دعوة الى المختلفين في اراء الفرق الاسلامية</p>
 

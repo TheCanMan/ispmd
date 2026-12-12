@@ -6,6 +6,7 @@ title: "Sanctuaries II"
 order: 12
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Holy%20Shrines-11.htm"
+summary: "Short description of Imam Ali's, Al-Husain's, and Al-Kadhimain shrines"
 ---
 Holy Sanctuaries Part II
 

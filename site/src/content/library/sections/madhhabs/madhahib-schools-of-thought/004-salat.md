@@ -6,6 +6,7 @@ title: "Salat"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-21-Math'habs/Salat-3.htm"
+summary: "Rules and regulations of Salat (Prayer) as performed by various Madh'habs."
 ---
 Main Sources for this chapter:
 

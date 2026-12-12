@@ -6,6 +6,7 @@ title: "Ali-Iraq-5"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-14-Ahlul-1/H-14-Ali-Iraq-5.htm"
+summary: "Ali the Khalifa"
 ---
 ALI, THE KHALIFA
 

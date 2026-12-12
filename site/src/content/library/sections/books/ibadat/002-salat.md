@@ -6,6 +6,7 @@ title: "Salat"
 order: 2
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-2-Ibadat/2-Salat.htm"
+summary: "Subjects related to the prayers"
 ---
 Prayer
 

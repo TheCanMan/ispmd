@@ -6,6 +6,7 @@ title: "Imamah"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-13-Teachings/H-13-Al-Imamah-4.htm"
+summary: "4. Imamah, (the 12 Imams following the Prophet)"
 ---
 ## Al-Imamah
 

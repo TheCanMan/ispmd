@@ -6,6 +6,7 @@ title: "Khutba #21"
 order: 22
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-21.htm"
+summary: "Modest Dress and Hijab"
 ---
 ## Modest Dress and Hijab
 

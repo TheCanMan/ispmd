@@ -21,7 +21,7 @@ sourceUrl: "https://islamicbooks.info/H-24-Arabic/Al-Obaidi-25-Abdul%20Karim%20Q
 
 <p lang="ar" dir="rtl">وعلى الرغم من عودة الخلافات القوية بين اجنحة الحكم</p>
 
-Back to Subject-Pag
+[Back to Subject-Pag](/library/articles-ar/)
 
 <p lang="ar" dir="rtl">من سيكون خلفاً لعبد الكريم قاسم في العراق؟ \ بمناسبة ذكرى 14 نموز</p>
 

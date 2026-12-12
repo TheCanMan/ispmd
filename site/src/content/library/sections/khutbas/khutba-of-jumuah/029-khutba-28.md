@@ -6,6 +6,7 @@ title: "Khutba #28"
 order: 29
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-28.htm"
+summary: "Ij’tihaad in Islam"
 ---
 ## Ij’tihaad in Islam
 

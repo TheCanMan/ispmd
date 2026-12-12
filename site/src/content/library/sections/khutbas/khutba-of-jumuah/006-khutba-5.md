@@ -6,6 +6,7 @@ title: "Khutba #5"
 order: 6
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-22-Jumu'ah/Khutba-5.htm"
+summary: "For the Cause of Allah, Immigration versus Jihad"
 ---
 ## For the Cause of Allah, Immigration versus Jihad
 

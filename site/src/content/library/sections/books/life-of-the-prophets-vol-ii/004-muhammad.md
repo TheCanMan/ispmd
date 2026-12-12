@@ -6,6 +6,7 @@ title: "Muhammad"
 order: 4
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-9-Prophets-2/H-9-Prophets-4.htm"
+summary: "Life of Prophet Muhammad (Muhammad (pbuh))"
 ---
 ## To Not Make Fun of People
 

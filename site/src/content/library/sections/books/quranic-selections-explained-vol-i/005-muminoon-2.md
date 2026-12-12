@@ -6,6 +6,7 @@ title: "Mu'Minoon-2"
 order: 5
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-17-Qur-1/H-17-Mu'Minoon-4.htm"
+summary: "Winners are Men of Faith"
 ---
 Click one of the following topics:
 
