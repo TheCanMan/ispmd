@@ -218,7 +218,7 @@ TABLE III, CULTURAL CUSTOMS:
 
 Since each is to his own, the Shi'a and the Sunni can hold dearly to their school of Fiqh, and proudly so. Each school evolved over a period of time, and each has valid points. Since the Sunni schools of thought are purely **Fiqh** school in Islam, they differ among themselves as much if not more than the group differs with the Shi'a. The social factors may play a very large part in this matter as it had in the past, but people of wisdom and those who are steeped in Islam will shun any destructive tendencies some Muslims indulge in.
 
-<p lang="ar" dir="rtl">FIQH: **الفـــقـه**</p>
+<p lang="ar" dir="rtl">FIQH: <strong>الفـــقـه</strong></p>
 
 Each of the Shi'a and the Sunni schools has its particular Fiqh. The Fiqh is the summation of the rules and regulations formulated by the leader of the Madh'hab according to certain methodology (format) formulated by him. Since each Madh'hab has its particular Fiqh, the rules of one Madh'hab may differ in subtle or not so subtle ways from other Madh'habs. A Hanafi may differ from a Shafi'i and Hanbali, a Maaliki may differ from Hanafi or Shafi'i or Shi'a. The Shi'a may differ from most of the Sunni Madh'habs, or be in agreement with 3 out of 4 in some aspects. This difference therefore, is mainly about technique, performance of rituals, rules of inheritance, marriage and other aspects that regulate a Muslim's life and similar matters.
 

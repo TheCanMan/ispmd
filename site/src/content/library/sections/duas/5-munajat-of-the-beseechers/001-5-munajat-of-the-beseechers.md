@@ -17,8 +17,6 @@ Section Two:
 
 Section Three:
 
-Back to Subject-Page
-
 <p lang="ar" dir="rtl">مناجاة الراغبين</p>
 
 In Communion of the Beseechers

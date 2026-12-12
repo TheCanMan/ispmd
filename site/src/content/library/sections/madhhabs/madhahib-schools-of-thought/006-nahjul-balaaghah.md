@@ -217,7 +217,7 @@ Once there was only one Muslim house: the one that housed the Prophet (pbuh), Kh
 
 ## About Ahlul Bayt and the Companions of the Prophet:
 
-<p lang="ar" dir="rtl">**عن اهل الـبـيـــــت وعن الصـحــــابـه**</p>
+<p lang="ar" dir="rtl"><strong>عن اهل الـبـيـــــت وعن الصـحــــابـه</strong></p>
 
 *Ali was admonishing his audience about Ahlul Bayt*: Khutba 97, Page 143
 

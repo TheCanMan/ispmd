@@ -49,8 +49,6 @@ Author: Imam Ali
 
 16\. Finalizing Du'aa Mujeer:
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa Mujeer
 
 <p lang="ar" dir="rtl">دُعاء مُجير</p>

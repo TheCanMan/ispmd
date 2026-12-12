@@ -7,10 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-25-Du'aas/Du'aa-Short-5-Iftaar.htm"
 ---
-[Back to Subject-Page](/library/duas/)
-
-Du’aa Before Iftaar
-
 <p lang="ar" dir="rtl">دُعاء قبل الإفطار</p>
 
 Arabic by way of Mafateeh Al-Jinaan

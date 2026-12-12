@@ -19,8 +19,6 @@ IV. Prerequisites of Success:
 
 V. Summary and Conclusions:
 
-Back to Subject-Page
-
 AL-Falaah الفلآح
 
 Islamic Conditions for Success &amp; Achievement\
@@ -53,15 +51,13 @@ III. Some Quranic Verses about Falaah:
 
    <p lang="ar" dir="rtl">وَالْعَصْرِ</p>
 
-   <p lang="ar" dir="rtl">إِنَّ الْإِنسَانَ لَفِي خُسْرٍ\
-   إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ</p>
+   <p lang="ar" dir="rtl">إِنَّ الْإِنسَانَ لَفِي خُسْرٍ<br>إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ</p>
 
    “By the token of TIME (through ages), verily MAN is in loss except those who have faith and do Righteous deeds and recommend the truth and the Patience.”
 
 1. Verses 10-11 of Surah 61 tell us:
 
-   <p lang="ar" dir="rtl">يَا أَيُّهَا الَّذِينَ آَمَنُوا هَلْ أَدُلُّكُمْ عَلَى تِجَارَةٍ تُنجِيكُم مِّنْ عَذَابٍ أَلِيمٍ\
-   تُؤْمِنُونَ بِاللَّهِ وَرَسُولِهِ وَتُجَاهِدُونَ فِي سَبِيلِ اللَّهِ بِأَمْوَالِكُمْ وَأَنفُسِكُمْ ذَلِكُمْ خَيْرٌ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ</p>
+   <p lang="ar" dir="rtl">يَا أَيُّهَا الَّذِينَ آَمَنُوا هَلْ أَدُلُّكُمْ عَلَى تِجَارَةٍ تُنجِيكُم مِّنْ عَذَابٍ أَلِيمٍ<br>تُؤْمِنُونَ بِاللَّهِ وَرَسُولِهِ وَتُجَاهِدُونَ فِي سَبِيلِ اللَّهِ بِأَمْوَالِكُمْ وَأَنفُسِكُمْ ذَلِكُمْ خَيْرٌ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ</p>
 
    “ O ye who believe! Shall I lead you to a bargain that will save you\
    from a grievous Penalty? That you believe in God, and His Apostle, and that you strive (your utmost)\

@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-2-Jesus.htm"
 ---
-Back to Subject-Page
-
 Muslims' Great Respect For Jesus Christ
 
 A Rather Unknown Phenomenon to Christians

@@ -13,8 +13,6 @@ audio:
     durationSec: 482.6
     bytes: 7721434
 ---
-[Back to Subject-Page](/library/duas/)
-
 Nauha:
 
 HAL MIN NASIR YANSURUNA\

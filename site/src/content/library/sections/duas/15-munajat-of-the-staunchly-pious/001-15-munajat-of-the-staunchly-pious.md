@@ -21,8 +21,6 @@ Section One:
 
 Section Two:
 
-[Back to Subject-Page](/library/duas/)
-
 <p lang="ar" dir="rtl">مناجاة الزاهدين</p>
 
 In Communion of the Staunchly Pious

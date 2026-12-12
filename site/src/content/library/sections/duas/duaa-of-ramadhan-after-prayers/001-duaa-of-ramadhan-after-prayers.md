@@ -15,8 +15,6 @@ audio:
 ---
 Click one of the following Links:
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa of Ramadhan After Prayers
 
 <p lang="ar" dir="rtl">دُعاء رمضان بعد الصلاة</p>

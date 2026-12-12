@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-6-Intermediary.htm"
 ---
-Back to Subject-Page
-
 NO NEED FOR INTERMEDIARY BETWEEN GOD &amp; HUMAN BEINGS\
 By. Dr. Amir Parviz Parsa
 
@@ -70,8 +68,7 @@ O Allah! I endeavor to draw myself nigh to Thee by invoking Thee,
 
 Let us take a Du'aa by Imam Husain on Jabal Rahma, before going to Iraq:
 
-<p lang="ar" dir="rtl">اَللّهُمَّ اجْعَلْنا فى هذَا الْوَقْتِ مِمَّنْ سَاَلَكَ فَاَعْطَيْتَهُ، وَشَكَرَكَ فَزِدْتَهُ، وَتابَ اِلَيْكَ فَقَبِلْتَهُ وَتَنَصَّلَ اِلَيْكَ مِنْ ذُنُوبِهِ كُلِّها فَغَفَرْتَها لَهُ يا ذَالْجَلالِ وَالاِْكْرامِ،\
-اَللّهُمَّ وَنَقِّنا وَسَدِّدْنا واقْبَلْ تَضَرُّعَنا، يا خَيْرَ مَنْ سُئِلَ، وَيا اَرْحَمَ مَنِ اسْتُرْحِمَ،</p>
+<p lang="ar" dir="rtl">اَللّهُمَّ اجْعَلْنا فى هذَا الْوَقْتِ مِمَّنْ سَاَلَكَ فَاَعْطَيْتَهُ، وَشَكَرَكَ فَزِدْتَهُ، وَتابَ اِلَيْكَ فَقَبِلْتَهُ وَتَنَصَّلَ اِلَيْكَ مِنْ ذُنُوبِهِ كُلِّها فَغَفَرْتَها لَهُ يا ذَالْجَلالِ وَالاِْكْرامِ،<br>اَللّهُمَّ وَنَقِّنا وَسَدِّدْنا واقْبَلْ تَضَرُّعَنا، يا خَيْرَ مَنْ سُئِلَ، وَيا اَرْحَمَ مَنِ اسْتُرْحِمَ،</p>
 
 O Allah! Place us among those who ask of Thee and to whom You give,
 

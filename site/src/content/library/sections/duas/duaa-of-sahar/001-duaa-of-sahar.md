@@ -63,8 +63,6 @@ Author: Imam Al-Baaqir
 
 23\. Beseeching Allah to respond to the person's needs:
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa Al-Sahar by Imam Al-Baaqir
 
 <p lang="ar" dir="rtl">دُعاء السحر</p>

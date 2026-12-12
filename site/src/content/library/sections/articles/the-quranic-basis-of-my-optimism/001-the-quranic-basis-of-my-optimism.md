@@ -7,10 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-12-Islam%20and%20Optimism.htm"
 ---
-Back to Subject-Page
-
-The Quranic Basis of My Optimism
-
 By. Dr. Amir Parviz Parsa
 
 It is the intention of this brief article to articulate, with various verses of the Holy Quran, why\

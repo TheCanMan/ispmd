@@ -81,8 +81,6 @@ Author: Imam Al-Haadi
 
 35\. Attesting for Imams:
 
-[Back to Subject-Page](/library/duas/)
-
 Du'aa-Ziyarah al-Kabirah
 
 <p lang="ar" dir="rtl">الزياره الكبيره للإمام الهادي (ع)</p>

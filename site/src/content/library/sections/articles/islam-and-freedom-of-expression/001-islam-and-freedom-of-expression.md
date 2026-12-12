@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-11-Islam%20and%20Freedom%20of%20Expression.htm"
 ---
-Back to Subject-Page
-
 Freedom of Expression in Islam
 
 By. Dr. Amir Parviz Parsa

@@ -7,10 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Mohammad%20Taha-Ashuraa-1.htm"
 ---
-Back to Subject-Page
-
-Al-Husain and Martyrdom
-
 Presentation by:
 
 Mohammad Taha:
@@ -159,14 +155,14 @@ Martyrdom also has a special meaning in our humanistic philosophy. The creation 
 
 It is for this reason that a martyr does not need to perform the ablution, has no shroud and does not need to give any account on the Day of Judgment. A martyr has already sacrificed the being of error and sin prior to death and now has arisen to bear witness.
 
-<p lang="ar" dir="rtl">**السلام على الحسين**</p>
+<p lang="ar" dir="rtl"><strong>السلام على الحسين</strong></p>
 
 **May Peace be upon Al Husain**
 
-<p lang="ar" dir="rtl">**وعلى اولاد الحسين**</p>
+<p lang="ar" dir="rtl"><strong>وعلى اولاد الحسين</strong></p>
 
 **And the children of Al Husain**
 
-<p lang="ar" dir="rtl">**وعلى اصحاب الحسين**</p>
+<p lang="ar" dir="rtl"><strong>وعلى اصحاب الحسين</strong></p>
 
 **And the companions of Al Husain**

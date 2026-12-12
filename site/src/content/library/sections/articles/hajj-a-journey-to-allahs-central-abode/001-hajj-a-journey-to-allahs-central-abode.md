@@ -7,10 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Salam%20Al-Attar-Hajj.htm"
 ---
-Back to Subject-Page
-
-Hajj: a journey to Allah’s central abode
-
 By: Salam Al-Attar
 
 ## In the human body the central port in control of pumping the blood is none other than the heart. Oxygen-deprived blood returns to the heart, whereby it is directed to the lungs for oxygenation, is routed towards the heart again and is finally pumped back to the body in an attempt to sustain the activity of this flesh-encapsulated chemical factory.

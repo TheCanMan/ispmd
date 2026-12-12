@@ -35,8 +35,6 @@ Author: Imam Al-Mahdi
 
 9\. Finishing the Du'aa by invoking Allah's grace:
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa of Obedience
 
 <p lang="ar" dir="rtl">دُعاء تَوْفيقَ الطّاعَةِ</p>

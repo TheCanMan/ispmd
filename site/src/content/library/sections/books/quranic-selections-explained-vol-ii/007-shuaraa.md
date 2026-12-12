@@ -69,8 +69,7 @@ AL‑SHU'ARAA (Surah 26)
 
 ### AYAH: 83-91
 
-<p lang="ar" dir="rtl">رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ\
-"O My Lord, grant me wisdom and join me with the righteous</p>
+<p lang="ar" dir="rtl">رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ<br>"O My Lord, grant me wisdom and join me with the righteous</p>
 
 ### This is a supplication of Prophet Ibrahim (pbuh) and many Muslims say it after they finish off their Salat.
 

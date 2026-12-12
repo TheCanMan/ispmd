@@ -7,10 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-4-Vision%20of%20God.htm"
 ---
-Back to Subject-Page
-
-The Muslim Vision of God
-
 By. Dr. Amir Parviz Parsa
 
 Qualities of God as Absolute Creator and Ruler of all the Universe is presented:

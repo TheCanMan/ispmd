@@ -7,10 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Jibouri-Hijab.htm"
 ---
-Back to Subject-Page
-
-Hijab and Muslim women’s dress code
-
 By Dr. Abdullatif Aljibury
 
 What has occupied Muslims and non-Muslims about the topic of hijab as the proper dress for a Muslim woman turns out to be a non-issue from a true Islamic point of view. There is no connection between hijab as mentioned in the Quran and the woman’s dress code as is clearly advocated in the Quran. The subject matter is treated here in a purely rigorous Islamic methodology using the Quran and the authenticated Sunnah of the Prophet (pbuh) as the main sources of information regarding this matter. It is a purely an Islamic approach aimed at reaching the truth with regard to this issue which has become of great concern in our time. The truth of the matter turns out to be, (that hijab as is used in the Quran), has nothing to do with the Muslim woman’s dress code. The dress code for a Muslim woman has been clearly defined in the Quran. The dress code is very flexible in keeping with the changing times and circumstances ─it takes into consideration the social growth of the society.

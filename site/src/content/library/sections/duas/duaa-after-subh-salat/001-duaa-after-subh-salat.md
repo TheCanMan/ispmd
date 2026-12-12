@@ -19,8 +19,6 @@ Author: Imam Ali
 
 Listen to this Du'aa
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa After Subh Salat
 
 <p lang="ar" dir="rtl">دُعاء: تعقيب صلاة الصبح</p>

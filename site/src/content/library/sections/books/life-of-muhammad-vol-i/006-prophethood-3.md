@@ -140,10 +140,7 @@ A MOST UNIQUE JOURNEY
 
 ### The Holy Quran says:
 
-<p lang="ar" dir="rtl">\
-سُبْحَانَ الَّذِي أَسْرَى بِعَبْدِهِ لَيْلاً مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الأَقْصَى\
-الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا إِنَّهُ هُوَ السَّمِيعُ البَصِيرُ\
-Glory be to Him who by night took His servant</p>
+<p lang="ar" dir="rtl">سُبْحَانَ الَّذِي أَسْرَى بِعَبْدِهِ لَيْلاً مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الأَقْصَى<br>الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا إِنَّهُ هُوَ السَّمِيعُ البَصِيرُ<br>Glory be to Him who by night took His servant</p>
 
 ### from the Masjid Al-Haram to Masjid Al-Aqsa,
 

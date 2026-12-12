@@ -21,8 +21,6 @@ Listen to this Du'aa
 
 [ YouTube for this Du'aa](http://www.youtube.com/watch?v=B1iFo4JEHqE)
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa for the Day of Sunday
 
 <p lang="ar" dir="rtl">دُعاء: في يوم الأحد</p>

@@ -37,8 +37,7 @@ Then God drives home His intent in the third verse graciously commanding human k
 
 He then follows these commands by the assertion that He wants to teach us through the written treatise information or knowledge that is unknown to us. In other words, God wants us to discover, through the then two well known available educational tools (reading and writing), the mysteries of the universe.
 
-<p lang="ar" dir="rtl">الَّذِي عَلَّمَ بِالْقَلَمِ\
-عَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ</p>
+<p lang="ar" dir="rtl">الَّذِي عَلَّمَ بِالْقَلَمِ<br>عَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ</p>
 
 4\] Who has taught (the writing) by the pen.
 

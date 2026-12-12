@@ -13,8 +13,6 @@ audio:
     durationSec: 236.8
     bytes: 3789217
 ---
-[Back to Subject-Page](/library/duas/)
-
 Nauha:
 
 UNIQUE ARE YOUR SACRIFICES ZAINAB AND HUSAIN

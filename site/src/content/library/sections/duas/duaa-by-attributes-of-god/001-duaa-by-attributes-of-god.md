@@ -9,8 +9,6 @@ sourceUrl: "https://islamicbooks.info/H-25-Du'aas/Du'aa-Short-8-Sifatic.htm"
 ---
 You may choose to read this Du'aa after any prayer
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa by Attributes of God
 
 <p lang="ar" dir="rtl">دُعاء: الهي بأخص صفاتك</p>

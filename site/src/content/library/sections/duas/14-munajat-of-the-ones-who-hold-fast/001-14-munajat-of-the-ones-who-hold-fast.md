@@ -23,8 +23,6 @@ Section Two:
 
 Section Three:
 
-[Back to Subject-Page](/library/duas/)
-
 <p lang="ar" dir="rtl">مناجاة المعتصمين</p>
 
 In Communion of those who Take Refuge in Him

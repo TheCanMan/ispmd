@@ -9,8 +9,6 @@ sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Yasin%20al-Jib
 ---
 Click one of the following Links:
 
-Back to Subject-Page
-
 AS-SIRĀT AL-MUSTAQEEM الصراط المستقيم
 
 Written by:

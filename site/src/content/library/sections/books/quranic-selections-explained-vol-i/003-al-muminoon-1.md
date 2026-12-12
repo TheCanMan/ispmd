@@ -139,8 +139,7 @@ The term *then* issued here indicates the length of time needed for a new genera
 
 Allah Almighty has produced a marvel, so blessed is He for what He had done and what He will do. It is a marvel of a scientific work, astonishing, and an astounding description of embryology. It overwhelms a person to think how this Ayah describes so much so accurately and eloquently!
 
-<p lang="ar" dir="rtl">ثُمَّ إِنَّكُمْ بَعْدَ ذَلِكَ لَمَيِّتُونَ\
-Then verily after all that you shall die,</p>
+<p lang="ar" dir="rtl">ثُمَّ إِنَّكُمْ بَعْدَ ذَلِكَ لَمَيِّتُونَ<br>Then verily after all that you shall die,</p>
 
 This is a reminder that all living things will die at their appointed time. It is a reminder that there will be an end to all of us, and in an indirect way that we will be recreated again on the Day of Judgment to start the permanent life in a different manner, and different surroundings. This also reminds us of the certainty of the coming life and for us to prepare for it.
 

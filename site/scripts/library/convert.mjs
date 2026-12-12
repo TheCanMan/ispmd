@@ -33,6 +33,13 @@ const PLANS = {
   'articles-ar': () => import('./plans/articles-ar.mjs'),
   duas: () => import('./plans/duas.mjs'),
   listen: () => import('./plans/listen.mjs'),
+  /**
+   * Collection files only: the decks, slides and quizzes themselves are built
+   * by the slide pipeline, which owns works/{slides,quizzes,nahjul}/,
+   * decks/ and quizzes/. All ten collection files are written from here so
+   * that they are shaped and described the same way.
+   */
+  decks: () => import('./plans/decks.mjs'),
 };
 
 const args = process.argv.slice(2);
@@ -65,10 +72,10 @@ for (const p of plans) {
       // they are settled here, before anything is written.
       const hint =
         s.slugHint && slugify(s.slugHint) ? s.slugHint : pageTitle(loadPage(s.sitePath).$);
-      s.slug = uniqueSlug(
-        slugify(hint, s.sitePath.split('/').pop().replace(/\.html?$/i, '')),
-        s.taken
-      );
+      // An Arabic title has no ASCII form, so the fallback is the author's own
+      // transliteration in the filename rather than one invented here.
+      const stem = s.slugStem ?? s.sitePath.split('/').pop().replace(/\.html?$/i, '');
+      s.slug = uniqueSlug(slugify(hint, stem), s.taken);
       linkMap.set(s.sitePath, single ? workUrl : `${workUrl}${s.slug}/`);
     });
   }
@@ -103,8 +110,10 @@ const problems = [];
 const titleAudit = [];
 
 for (const p of plans) {
-  wipe(path.join(ROOT, 'sections', p.id));
-  wipe(path.join(ROOT, 'works', p.id));
+  if (p.works.length) {
+    wipe(path.join(ROOT, 'sections', p.id));
+    wipe(path.join(ROOT, 'works', p.id));
+  }
   const cstat = { works: 0, sections: 0, images: 0, audio: 0 };
 
   for (const w of p.works) {
@@ -193,6 +202,16 @@ for (const p of plans) {
       cstat.images += images.length;
     }
 
+    // A work whose every page turned out to be excluded is not a work. The
+    // Aziz Ali song page is the only one: its whole purpose was the
+    // recordings, and the school decided not to republish them.
+    const wrote = fs.existsSync(dir) && fs.readdirSync(dir).some((f) => f.endsWith('.md'));
+    const hasMedia = (w.work.video?.length ?? 0) > 0 || w.work.deck || w.work.quiz;
+    if (!wrote && !hasMedia) {
+      problems.push(`${p.id}/${w.work.slug}: no section survived, work not written`);
+      continue;
+    }
+
     fs.mkdirSync(path.join(ROOT, 'works', p.id), { recursive: true });
     fs.writeFileSync(
       path.join(ROOT, 'works', p.id, `${w.work.slug}.json`),
@@ -203,11 +222,13 @@ for (const p of plans) {
   }
 
   fs.mkdirSync(path.join(ROOT, 'collections'), { recursive: true });
-  const { sourceUrlPath, ...collection } = p.collection;
-  fs.writeFileSync(
-    path.join(ROOT, 'collections', `${p.id}.json`),
-    JSON.stringify(clean0(collection), null, 2) + '\n'
-  );
+  for (const c of [p.collection, ...(p.extraCollections ?? [])]) {
+    const { sourceUrlPath, ...collection } = c;
+    fs.writeFileSync(
+      path.join(ROOT, 'collections', `${collection.id}.json`),
+      JSON.stringify(clean0(collection), null, 2) + '\n'
+    );
+  }
   perCollection.set(p.id, cstat);
 }
 
@@ -471,6 +492,17 @@ if (unresolved.size) {
     console.log(`  ${String(n).padStart(4)}x ${p}`);
   }
   if (unresolved.size > 25) console.log(`  ... +${unresolved.size - 25} more`);
+}
+
+for (const p of plans) {
+  for (const w of p.works) {
+    const y = w.notes?.youtube;
+    if (!y) continue;
+    console.log(`\nyoutube: ${y.listed} listed, ${y.kept} still exist, ${y.dropped.length} gone, ${y.unknown.length} could not be checked`);
+    for (const d of y.dropped) console.log(`  gone      ${d}`);
+    for (const u of y.unknown) console.log(`  unchecked ${u}`);
+    for (const o of y.otherHosts) console.log(`  not youtube ${o}`);
+  }
 }
 
 if (problems.length) {

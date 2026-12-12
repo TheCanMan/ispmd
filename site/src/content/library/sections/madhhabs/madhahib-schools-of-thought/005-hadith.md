@@ -298,7 +298,7 @@ Of the 300 books and/or treatises al-Siddooq wrote, however, we now have only ei
 
 The most important references for the study of al‑Siddooq's works are: an‑Najashi, al‑Fihrist, pp. 302--306; at‑Toosi, al‑Fihrist, pp. 184--186; Majma'u al‑Rijaal, vol. 5, pp. 269 ‑ 273; and an‑Nur; among others.
 
-<p lang="ar" dir="rtl">l-Toosi, 385-460H: **ألطــــــوسـي**</p>
+<p lang="ar" dir="rtl">l-Toosi, 385-460H: <strong>ألطــــــوسـي</strong></p>
 
 Sheikh al‑Ta'ifa (the Grandmaster of the community) al‑Toosi was born in 385H. His career marks the climax of a very great period in Shi'a Islamic scholarship and learning. It was during this period that Shi'a scholars were without rivals in the Islamic world.
 

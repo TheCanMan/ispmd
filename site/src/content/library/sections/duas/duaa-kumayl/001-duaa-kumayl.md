@@ -65,8 +65,6 @@ As taught by Imam Ali
 
 23\. Appealing to God:
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa Kumayl for Imam Ali
 
 <p lang="ar" dir="rtl">دُعاء كميل</p>

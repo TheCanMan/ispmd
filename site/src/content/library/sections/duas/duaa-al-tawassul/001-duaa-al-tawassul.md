@@ -47,8 +47,6 @@ As narrated by Majlisi
 
 15\. Beseeching God to respond to your Du'aa:
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa Al-Tawassul
 
 <p lang="ar" dir="rtl">دُعاء التوسل</p>

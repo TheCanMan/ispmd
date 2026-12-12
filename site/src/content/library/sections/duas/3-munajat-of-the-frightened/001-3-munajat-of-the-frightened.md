@@ -27,8 +27,6 @@ Section Four:
 
 Section Five:
 
-[Back to Subject-Page](/library/duas/)
-
 <p lang="ar" dir="rtl">مناجاة الخائفين</p>
 
 In Communion of the Frightened

@@ -77,8 +77,6 @@ In regard to Imam Al-Mahdi
 
 28\. Supplicating to Allah, continued:
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa of Nudba
 
 <p lang="ar" dir="rtl">دُعاء الندبه</p>

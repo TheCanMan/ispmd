@@ -528,7 +528,7 @@ The dumb and stone-hearted rogues were not affected by al-Husain’s eloquent se
 
 The renown historian at-Tabari and all other historians unanimously record that when al-Husain (<span lang="ar" dir="rtl">ﻉ</span>) proceeded so far in his sermon, the audience was moved against their wish, so much so that tears began to flow from the eyes of friends and foes alike. It was only al-Hurr, however, who was truly moved to the extent of stirring to action. Slowly did he walk as he kept saying, “Allah! I turn to You in repentance from the depth of my heart, so do forgive me and forgive my sinful misconduct towards the Prophet’s beloved Ahl al-Bayt.” Approaching the Imam with eyes streaming with tears, with his shield turned the other way and his spear turned upside-down, he knelt down and kept crawling on his knees till he reached the Imam and fell on his feet kissing them, begging for his forgiveness. Al-Husain (<span lang="ar" dir="rtl">ﻉ</span>) accepted his apologies and prayed for him. Meanwhile, al-Hurr’s defection alarmed Omer ibn Sa'd, the commander-in-chief of the enemies of al-Husain (<span lang="ar" dir="rtl">ﻉ</span>) and of Allah. He was afraid such defection might encourage other commanders of his army to do likewise. Calling his slave, who was bearing the standard, he put an arrow on the string of his bow and discharged it at al-Husain (<span lang="ar" dir="rtl">ﻉ</span>), signaling the beginning of the battle. Martyrs fell one after another, recording epics of heroism unlike any others in the entire history of the human race. Their names and deeds of heroism are recorded on the pages of history for all generations to come.
 
-<p lang="ar" dir="rtl">**خطبة الحسين الثانية**</p>
+<p lang="ar" dir="rtl"><strong>خطبة الحسين الثانية</strong></p>
 
 <p lang="ar" dir="rtl">ثمّ إنّ الحسين (ع) ركب فرسه ، وأخذ مصحفاً ونشره على رأسه ، ووقف بإزاء القوم وقال : ((يا قوم ، إنّ بيني وبينكم كتاب الله وسنّة جدّي رسول الله (ص) ) (3. ثمّ استشهدهم عن نفسه المقدّسة وما عليه من سيف النّبي (ص) ولامته وعمامته فأجأبوه بالتصديق . فسألهم عمّا أخذهم على قتله ؟ قالوا : طاعةً للأمير عبيد الله بن زياد ، فقال عليه السّلام : ((تبّاً لكم أيّتها الجماعة و ترحاً ، أحين استصرختمونا وآله ين فأصرخناكم موجفين ، سللتم علينا سيفاً لنا في أيمانكم وحششتم علينا ناراً اقتدحناها على عدوّنا وعدوّكم ، فأصبحتم إلباً لأعدائكم على أوليائكم ، بغير عدل أفشوه فيكم ولا أمل أصبح لكم فيهم . فهلاّ ـ لكم الويلات ! ـ تركتمونا والسّيف مشيم والجأش طامن والرأي لَما يستحصف ، ولكنْ أسرعتم إليها كطيرة (1) الدبا وتداعيتم عليها كتهافت الفراش ، ثمّ نقضتموها ، فسحقاً لكم يا عبيد الأمة وشذاذ الأحزاب ونبذة الكتاب ومحرّفي الكلِم وعصبة الإثم ونفثة الشيطان ومطفئيّ السّنَن ! ويحكم أهؤلاء تعضدون وعنّا تتخاذلون ! أجل والله غدر فيكم قديم وشجت عليه اُصولكم وتأزّرت فروعكم فكنتم أخبث ثمرة ، شجى للناظر وأكلة للغاصب ! ألا وإنّ الدّعيّ بن الدعيّ قد ركز بين اثنتَين ؛ بين السّلة والذلّة ، وهيهات منّا الذلّة ، يأبي الله لنا ذلك ورسوله والمؤمنون وحجور طابت وطهرت واُنوف حميّة ونفوس أبيّة ، من أن نؤثر طاعة اللئام من مصارع الكرام ، ألا وإنّي زاحف بهذه الاُسرة على قلّة العدد وخذلان النّاصر ). ثمّ أنشد أبيات فروة بن مُسيك المرادي(2. ) أما والله ، لا تلبثون بعدها إلاّ كريثما يركب الفرس ، حتّى تدور بكم دور الرحى وتقلق بكم قلق المحور ، عهدٌ عَهَده إليَّ أبي عن جدّي رسول الله ، فاجمعوا أمركم وشركاءكم ، ثمّ لا يكن أمركم عليكم غمّة ثمّ اقضوا إليَّ ولا تنظرون ، إنّي توكّلت على الله ربّي وربّكم ، ما من دابّة إلاّ هو آخذ بناصيتها إنّ ربّي على صراط المستقيم (2. ثمّ رفع يدَيه نحو السّماء وقال : ((اللهمّ ، احبس عنهم قطر السّماء ، وابعث عليهم سنين كسنيّ يوسف ، وسلّط عليهم غلام ثقيف يسقيهم كأساً مصبرة ، فإنّهم كذبونا وخذلونا ، وأنت ربّنا عليك توكّلنا وإليك المصير (3. والله لا يدع أحداً منهم إلاّ انتقم لي منه ، قتلةً بقتلة وضربةً بضربة ، وإنّه لينتصر لي ولأهل بيتي وأشياعي .</p>
 
@@ -606,10 +606,9 @@ On the tenth day, Ibn Sa'd had already entrusted the head of Imam al-Husain (<sp
 
 In the morning, Khawli took the head to the governor’s mansion. By then, Ibn Ziyad had returned from his camp at al-Nakheela. Khawli put the head in front of Ibn Ziyad as he recited these poetic verses:
 
-<p lang="ar" dir="rtl">**إمـلأ ركابي فضّة أو ذهبا إنّـي قتلت السيّد المحجّبا\
-وخيرهم من يذكرون النسبا قـتلت خير الناس اُمّاً وأبا**</p>
+<p lang="ar" dir="rtl"><strong>إمـلأ ركابي فضّة أو ذهبا إنّـي قتلت السيّد المحجّبا<br>وخيرهم من يذكرون النسبا قـتلت خير الناس اُمّاً وأبا</strong></p>
 
-<p lang="ar" dir="rtl">**فساء ابن زياد قوله أمام الجمع فقال له : إذا علمت إنّه كذلك فلِمَ قتلته ؟ والله لا نلت منّي شيئاً.**</p>
+<p lang="ar" dir="rtl"><strong>فساء ابن زياد قوله أمام الجمع فقال له : إذا علمت إنّه كذلك فلِمَ قتلته ؟ والله لا نلت منّي شيئاً.</strong></p>
 
 Fill my stirrup with silver or with gold:
 
@@ -633,9 +632,9 @@ The ladies pleaded to thus: "For the love of Allah! Please take us to those kill
 
 Sukayna hugged the body of her father al-Husain (<span lang="ar" dir="rtl">ﻉ</span>) and kept telling him how she had heard him saying,
 
-<p lang="ar" dir="rtl">**شيعتي ما أنْ شربتم عَذْبَ ماء فاذكروني**</p>
+<p lang="ar" dir="rtl"><strong>شيعتي ما أنْ شربتم عَذْبَ ماء فاذكروني</strong></p>
 
-<p lang="ar" dir="rtl">**أو سمـعتم بغريـب او شهيد فاندبوني**</p>
+<p lang="ar" dir="rtl"><strong>أو سمـعتم بغريـب او شهيد فاندبوني</strong></p>
 
 O my Shi'as! Whenever of water you drink
 

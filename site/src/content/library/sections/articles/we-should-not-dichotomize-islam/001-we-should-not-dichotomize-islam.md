@@ -7,10 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-15-We%20Should%20not%20Dichotomize%20Islam.htm"
 ---
-Back to Subject-Page
-
-We Should not Dichotomize Islam
-
 By: Dr. Amir Parviz Parsa
 
 Many Muslims divide Islam into Sunni and Shi’a. In the opinion of this Writer, we should try to keep unity and “unitedness” (Wihda <span lang="ar" dir="rtl">الوحده</span>) between the two of them. This is a considered opinion and is based on various verses\
@@ -38,8 +34,7 @@ I. Our view of the necessity of keeping a United front in the religion of Allah 
    “As for those who divide their religion and break up into sects, thou has no part in them in the least : Their affair is with God: He will, in the end, tell them the truth of all that they did.”
 2. Verses 31 &amp; 32 of Surah 30 tell us:
 
-   <p lang="ar" dir="rtl">... وَلَا تَكُونُوا مِنَ الْمُشْرِكِينَ\
-   مِنَ الَّذِينَ فَرَّقُوا دِينَهُمْ وَكَانُوا شِيَعًا كُلُّ حِزْبٍ بِمَا لَدَيْهِمْ فَرِحُونَ</p>
+   <p lang="ar" dir="rtl">... وَلَا تَكُونُوا مِنَ الْمُشْرِكِينَ<br>مِنَ الَّذِينَ فَرَّقُوا دِينَهُمْ وَكَانُوا شِيَعًا كُلُّ حِزْبٍ بِمَا لَدَيْهِمْ فَرِحُونَ</p>
 
    “ …. And be not among those who join gods with God, those who split up their religion and become mere Sects- each party rejoicing in that which is with itself.”
 3. Verse 105 of Surah 3, tells us:

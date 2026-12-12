@@ -51,8 +51,6 @@ Author: Imam Al-Mahdi
 
 17\. Beseeching the Almighty:
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa Iftitah for Ramadhan
 
 <p lang="ar" dir="rtl">دُعاء الإفتتاح</p>

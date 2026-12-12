@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-3-Ahlul%20Kitab.htm"
 ---
-Back to Subject-Page
-
 Muslims and Ahlul Kitab (Jews and Christians)
 
 By. Dr. Amir Parviz Parsa

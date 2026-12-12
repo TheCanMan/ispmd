@@ -30,8 +30,6 @@ Section Three:
 
 Section Four:
 
-[Back to Subject-Page](/library/duas/)
-
 <p lang="ar" dir="rtl">مناجاة الشاكين</p>
 
 In Communion of one with Complaints

@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-8-Charity.htm"
 ---
-Back to Subject-Page
-
 NECESSITY OF GIVING MORE FOR CHARITY:\
 A Relatively Ignored phenomenon by many Muslims
 

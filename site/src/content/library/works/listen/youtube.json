@@ -1,0 +1,27 @@
+{
+  "collection": "listen",
+  "slug": "youtube",
+  "title": "إستمع YouTube",
+  "author": "Various speakers",
+  "lang": "ar",
+  "order": 1,
+  "sourceUrl": "https://islamicbooks.info/Listen-YouTube/Table-Listen-YouTube.htm",
+  "video": [
+    {
+      "youtubeId": "MgYqgd9EPvc",
+      "title": "مناجاة الامام علي عليه السلام"
+    },
+    {
+      "youtubeId": "igvj3lQ-1G0",
+      "title": "من هو عبدالله إبن سبأ اليهودي؟ بحث للعقلاء فقط"
+    },
+    {
+      "youtubeId": "5XignMgpvKA",
+      "title": "وصية علي إبن أبي طالب رضي الله عنه"
+    },
+    {
+      "youtubeId": "HJzPM2US0y4",
+      "title": "أهل البيت في آية التطهير"
+    }
+  ]
+}

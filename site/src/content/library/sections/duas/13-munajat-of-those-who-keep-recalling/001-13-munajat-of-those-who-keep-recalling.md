@@ -25,8 +25,6 @@ Section Three:
 
 Section Four:
 
-[Back to Subject-Page](/library/duas/)
-
 <p lang="ar" dir="rtl">مناجاة الذاكرين</p>
 
 In Communion of those who keep Recalling

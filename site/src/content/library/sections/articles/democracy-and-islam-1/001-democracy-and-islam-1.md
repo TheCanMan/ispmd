@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-9-Islam%20and%20democracy-1.htm"
 ---
-Back to Subject-Page
-
 A REFLECTION ON DEMOCRACY IN RELATION TO ISLAM
 
 Part One\

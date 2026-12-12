@@ -17,8 +17,6 @@ You may choose to read this Du'aa after any prayer
 
 Listen to Du'aa of Revealer of Beauty
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa of Revealer of Beauty
 
 <p lang="ar" dir="rtl">دُعاء: يا من أظهر الجميل</p>

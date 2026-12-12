@@ -151,7 +151,7 @@ The brother of Al‑Baaqir, Zaid Ibn Ali, was revered for his Islamic learning. 
 
 Abu Hanifa's experience was unique at the Institute, whereby his tutoring took two years. He referred to those years saying:
 
-| <p lang="ar" dir="rtl">لهــلك النـعـمان</p> | <p lang="ar" dir="rtl">**لولا الســنـتـان**</p> |
+| <p lang="ar" dir="rtl">لهــلك النـعـمان</p> | <p lang="ar" dir="rtl"><strong>لولا الســنـتـان</strong></p> |
 | --- | --- |
 
 “Were it not for the two years, Abu Hanifa would have gone astray,”

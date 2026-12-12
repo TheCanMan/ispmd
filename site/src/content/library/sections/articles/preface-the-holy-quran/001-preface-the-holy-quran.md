@@ -21,8 +21,6 @@ Defying People
 
 ## Miraculous aspects of the Holy Quran
 
-Back to Subject-Page
-
 PREFACE: THE HOLY QURAN
 
 Written by:
@@ -69,10 +67,7 @@ The Quran’s challenge, and the fact that it tears down the veil separating us 
 
 The Holy Quran states the following (Quran, 30:1-5):
 
-<p lang="ar" dir="rtl">الم\
-غُلِبَتِ الرُّومُ فِي أَدْنَى الْأَرْضِ وَهُم مِّن بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ\
-فِي بِضْعِ سِنِينَ لِلَّهِ الْأَمْرُ مِن قَبْلُ وَمِن بَعْدُ وَيَوْمَئِذٍ يَفْرَحُ الْمُؤْمِنُونَ\
-بِنَصْرِ اللَّهِ يَنصُرُ مَن يَشَاء وَهُوَ الْعَزِيزُ الرَّحِيمُ</p>
+<p lang="ar" dir="rtl">الم<br>غُلِبَتِ الرُّومُ فِي أَدْنَى الْأَرْضِ وَهُم مِّن بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ<br>فِي بِضْعِ سِنِينَ لِلَّهِ الْأَمْرُ مِن قَبْلُ وَمِن بَعْدُ وَيَوْمَئِذٍ يَفْرَحُ الْمُؤْمِنُونَ<br>بِنَصْرِ اللَّهِ يَنصُرُ مَن يَشَاء وَهُوَ الْعَزِيزُ الرَّحِيمُ</p>
 
 *Aleef, Laam, Meem. The Romans have been defeated, in a near land, and they, after having been defeated, shall be the victors, within a few years. To God belongs the command before and after, and on that day the believers shall rejoice, with the help of God; He helps whosoever He pleases, and He is the Mighty, the Merciful.*
 
@@ -88,12 +83,7 @@ Now let us discuss the challenge the Holy Quran posed during the lifetime of the
 
 The nature of this type of challenge is that it confronted the unbelievers, including an uncle (one of ten) of Muhammad (pbuh), namely Abu Lahab, God condemn him, since he disbelieved and ferociously fought the Islamic call. Because of that, the Almighty revealed the following verses condemning Abu Lahab (Quran, 111:1-5):
 
-<p lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمنِ الرَّحِيمِ\
-تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ\
-مَا أَغْنَى عَنْهُ مَالُهُ وَمَا كَسَبَ\
-سَيَصْلَى نَارًا ذَاتَ لَهَبٍ\
-وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ\
-فِي جِيدِهَا حَبْلٌ مِّن مَّسَدٍ</p>
+<p lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمنِ الرَّحِيمِ<br>تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ<br>مَا أَغْنَى عَنْهُ مَالُهُ وَمَا كَسَبَ<br>سَيَصْلَى نَارًا ذَاتَ لَهَبٍ<br>وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ<br>فِي جِيدِهَا حَبْلٌ مِّن مَّسَدٍ</p>
 
 *Perdition overtake both the hands of Abu Lahab, and he will perish. His wealth and what he earns will not avail him. He shall soon burn in a fire that flames, and so will his wife, the bearer of (fire) fuel; upon her neck (there shall be) a halter of a strongly twisted rope.*
 
@@ -109,14 +99,7 @@ This statement was made about one thousand and four hundred and fifty years ago 
 
 Surat al-Inshiqaq states the following (Quran, 84:18-25):
 
-<p lang="ar" dir="rtl">وَالْقَمَرِ إِذَا اتَّسَقَ\
-لَتَرْكَبُنَّ طَبَقًا عَن طَبَقٍ\
-فَمَا لَهُمْ لَا يُؤْمِنُونَ\
-وَإِذَا قُرِئَ عَلَيْهِمُ الْقُرْآنُ لَا يَسْجُدُونَ\
-بَلِ الَّذِينَ كَفَرُواْ يُكَذِّبُونَ\
-وَاللَّهُ أَعْلَمُ بِمَا يُوعُونَ\
-فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍ\
-إِلَّا الَّذِينَ آمَنُواْ وَعَمِلُواْ الصَّالِحَاتِ لَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ</p>
+<p lang="ar" dir="rtl">وَالْقَمَرِ إِذَا اتَّسَقَ<br>لَتَرْكَبُنَّ طَبَقًا عَن طَبَقٍ<br>فَمَا لَهُمْ لَا يُؤْمِنُونَ<br>وَإِذَا قُرِئَ عَلَيْهِمُ الْقُرْآنُ لَا يَسْجُدُونَ<br>بَلِ الَّذِينَ كَفَرُواْ يُكَذِّبُونَ<br>وَاللَّهُ أَعْلَمُ بِمَا يُوعُونَ<br>فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍ<br>إِلَّا الَّذِينَ آمَنُواْ وَعَمِلُواْ الصَّالِحَاتِ لَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ</p>
 
 *By the moon when it grows full, you will most certainly ride one stratum (of sphere) after stratum. But what is the matter with them that they do not believe, and when the Quran is recited to them, they do not prostrate? Nay! Those who disbelieve belie the truth. And God knows best what they hide; so announce to them a painful punishment except those who believe and do good deeds; for them there is a reward that shall never be cut off.*
 
@@ -130,21 +113,7 @@ Let us bring another Quranic challenge, a miracle in the breach of the veils tha
 
 God Almighty is saying here that the Holy Quran is the speech of the Creator, God, Glory to Him and all Praise, which He revealed to His Messenger Muhammad (pbuh) in a blessed night in order to warn all people, and so that He may determine in it every decree of what will come to pass. To the skeptics who doubted the truth in the Message revealed to Muhammad (pbuh) does the Lord of Dignity and Honor, the Praised One, say, through His servant and Messenger, Muhammad (pbuh) (Quran, 44:1-16):
 
-<p lang="ar" dir="rtl">حم وَالْكِتَابِ الْمُبِينِ\
-إِنَّا أَنزَلْنَاهُ فِي لَيْلَةٍ مُّبَارَكَةٍ إِنَّا كُنَّا مُنذِرِينَ\
-فِيهَا يُفْرَقُ كُلُّ أَمْرٍ حَكِيمٍ\
-أَمْرًا مِّنْ عِندِنَا إِنَّا كُنَّا مُرْسِلِينَ\
-رَحْمَةً مِّن رَّبِّكَ إِنَّهُ هُوَ السَّمِيعُ الْعَلِيمُ\
-رَبِّ السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا إِن كُنتُم مُّوقِنِينَ\
-لَا إِلَهَ إِلَّا هُوَ يُحْيِي وَيُمِيتُ رَبُّكُمْ وَرَبُّ آبَائِكُمُ الْأَوَّلِينَ\
-بَلْ هُمْ فِي شَكٍّ يَلْعَبُونَ\
-فَارْتَقِبْ يَوْمَ تَأْتِي السَّمَاء بِدُخَانٍ مُّبِينٍ\
-يَغْشَى النَّاسَ هَذَا عَذَابٌ أَلِيمٌ\
-رَبَّنَا اكْشِفْ عَنَّا الْعَذَابَ إِنَّا مُؤْمِنُونَ\
-أَنَّى لَهُمُ الذِّكْرَى وَقَدْ جَاءهُمْ رَسُولٌ مُّبِينٌ\
-ثُمَّ تَوَلَّوْا عَنْهُ وَقَالُوا مُعَلَّمٌ مَّجْنُونٌ\
-إِنَّا كَاشِفُو الْعَذَابِ قَلِيلًا إِنَّكُمْ عَائِدُونَ\
-يَوْمَ نَبْطِشُ الْبَطْشَةَ الْكُبْرَى إِنَّا مُنتَقِمُونَ</p>
+<p lang="ar" dir="rtl">حم وَالْكِتَابِ الْمُبِينِ<br>إِنَّا أَنزَلْنَاهُ فِي لَيْلَةٍ مُّبَارَكَةٍ إِنَّا كُنَّا مُنذِرِينَ<br>فِيهَا يُفْرَقُ كُلُّ أَمْرٍ حَكِيمٍ<br>أَمْرًا مِّنْ عِندِنَا إِنَّا كُنَّا مُرْسِلِينَ<br>رَحْمَةً مِّن رَّبِّكَ إِنَّهُ هُوَ السَّمِيعُ الْعَلِيمُ<br>رَبِّ السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا إِن كُنتُم مُّوقِنِينَ<br>لَا إِلَهَ إِلَّا هُوَ يُحْيِي وَيُمِيتُ رَبُّكُمْ وَرَبُّ آبَائِكُمُ الْأَوَّلِينَ<br>بَلْ هُمْ فِي شَكٍّ يَلْعَبُونَ<br>فَارْتَقِبْ يَوْمَ تَأْتِي السَّمَاء بِدُخَانٍ مُّبِينٍ<br>يَغْشَى النَّاسَ هَذَا عَذَابٌ أَلِيمٌ<br>رَبَّنَا اكْشِفْ عَنَّا الْعَذَابَ إِنَّا مُؤْمِنُونَ<br>أَنَّى لَهُمُ الذِّكْرَى وَقَدْ جَاءهُمْ رَسُولٌ مُّبِينٌ<br>ثُمَّ تَوَلَّوْا عَنْهُ وَقَالُوا مُعَلَّمٌ مَّجْنُونٌ<br>إِنَّا كَاشِفُو الْعَذَابِ قَلِيلًا إِنَّكُمْ عَائِدُونَ<br>يَوْمَ نَبْطِشُ الْبَطْشَةَ الْكُبْرَى إِنَّا مُنتَقِمُونَ</p>
 
 *Haa, Meem. I swear by the Book that makes (the truth) manifest. Surely we revealed it (Quran) on a blessed night; surely We are ever warning; therein every wise affair is made distinct. (It is) a command from Us; surely We are the senders (of messengers as) mercy from your Lord; He is the Hearing, the Knowing, the Lord of the heavens and the earth and what is between them, if you believe. There is no god but He; He gives life and causes death, (He is) your Lord and the Lord of your fathers of yore. Nay! They are in doubt; they sport. Keep waiting, therefore, for the day when the sky brings an evident smoke that shall overtake men; this is a painful punishment. (They shall plead:) Lord! Remove from us the punishment; surely we are believers! How shall they be reminded, and there came to them a Messenger making (the truth) clear, but they turned their backs to him and said: (He is only) One taught (by others), a madman? Surely We will remove the punishment a little (but) you will surely return (to evil). On the day when We seize (them) with a most violent seizing, surely We will then inflict retribution.*
 
@@ -156,10 +125,7 @@ Just as it defies the past and the future, the Holy Quran defies the present as 
 
 Is there another example which we can or need to bring about the Holy Quran defying the present? Yes, there is. Here below the Holy Quran challenges us with regard to the creation of humans. God Almighty says in the Holy Quran (Quran, 86: 5–8):
 
-<p lang="ar" dir="rtl">فَلْيَنظُرِ الْإِنسَانُ مِمَّ خُلِقَ\
-خُلِقَ مِن مَّاء دَافِقٍ\
-يَخْرُجُ مِن بَيْنِ الصُّلْبِ وَالتَّرَائِبِ\
-إِنَّهُ عَلَى رَجْعِهِ لَقَادِرٌ</p>
+<p lang="ar" dir="rtl">فَلْيَنظُرِ الْإِنسَانُ مِمَّ خُلِقَ<br>خُلِقَ مِن مَّاء دَافِقٍ<br>يَخْرُجُ مِن بَيْنِ الصُّلْبِ وَالتَّرَائِبِ<br>إِنَّهُ عَلَى رَجْعِهِ لَقَادِرٌ</p>
 
 “So let man consider what he is created of. He is created of fluid pouring forth, coming from between the back and the ribs. Most surely He is able to bring him back (to life)”
 

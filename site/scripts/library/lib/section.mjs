@@ -89,7 +89,11 @@ export function bodyText(body) {
   s = s.replace(/!\[[^\]]*\]\([^)]*\)/g, ' ');            // images: alt is not visible text
   s = s.replace(/\[\^[^\]]+\]:/g, ' ');                   // footnote definition labels
   s = s.replace(/\[\^[^\]]+\]/g, ' ');                    // footnote references
-  s = s.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1');          // links: keep the text
+  // Link text can itself contain escaped brackets - a footnote citation comes
+  // out as `[\[1\]](http://...)` - so the text group has to allow them, or
+  // the match fails and the URL is read as words on the page.
+  s = s.replace(/!\[(?:\\.|[^\]\\])*\]\([^)]*\)/g, ' ');
+  s = s.replace(/\[((?:\\.|[^\]\\])*)\]\([^)]*\)/g, '$1');
   s = s.replace(/<!--[\s\S]*?-->/g, ' ');
   s = s.replace(/<[^>]+>/g, (tag) => (INLINE_TAG.test(tag) ? '' : ' '));
   // Emphasis markers come off before the escapes do. Word italicises part of

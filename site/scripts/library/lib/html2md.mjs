@@ -160,15 +160,53 @@ function wrap(s, mark) {
  */
 function toHtml(md) {
   let s = md;
-  s = s.replace(/!\[([^\]]*)\]\(([^)]*)\)/g, (m, alt, src) => `<img src="${src}" alt="${alt}">`);
-  s = s.replace(/\[([^\]]*)\]\(([^)]*)\)/g, (m, t, href) => `<a href="${href}">${t}</a>`);
+  // The link text can hold escaped brackets of its own - a footnote citation
+  // is `[**\[1\]**](http://...)` - and a text group that stops at the first
+  // `]` leaves the whole link as Markdown inside an HTML block, where it is
+  // not processed and the URL shows up as words on the page.
+  const LINK_TEXT = '(?:\\\\.|[^\\]\\\\])*';
+  s = s.replace(
+    new RegExp(`!\\[(${LINK_TEXT})\\]\\(([^)]*)\\)`, 'g'),
+    (m, alt, src) => `<img src="${src}" alt="${alt.replace(/\\(.)/g, '$1')}">`
+  );
+  s = s.replace(
+    new RegExp(`\\[(${LINK_TEXT})\\]\\(([^)]*)\\)`, 'g'),
+    (m, t, href) => `<a href="${href}">${t}</a>`
+  );
   s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/(^|[^*])\*([^*]+)\*(?!\*)/g, '$1<em>$2</em>');
   s = s.replace(/\\\n/g, '<br>');
   s = s.replace(/\\([\\`*_[\]<>|#=+.)-])/g, (m, ch) =>
     ch === '<' ? '&lt;' : ch === '>' ? '&gt;' : ch
   );
-  return s;
+  // Word opens a <b> in one paragraph and closes it in another, so an
+  // emphasis run can reach here with only one of its two markers. An
+  // unbalanced <strong> or <em> leaks a visible tag onto the page, and
+  // emphasis is decoration: if it does not balance, it goes.
+  return balanceTags(s).replace(/\*{1,3}/g, '');
+}
+
+/**
+ * An escaped tag in generated output is always a converter artifact.
+ *
+ * Word leaves inline tags unclosed across paragraph boundaries, and a run that
+ * started in one block can arrive here carrying the other half of its markup
+ * as text. No page in this source displays a tag as prose - the only literal
+ * `&lt;` anywhere in the crawl is Excel XML inside a comment block - so an
+ * escaped inline tag is dropped rather than shown to the reader.
+ */
+function dropEscapedTags(html) {
+  return html.replace(/&lt;\/?(strong|em|b|i|span|font|p|div|br)\b[^>]{0,80}>/gi, '');
+}
+
+function balanceTags(html) {
+  let out = dropEscapedTags(html);
+  for (const tag of ['strong', 'em']) {
+    const opens = (out.match(new RegExp(`<${tag}>`, 'g')) ?? []).length;
+    const closes = (out.match(new RegExp(`</${tag}>`, 'g')) ?? []).length;
+    if (opens !== closes) out = out.replace(new RegExp(`</?${tag}>`, 'g'), '');
+  }
+  return out;
 }
 
 function arabicSpan(inner) {
@@ -308,7 +346,14 @@ function paragraph($, nodes, ctx, opts) {
   if (bullet && bullet[1].trim()) return `- ${bullet[1].trim()}`;
 
   if (isArabicText(raw)) {
-    return `<p lang="ar" dir="rtl">${stripArabicSpans(md)}</p>`;
+    // The contents of a raw HTML block are not processed as Markdown, so a
+    // hard break has to be a <br> and emphasis has to be a tag. Leaving the
+    // Markdown forms here printed a literal backslash at the start of every
+    // wrapped line, and put "1. " at the start of a line inside the block,
+    // where it reads as a list marker that is not one.
+    const inner = stripArabicSpans(md);
+    const html = containsBlockHtml(inner) ? htmlBreaks(inner) : toHtml(inner);
+    return `<p lang="ar" dir="rtl">${trimBreaks(html)}</p>`;
   }
 
   // Escaped in cells too: a cell that reads "1. Allah" is the author's own
@@ -622,6 +667,23 @@ const LIST_LINE = /^[ \t]*(?:[-*+]|\d+\.)[ \t]+\S/;
  */
 function alreadyHtml(b) {
   return /^<(p|table|div|ul|ol|tbody|tr)\b/.test(b.trim());
+}
+
+/** Holds HTML of its own anywhere, so toHtml would escape that HTML's tags. */
+/** Hard breaks and escapes only, for content that already holds HTML. */
+function htmlBreaks(md) {
+  const out = md
+    .replace(/\\\n/g, '<br>')
+    .replace(/\\([\\`*_[\]<>|#=+.)-])/g, (m, ch) => (ch === '<' ? '&lt;' : ch === '>' ? '&gt;' : ch));
+  return balanceTags(out);
+}
+
+function trimBreaks(html) {
+  return html.replace(/^(?:\s*<br>\s*)+/, '').replace(/(?:\s*<br>\s*)+$/, '').trim();
+}
+
+function containsBlockHtml(b) {
+  return /<(p|table|div|ul|ol|tbody|tr|td|th|li)\b[^>]*>/.test(b);
 }
 
 function asHtml(b) {

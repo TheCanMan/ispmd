@@ -69,19 +69,17 @@ His ocean of knowledge was sought by the most distinguished scholars and theolog
 
 As regarding the great poet al-Farazdaq, to whom reference is made above, we would like to quote his masterpiece poem for the enjoyment of the Arabic-speaking readers. The poem praises Imam Zain al-Abidin in the most beautiful way, actually too beautiful to render into English or any other language:
 
-<p lang="ar" dir="rtl">**رائعة الفرزدق .. في مدح الإمام زين العابدين بن الحسين بن علي**</p>
+<p lang="ar" dir="rtl"><strong>رائعة الفرزدق .. في مدح الإمام زين العابدين بن الحسين بن علي</strong></p>
 
 ![Illustration: citsepa](./img/citsepa.gif)
 
-<p lang="ar" dir="rtl">**هذه قصيده للفرزدق يمدح بها الإمام زين العابدين بن الحسين بن علي\
-رحمه الله وهي من أجمل ماقال الفرزدق.....\
-\**</p>
+<p lang="ar" dir="rtl">هذه قصيده للفرزدق يمدح بها الإمام زين العابدين بن الحسين بن علي<br>رحمه الله وهي من أجمل ماقال الفرزدق.....</p>
 
-<p lang="ar" dir="rtl">**وسبب القصيدهـ هو/ حج هشام بن عبد الملك فحاول أن يلمس الحجر الأسود فلم يستطع من شدة الازدحام فوقف جانباً، وإذا بالامام مقبلاً يريد لمس الحجر فانفرج له الناس ووقفوا جانباً تعظيماً له حتى لمس الحجر وقبله ومضى فعاد الناس الى ما كانوا عليه. فانزعج هشام وقال: من هذا؟ وصادف أن كان الفرزدق الشاعر واقفاً فأجابه هذا علي بن الحسين بن علي ثم أنشد فيه قصيدته المشهورة التي يقول فيها:**</p>
+<p lang="ar" dir="rtl"><strong>وسبب القصيدهـ هو/ حج هشام بن عبد الملك فحاول أن يلمس الحجر الأسود فلم يستطع من شدة الازدحام فوقف جانباً، وإذا بالامام مقبلاً يريد لمس الحجر فانفرج له الناس ووقفوا جانباً تعظيماً له حتى لمس الحجر وقبله ومضى فعاد الناس الى ما كانوا عليه. فانزعج هشام وقال: من هذا؟ وصادف أن كان الفرزدق الشاعر واقفاً فأجابه هذا علي بن الحسين بن علي ثم أنشد فيه قصيدته المشهورة التي يقول فيها:</strong></p>
 
-| <p lang="ar" dir="rtl">**والبيت يعرفه والحلُّ والحرمُ**</p> | <p lang="ar" dir="rtl">**هذا الذي تعرف البطحاء وطئته**</p> |
+| <p lang="ar" dir="rtl"><strong>والبيت يعرفه والحلُّ والحرمُ</strong></p> | <p lang="ar" dir="rtl"><strong>هذا الذي تعرف البطحاء وطئته</strong></p> |
 | --- | --- |
-| <p lang="ar" dir="rtl">**هذا التقي النقي الطاهرُ العلمُ**</p> | <p lang="ar" dir="rtl">هذا ابن خير عباد الله كُلُّهمُ</p> |
+| <p lang="ar" dir="rtl"><strong>هذا التقي النقي الطاهرُ العلمُ</strong></p> | <p lang="ar" dir="rtl">هذا ابن خير عباد الله كُلُّهمُ</p> |
 | <p lang="ar" dir="rtl">بجده انبياء الله قد ختموا</p> | <p lang="ar" dir="rtl">هذا ابن فاطمةٍ انْ كنت جاهله</p> |
 | <p lang="ar" dir="rtl">العرب تعرف من انكرت والعجمُ</p> | <p lang="ar" dir="rtl">وليس قولك منْ هذا؟ بضائره</p> |
 | <p lang="ar" dir="rtl">يستوكفان ولا يعروهما عَدمُ</p> | <p lang="ar" dir="rtl">كلتا يديه غياثٌ عمَّ نفعهما</p> |
@@ -94,11 +92,11 @@ As regarding the great poet al-Farazdaq, to whom reference is made above, we wou
 | <p lang="ar" dir="rtl">من كف اروع في عرنينه شممُ</p> | <p lang="ar" dir="rtl">بكفّهِ خيزرانُ ريحها عبق</p> |
 | <p lang="ar" dir="rtl">ركن الحطيم اذا ما جاء يستلم</p> | <p lang="ar" dir="rtl">يكاد يمسكه عرفان راحته</p> |
 | <p lang="ar" dir="rtl">جرى بذاك له في لوحة القلم</p> | <p lang="ar" dir="rtl">الله شرّفه قدماً وعظّمه</p> |
-| <p lang="ar" dir="rtl">**لأوّليّه هذا اوله نِعمُ**</p> | <p lang="ar" dir="rtl">ايُّ الخلائق ليست في رقابهم</p> |
-| <p lang="ar" dir="rtl">فالدين من بيت هذا ناله الاممُ</p> | <p lang="ar" dir="rtl">**من يشكرِ الله يشكر اوّليّه ذا**</p> |
+| <p lang="ar" dir="rtl"><strong>لأوّليّه هذا اوله نِعمُ</strong></p> | <p lang="ar" dir="rtl">ايُّ الخلائق ليست في رقابهم</p> |
+| <p lang="ar" dir="rtl">فالدين من بيت هذا ناله الاممُ</p> | <p lang="ar" dir="rtl"><strong>من يشكرِ الله يشكر اوّليّه ذا</strong></p> |
 | <p lang="ar" dir="rtl">عنها الاكف و عن احراكها القدمُ</p> | <p lang="ar" dir="rtl">ينمي الى ذروة الدين التي قصرت</p> |
 | <p lang="ar" dir="rtl">وفضل امته دانت له الاممُ</p> | <p lang="ar" dir="rtl">من جده دان فضل الانبياء له</p> |
-| <p lang="ar" dir="rtl">طابت مغارسه والخيم والشيمُ</p> | <p lang="ar" dir="rtl">**مشتقة من رسول الله نبعته**</p> |
+| <p lang="ar" dir="rtl">طابت مغارسه والخيم والشيمُ</p> | <p lang="ar" dir="rtl"><strong>مشتقة من رسول الله نبعته</strong></p> |
 | <p lang="ar" dir="rtl">كالشمس تنجاب عن اشراقها الظلمُ</p> | <p lang="ar" dir="rtl">ينشق نور الدجى عن نور غرته</p> |
 | <p lang="ar" dir="rtl">كفرٌ وقربهم منجى ومعتصمُ</p> | <p lang="ar" dir="rtl">من معشرٍ حبهم دينٌ وبغضهمٌ</p> |
 | <p lang="ar" dir="rtl">في كِلّ بدءٍ ومختوم به الكلمُ</p> | <p lang="ar" dir="rtl">مقدّمٌ بعد ذكر الله ذكرهمُ</p> |
@@ -976,13 +974,13 @@ Al-Fadl ibn Khaqan, who loved the Prophet’s Progeny, had risen to the post of 
 
 During this period, too, Imam Ali an-Naqi (*<span lang="ar" dir="rtl">ﻉ</span>*) set an admirable example of trust in Allah, ignoring all worldly gains. In spite of permanent residence in the capital, he neither made a protest to the caliph, nor did he ever ask him for a favour. He continued the same worshipping and hermit-like life that he had led during his imprisonment. The tyrant had changed his behaviour but the saint had maintained his own. Even during such circumstances, Imam Ali an-Naqi (*<span lang="ar" dir="rtl">ﻉ</span>*) was not allowed to live peacefully. He was not harassed physically but psychologically. His house was periodically searched for arms or dissenting correspondence undermining the position of the government. Such an act is certainly painful for a man of an innocent and noble character. To top all this, the Imam was once summoned to the royal palace where the cups of wine were in rotation. Surrounded by his courtiers, al-Mutawakkil was very much given to merry-making, so much so that in the excess of vanity and lewdness, the arrogant and shameless ruler handed the cup of wine to the Imam and asked him to drink. This order was surely more painful than a thousand strokes of the sword, but the guardian of faith said with unruffled dignity: “Spare me this order, for the flesh and blood of my forefathers and my own have never mixed with wine.” Had there been a slight sense of faith in al-Mutawakkil, he would have been impressed by the dignity of this saintly reply. But he was dead to such a feeling; he, therefore, said, “Well, if you do not like it, then sing a song for us.” The Imam replied: “I do not know that art, either.” At last the haughty monarch said, “You shall have to recite a few verses of poetry, then, in any tone you like.” This crude and ridiculous behaviour would have infuriated any ordinary person, but the dignified Imam remained undisturbed and sought to do what he was compelled to. He turned the ruler’s order for recitation of poetry into an opportunity for preaching, and he recited the following poetic verses:
 
-| <p lang="ar" dir="rtl">**غلب الرجال، فلم تنفعهم القلل**</p> | <p lang="ar" dir="rtl">**باتوا على قلل الأجبال تحرسهم**</p> |
+| <p lang="ar" dir="rtl"><strong>غلب الرجال، فلم تنفعهم القلل</strong></p> | <p lang="ar" dir="rtl"><strong>باتوا على قلل الأجبال تحرسهم</strong></p> |
 | --- | --- |
 | <p lang="ar" dir="rtl">واسكنوا حفرا، يا بئسما نزلوا</p> | <p lang="ar" dir="rtl">واستنزلوا بعد عز من معاقلهم</p> |
 | <p lang="ar" dir="rtl">أين الأساور و التيجان و الحلل؟</p> | <p lang="ar" dir="rtl">ناداهم صارخ من بعد دفنهم:</p> |
 | <p lang="ar" dir="rtl">من دونها تضرب الأستار و الكلل</p> | <p lang="ar" dir="rtl">أين الوجوه التي كانت منعمة؟</p> |
 | <p lang="ar" dir="rtl">تلك الوجوه عليها الدود تقتتل</p> | <p lang="ar" dir="rtl">فافصح القبر عنهم حين ساءلهم:</p> |
-| <p lang="ar" dir="rtl">**واصبحوا اليوم بعد الأكل قد أكلوا**</p> | <p lang="ar" dir="rtl">قد طال ما أكلوا دهرا وقد شربوا</p> |
+| <p lang="ar" dir="rtl"><strong>واصبحوا اليوم بعد الأكل قد أكلوا</strong></p> | <p lang="ar" dir="rtl">قد طال ما أكلوا دهرا وقد شربوا</p> |
 |  |  |
 | The glories of our blood and state | Are shadows, not substantial things. |
 | There is no armour against the fate; | Death lays its icy hand on kings. |

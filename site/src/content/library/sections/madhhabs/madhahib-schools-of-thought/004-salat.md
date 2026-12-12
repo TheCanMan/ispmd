@@ -195,7 +195,7 @@ The Shi'a, along with the Maaliki do not fold their arms while in Wuqoof, though
 1. Hanafi, Shafi'i, and Hanbali: Regard folding the arms as preferable (Mus’tahab) as a sign of reverence, therefore, they subscribe to folding the arms during Wuqoof, however they differ in the manner the right arm is to be put on the left, whether on lower chest or its upper, in a female different from a male.
 2. Maaliki regards folding the arms, if done, as allowed, but not a Sunnah.
 
-<p lang="ar" dir="rtl">Bas'malah: **البــســـــــمـله**</p>
+<p lang="ar" dir="rtl">Bas'malah: <strong>البــســـــــمـله</strong></p>
 
 While the Shi'a start the Surahs by saying Bismillah Al-Rahman Al-Rahim (Bas'malah), as part of the Surah, they are to say it loud enough to be heard. The Prophet (pbuh) used to start Al-Fatiha with Bas'malah but Mu'awiya was the culprit in deleting it.\[12\]
 
@@ -208,23 +208,23 @@ Because Amen is a Hebrew word, the Shi'a's Fiqh prohibits saying it during Salat
 
 1. Hanafi, Maaliki, Shafi'i, and Hanbali: As Mus’tahab (preferable) they say Amen after reading of the Fatiha during Salat. They follow what Abu Hurairah once recommended to utter “Amen” after Al-Fatiha, but the Shi'a claim that that specific narration was not credible.**\[15\]**
 
-<p lang="ar" dir="rtl">Complete Surah: **ســــوره كامــــــلـه**</p>
+<p lang="ar" dir="rtl">Complete Surah: <strong>ســــوره كامــــــلـه</strong></p>
 
 While with the Shi'a a complete (not partial) Surah has to be said following Al-Fatiha during Salat, and without this rule the Salat is invalidated. Other Madh'habs are divided about this point, for instance, with the Hanafi portion of a Surah is sufficient, even one Ayah.
 
-<p lang="ar" dir="rtl">Qunoot: **القـنـــــوت**</p>
+<p lang="ar" dir="rtl">Qunoot: <strong>القـنـــــوت</strong></p>
 
 Qunoot is saying a Du'aa, usually a passage from the Holy Quran. Qunoot is highly recommended (preferable) with the Shi'a, since the Prophet (pbuh) used to do so. Qunoot is not practiced regularly in the other Madh'habs during regular Salat, even though the Prophet (pbuh) used to practice it. It was Mu'awiya who stopped it.\[16\] As it evolved, Qunoot is now said during Subh Salat (morning prayer) by the Maaliki and Shafi'i. As to the Hanafi and Hanbali, they say Qunoot during Witr Salat in various manners.
 
-<p lang="ar" dir="rtl">Forefinger: **اصـبــــع الســــــبابـه**</p>
+<p lang="ar" dir="rtl">Forefinger: <strong>اصـبــــع الســــــبابـه</strong></p>
 
 The Shi'a do not point with the forefinger while in Tashah'hud. The Hanafi and Shafi'i do point with the forefinger and even move it in a circular manner, as a preferable (Mus'tahab) procedure.
 
-<p lang="ar" dir="rtl">Toe: **اصـبـــع القـــــدم**</p>
+<p lang="ar" dir="rtl">Toe: <strong>اصـبـــع القـــــدم</strong></p>
 
 While the Shi'a are to sit comfortably on the folded feet during Tashah'hud, the Hanafi are to sit on the twisted left foot while the big toe of the right foot is touching the floor.
 
-<p lang="ar" dir="rtl">Tashah'hud: **التـشــــــهــد**</p>
+<p lang="ar" dir="rtl">Tashah'hud: <strong>التـشــــــهــد</strong></p>
 
 The Shi'a follow the version of Tashah'hud as taught by Ahlul Bayt quoting the Prophet (pbuh).
 
@@ -232,7 +232,7 @@ The Shi'a follow the version of Tashah'hud as taught by Ahlul Bayt quoting the P
 2. The Maaliki follow the Tashah'hud taught by Ibn Omar, quoting the Prophet (pbuh).
 3. While the Shafi'i and Hanbali follow the Tashah'hud taught by Ibn Abbas, quoting the Prophet (pbuh).
 
-<p lang="ar" dir="rtl">Tasleem: **التـســــــلـيـم**</p>
+<p lang="ar" dir="rtl">Tasleem: <strong>التـســــــلـيـم</strong></p>
 
 The Shi'a follow the version of Tasleem as taught by Ahlul Bayt quoting the Prophet (pbuh). Tasleem is a Must (Wajib). The Hanafi, Shafi'i, and Hanbali do Tasleem in various forms as appears in Sahih Bukhari and Muslim. It is regarded as Wajib (a Must) by the Maaliki, Shafi'i and Hanbali; and as Sunnah by the Hanafi.\[17\]
 

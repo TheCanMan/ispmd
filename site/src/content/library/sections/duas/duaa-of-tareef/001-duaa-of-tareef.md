@@ -9,8 +9,6 @@ sourceUrl: "https://islamicbooks.info/H-25-Du'aas/Du'aa-Short-3-Tareef.htm"
 ---
 You may choose to read this Du'aa after any prayer
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa of Tareef
 
 <p lang="ar" dir="rtl">دُعاء التعريف</p>

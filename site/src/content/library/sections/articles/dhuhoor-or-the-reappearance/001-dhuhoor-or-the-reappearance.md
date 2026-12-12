@@ -7,10 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Yasin%20al-Jibouri-Mahdi-2.htm"
 ---
-Back to Subject-Page
-
-Dhuhoor or The Reappearance ظهور
-
 Written by:
 
 Yasin T. al-Jibouri
@@ -66,8 +62,7 @@ In the classic reference Ik’maal al-Deen إكمال الدين, we read the fo
 
 <p lang="ar" dir="rtl">يا ابن رسول الله، متى يخرج قائمكم؟ قال:</p>
 
-<p lang="ar" dir="rtl">إذ تشبه الرجال بالنساء والنساء بالرجال واكتفى الرجال بالرجال والنساء بالنساء وركب ذوات الفروج السروج وقبلت شهادات الزور وردت شهادات العدل واستخف الناس بالدماء وارتكاب الزناء واكل الربا واتقي الاشرار مخافة ألسنتهم وخرج السفياني من الشام واليماني من اليمن وخسف بالبيداء وقتل غلام من آل محمد (ص) بين الركن والمقام اسمه محمد بن الحسن النفس الزكية وجاءت صيحة من السماء بأن الحق فيه وفي شعيته، فعند ذلك خروج قائمنا.\
-فإذا خرج أسند ظهره إلى الكعبة واجتمع اليه ثلاث مائة وثلاث عشر رجلا، وأول ماينطق به هذه الآية: (بقية الله خير لكم إن كنتم مؤمنين) ثم يقول: أنا بقية الله في أرضه. فإذا اجتمع اليه العقد، وهو عشرة الاف رجل، خرج فلا يبقى في الأرض معبود دون الله عز وجل من صنم وغيره إلا وقعت فيه نار فاحترق وذلك بعد غيبة طويلة ليعلم الله من يطيعه بالغيب ويؤمن به</p>
+<p lang="ar" dir="rtl">إذ تشبه الرجال بالنساء والنساء بالرجال واكتفى الرجال بالرجال والنساء بالنساء وركب ذوات الفروج السروج وقبلت شهادات الزور وردت شهادات العدل واستخف الناس بالدماء وارتكاب الزناء واكل الربا واتقي الاشرار مخافة ألسنتهم وخرج السفياني من الشام واليماني من اليمن وخسف بالبيداء وقتل غلام من آل محمد (ص) بين الركن والمقام اسمه محمد بن الحسن النفس الزكية وجاءت صيحة من السماء بأن الحق فيه وفي شعيته، فعند ذلك خروج قائمنا.<br>فإذا خرج أسند ظهره إلى الكعبة واجتمع اليه ثلاث مائة وثلاث عشر رجلا، وأول ماينطق به هذه الآية: (بقية الله خير لكم إن كنتم مؤمنين) ثم يقول: أنا بقية الله في أرضه. فإذا اجتمع اليه العقد، وهو عشرة الاف رجل، خرج فلا يبقى في الأرض معبود دون الله عز وجل من صنم وغيره إلا وقعت فيه نار فاحترق وذلك بعد غيبة طويلة ليعلم الله من يطيعه بالغيب ويؤمن به</p>
 
 "Al-Qaa’im القائم (one of the titles of Imam al-Mahdi (عج) will be supported with (fright in the hearts of his opponents), backed by victory; distances in the earth will be shortened for him; treasures will appear for him, and his authority will reach the east and the west. Allah, the most Exalted, the most Great, will let His creed (Islam) be the uppermost through him though the infidels abhor it. There will be no ruin on earth without being repaired. And Roohulla روح الله Jesus Christ will descend and pray behind him. This will happen when men will look like women and women will imitate men, when a man is satisfied \[sexually\] by a man and a woman by a woman, when females ride (act like men) and false witnesses are accepted by courts while those of just men will be rejected, when people take bloodletting lightly, when adultery is committed and usury is consumed, when evildoers are avoided for fear of what they would say (do), when the Sufyani comes out of Syria and the Yamani out of Yemen, when the desert gapes out and a young man from among the descendants of Muhammed (ص) is killed between the Rukn and the Maqam (in Holy Ka'ba) named Muhammed son of al-Hasan, a man of a pure soul, and when a cry comes out of the sky that he is a man of the truth and so are his followers; it is then when our Qaa’im القائم comes out (of his occultation). So, when he comes out, he will recline his back on the Ka\`ba, and 313 men will join him. The first that he will articulate is this verse: “That which is left by Allah for you is good for you, if you are believers” (Quran, 11:86). He will then say, 'I am what is left by Allah for you in His land.' When the full number of his supporters is complete, which is 10,000 men, anything worshipped on earth other than Allah, (the Exalted, the Great), such as idols and other things, is set on fire and is burned. This will take place after a long period of occultation, all this so that Allah may ascertain who obeys Him in the unseen and who believes in Him."
 

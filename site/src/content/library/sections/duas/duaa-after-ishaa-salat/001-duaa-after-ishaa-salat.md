@@ -19,8 +19,6 @@ Author: Imam Zainul Abideen
 
 Listen to this Du'aa
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa After Ishaa' Salat
 
 <p lang="ar" dir="rtl">دُعاء: تعقيب صلاة العشاء</p>

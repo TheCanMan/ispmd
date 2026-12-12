@@ -29,8 +29,6 @@ Section Five:
 
 Section Six:
 
-[Back to Subject-Page](/library/duas/)
-
 <p lang="ar" dir="rtl">مناجاة التائبين</p>
 
 In Communion of the Repenters

@@ -15,8 +15,6 @@ Listen to this Du'aa
 
 [YouTube for this Du'aa](http://www.youtube.com/watch?v=bx2tF0FmJEY)
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa for the Day of Tuesday
 
 <p lang="ar" dir="rtl">دُعاء: في يوم الثلاثاء</p>

@@ -28,7 +28,13 @@ export function slugify(s, fallback = '') {
     .replace(/^-+|-+$/g, '')
     .replace(/-{2,}/g, '-');
   if (base) return base;
-  return slugify(fallback) || 'untitled';
+  // One step only. An Arabic title and an Arabic fallback both reduce to
+  // nothing, and recursing on the empty string never terminates.
+  if (fallback) {
+    const alt = slugify(fallback, '');
+    if (alt && alt !== 'untitled') return alt;
+  }
+  return 'untitled';
 }
 
 /** Unique within a set, by appending -2, -3 ... Deterministic given insertion order. */

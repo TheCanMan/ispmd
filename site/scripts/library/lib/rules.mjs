@@ -41,6 +41,12 @@ export const EXCLUDED_PAGES = [
     test: (p) => /^\/Stats(-Yearly)?\//.test(p),
   },
   {
+    id: 'page/aziz-ali-songs',
+    reason:
+      'The page presenting the songs of the singer Aziz Ali (H-24 "\u0627\u0644\u0641\u0646\u0627\u0646 \u0639\u0632\u064a\u0632 \u0639\u0644\u064a"). Third-party recordings; the school decided on 2026-12-12 not to republish them, and they are out of the media manifest and out of R2. Its page exists only to present them, so the page goes.',
+    test: (p) => /\/V-Various-Aziz ?Ali\.htm$/i.test(p),
+  },
+  {
     id: 'page/comments-form',
     reason: '"Your Comments" feedback form, pointed at a dead FrontPage handler.',
     test: (p) => /Your Comments\.htm$/i.test(p),
@@ -108,7 +114,7 @@ export const NODE_RULES = [
         .filter((a) => {
           const t = text($, a).toLowerCase().replace(/\s+/g, ' ');
           return (
-            /^(back to (the )?(book ?list|home ?page|home|list of books|books|index|top|contents|table of contents|islamic ?books|main page)|back to list|home page|to home)$/.test(
+            /^(back to (the )?(book ?list|home ?page|home|list of books|books|index|top|contents|table of contents|islamic ?books|main page|subject-? ?page|article ?list|list)|back to list|home page|to home|to subject-? ?page)$/.test(
               t
             ) ||
             /^(back|home|next|previous|up)$/.test(t)

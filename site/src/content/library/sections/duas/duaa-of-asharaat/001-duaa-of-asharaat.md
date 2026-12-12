@@ -37,8 +37,6 @@ Author: The Prophet (pbuh)
 
 Then Recite each of the following 10 times
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa of Asharaat
 
 <p lang="ar" dir="rtl">دُعاء العشرات</p>

@@ -13,8 +13,6 @@ audio:
     durationSec: 432.8
     bytes: 6928970
 ---
-[Back to Subject-Page](/library/duas/)
-
 Nauha:
 
 KARBALA YOUR TRAGEDY WE WILL NARRATE\

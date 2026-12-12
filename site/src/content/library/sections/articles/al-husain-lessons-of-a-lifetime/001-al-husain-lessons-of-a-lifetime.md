@@ -7,10 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Nazar-Yasin%20al-Jibouri-2.htm"
 ---
-Back to Subject-Page
-
-Al-Husain: Lessons of a Lifetime
-
 Writer's Views
 
 Written by: Nazar Haidar
@@ -98,9 +94,7 @@ so, if any of you wishes to leave, he may leave; there is no covenant between us
 
 On the eve of the 10th of Muharram, al-Husain, (peace be with him), gathered his companions once more to give them the option to either stay with him and get ready to die or leave him and go wherever they wanted, thus saving their lives from the danger of killing and death. al-Husain, (peace be with him), said to them:
 
-<p lang="ar" dir="rtl">اثني على الله تبارك وتعالى احسن الثناء واحمده على السراء والضراء، اللهم اني احمدك على ان اكرمتنا بالنبوة وعلمتنا القران، وفقهتنا في الدين، وجعلت لنا اسماعا وابصارا وافئدة، ولم تجعلنا من المشركين،\
-اما بعد فاني لا اعلم اصحابا اولى ولا خيرا من اصحابي، ولا اهل بيت ابر ولا اوصل من اهل بيتي، فجزاكم الله عني جميعا خيرا،\
-الا واني اظن يومنا من هؤلاء الاعداء غدا، الا واني قد رايت لكم، فانطلقوا جميعا في حل، ليس عليكم مني ذمام، هذا الليل قد غشيكم فاتخذوه جملا، ثم لياخذ كل رجل منكم بيد رجل من اهل بيتي، ثم تفرقوا في سوادكم ومدائنكم حتى يفرج الله، فان القوم انما يطلبونني، ولو قد اصابوني، لهوا عن طلب غيري</p>
+<p lang="ar" dir="rtl">اثني على الله تبارك وتعالى احسن الثناء واحمده على السراء والضراء، اللهم اني احمدك على ان اكرمتنا بالنبوة وعلمتنا القران، وفقهتنا في الدين، وجعلت لنا اسماعا وابصارا وافئدة، ولم تجعلنا من المشركين،<br>اما بعد فاني لا اعلم اصحابا اولى ولا خيرا من اصحابي، ولا اهل بيت ابر ولا اوصل من اهل بيتي، فجزاكم الله عني جميعا خيرا،<br>الا واني اظن يومنا من هؤلاء الاعداء غدا، الا واني قد رايت لكم، فانطلقوا جميعا في حل، ليس عليكم مني ذمام، هذا الليل قد غشيكم فاتخذوه جملا، ثم لياخذ كل رجل منكم بيد رجل من اهل بيتي، ثم تفرقوا في سوادكم ومدائنكم حتى يفرج الله، فان القوم انما يطلبونني، ولو قد اصابوني، لهوا عن طلب غيري</p>
 
 I laud Allah, the most Blessed, the most Exalted, with the best of lauding and praise him for the time of ease and for the time of suffering.
 

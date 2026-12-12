@@ -21,8 +21,6 @@ Listen to this Du'aa
 
 [YouTube for this Du'aa](http://www.youtube.com/watch?v=FXF5VSYUsKo)
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa for the Day of Saturday
 
 <p lang="ar" dir="rtl">دُعاء: في يوم السبت</p>

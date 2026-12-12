@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Salam%20Al-Attar-Muharram.htm"
 ---
-Back to Subject-Page
-
 Muharram, a commemoration of Islamic awakening and revival
 
 By: Salam Al-Attar

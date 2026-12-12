@@ -55,8 +55,6 @@ Author: Imam Ali
 
 19\. Continues to Implore God:
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa of the Disabled
 
 <p lang="ar" dir="rtl">دُعاء المشلول</p>

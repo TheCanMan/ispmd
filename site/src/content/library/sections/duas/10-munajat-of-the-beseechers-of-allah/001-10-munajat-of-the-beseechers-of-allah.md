@@ -23,8 +23,6 @@ Section Two:
 
 Section Three:
 
-[Back to Subject-Page](/library/duas/)
-
 <p lang="ar" dir="rtl">مناجاة المتوسّلين</p>
 
 In Communion of the Beseechers of Allah

@@ -18,10 +18,6 @@ audio:
     durationSec: 66.3
     bytes: 1061038
 ---
-[Back to Subject-Page](/library/duas/)
-
-Du’aa for Al-Mahdi
-
 <p lang="ar" dir="rtl">دُعاء للحجه</p>
 
 Arabic by way of Mafateeh Al-Jinaan

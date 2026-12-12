@@ -11,8 +11,6 @@ Read this Du'aa during each Qunoot of the Eid prayer, be it Eid al-Fitr or Eid a
 
 There are 5 Qunoots during the first Rak'a and four Qunoots during the second Rak'a of each of Eid Salats
 
-[Back to Subject-Page](/library/duas/)
-
 Qunoot Du’aa of Eid Prayers
 
 <p lang="ar" dir="rtl">دُعاء قنوت صلاة العيد</p>

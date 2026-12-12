@@ -21,8 +21,6 @@ Listen to this Du'aa
 
 [ YouTube for this Du'aa](http://www.youtube.com/watch?v=79_e9QT6D7I)
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa for the Day of Thursday
 
 <p lang="ar" dir="rtl">دُعاء: في يوم الخميس</p>

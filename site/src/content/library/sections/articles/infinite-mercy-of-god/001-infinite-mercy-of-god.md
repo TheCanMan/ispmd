@@ -7,8 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-7-God's%20Mercy.htm"
 ---
-Back to Subject-Page
-
 INFINITE MERCY OF GOD\
 By. Dr. Amir Parviz Parsa
 

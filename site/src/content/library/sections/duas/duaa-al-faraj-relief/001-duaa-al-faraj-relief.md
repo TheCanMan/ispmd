@@ -21,8 +21,6 @@ Listen to this Du'aa
 
 Author: Imam Al-Mahdi
 
-[Back to Subject-Page](/library/duas/)
-
 Du’aa of Troubled Times
 
 <p lang="ar" dir="rtl">دُعاء الفرج</p>

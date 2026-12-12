@@ -7,10 +7,6 @@ order: 1
 lang: "en"
 sourceUrl: "https://islamicbooks.info/H-23-Interesting%20Articles/Parsa-13-Al-Towheed.htm"
 ---
-Back to Subject-Page
-
-Al-Towheed <span lang="ar" dir="rtl">التوحيد</span>
-
 Oneness and Uniqueness of Allah (swt)\
 By: Dr. Amir parviz parsa
 
