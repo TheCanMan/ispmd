@@ -57,6 +57,7 @@ const ALT_BY_FILE = (() => {
 
 const missingAlt = [];
 const altRekeyed = [];
+const enlargedImages = [];
 
 const PLANS = {
   books: () => import('./plans/books.mjs'),
@@ -248,8 +249,8 @@ for (const p of plans) {
         footnotes: fnMap,
         caseMap,
         linkFor,
-        imageFor: (src, from, alt, caption) =>
-          imageFor(src, from, alt, imgDir, images, `${p.id}/${w.work.slug}`, caption),
+        imageFor: (src, from, alt, caption, enlarged) =>
+          imageFor(src, from, alt, imgDir, images, `${p.id}/${w.work.slug}`, caption, enlarged),
       });
 
       let body = result.markdown;
@@ -561,8 +562,34 @@ function audioFor($, sitePath) {
 }
 
 /** Copy a content image next to the sections that use it. */
-function imageFor(src, fromPath, alt, imgDir, collected, key, caption) {
+function imageFor(src, fromPath, alt, imgDir, collected, key, caption, enlarged) {
   if (!src) return null;
+  const thumb = publishable(fromPath, src);
+  if (!thumb) return null;
+
+  /**
+   * A thumbnail wrapped in a link to its own full-size original: the full one
+   * is published and the thumbnail is not, but the alt text written against
+   * the thumbnail's filename still has to find it, so the lookup keeps the
+   * thumbnail's name.
+   */
+  const full = enlarged ? publishable(fromPath, enlarged) : null;
+  const enlarges = Boolean(full && full.target.path !== thumb.target.path);
+  const chosen = enlarges ? full : thumb;
+  if (enlarges) enlargedImages.push(`${thumb.name} -> ${full.name}`);
+
+  const { target, row, name } = chosen;
+  fs.mkdirSync(imgDir, { recursive: true });
+  fs.copyFileSync(path.join(MIRROR, row.file), path.join(imgDir, name));
+  const described = altFor(`${key}/img/${name}`, alt, caption, `${key}/img/${thumb.name}`);
+  const got = { name, alt: described.alt, altFrom: described.from, srcPath: target.path, key: `${key}/img/${name}` };
+  collected.push(got);
+  if (!described.alt && !described.from.startsWith('image-alt.json')) missingAlt.push(got.key);
+  return got;
+}
+
+/** A crawled image, with the name it would be published under. */
+function publishable(fromPath, src) {
   const target = resolveHref(fromPath, src);
   if (!target) return null;
   const row = lookup(target.path);
@@ -570,14 +597,7 @@ function imageFor(src, fromPath, alt, imgDir, collected, key, caption) {
   if (!/^image\//.test(row.type ?? '')) return null;
   const base = target.path.split('/').pop();
   const ext = (base.match(/\.[a-z0-9]+$/i) ?? ['.gif'])[0].toLowerCase();
-  const name = `${slugify(base.replace(/\.[a-z0-9]+$/i, ''))}${ext}`;
-  fs.mkdirSync(imgDir, { recursive: true });
-  fs.copyFileSync(path.join(MIRROR, row.file), path.join(imgDir, name));
-  const described = altFor(`${key}/img/${name}`, alt, caption);
-  const got = { name, alt: described.alt, altFrom: described.from, srcPath: target.path, key: `${key}/img/${name}` };
-  collected.push(got);
-  if (!described.alt && !described.from.startsWith('image-alt.json')) missingAlt.push(got.key);
-  return got;
+  return { target, row, name: `${slugify(base.replace(/\.[a-z0-9]+$/i, ''))}${ext}` };
 }
 
 /**
@@ -599,7 +619,7 @@ function imageFor(src, fromPath, alt, imgDir, collected, key, caption) {
  *     markup for an image nobody has described yet; every one of those is
  *     listed by name at the end of a run so it can be described.
  */
-function altFor(key, sourceAlt, caption) {
+function altFor(key, sourceAlt, caption, alsoKey) {
   const ALT_JUNK = /^(\*+|image\d*|banner_image|photo|picture|img|untitled|[\w.+-]+@[\w.-]+|\d[\d.@\w-]*)$/i;
   const a = (sourceAlt ?? '').replace(/\s+/g, ' ').trim();
   if (a && !ALT_JUNK.test(a) && words(a).length >= 2 && !/\.(gif|jpe?g|png)$/i.test(a)) {
@@ -615,7 +635,15 @@ function altFor(key, sourceAlt, caption) {
     // decoration. That is the only way an image is allowed to have no alt.
     return { alt: written, from: written ? 'image-alt.json' : 'image-alt.json (decorative)' };
   }
-  const parts = key.split('/');
+  // The thumbnail's key, for an image published at its full size.
+  if (alsoKey && alsoKey !== key && Object.prototype.hasOwnProperty.call(ALT_TEXT, alsoKey)) {
+    const written = String(ALT_TEXT[alsoKey] ?? '').replace(/\s+/g, ' ').trim();
+    return {
+      alt: written,
+      from: written ? 'image-alt.json (thumbnail key)' : 'image-alt.json (decorative, thumbnail key)',
+    };
+  }
+  const parts = (alsoKey ?? key).split('/');
   const hit = ALT_BY_FILE.get(`${parts[0]}/${parts[parts.length - 1]}`);
   if (hit) {
     const written = String(hit.value ?? '').replace(/\s+/g, ' ').trim();
@@ -710,6 +738,12 @@ console.log(
     `, ${missingAlt.length} still need one`
 );
 for (const k of missingAlt) console.log(`  needs alt  ${k}`);
+if (enlargedImages.length) {
+  console.log(
+    `  ${enlargedImages.length} thumbnails replaced by the full-size image the source linked to`
+  );
+  for (const e of enlargedImages) console.log(`    ${e}`);
+}
 if (altRekeyed.length) {
   console.log(`  ${altRekeyed.length} descriptions found under an older slug and re-keyed`);
 }

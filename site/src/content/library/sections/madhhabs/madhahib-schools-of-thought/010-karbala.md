@@ -197,7 +197,7 @@ Karbala is the cruelest tragedy humanity has ever seen. Yet, the startling (thou
 
 On the other hand, Yazid never achieved what he and his father had planned to achieve, for within three years, Allah's wrath fell upon Yazid, causing him to die at the age of 33 years. And within a few decades the rule of Benu Umayya crumbled and came to an end. The tragedy of Karbala taught humanity a lesson: that standing for the truth and fighting unto death for it is more honorable and valuable than submitting to the wrongful, especially when the survival of Islam is at stake.
 
-![Map of the Arabian Peninsula marking Karbala's location relative to the surrounding region.](./img/map-karbala-small.jpg)
+![Map of the Arabian Peninsula marking Karbala's location relative to the surrounding region.](./img/map-karbala.jpg)
 
 ## Glossary for Chapter #9
 

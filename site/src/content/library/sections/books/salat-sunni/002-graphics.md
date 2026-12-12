@@ -47,7 +47,7 @@ AND OTHER NAFAL SALATS OF TWO RAK'AS
 
 Graphically Put
 
-![Standing, bowing, prostration and sitting positions across both Rak'as of Salat.](./img/salat-subh-1-small2.jpg)
+![Standing, bowing, prostration and sitting positions across both Rak'as of Salat.](./img/salat-subh-1.jpg)
 
 ## Salat of Three Rak'as
 
@@ -55,9 +55,9 @@ Maghrib SALAT,
 
 Graphically Put
 
-![First and second Rak'a positions, ending in Tashah-hud, for Maghrib Salat.](./img/salat-maghrib-1-small2.jpg)
+![First and second Rak'a positions, ending in Tashah-hud, for Maghrib Salat.](./img/salat-maghrib-1.jpg)
 
-![Third Rak'a positions ending in Tashah-hud and Tasleem for Maghrib Salat.](./img/salat-maghrib-2-small2.jpg)
+![Third Rak'a positions ending in Tashah-hud and Tasleem for Maghrib Salat.](./img/salat-maghrib-2.jpg)
 
 ## Salat of Four Rak'as
 
@@ -65,6 +65,6 @@ Dhuhr, Asr, or Ishaa SALATS,
 
 Graphically Put
 
-![First and second Rak'a positions, ending in Tashah-hud, for a four-Rak'a Salat.](./img/salat0dhuhr-1-small2.jpg)
+![First and second Rak'a positions, ending in Tashah-hud, for a four-Rak'a Salat.](./img/salat0dhuhr-1.jpg)
 
-![Third and fourth Rak'a positions ending in Tashah-hud and Tasleem for a four-Rak'a Salat.](./img/salat-dhuhr-2-small2.jpg)
+![Third and fourth Rak'a positions ending in Tashah-hud and Tasleem for a four-Rak'a Salat.](./img/salat-dhuhr-2.jpg)

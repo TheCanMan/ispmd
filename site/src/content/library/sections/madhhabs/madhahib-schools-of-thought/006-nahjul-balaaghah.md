@@ -144,7 +144,7 @@ Ummah up to the present time. Many commentaries and books were written on its be
 
 From Sermon 152, Page 211.
 
-![Scanned Arabic page of Nahjul Balaaghah's Sermon 152, on Allah's greatness.](./img/page-91-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah's Sermon 152, on Allah's greatness.](./img/page-91.jpg)
 
 Praise be to Allah who made the creation a sign of His Eternal Presence; the evolution of His creation a manifestation of His Eternity; the similarity of His creation a proof that nothing is similar to Him.
 
@@ -162,7 +162,7 @@ Praise be to Allah who made the creation a sign of His Eternal Presence; the evo
 
 From Sermon 198, Page 315.
 
-![Scanned Arabic page of Nahjul Balaaghah's Sermon 198, on the Quran.](./img/page-91-2-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah's Sermon 198, on the Quran.](./img/page-91-2.jpg)
 
 Allah has made the Quran a stream that quenches the thirst of the learned, a bloom for the hearts of the Muslim jurists, a guide for the righteous, a remedy that eradicates all ailments, a light that dissipates all darkness, a rope that holds the faithful together, and a citadel that is invincible.
 
@@ -194,7 +194,7 @@ In Sermon 94, Page 139 Ali refers to Allah, the Prophets, then to Muhammad (pbuh
 
 Imam Ali says:
 
-![Scanned Arabic page of Nahjul Balaaghah's passage on the Prophet Muhammad.](./img/page-92-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah's passage on the Prophet Muhammad.](./img/page-92.jpg)
 
 Allah brought forth Muhammad from a glorious origin, and an honorable seed. It was the honorable lineage from which Allah had brought forth other Prophets; and from which He selected His trustees \[family\].
 
@@ -222,7 +222,7 @@ Once there was only one Muslim house: the one that housed the Prophet (pbuh), Kh
 
 *Ali was admonishing his audience about Ahlul Bayt*: Khutba 97, Page 143
 
-![Scanned Arabic page of Nahjul Balaaghah's passage on Ahlul Bayt and the Prophet's companions.](./img/page-94-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah's passage on Ahlul Bayt and the Prophet's companions.](./img/page-94.jpg)
 
 Be keen observant of the behavior of your Prophet's household (Ahlul Bayt)! Emulate their example and do not deviate from it. Never will they lead you astray, nor will they take you back to misguidance. If they stay, stay with them. If they move follow their steps, do not go ahead of them (in thought) for that would lead you astray, nor lag behind them, for that would bring about your ruin.
 
@@ -256,7 +256,7 @@ O' people! The person liked best by Allah is the one who seeks Allah's help to o
 
 When a man asked Imam Ali for advice, Ali replied admonishingly, “
 
-![Scanned Arabic page of Nahjul Balaaghah's passage on good character.](./img/page-96-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah's passage on good character.](./img/page-96.jpg)
 
 - Do not yearn for a better world (to come by) without laboring for it; and do not postpone atonement (for you do not know how long you are going to live.”
 

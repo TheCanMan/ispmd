@@ -45,7 +45,7 @@ QUNOOT IN SECOND RAK'A
 
 Before the Rukoo of the second Rak'a it is preferable to do Qunoot. While in Qunoot you say a Du'aa, preferably from the Quran. You fold your hands in supplication while you say the Du'aa:
 
-![Man and woman standing side by side with hands open and raised toward the chest.](./img/scan20009-small2.gif)
+![Man and woman standing side by side with hands open and raised toward the chest.](./img/scan20009.jpg)
 
 Position of Qunoot
 
@@ -57,7 +57,7 @@ AND OTHER NAFAL SALATS OF TWO RAK'AS
 
 Graphically Put
 
-![Standing, bowing and prostration positions through the second Rak'a and final sitting of a two-Rak'a Salat.](./img/shia-subh-2-small2.jpg)
+![Standing, bowing and prostration positions through the second Rak'a and final sitting of a two-Rak'a Salat.](./img/shia-subh-2.jpg)
 
 ## Salat of Three Rak'as
 
@@ -65,9 +65,9 @@ MAGHRIB SALAT
 
 Graphically Put
 
-![First and second Rak'a positions, ending in Tashah-hud, for Maghrib Salat.](./img/shia-maghrib-1-small2.jpg)
+![First and second Rak'a positions, ending in Tashah-hud, for Maghrib Salat.](./img/shia-maghrib-1.jpg)
 
-![Third Rak'a positions ending in Tashah-hud and Tasleem for Maghrib Salat.](./img/shia-maghrib-2-small2.jpg)
+![Third Rak'a positions ending in Tashah-hud and Tasleem for Maghrib Salat.](./img/shia-maghrib-2.jpg)
 
 ## Salat of Four Rak'as
 
@@ -75,6 +75,6 @@ Dhuhr, Asr, or Ishaa SALATS
 
 Graphically Put
 
-![First and second Rak'a positions, ending in Tashah-hud, for a four-Rak'a Salat.](./img/shia-ishaa-1-small2.jpg)
+![First and second Rak'a positions, ending in Tashah-hud, for a four-Rak'a Salat.](./img/shia-ishaa-1.jpg)
 
-![Third and fourth Rak'a positions ending in Tashah-hud and Tasleem for a four-Rak'a Salat.](./img/shia-ishaa-2-small2.jpg)
+![Third and fourth Rak'a positions ending in Tashah-hud and Tasleem for a four-Rak'a Salat.](./img/shia-ishaa-2.jpg)

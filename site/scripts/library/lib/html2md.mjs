@@ -259,12 +259,34 @@ function captionBeside($, el) {
   return words(t).length && words(t).length <= 25 ? t : '';
 }
 
+/**
+ * The full-size image behind a thumbnail.
+ *
+ * The salat chapters show a 100x127 position chart and wrap it in a link to
+ * the 595x752 original - the source's own click-to-enlarge. Published as the
+ * thumbnail it is unreadable, and the link had nowhere to go, so the full
+ * image is published instead and Astro sizes it down responsively.
+ *
+ * Only when the image is the whole of the link: an image sitting next to text
+ * inside a link is an icon for that text, not a thumbnail of the target.
+ */
+function enlargedBy($, el) {
+  const a = $(el).closest('a[href]');
+  if (!a.length) return null;
+  if (a.find('img').length !== 1) return null;
+  const beside = visibleText($, a[0]).replace(/\s+/g, ' ').trim();
+  if (words(beside).length) return null;
+  const href = a.attr('href') ?? '';
+  return /\.(jpe?g|png|gif|webp|bmp)$/i.test(href) ? href : null;
+}
+
 function image($, el, ctx) {
   const got = ctx.imageFor(
     el.attribs?.src,
     ctx.sitePath,
     el.attribs?.alt,
-    captionBeside($, el)
+    captionBeside($, el),
+    enlargedBy($, el)
   );
   if (!got) return '';
   ctx.images.push(got);
