@@ -25,11 +25,11 @@ export const source = {
 } as const;
 
 /**
- * Whether search engines may index the library. The rights question is still
- * open, so every library page carries `noindex` until this is flipped. One
- * flag, read by the library page shell; nothing else decides.
+ * Whether search engines may index the library. One flag, read by the library
+ * page shell; nothing else decides. The school confirmed permission to
+ * republish on 2026-12-12; before that every library page carried `noindex`.
  */
-export const LIBRARY_INDEXABLE = false;
+export const LIBRARY_INDEXABLE = true;
 
 /* ------------------------------------------------------------------------
  * Routes. Every library URL is built here so a slug cannot be joined wrong
