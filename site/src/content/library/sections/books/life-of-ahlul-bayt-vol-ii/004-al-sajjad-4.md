@@ -94,8 +94,12 @@ The foundation for establishment of the Islamic Institute or University was bein
 
 ## Educational Work of Zainul Abideen
 
-**Missing: Microsoft Office Web Components**\
-This page requires the Microsoft Office Web Components. Click here to install Microsoft Office Web Components..This page also requires Microsoft Internet Explorer 4.01 (SP-1) or higher.[ Click here to install the latest Internet Explorer](http://www.microsoft.com/windows/ie/default.htm).
+<table>
+<tbody>
+<tr><td></td><td>Missing: Microsoft Office Web Components</td></tr>
+<tr><td></td><td><p>This page requires the Microsoft Office Web Components.</p><p>Click here to install Microsoft Office Web Components..</p><p>This page also requires Microsoft Internet Explorer 4.01 (SP-1) or higher.</p><p><a href="http://www.microsoft.com/windows/ie/default.htm"> Click here to install the latest Internet Explorer</a>.</p></td></tr>
+</tbody>
+</table>
 
 See the comparative work of both Imams Zainul Abideen and Al-Baaqir. This progressive work was despite the difficulties posed by the rulers of their times to them and their followers. The total number was taken from the book: Al-Saadiq and the four Madh'habs, by Asad Haidar.
 

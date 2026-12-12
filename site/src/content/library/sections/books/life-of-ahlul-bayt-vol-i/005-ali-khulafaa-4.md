@@ -285,7 +285,9 @@ The twelve years after the Prophet (pbuh) died were filled with works for Islam 
 
 ► Numerous group discussions were held, and they were popularly sought after by hordes of people, local or from outside. Al-Hasan and Al-Husain were active participants, and so were their younger brothers. Not only people but even the renowned Khalifa Omar (r) praised Ali admiringly. On a number of occasions he said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">لا بقيتُ لمُعضِلةٍ ليس لها أبو الحسن</p><p>MAY I NOT LIVE FOR THE DAY IN WHICH</p></div>
+<p lang="ar" dir="rtl">لا بقيتُ لمُعضِلةٍ ليس لها أبو الحسن</p>
+
+MAY I NOT LIVE FOR THE DAY IN WHICH
 
 A RELIGIOUS PROBLEM EXISTS
 

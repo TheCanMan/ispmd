@@ -37,7 +37,9 @@ The Holy Quran clears woman of the responsibility for the fall of Adam completel
 
 Modern man recognizes there can be no freedom in the real sense without economic rights. Fourteen hundred years ago, Islam gave woman the right to inherit the property and wealth of her father and husband and to acquire, own, and dispose of wealth, as she liked. The Holy Quran says in Surah 4 (al-Nisaa), Ayah 32:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">لِّلرِّجَالِ نَصِيبٌ مِّمَّا اكْتَسَبُواْ وَلِلنِّسَاء نَصِيبٌ مِّمَّا اكْتَسَبْنَ</p><p>“…for men shall have what they earn,</p></div>
+<p lang="ar" dir="rtl">لِّلرِّجَالِ نَصِيبٌ مِّمَّا اكْتَسَبُواْ وَلِلنِّسَاء نَصِيبٌ مِّمَّا اكْتَسَبْنَ</p>
+
+“…for men shall have what they earn,
 
 and women shall have of what they earn…”
 

@@ -87,19 +87,19 @@ Frequent Words Used in Iman
 
 <table>
 <tbody>
-<tr><td><p><p lang="ar" dir="rtl">الله أكبر</p></p><p>Allah is the Greatest</p><p>(Allaahu Akbar)</p></td><td><p>Allah</p><p>(Allaahu)</p></td><td><p lang="ar" dir="rtl">الله</p></td><td></td><td><p>The Greatest</p><p>(Akbar)</p></td><td><p lang="ar" dir="rtl">أكبر</p></td></tr>
-<tr><td rowspan="3"><p><p lang="ar" dir="rtl">أشهد أن لا إله إلا الله</p></p><p>I declare that there is no Deity</p><p>except Allah</p><p>(Ash'hadu Ann Laa Ilaaha Illa Allah)</p></td><td><p>I declare</p><p>Ash'hadu</p></td><td><p lang="ar" dir="rtl">أشهد</p></td><td></td><td><p>That</p><p>(Ann)</p></td><td><p lang="ar" dir="rtl">أن</p></td></tr>
+<tr><td><p lang="ar" dir="rtl">الله أكبر</p><p>Allah is the Greatest</p><p>(Allaahu Akbar)</p></td><td><p>Allah</p><p>(Allaahu)</p></td><td><p lang="ar" dir="rtl">الله</p></td><td></td><td><p>The Greatest</p><p>(Akbar)</p></td><td><p lang="ar" dir="rtl">أكبر</p></td></tr>
+<tr><td rowspan="3"><p lang="ar" dir="rtl">أشهد أن لا إله إلا الله</p><p>I declare that there is no Deity</p><p>except Allah</p><p>(Ash'hadu Ann Laa Ilaaha Illa Allah)</p></td><td><p>I declare</p><p>Ash'hadu</p></td><td><p lang="ar" dir="rtl">أشهد</p></td><td></td><td><p>That</p><p>(Ann)</p></td><td><p lang="ar" dir="rtl">أن</p></td></tr>
 <tr><td><p>There is no</p><p>(Laa)</p></td><td><p lang="ar" dir="rtl">لا</p></td><td></td><td><p>Deity</p><p>(Ilaaha)</p></td><td><p lang="ar" dir="rtl">إله</p></td></tr>
 <tr><td><p>Except</p><p>(Illa)</p></td><td><p lang="ar" dir="rtl">إلا</p></td><td></td><td><p>Allah</p><p>(Allah)</p></td><td><p lang="ar" dir="rtl">الله</p></td></tr>
-<tr><td rowspan="3"><p><p lang="ar" dir="rtl">أشهد أن محمداً رسولُ الله</p></p><p>I declare that Muhammad is the Messenger of Allah</p><p>(Ash'hadu Anna Muhammadan Rasoolul Allah)</p></td><td><p>I declare</p><p>(Ash'hadu)</p></td><td><p lang="ar" dir="rtl">أشهد</p></td><td></td><td><p>That</p><p>(Anna)</p></td><td><p lang="ar" dir="rtl">أن</p></td></tr>
+<tr><td rowspan="3"><p lang="ar" dir="rtl">أشهد أن محمداً رسولُ الله</p><p>I declare that Muhammad is the Messenger of Allah</p><p>(Ash'hadu Anna Muhammadan Rasoolul Allah)</p></td><td><p>I declare</p><p>(Ash'hadu)</p></td><td><p lang="ar" dir="rtl">أشهد</p></td><td></td><td><p>That</p><p>(Anna)</p></td><td><p lang="ar" dir="rtl">أن</p></td></tr>
 <tr><td><p>Muhammad</p><p>(Muhammadan)</p></td><td><p lang="ar" dir="rtl">محمداً</p></td><td></td><td><p>Messenger</p><p>(Rasool)</p></td><td><p lang="ar" dir="rtl">رسول</p></td></tr>
 <tr><td><p>Of Allah</p><p>(ul-Allah)</p></td><td><p lang="ar" dir="rtl">الله</p></td><td></td><td></td><td></td></tr>
-<tr><td rowspan="2"><p><p lang="ar" dir="rtl">حيَّ على الصَّلاة</p></p><p>Hasten for the Salat</p><p>Hayya Ala Salaah)</p></td><td><p>Hasten</p><p>(Hayya)</p></td><td><p lang="ar" dir="rtl">حيَّ</p></td><td></td><td><p>To Perform</p><p>(Ala)</p></td><td><p lang="ar" dir="rtl">على</p></td></tr>
+<tr><td rowspan="2"><p lang="ar" dir="rtl">حيَّ على الصَّلاة</p><p>Hasten for the Salat</p><p>Hayya Ala Salaah)</p></td><td><p>Hasten</p><p>(Hayya)</p></td><td><p lang="ar" dir="rtl">حيَّ</p></td><td></td><td><p>To Perform</p><p>(Ala)</p></td><td><p lang="ar" dir="rtl">على</p></td></tr>
 <tr><td><p>Prayer</p><p>(Salat).</p></td><td><p lang="ar" dir="rtl">الصَّلاة</p></td><td></td><td></td><td></td></tr>
-<tr><td rowspan="2"><p><p lang="ar" dir="rtl">حيَّ على الفلاح</p></p><p>Hasten Toward Spiritual Bliss</p><p>(Hayya Ala Falaah)</p></td><td><p>Hasten</p><p>(Hayya)</p></td><td><p lang="ar" dir="rtl">حيَّ</p></td><td></td><td><p>Toward</p><p>(Ala)</p></td><td><p lang="ar" dir="rtl">على</p></td></tr>
+<tr><td rowspan="2"><p lang="ar" dir="rtl">حيَّ على الفلاح</p><p>Hasten Toward Spiritual Bliss</p><p>(Hayya Ala Falaah)</p></td><td><p>Hasten</p><p>(Hayya)</p></td><td><p lang="ar" dir="rtl">حيَّ</p></td><td></td><td><p>Toward</p><p>(Ala)</p></td><td><p lang="ar" dir="rtl">على</p></td></tr>
 <tr><td><p>Spiritual Bliss</p><p>(Falaah)</p></td><td><p lang="ar" dir="rtl">الفلاح</p></td><td></td><td></td><td></td></tr>
-<tr><td><p><p lang="ar" dir="rtl">الله أكبر</p></p><p>Allah is the Greatest</p><p>(Allaahu Akbar)</p></td><td><p>Allah</p><p>(Allah)</p></td><td><p lang="ar" dir="rtl">الله</p></td><td></td><td><p>The Greatest</p><p>(Akbar).</p></td><td><p lang="ar" dir="rtl">أكبر</p></td></tr>
-<tr><td rowspan="2"><p><p lang="ar" dir="rtl">لا إله إلا الله</p></p><p>There is no Deity except Allah</p><p>(Laa Ilaaha Illa Allah)</p></td><td><p>There is no</p><p>(Laa)</p></td><td><p lang="ar" dir="rtl">لا</p></td><td></td><td><p>Deity</p><p>(Ilaaha)</p></td><td><p lang="ar" dir="rtl">إله</p></td></tr>
+<tr><td><p lang="ar" dir="rtl">الله أكبر</p><p>Allah is the Greatest</p><p>(Allaahu Akbar)</p></td><td><p>Allah</p><p>(Allah)</p></td><td><p lang="ar" dir="rtl">الله</p></td><td></td><td><p>The Greatest</p><p>(Akbar).</p></td><td><p lang="ar" dir="rtl">أكبر</p></td></tr>
+<tr><td rowspan="2"><p lang="ar" dir="rtl">لا إله إلا الله</p><p>There is no Deity except Allah</p><p>(Laa Ilaaha Illa Allah)</p></td><td><p>There is no</p><p>(Laa)</p></td><td><p lang="ar" dir="rtl">لا</p></td><td></td><td><p>Deity</p><p>(Ilaaha)</p></td><td><p lang="ar" dir="rtl">إله</p></td></tr>
 <tr><td><p>Except</p><p>(Illa)</p></td><td><p lang="ar" dir="rtl">إلا</p></td><td></td><td><p>Allah</p><p>(Allah)</p></td><td><p lang="ar" dir="rtl">الله</p></td></tr>
 </tbody>
 </table>
@@ -138,7 +138,7 @@ Added Words of Athan
 
 <table>
 <tbody>
-<tr><td rowspan="2"><p><p lang="ar" dir="rtl">الصلاة خيرٌ من النوم</p></p><p>Salat is better than sleep</p><p>Al-Salatu Khayrun Mina Nawm)</p></td><td><p>Salat</p><p>(Al-Salatu)</p></td><td><p lang="ar" dir="rtl">الصلاة</p></td><td></td><td><p>Better</p><p>(Khayrun)</p></td><td><p lang="ar" dir="rtl">خيرٌ</p></td></tr>
+<tr><td rowspan="2"><p lang="ar" dir="rtl">الصلاة خيرٌ من النوم</p><p>Salat is better than sleep</p><p>Al-Salatu Khayrun Mina Nawm)</p></td><td><p>Salat</p><p>(Al-Salatu)</p></td><td><p lang="ar" dir="rtl">الصلاة</p></td><td></td><td><p>Better</p><p>(Khayrun)</p></td><td><p lang="ar" dir="rtl">خيرٌ</p></td></tr>
 <tr><td><p>Than</p><p>(Mina)</p></td><td><p lang="ar" dir="rtl">منَ</p></td><td></td><td><p>Sleep</p><p>(Nawm)</p></td><td><p lang="ar" dir="rtl">النوم</p></td></tr>
 </tbody>
 </table>
@@ -151,9 +151,9 @@ Words of Athan
 
 <table>
 <tbody>
-<tr><td rowspan="2"><p><p lang="ar" dir="rtl">حيَّ على خيرِ العمل</p></p><p>Hasten toward the best deed</p><p>(Hayya Ala Khayril Amal)</p></td><td><p>Hasten</p><p>(Hayya)</p></td><td><p lang="ar" dir="rtl">حيَّ</p></td><td></td><td><p>Toward</p><p>(Ala)</p></td><td><p lang="ar" dir="rtl">على</p></td></tr>
+<tr><td rowspan="2"><p lang="ar" dir="rtl">حيَّ على خيرِ العمل</p><p>Hasten toward the best deed</p><p>(Hayya Ala Khayril Amal)</p></td><td><p>Hasten</p><p>(Hayya)</p></td><td><p lang="ar" dir="rtl">حيَّ</p></td><td></td><td><p>Toward</p><p>(Ala)</p></td><td><p lang="ar" dir="rtl">على</p></td></tr>
 <tr><td><p>The best</p><p>Khayril</p></td><td><p lang="ar" dir="rtl">خير</p></td><td></td><td><p>Deed</p><p>Amal</p></td><td><p lang="ar" dir="rtl">العمل</p></td></tr>
-<tr><td rowspan="3"><p><p lang="ar" dir="rtl">أشـهد أن عليـاً ولي الله</p></p><p>I declare that Ali is the devotee of Allah</p></td><td><p>I declare</p><p>(Ash'hadu)</p></td><td><p lang="ar" dir="rtl">أشـهد</p></td><td></td><td><p>That</p><p>(Anna)</p></td><td><p lang="ar" dir="rtl">أن</p></td></tr>
+<tr><td rowspan="3"><p lang="ar" dir="rtl">أشـهد أن عليـاً ولي الله</p><p>I declare that Ali is the devotee of Allah</p></td><td><p>I declare</p><p>(Ash'hadu)</p></td><td><p lang="ar" dir="rtl">أشـهد</p></td><td></td><td><p>That</p><p>(Anna)</p></td><td><p lang="ar" dir="rtl">أن</p></td></tr>
 <tr><td><p>Ali</p><p>(Aliyyan)</p></td><td><p lang="ar" dir="rtl">عليـاً</p></td><td></td><td><p>Devotee of</p><p>(Waliy)</p></td><td><p lang="ar" dir="rtl">ولي</p></td></tr>
 <tr><td><p>Allah</p><p>(Allah)</p></td><td><p lang="ar" dir="rtl">الله</p></td><td></td><td></td><td></td></tr>
 </tbody>
@@ -169,7 +169,7 @@ iqaama specific Added Words
 
 <table>
 <tbody>
-<tr><td rowspan="2"><p><p lang="ar" dir="rtl">قد قامت الصلاة</p></p><p>Salat has started</p><p>(Qad Qaamat Al-Salat)</p></td><td><p>It has</p><p>(Qad)</p></td><td><p lang="ar" dir="rtl">قد</p></td><td></td><td><p>Started</p><p>(Qaamat)</p></td><td><p lang="ar" dir="rtl">قامت</p></td></tr>
+<tr><td rowspan="2"><p lang="ar" dir="rtl">قد قامت الصلاة</p><p>Salat has started</p><p>(Qad Qaamat Al-Salat)</p></td><td><p>It has</p><p>(Qad)</p></td><td><p lang="ar" dir="rtl">قد</p></td><td></td><td><p>Started</p><p>(Qaamat)</p></td><td><p lang="ar" dir="rtl">قامت</p></td></tr>
 <tr><td><p>Salat</p><p>(Al-Salat)</p></td><td><p lang="ar" dir="rtl">الصلاة</p></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
@@ -206,16 +206,16 @@ DURING RUKOO (KNEELING) YOU SAY:
 
 <table>
 <tbody>
-<tr><td rowspan="2"><p><p lang="ar" dir="rtl">سبحان ربي العظيم وبحمده</p></p><p>Glory be to my Lord Most Great and His is the Praise</p><p>(Subhaana Rabbiya Al-Adheemi wa Bi-Hamdih)</p></td><td><p>Glory be</p><p>(Subhaana)</p></td><td><p lang="ar" dir="rtl">سبحان</p></td><td></td><td><p>My Lord</p><p>(Rabbiya)</p></td><td><p lang="ar" dir="rtl">ربي</p></td></tr>
+<tr><td rowspan="2"><p lang="ar" dir="rtl">سبحان ربي العظيم وبحمده</p><p>Glory be to my Lord Most Great and His is the Praise</p><p>(Subhaana Rabbiya Al-Adheemi wa Bi-Hamdih)</p></td><td><p>Glory be</p><p>(Subhaana)</p></td><td><p lang="ar" dir="rtl">سبحان</p></td><td></td><td><p>My Lord</p><p>(Rabbiya)</p></td><td><p lang="ar" dir="rtl">ربي</p></td></tr>
 <tr><td><p>Most Great</p><p>Al-Adheemi)</p></td><td><p lang="ar" dir="rtl">العظيم</p></td><td></td><td><p>and His is the Praise</p><p>(Wa Bi-Hamdih)</p></td><td><p lang="ar" dir="rtl">وبحمده</p></td></tr>
 <tr><td colspan="6">DURING SUJOOD (PROSTRATING) YOU SAY:</td></tr>
-<tr><td rowspan="2"><p><p lang="ar" dir="rtl">سبحان ربِّيَ الأعلى وبِحمده</p></p><p>Glory be to my Lord the Most High and His is the Praise</p><p>(Subhaana Rabbiya Al-A'la wa Bi-Hamdih)</p></td><td><p>Glory be</p><p>(Subhaana)</p></td><td><p lang="ar" dir="rtl">سبحان</p></td><td></td><td><p>My Lord</p><p>(Rabbiya)</p></td><td><p lang="ar" dir="rtl">ربي</p></td></tr>
+<tr><td rowspan="2"><p lang="ar" dir="rtl">سبحان ربِّيَ الأعلى وبِحمده</p><p>Glory be to my Lord the Most High and His is the Praise</p><p>(Subhaana Rabbiya Al-A'la wa Bi-Hamdih)</p></td><td><p>Glory be</p><p>(Subhaana)</p></td><td><p lang="ar" dir="rtl">سبحان</p></td><td></td><td><p>My Lord</p><p>(Rabbiya)</p></td><td><p lang="ar" dir="rtl">ربي</p></td></tr>
 <tr><td><p>Most High</p><p>(Al-A'la)</p></td><td><p lang="ar" dir="rtl">ألأعلى</p></td><td></td><td><p>and His is the Praise</p><p>(Wa Bi-Hamdih)</p></td><td><p lang="ar" dir="rtl">وبحمده</p></td></tr>
 <tr><td colspan="6">TAHMEED: AFTER GETTING UP FROM RUKOO SAY THE FOLLOWING PHRASE</td></tr>
-<tr><td rowspan="2"><p><p lang="ar" dir="rtl">سمع اللهُ لِمَن حمِدَه</p></p><p>Allah has already heard the one who Praised Him</p><p>(Sami'a Allaahu Li'man Hamidah)</p></td><td><p>Allah (Allah) Has Already Heard</p><p>(Sami'a Allaahu)</p></td><td><p lang="ar" dir="rtl">سمع الله</p></td><td></td><td><p>The one who</p><p>(Li'man)</p></td><td><p lang="ar" dir="rtl">لمن</p></td></tr>
+<tr><td rowspan="2"><p lang="ar" dir="rtl">سمع اللهُ لِمَن حمِدَه</p><p>Allah has already heard the one who Praised Him</p><p>(Sami'a Allaahu Li'man Hamidah)</p></td><td><p>Allah (Allah) Has Already Heard</p><p>(Sami'a Allaahu)</p></td><td><p lang="ar" dir="rtl">سمع الله</p></td><td></td><td><p>The one who</p><p>(Li'man)</p></td><td><p lang="ar" dir="rtl">لمن</p></td></tr>
 <tr><td><p>Has Praised Him</p><p>(Hamidah)</p></td><td><p lang="ar" dir="rtl">حمده</p></td><td></td><td></td><td></td></tr>
 <tr><td colspan="6">WHEN PRAYING IN CONGREGATION: FOLLOWING THE RUKOO AND WHILE STANDING YOU MAY SAY THE FOLLOWING PHRASE:</td></tr>
-<tr><td rowspan="2"><p><p lang="ar" dir="rtl">ربنا لك الحمد</p></p><p>Our Lord, You are the Most Praiseworthy</p><p>(Rabbana Laka Al-Hamd)</p></td><td><p>Our Lord</p><p>(Rabbana)</p></td><td><p lang="ar" dir="rtl">ربنا</p></td><td></td><td><p>Yours is</p><p>(Laka)</p></td><td><p lang="ar" dir="rtl">لك</p></td></tr>
+<tr><td rowspan="2"><p lang="ar" dir="rtl">ربنا لك الحمد</p><p>Our Lord, You are the Most Praiseworthy</p><p>(Rabbana Laka Al-Hamd)</p></td><td><p>Our Lord</p><p>(Rabbana)</p></td><td><p lang="ar" dir="rtl">ربنا</p></td><td></td><td><p>Yours is</p><p>(Laka)</p></td><td><p lang="ar" dir="rtl">لك</p></td></tr>
 <tr><td><p>The Praise</p><p>(Al-Hamd)</p></td><td><p lang="ar" dir="rtl">الحمد</p></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>

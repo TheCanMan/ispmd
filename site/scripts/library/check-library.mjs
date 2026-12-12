@@ -60,8 +60,11 @@ for (const s of sections) {
 for (const c of collections) {
   const rel = path.relative(ROOT, c.f);
   if (path.basename(c.f, '.json') !== c.id) fail(`${rel}: filename does not match id "${c.id}"`);
-  if (!/^[\x20-\x7e]+$/.test(c.title)) {
-    fail(`${rel}: collection title must be English ASCII navigation text, got "${c.title}"`);
+  // A collection title is navigation, not source text, so it has to be
+  // readable to someone who does not read Arabic. Latin letters and ordinary
+  // punctuation, curly quotes included; no other script.
+  if (/[^\p{Script=Latin}\p{Nd}\s\p{P}\p{S}]/u.test(c.title)) {
+    fail(`${rel}: collection title must be English navigation text, got "${c.title}"`);
   }
 }
 

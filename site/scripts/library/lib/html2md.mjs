@@ -42,13 +42,27 @@ function escapeText(s) {
   return s.replace(/&/g, '&amp;').replace(ESCAPE, '\\$1');
 }
 
-/** Markdown would read these as structure at the start of a block. */
+/**
+ * Markdown would read these as structure at the start of a line.
+ *
+ * Every line, not just the first: a paragraph that carries a hard break can
+ * have "1. Verse 260 of Surah 2" on its second line, and an ordered list is
+ * allowed to interrupt a paragraph, so the number has to be escaped there too
+ * or it is both rendered as a list and read as a marker rather than as the
+ * author's own numbering.
+ */
 function escapeBlockStart(s) {
   return s
-    .replace(/^(\s*)([-+])(\s)/, '$1\\$2$3')
-    .replace(/^(\s*)(\d+)([.)])(\s)/, '$1$2\\$3$4')
-    .replace(/^(\s*)#/, '$1\\#')
-    .replace(/^(\s*)=/, '$1\\=');
+    .split('\\\n')
+    .map((line) =>
+      line
+        .replace(/^(\s*)([-+*])(\s)/, '$1\\$2$3')
+        .replace(/^(\s*)(\d+)([.)])(\s)/, '$1$2\\$3$4')
+        .replace(/^(\s*)#/, '$1\\#')
+        .replace(/^(\s*)>/, '$1\\>')
+        .replace(/^(\s*)=/, '$1\\=')
+    )
+    .join('\\\n');
 }
 
 class Ctx {
@@ -178,10 +192,14 @@ function anchor($, el, ctx) {
     return inner;
   }
   if (/^mailto:/i.test(href)) return inner;
+  // An anchor with nothing in it is invisible on the page. Using its href as
+  // the link text would put words on the page the source never showed - one
+  // H-23 article ends a sentence with an empty link to a Guardian URL, and the
+  // URL was being pasted onto the end of the sentence.
+  if (!inner.trim()) return inner;
   const target = ctx.linkFor(href, ctx.sitePath);
   if (!target) return inner;
-  const text = inner.trim() ? inner : escapeText(target);
-  return `[${text}](${target})`;
+  return `[${inner}](${target})`;
 }
 
 function image($, el, ctx) {
@@ -588,13 +606,27 @@ function bilingualPairs($, dataRows, ctx, opts) {
       .trim();
     const e = blocks($, cells[en], ctx, { ...opts, headings: false, cell: true }).join(' ').trim();
     const parts = [];
-    if (a) parts.push(`<p lang="ar" dir="rtl">${toHtml(a)}</p>`);
-    if (e) parts.push(`<p>${toHtml(e)}</p>`);
+    if (a) parts.push(`<p lang="ar" dir="rtl">${alreadyHtml(a) ? a : toHtml(a)}</p>`);
+    if (e) parts.push(alreadyHtml(e) ? e : `<p>${toHtml(e)}</p>`);
     return `<div class="lib-pair">${parts.join('')}</div>`;
   });
 }
 
 const LIST_LINE = /^[ \t]*(?:[-*+]|\d+\.)[ \t]+\S/;
+
+/**
+ * A block the converter already emitted as HTML - an Arabic paragraph, a
+ * nested table, a bilingual pair. Running toHtml over one of those a second
+ * time escapes its tags: `<em>` comes back as `&lt;em>`, which is how four
+ * stray "em"s turned up in the text of Du'aa Abu Hamza Thamali.
+ */
+function alreadyHtml(b) {
+  return /^<(p|table|div|ul|ol|tbody|tr)\b/.test(b.trim());
+}
+
+function asHtml(b) {
+  return alreadyHtml(b) ? b : toHtml(b);
+}
 
 function isListBlock(b) {
   return LIST_LINE.test(b.split('\n')[0] ?? '');
@@ -631,9 +663,9 @@ function renderTable($, dataRows, ctx, opts, width) {
    */
   const htmlCell = (c) => {
     const bs = cellBlocks(c);
-    if (bs.length === 1 && !isListBlock(bs[0])) return toHtml(bs[0]);
+    if (bs.length === 1) return isListBlock(bs[0]) ? listToHtml(bs[0]) : asHtml(bs[0]);
     return bs
-      .map((b) => (isListBlock(b) ? listToHtml(b) : `<p>${toHtml(b)}</p>`))
+      .map((b) => (isListBlock(b) ? listToHtml(b) : alreadyHtml(b) ? b : `<p>${toHtml(b)}</p>`))
       .join('');
   };
   /**

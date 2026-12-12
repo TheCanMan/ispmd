@@ -15,7 +15,9 @@ We quote the Holy Quran Surah 24 (al-Noor), Ayah 37:
 
 <p lang="ar" dir="rtl">رِجَالٌ لا تُلْهِيهِمْ تِجَارَةٌ وَلا بَيْعٌ عَن ذِكْرِ اللَّهِ وَإِقَامِ الصَّلآةِ وَإِيتَاء الزَّكَاةِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">يَخَافُونَ يَوْمًا تَتَقَلَّبُ فِيهِ الْقُلُوبُ وَالأََبْصَارُ</p><p>“Men whom neither trade nor sale diverts them from the remembrance of Allah,</p></div>
+<p lang="ar" dir="rtl">يَخَافُونَ يَوْمًا تَتَقَلَّبُ فِيهِ الْقُلُوبُ وَالأََبْصَارُ</p>
+
+“Men whom neither trade nor sale diverts them from the remembrance of Allah,
 
 nor from keeping up prayer, nor from giving Zakat.
 
@@ -75,7 +77,9 @@ Finally it is necessary to emphasize that there is a big difference between free
 
 <p lang="ar" dir="rtl">يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَى وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ</p><p>“O’ ye men! Surely We have created you of a male and female, and made you into tribes and nations,</p></div>
+<p lang="ar" dir="rtl">إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ</p>
+
+“O’ ye men! Surely We have created you of a male and female, and made you into tribes and nations,
 
 that you may know one another…”
 

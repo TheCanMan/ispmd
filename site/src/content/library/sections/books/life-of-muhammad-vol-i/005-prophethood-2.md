@@ -163,7 +163,9 @@ Omar heard Ayahs from the Holy Quran (Surah 57: Ayah 1-7) as follows:
 
 <p lang="ar" dir="rtl">هُوَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالأَرْضَ فِي سِتَّةِ أَيَّامٍ ثُمَّ اسْتَوَى عَلَى الْعَرْشِ يَعْلَمُ مَا يَلِجُ فِي الأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنزِلُ مِنَ السَّمَاء وَمَا يَعْرُجُ فِيهَا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ</p><p>WHAT IS IN HEAVENS AND ON EARTH DECLARES</p></div>
+<p lang="ar" dir="rtl">وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ</p>
+
+WHAT IS IN HEAVENS AND ON EARTH DECLARES
 
 THE GLORY OF ALLAH, FOR HE IS
 

@@ -174,7 +174,9 @@ But, Allah Almighty is fundamentally different from us. He is so Self-Sufficient
 
 See what Allah says in His Book, the Holy Quran in Surah 112: Ayahs 1-4:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ</p><p>"SAY HE IS ALLAH THE ONE, ALLAH NEEDED BY ALL</p></div>
+<p lang="ar" dir="rtl">قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ</p>
+
+"SAY HE IS ALLAH THE ONE, ALLAH NEEDED BY ALL
 
 HE BEGETS NOT NOR IS HE BEGOTTEN
 
@@ -302,7 +304,9 @@ Allah's justice is perfect and absolute. He is Fair in His judgment. This means 
 
 <p lang="ar" dir="rtl">إِنَّ اللّهَ لاَ يَظْلِمُ مِثْقَالَ ذَرَّةٍ وَإِن تَكُ حَسَنَةً يُضَاعِفْهَا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَيُؤْتِ مِن لَّدُنْهُ أَجْرًا عَظِيمًا</p><p>"ALLAH CAUSES NOT ANY INJUSTICE, EVEN TO THE SLIGHTEST EXTENT.</p></div>
+<p lang="ar" dir="rtl">وَيُؤْتِ مِن لَّدُنْهُ أَجْرًا عَظِيمًا</p>
+
+"ALLAH CAUSES NOT ANY INJUSTICE, EVEN TO THE SLIGHTEST EXTENT.
 
 IF A GOOD DEED IS DONE, ALLAH WILL DOUBLE ITS MERIT,
 

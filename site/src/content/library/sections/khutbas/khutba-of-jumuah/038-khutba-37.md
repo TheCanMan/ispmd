@@ -15,7 +15,9 @@ The Glorious Quran is Allah’s Word as revealed to His Prophet, Muhammad (pbuh)
 
 No man could ever write such perfect guidance on so many subjects. The Quran is a Divine and sacred Book. The Quran itself challenges man to produce the likes of it, or even a verse like it, but no man was ever able to do the likes. The Quran asserts in Surah 17 (al-Israa), Ayah 88:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">قُل لَّئِنِ اجْتَمَعَتِ الإِنسُ وَالْجِنُّ عَلَى أَن يَأْتُواْ بِمِثْلِ هَـذَا الْقُرْآنِ لاَ يَأْتُونَ بِمِثْلِهِ وَلَوْ كَانَ بَعْضُهُمْ لِبَعْضٍ ظَهِيرًا</p><p>“Say: If the whole of mankind and Jinn were to join forces to produce the like of this Quran,</p></div>
+<p lang="ar" dir="rtl">قُل لَّئِنِ اجْتَمَعَتِ الإِنسُ وَالْجِنُّ عَلَى أَن يَأْتُواْ بِمِثْلِ هَـذَا الْقُرْآنِ لاَ يَأْتُونَ بِمِثْلِهِ وَلَوْ كَانَ بَعْضُهُمْ لِبَعْضٍ ظَهِيرًا</p>
+
+“Say: If the whole of mankind and Jinn were to join forces to produce the like of this Quran,
 
 they will not produce its like even though they support each other \[in the effort\]”.
 

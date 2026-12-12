@@ -233,7 +233,7 @@ Other Variant in School of Thought
 
 <table>
 <tbody>
-<tr><td>Glory be to Allah and all the Praise is His And there is no Deity except Allah, and Allah is the Greatest</td><td colspan="2"><p><p lang="ar" dir="rtl">سبحان الله والحمد لله</p></p><p><p lang="ar" dir="rtl">ولا إله إلا الله والله أكبر</p></p></td></tr>
+<tr><td>Glory be to Allah and all the Praise is His And there is no Deity except Allah, and Allah is the Greatest</td><td colspan="2"><p lang="ar" dir="rtl">سبحان الله والحمد لله</p><p lang="ar" dir="rtl">ولا إله إلا الله والله أكبر</p></td></tr>
 <tr><td rowspan="10">Meaning of the Words</td><td><p>Glory be</p><p>(Subhaana)</p></td><td><p lang="ar" dir="rtl">سبحان</p></td></tr>
 <tr><td><p>Allah</p><p>(Allahi)</p></td><td><p lang="ar" dir="rtl">الله</p></td></tr>
 <tr><td><p>And the praise</p><p>(Wal Hamdu)</p></td><td><p lang="ar" dir="rtl">والحمد</p></td></tr>

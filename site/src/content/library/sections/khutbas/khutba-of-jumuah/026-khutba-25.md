@@ -39,7 +39,9 @@ Once Mu’awiya established his version of rule, the Shi’a realized that polit
 
 Islam is not like any school of a moral teacher or a philosopher who can deliver to society nothing more than a few books and a few pupils. Islam, besides being a moral and cultural school, is a social and political system; it is a *new code of life and a new way of thinking*. It practically brings new arrangements into existence. The Holy Quran says in Surah 62 (al-Jumu’ah), Ayah 2:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">هُوَ الَّذِي بَعَثَ فِي الأُمِّيِّينَ رَسُولاً مِّنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِهِ وَيُزَكِّيهِمْ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَإِن كَانُوا مِن قَبْلُ لَفِي ضَلَالٍ مُّبِينٍ</p><p>“It is Allah who has raised a Messenger among the illiterates; Reciting unto them Allah’s Verses,</p></div>
+<p lang="ar" dir="rtl">هُوَ الَّذِي بَعَثَ فِي الأُمِّيِّينَ رَسُولاً مِّنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِهِ وَيُزَكِّيهِمْ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَإِن كَانُوا مِن قَبْلُ لَفِي ضَلَالٍ مُّبِينٍ</p>
+
+“It is Allah who has raised a Messenger among the illiterates; Reciting unto them Allah’s Verses,
 
 and purifying them, and teaching them the Book \[Quran\] and Wisdom. Verily, beforehand they had gone astray”
 
@@ -73,7 +75,9 @@ However, we need to recognize the vast differences between terrorism as such ver
 
 <p lang="ar" dir="rtl">من أصبح لا یهتم بامور المسلمین فلیس منهم ،</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">ومن یسمع رجلا ینادی یا للمسلمین فلم یجبه فلیس بمسلم</p><p>“He who starts a morning not caring about affairs of the Muslims is hardly one of the Muslims;</p></div>
+<p lang="ar" dir="rtl">ومن یسمع رجلا ینادی یا للمسلمین فلم یجبه فلیس بمسلم</p>
+
+“He who starts a morning not caring about affairs of the Muslims is hardly one of the Muslims;
 
 and a person who hears the voice of a Muslim calling for help but does not respond, is hardly a Muslim.”
 

@@ -185,7 +185,9 @@ It was not difficult to see the behavior of Mu'awiya and the course he was takin
 
 They cursed Imam Ali about whom Muhammad (pbuh) said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">مَنْ كُنتُ مولاه فهذا عليٌ مولاه، اللهم والِ مَن والاه وعادِ مَن عاداه، وانصُر مَن نَصَرَه واخْذُل مَن خَذَلَه، وأدِر الحقَّ معَهُ حيثما دار</p><p>"O' PEOPLE, WHOSOEVER I AM HIS LEADER</p></div>
+<p lang="ar" dir="rtl">مَنْ كُنتُ مولاه فهذا عليٌ مولاه، اللهم والِ مَن والاه وعادِ مَن عاداه، وانصُر مَن نَصَرَه واخْذُل مَن خَذَلَه، وأدِر الحقَّ معَهُ حيثما دار</p>
+
+"O' PEOPLE, WHOSOEVER I AM HIS LEADER
 
 SO IS ALI TO BE HIS LEADER
 
@@ -219,7 +221,9 @@ and they cursed Ali about whom and Ahlul Bayt Muhammad (pbuh) also said:
 
 <p lang="ar" dir="rtl">ألا أنَّ مثَلَ أهْلَ بَيتِي فيكم مثْلَ سفينةِ نوح:</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">مَنْ ركَبَها نَجى ومَنٍ تَخلَّفَ عنها غَرق</p><p>VERILY, THE SIMILITUDE OF AHLUL BAYT</p></div>
+<p lang="ar" dir="rtl">مَنْ ركَبَها نَجى ومَنٍ تَخلَّفَ عنها غَرق</p>
+
+VERILY, THE SIMILITUDE OF AHLUL BAYT
 
 IS LIKE THAT OF NOAH'S ARK,
 
@@ -267,7 +271,9 @@ But even at such a critical time Al-Hasan refused to reveal the person who had p
 
 One thing Imam Al-Hasan wished very much was to have his burial by the side of his grandfather, Prophet Muhammad (pbuh). He wished to be buried by the Prophet but if that was not possible then in the Baqi'. Imam Al-Husain had the responsibility of preparing the body for burial. When his body was taken to be buried by the side of the Prophet, the Governor representing Mu'awiya wouldn't allow it, and A'isha objected. (Al-Tijani, Then I was Guided, Page 120.) Even military forces were dispatched and they were in the way! They were to prevent the burial as Al-Hasan wished, Al-Hasan about whom the Prophet said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أنا سِلمٌ لِمَن سالمـتم، وحربٌُ لِمَن حاربتُم</p><p>"IN PEACE I AM WITH HIM</p></div>
+<p lang="ar" dir="rtl">أنا سِلمٌ لِمَن سالمـتم، وحربٌُ لِمَن حاربتُم</p>
+
+"IN PEACE I AM WITH HIM
 
 WHOM YOU ARE IN PEACE WITH
 
@@ -279,7 +285,9 @@ WHOM YOU ARE IN BATTLE WITH
 
 and it is Al-Hasan about whom the Prophet (pbuh) also said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الحسـن والحسـين سـيدا شـباب اهل الجنه</p><p>"VERILY, AL-HASAN AND AL-HUSAIN ARE</p></div>
+<p lang="ar" dir="rtl">الحسـن والحسـين سـيدا شـباب اهل الجنه</p>
+
+"VERILY, AL-HASAN AND AL-HUSAIN ARE
 
 EACH A PRINCE OVER THE YOUTHFUL IN HEAVEN".
 
@@ -289,7 +297,9 @@ Seeing no alternative, the body of Imam Al-Hasan (a.s.), the Prince of the Youth
 
 Imam Al-Hasan, the Prince of Peace, who was known for his benevolence, boundless love, friendship, goodness, and purity, was a victim of Mu'awiya even after his death! Al-Hasan was the very one about whom Prophet Muhammad (pbuh) declared so lovingly:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">مََنٍ أحبَّ الحسـنَ والحسـين فقد أحبَّنِي، ومَنٍ أبغَضَـهُما فقد أبغَضَني</p><p>"THE ONE WHO LOVES AL-HASAN AND AL-HUSAIN</p></div>
+<p lang="ar" dir="rtl">مََنٍ أحبَّ الحسـنَ والحسـين فقد أحبَّنِي، ومَنٍ أبغَضَـهُما فقد أبغَضَني</p>
+
+"THE ONE WHO LOVES AL-HASAN AND AL-HUSAIN
 
 WILL ALSO HAVE LOVED ME
 

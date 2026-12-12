@@ -17,7 +17,9 @@ The Holy Quran emphasizes that faith must not only be a prominent but also a per
 
 <p lang="ar" dir="rtl">كُلٌّ آمَنَ بِاللّهِ وَمَلآئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لاَ نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَقَالُواْ سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ</p><p>“The Messenger and the believers with him, believe in what has been revealed from his Lord: Each believes in Allah, His angels, His books, and His messengers, making no distinction between His Messengers. They say: “We hear and obey, O Lord! We seek Thy forgiveness, and to You is the return.”</p></div>
+<p lang="ar" dir="rtl">وَقَالُواْ سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ</p>
+
+“The Messenger and the believers with him, believe in what has been revealed from his Lord: Each believes in Allah, His angels, His books, and His messengers, making no distinction between His Messengers. They say: “We hear and obey, O Lord! We seek Thy forgiveness, and to You is the return.”
 
 For sure Allah shall restore people to life and reward them for the good deeds and punish them for the bad deeds. Allah gives believers and people of devotion a purpose in life and designates the important priorities they need to focus on. In matters of faith, personal as well as family affairs, and public affairs too, Allah has laid out invaluable set of principles. As a matter of fact, we can check the pulse of our faith by objectively looking at the degree of influence Islam has on our daily lives and the lives of our families.
 
@@ -49,7 +51,9 @@ The meaning is put in the form of a question. God asks: “Did you see what Alla
 
 In conclusion, referring to the behavior of the three groups, meaning Aad, Thamud, and Pharaoh the Quran says:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الَّذِينَ طَغَوْا فِي الْبلادِ فَأَكْثَرُوا فِيهَا الْفَسَادَ</p><p>“[It was they] who transgressed beyond bounds in their lands;</p></div>
+<p lang="ar" dir="rtl">الَّذِينَ طَغَوْا فِي الْبلادِ فَأَكْثَرُوا فِيهَا الْفَسَادَ</p>
+
+“\[It was they\] who transgressed beyond bounds in their lands;
 
 and brought about great corruption therein”
 
@@ -77,7 +81,9 @@ Though malicious people try to impede or even destroy Islam, but in Surah 61 (al
 
 <p lang="ar" dir="rtl">يُرِيدُونَ لِيُطْفِؤُوا نُورَ اللَّهِ بِأَفْوَاهِهِمْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَاللَّهُ مُتِمُّ نُورِهِ وَلَوْ كَرِهَ الْكَافِرُونَ</p><p>“They aim to extinguish the light of Allah with what they utter; but Allah has Willed to spread His light in its fullness; however averse the disbelievers may be.”</p></div>
+<p lang="ar" dir="rtl">وَاللَّهُ مُتِمُّ نُورِهِ وَلَوْ كَرِهَ الْكَافِرُونَ</p>
+
+“They aim to extinguish the light of Allah with what they utter; but Allah has Willed to spread His light in its fullness; however averse the disbelievers may be.”
 
 The malicious detractors of Islam (no matter how hard they try) will fail, for Allah has promised so. In our current time, the enemies of Islam want to put out the light of Allah, destroy the truth, and Islam itself, but for sure they will fail. Again we mention that Allah has promised the believers of their success to reach out to others and distribute Islam all over.
 

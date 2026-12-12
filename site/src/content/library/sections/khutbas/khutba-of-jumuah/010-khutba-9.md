@@ -15,7 +15,9 @@ Allah (swt) says in Surah 8 (Al-Anfaal), Ayah 24 about the importance, effects, 
 
 <p lang="ar" dir="rtl">يَا أَيُّهَا الَّذِينَ آمَنُواْ اسْتَجِيبُواْ لِلّهِ وَلِلرَّسُولِ إِذَا دَعَاكُم لِمَا يُحْيِيكُمْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَاعْلَمُواْ أَنَّ اللّهَ يَحُولُ بَيْنَ الْمَرْءِ وَقَلْبِهِ وَأَنَّهُ إِلَيْهِ تُحْشَرُونَ...</p><p>“Oh you who believe, respond to Allah and His Messenger when he calls you to what will give you life [enliven you], …”</p></div>
+<p lang="ar" dir="rtl">وَاعْلَمُواْ أَنَّ اللّهَ يَحُولُ بَيْنَ الْمَرْءِ وَقَلْبِهِ وَأَنَّهُ إِلَيْهِ تُحْشَرُونَ...</p>
+
+“Oh you who believe, respond to Allah and His Messenger when he calls you to what will give you life \[enliven you\], …”
 
 Besides the above Ayah, there are other verses in the Holy Quran so directed to the believers. While responding to the call of Allah is addressed to the believers, these Ayahs are not exclusive for a specific time or place. They are addressed to:
 
@@ -31,7 +33,9 @@ Today Islam is spreading out, growing all over the globe, be it Asia, Africa, Eu
 
 Now we can ask what is our role and responsibilities? Is Islam growing spontaneously, all by itself, or do we have a role to play too? Allah Almighty informs us in Surah 15 (al-Hij’r), Ayah 9:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ</p><p>“Verily! We [Allah] have sent down the Reminder [the Quran];</p></div>
+<p lang="ar" dir="rtl">إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ</p>
+
+“Verily! We \[Allah\] have sent down the Reminder \[the Quran\];
 
 and We shall certainly be its Guardian.”
 
@@ -59,7 +63,9 @@ In Islam, there is no difference between blacks and whites, north and south, eas
 
 <p lang="ar" dir="rtl">يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَى وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ</p><p>“O’ ye men! Surely We have created you of a male and female,</p></div>
+<p lang="ar" dir="rtl">إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ</p>
+
+“O’ ye men! Surely We have created you of a male and female,
 
 and made you into tribes and nations,
 
@@ -75,7 +81,9 @@ In the first half of this Khutba the discussion was about the sacred duty of Mus
 
 Man cannot attain salvation by himself without the benefit of Revelations from God and proper consideration. Man is in need, extremely so, of the Revelation as well as the proper thoughts and judgments. Learning Islamic knowledge and teaching it to others is a public responsibility of the highest caliber, it includes all individuals, especially those in religious authorities. We all heard this Hadith[^2]:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">کلکم راع وکلکم مسؤول عن رعیته</p><p>“Muslims are responsible for each other,</p></div>
+<p lang="ar" dir="rtl">کلکم راع وکلکم مسؤول عن رعیته</p>
+
+“Muslims are responsible for each other,
 
 be they the rulers or the ruled.”
 
@@ -91,7 +99,9 @@ Again the Holy Quran commands us in Surah 16 (al-Nah’l), Ayah 125 the followin
 
 <p lang="ar" dir="rtl">ادْعُ إِلِى سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ وَجَادِلْهُم بِالَّتِي هِيَ أَحْسَنُ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِ وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ</p><p>“[O Muhammad] Invite to the way of your Lord</p></div>
+<p lang="ar" dir="rtl">إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِ وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ</p>
+
+“\[O Muhammad\] Invite to the way of your Lord
 
 with wisdom and goodly discussion,
 

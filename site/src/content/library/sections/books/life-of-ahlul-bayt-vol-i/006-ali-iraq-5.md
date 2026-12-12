@@ -109,7 +109,9 @@ When questioned A'isha answered hesitatingly that it was about 26 years back whe
 
 <p lang="ar" dir="rtl">يا ليت شِعري أيتكُم صاحبةُ الجمل الأذنب، تنبحها كلابُ الحَوأبْ، فتكـونَ ناكثةً عن الصراط،</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">يا حُمَيرا أمّا أنا فقد أنذرتكِ</p><p>"I WONDER WHO OF YOU WILL BE</p></div>
+<p lang="ar" dir="rtl">يا حُمَيرا أمّا أنا فقد أنذرتكِ</p>
+
+"I WONDER WHO OF YOU WILL BE
 
 THE INSTIGATOR OF THE JAMAL AFFAIR
 
@@ -205,7 +207,9 @@ THE INSURGENTS INSIST
 
 With Imam Ali (a.s.) there were 12,000 fighters, while the other side many, many more. Ammar, the notable Companion along with numerous other Companions were on Ali's side. Since the frequent negotiations failed, the most hateful form of fighting was imposed on Imam Ali. No escape, and Imam Ali (a.s.) had to swallow the bitter pill. Ali (a.s.) repeatedly remembered the Hadith of the Prophet (pbuh) to him:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">سوف تقـاتل الناكثـين والقاسـطين والمـارقــين</p><p>O' ALI, YOU WILL BE OBLIGED TO FIGHT AGAINST</p></div>
+<p lang="ar" dir="rtl">سوف تقـاتل الناكثـين والقاسـطين والمـارقــين</p>
+
+O' ALI, YOU WILL BE OBLIGED TO FIGHT AGAINST
 
 THE RENOUNCERS
 
@@ -333,7 +337,9 @@ While on the way Imam Ali (a.s.) passed an eerie and morose place. The soil was 
 
 "It is called Karbala," someone answered. Upon hearing that Ali looked grim and the expression on his face became somber. He then said with pain:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">هنا محطُّ رِحالهم ومهراق دمائهم</p><p>"IT IS HERE WHERE THEY WILL BE STOPPED</p></div>
+<p lang="ar" dir="rtl">هنا محطُّ رِحالهم ومهراق دمائهم</p>
+
+"IT IS HERE WHERE THEY WILL BE STOPPED
 
 AND IT IS HERE WILL BE THE BLOOD-SHED."
 
@@ -361,7 +367,9 @@ The fourth day of the fighting, and the days that followed, were just as ferocio
 
 When Ammar was killed it produced quite an uproar in the camp of Mu'awiya, since everyone had heard the Prophet (pbuh) say 31 years back:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أبشِرْ يا عمّار تقتـلكَ الفِئـَةُ الباغيه</p><p>"REJOICE, O' AMMAR, SINCE IT IS THE</p></div>
+<p lang="ar" dir="rtl">أبشِرْ يا عمّار تقتـلكَ الفِئـَةُ الباغيه</p>
+
+"REJOICE, O' AMMAR, SINCE IT IS THE
 
 MALICIOUS CAMP WHICH WILL KILL YOU
 
@@ -419,7 +427,9 @@ Because of that there came to be an emotional upheaval in Iraq, and because of t
 
 With this new development, Imam Ali saw the completion of the predictive Hadith of the Prophet almost 28 or 29 years before when Muhammad (pbuh) said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">سوف تقـاتل الناكثـين والقاسـطين والمـارقــين</p><p>O' ALI, YOU WILL BE OBLIGED TO FIGHT AGAINST</p></div>
+<p lang="ar" dir="rtl">سوف تقـاتل الناكثـين والقاسـطين والمـارقــين</p>
+
+O' ALI, YOU WILL BE OBLIGED TO FIGHT AGAINST
 
 THE RENOUNCERS
 
@@ -455,7 +465,9 @@ He sent missions of secret agents, spies, and gangs to intimidate, murder, steal
 
 Imam Ali (a.s.) was heard quoting a Hadith a number of times and on many occasions. He heard the Hadith 32 or 33 years back when Prophet Muhammad (pbuh) told him:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إنَّ أشقى الأشـقـيين مَن يُخضِّبُ هذه بهذه وأشار إلى لحيته ثم رأسه</p><p>THE MOST EVIL OF EVILDOERS IS THE ONE</p></div>
+<p lang="ar" dir="rtl">إنَّ أشقى الأشـقـيين مَن يُخضِّبُ هذه بهذه وأشار إلى لحيته ثم رأسه</p>
+
+THE MOST EVIL OF EVILDOERS IS THE ONE
 
 WHO WILL WET THIS (BEARD) WITH THE BLOOD
 
@@ -487,7 +499,9 @@ It was Ramadhan, the 2lst, and Ali was 63 years old, the same as Prophet Muhamma
 
 The Supreme Leader of the Faithful was buried in Najaf, his last words were an Ayah from the Holy Quran:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ</p><p>HE WITH THE SLIGHTEST ACT OF GOODNESS WILL SO BE REWARDED</p></div>
+<p lang="ar" dir="rtl">فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ</p>
+
+HE WITH THE SLIGHTEST ACT OF GOODNESS WILL SO BE REWARDED
 
 AND HE WITH THE SLIGHTEST ACT OF EVIL WILL SO BE REWARDED
 
@@ -577,7 +591,9 @@ Historically, the four righteous Khalifas did a good job according to their capa
 VIEW POINT II (SHI'A)\
 The second viewpoint about Khilaafah is that Prophet Muhammad (pbuh) had certainly left many verbal recommendations for the one to succeed him, and that was well known to most people if not all. The most notable recommendation was Ghadeer Khum when Muhammad said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">مَنْ كُنتُ مولاه فهذا عليٌ مولاه، اللهم والِ مَن والاه وعادِ مَن عاداه، وانصُر مَن نَصَرَه واخْذُل مَن خَذَلَه، وأدِر الحقَّ معَهُ حيثما دار</p><p>"O' PEOPLE, WHOSOEVER I AM HIS LEADER,</p></div>
+<p lang="ar" dir="rtl">مَنْ كُنتُ مولاه فهذا عليٌ مولاه، اللهم والِ مَن والاه وعادِ مَن عاداه، وانصُر مَن نَصَرَه واخْذُل مَن خَذَلَه، وأدِر الحقَّ معَهُ حيثما دار</p>
+
+"O' PEOPLE, WHOSOEVER I AM HIS LEADER,
 
 SO IS ALI TO BE HIS LEADER
 

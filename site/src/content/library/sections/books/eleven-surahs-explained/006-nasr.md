@@ -99,4 +99,17 @@ QUESTIONS
 19. What is the meaning of the third Ayah of Surah Al-Nasr?
 20. What is the significance of the victory at Mecca?
 
-MEANING OF WORDS In the name of <span lang="ar" dir="rtl">بِسْمِ</span> Allah <span lang="ar" dir="rtl">اللهِ</span> The Gracious <span lang="ar" dir="rtl">الرَّحْمنِ</span> The Merciful <span lang="ar" dir="rtl">الرَّحِيمِِ</span> When <span lang="ar" dir="rtl">إِذَا</span> Comes <span lang="ar" dir="rtl">جَاء</span> Allah's Support <span lang="ar" dir="rtl">نَصْرُ اللَّهِ</span> And <span lang="ar" dir="rtl">وَ</span> the Victory <span lang="ar" dir="rtl">الْفَتْحُ</span> And You See <span lang="ar" dir="rtl">وَرَأَيْتَ</span> People <span lang="ar" dir="rtl">النَّاسَ</span> Entering <span lang="ar" dir="rtl">يَدْخُلُونَ</span> In <span lang="ar" dir="rtl">فِي</span> Religion <span lang="ar" dir="rtl">دِينِ</span> Allah <span lang="ar" dir="rtl">اللَّهِ</span> in Groups <span lang="ar" dir="rtl">أَفْوَاجًا</span> Praise the glory <span lang="ar" dir="rtl">فَسَبِّحْ بِحَمْدِ</span> Your Lord <span lang="ar" dir="rtl">رَبِّك</span> And seek His Forgiveness <span lang="ar" dir="rtl">وَاسْتَغْفِرْهُ</span> for Certainly He <span lang="ar" dir="rtl">إِنَّهُ</span> (is) <span lang="ar" dir="rtl">كَانَ</span> Ever Forgiving <span lang="ar" dir="rtl">تَوَّابًا</span>
+## Meaning of Words
+
+<table>
+<tbody>
+<tr><td>In the name of</td><td><p lang="ar" dir="rtl">بِسْمِ</p></td><td></td><td>Allah</td><td><p lang="ar" dir="rtl">اللهِ</p></td><td></td><td>The Gracious</td><td><p lang="ar" dir="rtl">الرَّحْمنِ</p></td></tr>
+<tr><td>The Merciful</td><td><p lang="ar" dir="rtl">الرَّحِيمِِ</p></td><td></td><td>When</td><td><p lang="ar" dir="rtl">إِذَا</p></td><td></td><td>Comes</td><td><p lang="ar" dir="rtl">جَاء</p></td></tr>
+<tr><td>Allah's Support</td><td><p lang="ar" dir="rtl">نَصْرُ اللَّهِ</p></td><td></td><td>And</td><td><p lang="ar" dir="rtl">وَ</p></td><td></td><td>the Victory</td><td><p lang="ar" dir="rtl">الْفَتْحُ</p></td></tr>
+<tr><td>And You See</td><td><p lang="ar" dir="rtl">وَرَأَيْتَ</p></td><td></td><td>People</td><td><p lang="ar" dir="rtl">النَّاسَ</p></td><td></td><td>Entering</td><td><p lang="ar" dir="rtl">يَدْخُلُونَ</p></td></tr>
+<tr><td>In</td><td><p lang="ar" dir="rtl">فِي</p></td><td></td><td>Religion</td><td><p lang="ar" dir="rtl">دِينِ</p></td><td></td><td>Allah</td><td><p lang="ar" dir="rtl">اللَّهِ</p></td></tr>
+<tr><td>in Groups</td><td><p lang="ar" dir="rtl">أَفْوَاجًا</p></td><td></td><td>Praise the glory</td><td><p lang="ar" dir="rtl">فَسَبِّحْ بِحَمْدِ</p></td><td></td><td>Your Lord</td><td><p lang="ar" dir="rtl">رَبِّك</p></td></tr>
+<tr><td>And seek His Forgiveness</td><td><p lang="ar" dir="rtl">وَاسْتَغْفِرْهُ</p></td><td></td><td>for Certainly He</td><td><p lang="ar" dir="rtl">إِنَّهُ</p></td><td></td><td>(is)</td><td><p lang="ar" dir="rtl">كَانَ</p></td></tr>
+<tr><td>Ever Forgiving</td><td><p lang="ar" dir="rtl">تَوَّابًا</p></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>

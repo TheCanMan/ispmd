@@ -179,7 +179,9 @@ Al-Husain camped then and there, and each side was absorbed in its own thoughts,
 
 "What place is this?" Imam Husain asked. "It is called Karbala," someone answered. Upon hearing that, Husain's face became gray and he said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">هنا محطُّ رِحالهم ومهراق دمائهم</p><p>"IT IS HERE WHERE THEY WILL BE STOPPED</p></div>
+<p lang="ar" dir="rtl">هنا محطُّ رِحالهم ومهراق دمائهم</p>
+
+"IT IS HERE WHERE THEY WILL BE STOPPED
 
 AND IT IS HERE WILL BE THE BLOOD-SHED."
 
@@ -221,7 +223,9 @@ WHOM YOU ARE IN BATTLE WITH
 
 and it was Al-Husain about whom the Prophet (pbuh) often said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">مََنٍ أحبَّ الحسـنَ والحسـين فقد أحبَّنِي، ومَنٍ أبغَضَـهُما فقد أبغَضَني</p><p>"THE ONE WHO LOVES AL-HASAN AND AL-HUSAIN</p></div>
+<p lang="ar" dir="rtl">مََنٍ أحبَّ الحسـنَ والحسـين فقد أحبَّنِي، ومَنٍ أبغَضَـهُما فقد أبغَضَني</p>
+
+"THE ONE WHO LOVES AL-HASAN AND AL-HUSAIN
 
 WILL ALSO HAVE LOVED ME
 

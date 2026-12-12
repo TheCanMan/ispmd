@@ -53,7 +53,9 @@ On the third day, both Ali and Fatima were again fasting, and when time for brea
 
 For this occasion a remarkable Revelation from Allah (18 verses) was sent down to Muhammad (pbuh) in honor of these two, Fatima and Ali. The Revelation says (Surah 76: Ayah 8):
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَيُطْعِمُونَ الطَّعَامَ عَلَى حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا</p><p>OUT OF LOVE FOR ALLAH, THEY FEED</p></div>
+<p lang="ar" dir="rtl">وَيُطْعِمُونَ الطَّعَامَ عَلَى حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا</p>
+
+OUT OF LOVE FOR ALLAH, THEY FEED
 
 THE POOR, THE ORPHAN, AND THE DESTITUTE
 
@@ -73,7 +75,9 @@ Their association was not that of need, dependency, or emotions, it was much mor
 
 Prophet Muhammad (pbuh) said numerous Hadiths on behalf of Ali (a.s.), and a Hadith commands a Muslim's commitment to it, since Allah says of the Prophet (Surah 53: Ayah 3):
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَمَا يَنطِقُ عَنِ الْهَوَى إِنْ هُوَ إلاّ وَحْيٌ يُوحَى</p><p>VERILY, HE SAYS NOT OF HIS OWN</p></div>
+<p lang="ar" dir="rtl">وَمَا يَنطِقُ عَنِ الْهَوَى إِنْ هُوَ إلاّ وَحْيٌ يُوحَى</p>
+
+VERILY, HE SAYS NOT OF HIS OWN
 
 HE IS DIRECTED BY REVELATIONS
 
@@ -89,7 +93,9 @@ This association gave the greatest chance for Ali to learn first hand from Muham
 
 However, learning by itself is not enough, there has to be a very high intelligence, with depth of thought, ability to analyze, and a superb memory. If such qualities are added to an eagerness to learn, it makes that man very great indeed, and such was Ali. This was the discovery, the great discovery by Prophet Muhammad about Ali. That is why we hear the Prophet repeatedly speaks of Ali as follows:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أنا مدينة العِلْم وعليٌّ بابها، فمنْ أراد المدينه فاليدخل مِنَ الباب</p><p>I AM THE LOCALITY OF ENLIGHTENMENT</p></div>
+<p lang="ar" dir="rtl">أنا مدينة العِلْم وعليٌّ بابها، فمنْ أراد المدينه فاليدخل مِنَ الباب</p>
+
+I AM THE LOCALITY OF ENLIGHTENMENT
 
 AND ALI IS ITS GATEWAY
 
@@ -101,7 +107,9 @@ SHOULD COME THROUGH THIS GATEWAY
 
 But why, one may ask, did Muhammad (pbuh) say this Hadith so often when there were other knowledgeable Companions around? The reason is that the store of religious knowledge Ali (a.s.) contained was enormous, and it exceeded that of anyone except the Prophet (pbuh). This was well attested to by Omar, the renowned second Khalifa, who admiringly pictured Ali by saying:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">لا بقيتُ لمُعلِضةٍ ليسَ لها أبو الحسن</p><p>MAY I NOT LIVE THE DAY IN WHICH</p></div>
+<p lang="ar" dir="rtl">لا بقيتُ لمُعلِضةٍ ليسَ لها أبو الحسن</p>
+
+MAY I NOT LIVE THE DAY IN WHICH
 
 A RELIGIOUS PROBLEM EXISTS
 
@@ -129,7 +137,9 @@ Muhammad (pbuh) asked Al-Hasan, Al-Husain, and Fatima to partially cover themsel
 
 Before anyone could ask what it was about, the Prophet (pbuh) lifted his hands in supplication and said,
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أللهم هؤلاء أهل بيتي فأذهِبْ عنهم الرجْس وطهِّرهم تَطهِرا</p><p>"DEAR LORD THIS IS MY AHLUL BAYT</p></div>
+<p lang="ar" dir="rtl">أللهم هؤلاء أهل بيتي فأذهِبْ عنهم الرجْس وطهِّرهم تَطهِرا</p>
+
+"DEAR LORD THIS IS MY AHLUL BAYT
 
 SANCTIFYING THEM AND
 
@@ -233,7 +243,9 @@ Immediately after Khaybar a Jewish woman served poisoned meat and almost succeed
 
 After the Revelation about Ahlul Bayt the Prophet (pbuh) said many Hadiths on their behalf. As we know a Hadith is a binding commitment on every Muslim. One Hadith says:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">ألا أنَّ مثَلَ أهْلَ بَيتِي فيكم مثْلَ سفينةِ نوح: مَنْ ركَبَها نَجى ومَنٍ تَخلَّفَ عنها غَرق</p><p>VERILY, THE SIMILITUDE OF AHLUL BAYT</p></div>
+<p lang="ar" dir="rtl">ألا أنَّ مثَلَ أهْلَ بَيتِي فيكم مثْلَ سفينةِ نوح: مَنْ ركَبَها نَجى ومَنٍ تَخلَّفَ عنها غَرق</p>
+
+VERILY, THE SIMILITUDE OF AHLUL BAYT
 
 IS LIKE THAT OF NOAH'S ARK,
 
@@ -247,7 +259,9 @@ Ahlul Bayt being compared to Noah's Ark was a great similitude. Muhammad's teach
 
 Another famous Hadith is quoted below:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">مََنٍ أحبَّ الحسـنَ والحسـين فقد أحبَّنِي، ومَنٍ أبغَضَـهُما فقد أبغَضَني</p><p>"HE WHO LOVES AL-HASAN AND AL-HUSAIN</p></div>
+<p lang="ar" dir="rtl">مََنٍ أحبَّ الحسـنَ والحسـين فقد أحبَّنِي، ومَنٍ أبغَضَـهُما فقد أبغَضَني</p>
+
+"HE WHO LOVES AL-HASAN AND AL-HUSAIN
 
 WILL ALSO HAVE LOVED ME,
 
@@ -271,7 +285,9 @@ The love of Prophet Muhammad (pbuh) is bound to the love and affection of the te
 
 Another famous Hadith in regard to Al-Hasan and Al-Husain says:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أنا سِلْمُ لِمَن سالَمتُم، وحَربُ لِمَن حارَبْتُم</p><p>"I AM IN PEACE WITH HIM<span lang="ar" dir="rtl">,</span> WHOM YOU ARE IN PEACE WITH</p></div>
+<p lang="ar" dir="rtl">أنا سِلْمُ لِمَن سالَمتُم، وحَربُ لِمَن حارَبْتُم</p>
+
+"I AM IN PEACE WITH HIM<span lang="ar" dir="rtl">,</span> WHOM YOU ARE IN PEACE WITH
 
 AND I AM IN BATTLE WITH HIM WHOM YOU ARE IN BATTLE WITH."
 
@@ -281,7 +297,9 @@ Therefore, the one who is in harmony with Ahlul Bayt is in harmony with Muhammad
 
 A profound Hadith of Prophet Muhammad shows the unique place Ahlul Bayt hold in Islam:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إني تاركٌ فيكم الثقـلين، ما إنْ تَمَسَّــكتم بهما لَن تََضِلُّوا بعدي أبدا: كتابُ الله وعِتْرَتي أهلَ بيتي</p><p>"I AM LEAVING TO YOU TWO PRECIOUS MATTERS</p></div>
+<p lang="ar" dir="rtl">إني تاركٌ فيكم الثقـلين، ما إنْ تَمَسَّــكتم بهما لَن تََضِلُّوا بعدي أبدا: كتابُ الله وعِتْرَتي أهلَ بيتي</p>
+
+"I AM LEAVING TO YOU TWO PRECIOUS MATTERS
 
 BY CONFORMING TO THEM
 

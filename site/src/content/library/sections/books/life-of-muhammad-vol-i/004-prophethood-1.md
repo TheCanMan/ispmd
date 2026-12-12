@@ -284,7 +284,9 @@ These changes were very impressive, and many people wondered about the phenomeno
 
 <p lang="ar" dir="rtl">سَيَصْلَى نَارًا ذَاتَ لَهَبٍ وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فِي جِيدِهَا حَبْلٌ مِّن مَّسَدٍ</p><p>"Perished are the hands of Abu Lahab and perish he. His wealth and what he earns will avail him not! He shall soon be thrust into a fire full of flame...</p></div>
+<p lang="ar" dir="rtl">فِي جِيدِهَا حَبْلٌ مِّن مَّسَدٍ</p>
+
+"Perished are the hands of Abu Lahab and perish he. His wealth and what he earns will avail him not! He shall soon be thrust into a fire full of flame...
 
 Gradually, the people began to leave, each with a head swimming with the above facts, each feeling peculiar inside, each asking himself many, many questions.
 

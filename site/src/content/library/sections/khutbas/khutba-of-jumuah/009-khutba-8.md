@@ -72,7 +72,9 @@ Let us explore how Imam Ali describes the Prophet (pbuh). He says:[^1]
 
 <p lang="ar" dir="rtl">اختاره من شجرة الانبیاء ومشکاة الضیاء وذوابة العلیاء</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وسرة البطحاء ومصابیح الظلمة ومنابیع الحکمة</p><p>“Allah chose him [Muhammad] from the lineal tree of the Prophets,</p></div>
+<p lang="ar" dir="rtl">وسرة البطحاء ومصابیح الظلمة ومنابیع الحکمة</p>
+
+“Allah chose him \[Muhammad\] from the lineal tree of the Prophets,
 
 from the beacon of light,
 
@@ -131,7 +133,9 @@ After rejecting Yazid’s demands, the 57 years old Husain left Medina to Mecca 
 
 Al-Husain pointed out with utmost emphasis that Yazid was very corrupt and quite deviant from Islam. Imam Al-Husain was willing even to sacrifice his life in defense of Islam, for death in this path meant none but honor. Imam Al-Husain said[^3]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">انی لا اری الموت الا سعادة ولا الحیوة مع الظالمین الا برما</p><p>“Dying for the Truth is honor [joy];</p></div>
+<p lang="ar" dir="rtl">انی لا اری الموت الا سعادة ولا الحیوة مع الظالمین الا برما</p>
+
+“Dying for the Truth is honor \[joy\];
 
 and living under tyranny is disgrace.”
 

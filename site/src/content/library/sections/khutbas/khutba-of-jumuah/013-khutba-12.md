@@ -29,7 +29,9 @@ Such people can be visionary. God Almighty says in Surah 65 (al-Talaaq), Ayah 2-
 
 <p lang="ar" dir="rtl">وَيَرْزُقْهُ مِنْ حَيْثُ لا يَحْتَسِبُ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ اللَّهَ بَالِغُ أَمْرِهِ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا</p><p>“…Allah will make an outlet for him and provide for him from where he expects not. And he who relies on Allah, Allah is sufficient for him.</p></div>
+<p lang="ar" dir="rtl">إِنَّ اللَّهَ بَالِغُ أَمْرِهِ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا</p>
+
+“…Allah will make an outlet for him and provide for him from where he expects not. And he who relies on Allah, Allah is sufficient for him.
 
 Surly Allah attains His purpose; Allah sets a measure for everything.”
 
@@ -69,7 +71,9 @@ Therefore what this verse means is: *People’s guardian or patron is God, as we
 
 There is no disagreement about this matter between the Shi’a and Sunni. Both branches ascertain that this verse was revealed in regards to Ali. We need to notice that since giving charity during prayers (in Rukoo position) is not an Islamic obligation, this verse becomes especially specific, for it refers to the very person \[Ali\] who did this action while in Rukoo, and in acknowledgment the Quran introduces him as the Wali or the Guardian or Authority of Muslims. This incident was narrated by several Sahaaba; like Ibn-Abbas, Ammar ibn Yasir, Anas ibn Malik and others. In a reference book called Ghaayatul Maraam there are 24 narrations about the Wilaayah of Imam Ali as reported both by Shi’a and Sunni sources, all of which are authentic ones.[^3] In the Quran the guardianship and leadership of Imam Ali are not limited to only one verse, there are other verses besides, like Surah 5 (al-Maa’ida), Ayah 3:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الْيَوْمَ يَئِسَ الَّذِينَ كَفَرُواْ مِن دِينِكُمْ فَلاَ تَخْشَوْهُمْ وَاخْشَوْنِ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الإِسْلاَمَ دِينًا</p><p>“This day those who disbelieve have despaired of [ever] harming [your religion];</p></div>
+<p lang="ar" dir="rtl">الْيَوْمَ يَئِسَ الَّذِينَ كَفَرُواْ مِن دِينِكُمْ فَلاَ تَخْشَوْهُمْ وَاخْشَوْنِ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الإِسْلاَمَ دِينًا</p>
+
+“This day those who disbelieve have despaired of \[ever\] harming \[your religion\];
 
 so fear them not, but have the fear of Me \[Allah\].
 
@@ -85,7 +89,9 @@ This very event was the cause of strength and perfection of Islam, being of such
 
 <p lang="ar" dir="rtl">يَا أَيُّهَا الرَّسُولُ بَلِّغْ مَا أُنزِلَ إِلَيْكَ مِن رَّبِّكَ وَإِن لَّمْ تَفْعَلْ فَمَا بَلَّغْتَ رِسَالَتَهُ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَاللّهُ يَعْصِمُكَ مِنَ النَّاسِ إِنَّ اللّهَ لاَ يَهْدِي الْقَوْمَ الْكَافِرِينَ</p><p>“O ye Messenger! Deliver what has been revealed to you from your Lord; and if you do not, then, [it will be as if] you have not delivered His Message; and surely Allah will protect you from [mischief] of men; verily Allah does not guide disbelieving people.”</p></div>
+<p lang="ar" dir="rtl">وَاللّهُ يَعْصِمُكَ مِنَ النَّاسِ إِنَّ اللّهَ لاَ يَهْدِي الْقَوْمَ الْكَافِرِينَ</p>
+
+“O ye Messenger! Deliver what has been revealed to you from your Lord; and if you do not, then, \[it will be as if\] you have not delivered His Message; and surely Allah will protect you from \[mischief\] of men; verily Allah does not guide disbelieving people.”
 
 This indicates that God commanded a mission of such great concern and importance to the Prophet that if it were not accomplished, it would endanger the very basis of Islam and Prophethood. The matter was so important that the Prophet feared strong opposition and conflict; therefore he waited for suitable timing. Now there came a definite yet urgent Directive from God to immediately execute this command, and to fear nothing, since Allah would protect the Prophet (pbuh).
 
@@ -99,13 +105,17 @@ In the first part of this Khutba we dealt with Imamah and Wilaayah in Islam. To 
 
 <p lang="ar" dir="rtl">يَا أَيُّهَا الرَّسُولُ بَلِّغْ مَا أُنزِلَ إِلَيْكَ مِن رَّبِّكَ وَإِن لَّمْ تَفْعَلْ فَمَا بَلَّغْتَ رِسَالَتَهُ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَاللّهُ يَعْصِمُكَ مِنَ النَّاسِ إِنَّ اللّهَ لاَ يَهْدِي الْقَوْمَ الْكَافِرِينَ</p><p>“O ye Messenger! Deliver what has been revealed to you from your Lord; and if you do not, then, [it will be as if] you have not delivered His Message; and surely Allah will protect you from [mischief] of men; verily Allah does not guide disbelieving people.”</p></div>
+<p lang="ar" dir="rtl">وَاللّهُ يَعْصِمُكَ مِنَ النَّاسِ إِنَّ اللّهَ لاَ يَهْدِي الْقَوْمَ الْكَافِرِينَ</p>
+
+“O ye Messenger! Deliver what has been revealed to you from your Lord; and if you do not, then, \[it will be as if\] you have not delivered His Message; and surely Allah will protect you from \[mischief\] of men; verily Allah does not guide disbelieving people.”
 
 With this commanding Ayah, the Prophet gathered the pilgrims with him immediately, in one place. The place is called Ghadeer Khum. The Prophet seemed uneasy and anxious about what would the events be after his departure from this world. He had to perform the mission of God as handed to him, meaning in connection with Ali. The call of the revelation was as if resonating in his heart: “You have a critical mission ahead, if you fail to deliver it then you have not done your duty as a Prophet.”
 
 Thus, the Prophet decided to declare the message then and there, as the Ayah had requested so as to complete Islam. Thus the celebrated day of Ghadeer became a day when God gave the good news to the Prophet by saying in Surah 5 (al-Maa’ida), Ayah 3:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الْيَوْمَ يَئِسَ الَّذِينَ كَفَرُواْ مِن دِينِكُمْ فَلاَ تَخْشَوْهُمْ وَاخْشَوْنِ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الإِسْلاَمَ دِينًا</p><p>“This day those who disbelieve have despaired of [ever] harming [your religion];</p></div>
+<p lang="ar" dir="rtl">الْيَوْمَ يَئِسَ الَّذِينَ كَفَرُواْ مِن دِينِكُمْ فَلاَ تَخْشَوْهُمْ وَاخْشَوْنِ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الإِسْلاَمَ دِينًا</p>
+
+“This day those who disbelieve have despaired of \[ever\] harming \[your religion\];
 
 so fear them not, but have the fear of Me \[Allah\].
 
@@ -119,7 +129,9 @@ and have chosen for you Islam \[as your\] Religion”
 
 <p lang="ar" dir="rtl">معاشر الناس ما قصرت فی تبلیغ ما انزل الله تعالی الی...</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فاعلموا انی تارک فیکم الثقلین: کتاب الله وعترتی ...</p><p>“Oh people! I have well performed the mission [of my Prophethood],</p></div>
+<p lang="ar" dir="rtl">فاعلموا انی تارک فیکم الثقلین: کتاب الله وعترتی ...</p>
+
+“Oh people! I have well performed the mission \[of my Prophethood\],
 
 and put the maximum energy I possess.
 

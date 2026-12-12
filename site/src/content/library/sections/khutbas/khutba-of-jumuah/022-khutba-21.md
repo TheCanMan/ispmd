@@ -39,7 +39,9 @@ According to Islamic precepts, limiting sexual desires to the family environment
 
 Islam has established ways of controlling and balancing this instinct. Duties have been given to both men and women in this area. One duty (which is the responsibility of both men and women) relates at how to look at each other. Surah 24 (al-Noor), Ayah 30 says:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">قُل لِّلْمُؤْمِنِينَ يَغُضُّوا مِنْ أَبْصَارِهِمْ وَيَحْفَظُوا فُرُوجَهُمْ ذَلِكَ أَزْكَى لَهُمْ إِنَّ اللَّهَ خَبِيرٌ بِمَا يَصْنَعُونَ</p><p>“And tell the believing men to lower their gaze and to be mindful of their chastity;</p></div>
+<p lang="ar" dir="rtl">قُل لِّلْمُؤْمِنِينَ يَغُضُّوا مِنْ أَبْصَارِهِمْ وَيَحْفَظُوا فُرُوجَهُمْ ذَلِكَ أَزْكَى لَهُمْ إِنَّ اللَّهَ خَبِيرٌ بِمَا يَصْنَعُونَ</p>
+
+“And tell the believing men to lower their gaze and to be mindful of their chastity;
 
 this will be conducive to their purity.
 
@@ -65,7 +67,9 @@ The Holy Quran says in Surah 7 (al-A’raaf), Ayah 32:
 
 <p lang="ar" dir="rtl">قُلْ هِي لِلَّذِينَ آمَنُواْ فِي الْحَيَاةِ الدُّنْيَا خَالِصَةً يَوْمَ الْقِيَامَةِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">كَذَلِكَ نُفَصِّلُ الآيَاتِ لِقَوْمٍ يَعْلَمُونَ</p><p>“Say [O Muhammad]: Who is there to forbid the adornment brought forth by Allah for His servants, and the good things He has provided?</p></div>
+<p lang="ar" dir="rtl">كَذَلِكَ نُفَصِّلُ الآيَاتِ لِقَوْمٍ يَعْلَمُونَ</p>
+
+“Say \[O Muhammad\]: Who is there to forbid the adornment brought forth by Allah for His servants, and the good things He has provided?
 
 We ask Allah to support us in understanding and following the straight path; the path that has been described by His Messengers to help us in our life individually, in family life and social life.
 
@@ -99,7 +103,9 @@ The individual who approaches God through Islam cannot fail to be at peace with 
 
 For Islam, peace is only one among many ingredients in the effective recipe for human happiness. People must be free to think, to weigh all possibilities, and to have thought them out through the light of reason. This is the Quranic prescription as laid down, for instance, in Surah 2 (al-Baqarah), Ayah 256 we are told:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">لاَ إِكْرَاهَ فِي الدِّينِ قَد تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيٌِّ</p><p>“There shall be no compulsion in matters of Faith; distinct has now become the Truth from the way of error”</p></div>
+<p lang="ar" dir="rtl">لاَ إِكْرَاهَ فِي الدِّينِ قَد تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيٌِّ</p>
+
+“There shall be no compulsion in matters of Faith; distinct has now become the Truth from the way of error”
 
 or in Surah 6 (al-Anaam), Ayah 104:
 

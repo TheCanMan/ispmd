@@ -25,7 +25,9 @@ Allah will in time bring forth \[in your place\] people whom He loves and who lo
 
 Allah (swt) says in Surah 24 (al-Noor), Ayah 55:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَعَدَ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَعَمِلُوا الصَّالِحَاتِ لَيَسْتَخْلِفَنَّهُم فِي الارْضِ كَمَا اسْتَخْلَفَ الَّذِينَ مِن قَبْلِهِمْ وَلَيُمَكِّنَنَّ لَهُمْ دِينَهُمُ الَّذِي ارْتَضَى لَهُمْ وَلَيُبَدِّلَنَّهُم مِّن بَعْدِ خَوْفِهِمْ أَمْنًا يَعْبُدُونَنِي لا يُشْرِكُونَ بِي شَيْئًاَ</p><p>“Allah has promised such of you who believe and do good deeds that He will cause them to gain power on earth, as He appointed those before them; and He shall certainty establish their religion [Islam] which he has chosen for them,</p></div>
+<p lang="ar" dir="rtl">وَعَدَ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَعَمِلُوا الصَّالِحَاتِ لَيَسْتَخْلِفَنَّهُم فِي الارْضِ كَمَا اسْتَخْلَفَ الَّذِينَ مِن قَبْلِهِمْ وَلَيُمَكِّنَنَّ لَهُمْ دِينَهُمُ الَّذِي ارْتَضَى لَهُمْ وَلَيُبَدِّلَنَّهُم مِّن بَعْدِ خَوْفِهِمْ أَمْنًا يَعْبُدُونَنِي لا يُشْرِكُونَ بِي شَيْئًاَ</p>
+
+“Allah has promised such of you who believe and do good deeds that He will cause them to gain power on earth, as He appointed those before them; and He shall certainty establish their religion \[Islam\] which he has chosen for them,
 
 and He will give them in exchange security after their fear. They shall worship Me and not associate any one with Me….”
 
@@ -55,7 +57,9 @@ Let us also quote Imam al-Ridha (the eighth Imam) saying: [^6]
 
 <p lang="ar" dir="rtl">ولقد حدثنی ابی عن ابیه عن ابائه عن علي (ع ) ان النبی قیل له یا رسول الله متی یخرج العالم من ذریتک :</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فقال مثله مثل الساعة لا یجلیها لوقتها الا هو ثقلت فی السموات والارض لاتأتیکم الا بغتة</p><p>"The Imam after me is my son, Muhammad, and after him his son Ali, and after Ali his son, al-Hasan, and after al-Hasan his son al-Hujjah al-Qaa'im, who is [the Imam] awaited for during his occultation and the obeyed one during his appearance. If there remains in the world but a single day, Allah will extend that day until he [al-Qaa’im] appears, meaning becomes manifest. He will fill the world with justice and goodness just as it will have been filled with evilness and injustice.</p></div>
+<p lang="ar" dir="rtl">فقال مثله مثل الساعة لا یجلیها لوقتها الا هو ثقلت فی السموات والارض لاتأتیکم الا بغتة</p>
+
+"The Imam after me is my son, Muhammad, and after him his son Ali, and after Ali his son, al-Hasan, and after al-Hasan his son al-Hujjah al-Qaa'im, who is \[the Imam\] awaited for during his occultation and the obeyed one during his appearance. If there remains in the world but a single day, Allah will extend that day until he \[al-Qaa’im\] appears, meaning becomes manifest. He will fill the world with justice and goodness just as it will have been filled with evilness and injustice.
 
 As about its time, my father had told me, having heard it from his father, who heard it from his father, who heard it from his ancestors who heard it from Ali, that it was asked of the Holy Prophet, 'Oh Prophet of God, when will the al-Qaa'im who is from thy family appear?
 
@@ -75,7 +79,9 @@ Allah wants us to be dignified, He wants us to be full of wisdom and to know the
 
 When Imam Al-Hasan Al-Askari (a.s.) died on the ninth of Rabi’ al-Awwal, the era of Imamah of Imam Al-Mahdi began, and since Imam Al-Mahdi (a.s.) said before his long occultation:[^7]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وامّا الحوادث الواقعه فارجعوا فیها الی رواة احادیثنا فانهم حجتی علیکم وانا حجة الله علیهم</p><p>“As incidental matters take shape, you refer to the ones who quote our Hadiths</p></div>
+<p lang="ar" dir="rtl">وامّا الحوادث الواقعه فارجعوا فیها الی رواة احادیثنا فانهم حجتی علیکم وانا حجة الله علیهم</p>
+
+“As incidental matters take shape, you refer to the ones who quote our Hadiths
 
 since they are my authority over you and I am the authority over them.”
 
@@ -83,7 +89,9 @@ This opened the way for the **pious religion scholars** to give judgments about 
 
 Al-Mahdi also said:[^8]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">واما من کان من الفقهاء صائنا لنفسه حافظا لدینه مخالفا لهواه مطیعا لامر مولاه فللعوام ان یقلدوه</p><p>“As to the Jurisprudent (who protects his soul, applies his religion, safeguards himself against lusts of life, and is submissive to God his Lord)</p></div>
+<p lang="ar" dir="rtl">واما من کان من الفقهاء صائنا لنفسه حافظا لدینه مخالفا لهواه مطیعا لامر مولاه فللعوام ان یقلدوه</p>
+
+“As to the Jurisprudent (who protects his soul, applies his religion, safeguards himself against lusts of life, and is submissive to God his Lord)
 
 so it is *an obligation for people to follow him.*”
 

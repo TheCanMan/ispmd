@@ -13,19 +13,25 @@ May I ask you to hold to Taq’wa and to revere Allah and obey His Divine Guidan
 
 Allah (swt) says in Surah 2 (al-Baqarah), Ayah 197:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَتَزَوَّدُواْ فَإِنَّ خَيْرَ الزَّادِ التَّقْوَى وَاتَّقُونِ يَا أُوْلِي الأَلْبَابِ</p><p>“…and make provision; but verily the best provision is Taq’wa [Allah’s consciousness],</p></div>
+<p lang="ar" dir="rtl">وَتَزَوَّدُواْ فَإِنَّ خَيْرَ الزَّادِ التَّقْوَى وَاتَّقُونِ يَا أُوْلِي الأَلْبَابِ</p>
+
+“…and make provision; but verily the best provision is Taq’wa \[Allah’s consciousness\],
 
 remain then conscious of Me. O’ men of understanding.”
 
 In Islam **T**aq’wa (piety and righteousness) is the rock upon which so much rests, it is vitally important. With Taq’wa Allah helps mankind to know the straight path and helps man overcome his troubles and solve problems. In Surah 65 (al-Talaaq), Ayah 2-3 Allah declares in the following manner:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا وَيَرْزُقْهُ مِنْ حَيْثُ لا يَحْتَسِبُ</p><p>“…and the person who practices Taq’wa, Allah will make an outlet for him,</p></div>
+<p lang="ar" dir="rtl">وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا وَيَرْزُقْهُ مِنْ حَيْثُ لا يَحْتَسِبُ</p>
+
+“…and the person who practices Taq’wa, Allah will make an outlet for him,
 
 and provide for him from where he expects not...”
 
 May Allah provide us with the spirit of piety and divine obedience as the best ingredient for salvation! Allah in Surah 10 (Yunus), Ayah 57 admonishes us in this manner:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">يَا أَيُّهَا النَّاسُ قَدْ جَاءتْكُم مَّوْعِظَةٌ مِّن رَّبِّكُمْ وَشِفَاء لِّمَا فِي الصُّدُورِ وَهُدًى وَرَحْمَةٌ لِّلْمُؤْمِنِينَ</p><p>“O’ mankind! There has come to you good admonition from your Lord</p></div>
+<p lang="ar" dir="rtl">يَا أَيُّهَا النَّاسُ قَدْ جَاءتْكُم مَّوْعِظَةٌ مِّن رَّبِّكُمْ وَشِفَاء لِّمَا فِي الصُّدُورِ وَهُدًى وَرَحْمَةٌ لِّلْمُؤْمِنِينَ</p>
+
+“O’ mankind! There has come to you good admonition from your Lord
 
 and a healing for what is in you hearts;
 
@@ -37,7 +43,9 @@ Allah’s Mercy and Compassion are quite vast, actually beyond our imagination. 
 
 <p lang="ar" dir="rtl">وَلاَ تُفْسِدُواْ فِي الأَرْضِ بَعْدَ إِصْلاَحِهَا وَادْعُوهُ خَوْفًا وَطَمَعًا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ رَحْمَتَ اللّهِ قَرِيبٌ مِّنَ الْمُحْسِنِينَ</p><p>“…Invoke [Allah] with fear and longing,</p></div>
+<p lang="ar" dir="rtl">إِنَّ رَحْمَتَ اللّهِ قَرِيبٌ مِّنَ الْمُحْسِنِينَ</p>
+
+“…Invoke \[Allah\] with fear and longing,
 
 surely, Allah’s Grace is near the Doers of Good”
 
@@ -91,7 +99,9 @@ Imam Ali urges his contemporaries as well as us toward good deeds and actions. H
 
 <p lang="ar" dir="rtl">ألا وان القدرالسابق قد وقع والقضاء الماضی قد تورد</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وانی متکلم بعدة الله وحجته</p><p>“Action! Action! Then look at the finality of life; so consider how you may end, and remain steadfast; steadfast.</p></div>
+<p lang="ar" dir="rtl">وانی متکلم بعدة الله وحجته</p>
+
+“Action! Action! Then look at the finality of life; so consider how you may end, and remain steadfast; steadfast.
 
 - Thereafter, exercise endurance and piety.
 
@@ -141,7 +151,9 @@ In these verses Allah declares one cardinal principle: that Allah is *the sponso
 
 <p lang="ar" dir="rtl">لاَ إِكْرَاهَ فِي الدِّينِ قَد تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ فَمَنْ يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِن بِاللّهِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَىَ لاَ انفِصَامَ لَهَا وَاللّهُ سَمِيعٌ عَلِيمٌ</p><p>“…and he who rejects Taghoot [powers of evil] and believes in Allah, then he has grasped the rope of God, whose support is never failing, for Allah is All-Hearing, All-Knowing”.</p></div>
+<p lang="ar" dir="rtl">فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَىَ لاَ انفِصَامَ لَهَا وَاللّهُ سَمِيعٌ عَلِيمٌ</p>
+
+“…and he who rejects Taghoot \[powers of evil\] and believes in Allah, then he has grasped the rope of God, whose support is never failing, for Allah is All-Hearing, All-Knowing”.
 
 In this Ayah Allah affirms assuredly that the unyielding rope will not falter, it will not weaken, nor break. Allah is the one who hears all and knows all. He knows what is in our hearts, how sincere, faithful, and dedicated to his religion we are. Allah knows our thoughts and inner feelings and we stand bare in His knowledge, since we can keep no secrets from Him. Thus Allah will help those who help themselves in His way, and since He fully knows the sincerity of the believer, He will see to it that this connection with Him will not falter.
 
@@ -153,7 +165,9 @@ The believers will be helped to feel the light of heavenly guidance, and Allah h
 
 <p lang="ar" dir="rtl">وَالَّذِينَ كَفَرُواْ أَوْلِيَآؤُهُمُ الطَّاغُوتُ يُخْرِجُونَهُم مِّنَ النُّورِ إِلَى الظُّلُمَاتِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أُوْلَـئِكَ أَصْحَابُ النَّارِ هُمْ فِيهَا خَالِدُونَ</p><p>“Allah is the Wali [Guardian] of those who believe, He brings them out of darkness into Light.</p></div>
+<p lang="ar" dir="rtl">أُوْلَـئِكَ أَصْحَابُ النَّارِ هُمْ فِيهَا خَالِدُونَ</p>
+
+“Allah is the Wali \[Guardian\] of those who believe, He brings them out of darkness into Light.
 
 But as for those who disbelieve, theirs are the powers of evil that take out of the light into deep darkness. These are destined for the fire, therein to abide for good.”
 

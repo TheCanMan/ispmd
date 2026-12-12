@@ -175,7 +175,9 @@ At noontime the Prophet (pbuh) received a remarkable revelation, and it was so p
 
 <p lang="ar" dir="rtl">وَاللّهُ يَعْصِمُكَ مِنَ النَّاسِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ اللّهَ لاَ يَهْدِي الْقَوْمَ الْكَافِرِينَ</p><p>“O' Messenger! Declare what has been revealed to you,</p></div>
+<p lang="ar" dir="rtl">إِنَّ اللّهَ لاَ يَهْدِي الْقَوْمَ الْكَافِرِينَ</p>
+
+“O' Messenger! Declare what has been revealed to you,
 
 and if you do not,
 
@@ -199,7 +201,9 @@ Immediately After ...
 
 Immediately after these happenings an Ayah was revealed to Muhammad (pbuh). The Ayah announced the cessation of the revelations since the entirety of Islam has been concluded. Allah declared in Surah 5 (Al-Maa'ida), Ayah 3 the following:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الإِسْلاَمَ دِينًا</p><p>“To-day I have completed for you the religion,</p></div>
+<p lang="ar" dir="rtl">الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الإِسْلاَمَ دِينًا</p>
+
+“To-day I have completed for you the religion,
 
 and favored you with My bounty,
 
@@ -239,7 +243,9 @@ Early Wasiyyah:
 
 <p lang="ar" dir="rtl">فأخذ رسول الله برقبته وقال:</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">"إن هذا أخي ووصيي وخليفتي فيكم، فاسمعوا له وأطيعوا"</p><p>"O Descendants of Abdul Mut'talib, I know of no one among the Arabs who brought you a better gift than I have [Islam].</p></div>
+<p lang="ar" dir="rtl">"إن هذا أخي ووصيي وخليفتي فيكم، فاسمعوا له وأطيعوا"</p>
+
+"O Descendants of Abdul Mut'talib, I know of no one among the Arabs who brought you a better gift than I have \[Islam\].
 
 I have come to you with the good of this world and of the Hereafter. Allah has ordered me to invite you to it.
 

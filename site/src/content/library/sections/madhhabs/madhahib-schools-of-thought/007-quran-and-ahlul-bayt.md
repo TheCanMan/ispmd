@@ -126,7 +126,9 @@ Surah 3 (Aali‑Imraan), Ayah 61: Muhammad (pbuh) chooses Ahlul Bayt.
 
 <p lang="ar" dir="rtl">تَعَالَوْاْ نَدْعُ أَبْنَاءنَا وَأَبْنَاءكُمْ وَنِسَاءنَا وَنِسَاءكُمْ وَأَنفُسَنَا وأَنفُسَكُمْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">ثُمَّ نَبْتَهِلْ فَنَجْعَل لَّعْنَةُ اللّهِ عَلَى الْكَاذِبِينَ</p><p>“....then reply [O' Muhammad]: Let us call upon our children and your children, our ladies and your ladies, ourselves and yourselves,</p></div>
+<p lang="ar" dir="rtl">ثُمَّ نَبْتَهِلْ فَنَجْعَل لَّعْنَةُ اللّهِ عَلَى الْكَاذِبِينَ</p>
+
+“....then reply \[O' Muhammad\]: Let us call upon our children and your children, our ladies and your ladies, ourselves and yourselves,
 
 then we pray so that Allah's wrath be upon those who are false.”
 

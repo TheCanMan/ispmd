@@ -41,7 +41,9 @@ The teachings of Islam emphasize that, although men and women stand equally befo
 
 In marriage a woman is considered by Islam to be an equal partner to her husband. The Holy Quran in Surah 30 (al-Room), Ayah 21 describes the woman as a companion of her husband with reciprocal love and a source of peace and solace to him. It says:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً إِنَّ فِي ذَلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p><p>“And among His wonders is that He created mates for you, out of your own kind,</p></div>
+<p lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً إِنَّ فِي ذَلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p>
+
+“And among His wonders is that He created mates for you, out of your own kind,
 
 that you may dwell in harmony with them,
 

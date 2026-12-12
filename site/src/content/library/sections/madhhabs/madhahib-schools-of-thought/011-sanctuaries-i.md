@@ -56,7 +56,9 @@ Prophet Ibrahim and his son Ismail built the Ka’ba. The Ka’ba however, was r
 
 <p lang="ar" dir="rtl">ذَلِكَ لِتَعْلَمُواْ أَنَّ اللّهَ يَعْلَمُ مَا فِي السَّمَاوَاتِ وَمَا فِي الأَرْضِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَأَنَّ اللّهَ بِكُلِّ شَيْءٍ عَلِيمٌ</p><p>“Allah hath appointed the Ka’ba, the Sacred House, a standard for mankind” Al-Maida, 97</p></div>
+<p lang="ar" dir="rtl">وَأَنَّ اللّهَ بِكُلِّ شَيْءٍ عَلِيمٌ</p>
+
+“Allah hath appointed the Ka’ba, the Sacred House, a standard for mankind” Al-Maida, 97
 
 The Ka’ba is nearly in the middle of the Holy Mosque, in the shape of a big, high square structure with a height of 15 meters (45 ft). The door is at its eastern wall, \[two meters (6 ft) above the ground\] is made of solid gold. The four corners of Ka’ba are the black corner, the Shami corner (the northeastern corner), the Yamani corner (the southwestern corner) and the Iraqi corner. At the top of the northern wall, there is the Mizab, A water drain element which is made of pure gold, dominating the stone of Ismail.
 
@@ -261,7 +263,9 @@ When they reached Jerusalem the Prophet dismounted and prayed near the Rock. Abr
 
 The Prophet (pbuh) then embarked on the ascension to heaven (Al‑Mi'raaj <span lang="ar" dir="rtl">**ألمـعـــراج**</span>) in which Allah (swt) commanded him to pray five times a day as well as the revelation encapsulating the beliefs of Islam. The Quran says in Surah 2 (al-Baqarah) Ayah 285:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ وَالْمُؤْمِنُونَ كُلٌّ آمَنَ بِاللّهِ وَمَلآئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لاَ نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِ وَقَالُواْ سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ</p><p>“The Messenger believes in what was sent down to him</p></div>
+<p lang="ar" dir="rtl">آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ وَالْمُؤْمِنُونَ كُلٌّ آمَنَ بِاللّهِ وَمَلآئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لاَ نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِ وَقَالُواْ سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ</p>
+
+“The Messenger believes in what was sent down to him
 
 from his Lord. And the believers; each one believes
 
@@ -287,7 +291,9 @@ The Dome of the Rock stretches 20 meters (60 ft) across the Noble Rock, rising t
 
 <p lang="ar" dir="rtl">عَلَى صِرَاطٍ مُّسْتَقِيمٍ تَنزِيلَ الْعَزِيزِ الرَّحِيمِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">لِتُنذِرَ قَوْمًا مَّا أُنذِرَ آبَاؤُهُمْ فَهُمْ غَافِلُونَ</p><p>“Yassin. By the wise Quran. Surely you are among those sent on a straight path. A revelation of the Mighty, the Compassionate. That you might warn a people whose fathers were never warned, so they are heedless.”</p></div>
+<p lang="ar" dir="rtl">لِتُنذِرَ قَوْمًا مَّا أُنذِرَ آبَاؤُهُمْ فَهُمْ غَافِلُونَ</p>
+
+“Yassin. By the wise Quran. Surely you are among those sent on a straight path. A revelation of the Mighty, the Compassionate. That you might warn a people whose fathers were never warned, so they are heedless.”
 
 Al‑Aqsa Mosque
 

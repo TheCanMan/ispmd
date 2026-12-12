@@ -66,7 +66,9 @@ In Islam justice in social affairs is more significant, if not central, than sim
 
 Allah commands us by saying in Surah 4 (al-Nisaa), Ayah 58:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ اللّهَ يَأْمُرُكُمْ أَن تُؤدُّواْ الأَمَانَاتِ إِلَى أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُواْ بِالْعَدْلِ إِنَّ اللّهَ نِعِمَّا يَعِظُكُم بِهِ إِنَّ اللّهَ كَانَ سَمِيعًا بَصِيرًا</p><p>“Verily! Allah commands that you should return the trusts to their owners;</p></div>
+<p lang="ar" dir="rtl">إِنَّ اللّهَ يَأْمُرُكُمْ أَن تُؤدُّواْ الأَمَانَاتِ إِلَى أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُواْ بِالْعَدْلِ إِنَّ اللّهَ نِعِمَّا يَعِظُكُم بِهِ إِنَّ اللّهَ كَانَ سَمِيعًا بَصِيرًا</p>
+
+“Verily! Allah commands that you should return the trusts to their owners;
 
 and when you judge among men to pass judgment with justice”
 
@@ -82,7 +84,9 @@ In the modern world, the indigence and poverty of the majority of people and the
 
 Allah says in Surah al-Hujuraat 49, Ayah 10:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُرْحَمُونَ</p><p>“Lo! The Believers are as brothers,</p></div>
+<p lang="ar" dir="rtl">إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُرْحَمُونَ</p>
+
+“Lo! The Believers are as brothers,
 
 so make reconciliation among your brothers,
 

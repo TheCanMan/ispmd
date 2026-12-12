@@ -58,6 +58,21 @@ export function excludedPage(sitePath, $) {
 
 const text = ($, el) => visibleText($, el).replace(/\s+/g, ' ').trim();
 
+const EMAIL = /[\w.+-]+@[\w-]+\.[\w.-]+/;
+
+/** Every text node in the document, for rules that edit text rather than nodes. */
+function textNodes($) {
+  const out = [];
+  const walk = (el) => {
+    for (const c of $(el).contents().toArray()) {
+      if (c.type === 'text') out.push(c);
+      else if (c.type === 'tag') walk(c);
+    }
+  };
+  walk($.root()[0]);
+  return out;
+}
+
 export const NODE_RULES = [
   {
     id: 'script-and-style',
@@ -225,19 +240,49 @@ export const NODE_RULES = [
 
   {
     id: 'email-address',
-    reason: "Author and contributor email addresses. Not republished.",
+    reason:
+      "Author and contributor email addresses. Not republished. One article (H-23 'Is Islam compatible with science?') carries a forwarded message with a reader's personal Hotmail address in it, so the smallest block holding an address goes, not just the address.",
     apply: ($) => {
       const out = [];
-      const EMAIL = /[\w.+-]+@[\w-]+\.[\w.-]+/;
       $('a[href^="mailto:"]').each((_, a) => out.push(a));
-      $('p, td, font, span, div, b, i, center').each((_, el) => {
+      for (const el of $('p, td, li, div, center, b, i, span').toArray()) {
         const t = text($, el);
-        if (!EMAIL.test(t)) return;
-        // Smallest element whose whole text is the address (plus a label).
-        if ($(el).find('p, td, div, table').length > 0) return;
-        const without = t.replace(new RegExp(EMAIL.source, 'g'), '').trim();
-        if (/^(e-?mail|contact|write to|author)?\s*:?\s*$/i.test(without)) out.push(el);
-      });
+        if (!EMAIL.test(t)) continue;
+        if ($(el).find('p, td, div, table, li').length > 0) continue;
+        // A short block carrying an address is contact apparatus, whatever
+        // else is on the line. A long one is prose, and only the address goes
+        // (see email-address-in-text).
+        if (t.length <= 220) out.push(el);
+      }
+      return out;
+    },
+  },
+
+  {
+    id: 'email-address-in-text',
+    mode: 'scrub',
+    reason: 'An email address inside a paragraph of prose. The address goes, the prose stays.',
+    apply: ($) => textNodes($).filter((n) => EMAIL.test(n.data ?? '')),
+    scrub: (data) => data.replace(new RegExp(EMAIL.source, 'g'), '').replace(/<\s*>/g, ''),
+  },
+
+  {
+    id: 'forwarded-email',
+    reason:
+      'The apparatus of a forwarded email that was pasted into an article: its From/To/Subject headers, the "On <date>, <name> wrote:" attribution, and the mail provider\'s advertising footer. The article itself is content; the envelope around it is not, and it carries a third party\'s name and address.',
+    apply: ($) => {
+      const out = [];
+      const HEADERS = /^\s*(from|to|sent|date|subject|cc|bcc|reply-to)\s*:/i;
+      const ATTRIB = /^[\s-]*on\s+.{0,80}\bwrote\s*:\s*$/i;
+      const PROVIDER = /^(hotmail|windows live|yahoo! mail|gmail)\s*:|trusted email with powerful spam protection|get your (new|free) email account/i;
+      for (const el of $('p, td, li, div, center').toArray()) {
+        if ($(el).find('p, td, div, table, li').length > 0) continue;
+        const t = text($, el);
+        if (!t) continue;
+        if (HEADERS.test(t) && t.length <= 200) out.push(el);
+        else if (ATTRIB.test(t)) out.push(el);
+        else if (PROVIDER.test(t) && t.length <= 200) out.push(el);
+      }
       return out;
     },
   },
@@ -292,7 +337,13 @@ export function clean($) {
       // anchors have to stay: the converter reads their href to number the
       // GFM footnote, and finds the definitions by their name.
       if (rule.mode === 'empty') $(el).empty();
-      else $(el).remove();
+      else if (rule.mode === 'scrub') {
+        const before = el.data ?? '';
+        const after = rule.scrub(before);
+        count -= w.length;
+        count += Math.max(0, w.length - words(after).length);
+        el.data = after;
+      } else $(el).remove();
     }
     removed.push({
       id: rule.id,

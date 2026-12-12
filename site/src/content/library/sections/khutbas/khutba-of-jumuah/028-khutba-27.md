@@ -25,7 +25,9 @@ By this is meant that faith is not a matter of claim or of lip service, but fait
 
 <p lang="ar" dir="rtl">ذَلِكَ الْكِتَابُ لاَ رَيْبَ فِيهِ هُدًى لِّلْمُتَّقِينَ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلاةَ</p><p>“…This is the Divine Book, —let there be no doubt about it— in it is Guidance sure,</p></div>
+<p lang="ar" dir="rtl">الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلاةَ</p>
+
+“…This is the Divine Book, —let there be no doubt about it— in it is Guidance sure,
 
 to the God-fearing who believe in the Unseen, are steadfast in Prayer…”
 
@@ -55,7 +57,9 @@ However, we receive an insightful inspiration from religion. In the past, for in
 
 God (swt) has promised of a time when wisdom will rule and life will be better and security more complete. The Quran so promises in Surah 24 (al-Noor), Ayah 55:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَعَدَ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَعَمِلُوا الصَّالِحَاتِ لَيَسْتَخْلِفَنَّهُم فِي الأَرْضِ كَمَا اسْتَخْلَفَ الَّذِينَ مِن قَبْلِهِمْ وَلَيُمَكِّنَنَّ لَهُمْ دِينَهُمُ الَّذِي ارْتَضَى لَهُمْ وَلَيُبَدِّلَنَّهُم مِّن بَعْدِ خَوْفِهِمْ أَمْنًا يَعْبُدُونَنِي لا يُشْرِكُونَ بِي شَيْئًا</p><p>“Allah has promised such of you who believe and do good deeds that He will cause them to gain power on earth, as He appointed those before them; and He shall certainly establish their religion [Islam] which he has chosen for them,</p></div>
+<p lang="ar" dir="rtl">وَعَدَ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَعَمِلُوا الصَّالِحَاتِ لَيَسْتَخْلِفَنَّهُم فِي الأَرْضِ كَمَا اسْتَخْلَفَ الَّذِينَ مِن قَبْلِهِمْ وَلَيُمَكِّنَنَّ لَهُمْ دِينَهُمُ الَّذِي ارْتَضَى لَهُمْ وَلَيُبَدِّلَنَّهُم مِّن بَعْدِ خَوْفِهِمْ أَمْنًا يَعْبُدُونَنِي لا يُشْرِكُونَ بِي شَيْئًا</p>
+
+“Allah has promised such of you who believe and do good deeds that He will cause them to gain power on earth, as He appointed those before them; and He shall certainly establish their religion \[Islam\] which he has chosen for them,
 
 and He will give them in exchange security after their fear. They shall worship Me and not associate any one with Me….”
 
@@ -83,7 +87,9 @@ It must never be forgotten that the Quran and Hadith (the twin sources of the Is
 
 It is clear that the atrocities and events taking place in the world nowadays are against the very basic norms of human rights. The Holy Quran, in Surah 21 (al-Anbiya): Ayah 18 asserts:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">بَلْ نَقْذِفُ بِالْحَقِّ عَلَى الْبَاطِلِ فَيَدْمَغُهُ فَإِذَا هُوَ زَاهِقٌ وَلَكُمُ الْوَيْلُ مِمَّا تَصِفُونَ</p><p>“Nay, We hurl the Truth Against the Falsehood, and it crushes it down,</p></div>
+<p lang="ar" dir="rtl">بَلْ نَقْذِفُ بِالْحَقِّ عَلَى الْبَاطِلِ فَيَدْمَغُهُ فَإِذَا هُوَ زَاهِقٌ وَلَكُمُ الْوَيْلُ مِمَّا تَصِفُونَ</p>
+
+“Nay, We hurl the Truth Against the Falsehood, and it crushes it down,
 
 and behold, Falsehood withers away!…”
 

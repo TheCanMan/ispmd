@@ -86,7 +86,9 @@ Based on this, to achieve scientific progress and advancement is mandatory and i
 
 It behooves us to point out a pertinent Ayah in this regard. Allah (swt) informs us in the Quran, Surah 5 (al-Maa’ida), Ayah 48 the following:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">لِكُلٍّ جَعَلْنَا مِنكُمْ شِرْعَةً وَمِنْهَاجًا وَلَوْ شَاء اللّهُ لَجَعَلَكُمْ أُمَّةً وَاحِدَةً وَلَـكِن لِّيَبْلُوَكُمْ فِي مَا آتَاكُم فَاسْتَبِقُوا الخَيْرَاتِ إِلَى الله مَرْجِعُكُمْ جَمِيعًا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ</p><p>“To each of you [O people] We have prescribed a Path [Shari’ah] and a Course of Action [Min’haaj];</p></div>
+<p lang="ar" dir="rtl">لِكُلٍّ جَعَلْنَا مِنكُمْ شِرْعَةً وَمِنْهَاجًا وَلَوْ شَاء اللّهُ لَجَعَلَكُمْ أُمَّةً وَاحِدَةً وَلَـكِن لِّيَبْلُوَكُمْ فِي مَا آتَاكُم فَاسْتَبِقُوا الخَيْرَاتِ إِلَى الله مَرْجِعُكُمْ جَمِيعًا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ</p>
+
+“To each of you \[O people\] We have prescribed a Path \[Shari’ah\] and a Course of Action \[Min’haaj\];
 
 and if Allah had willed He would have made you into one Ummah (one nation); But to test you in what He has given you.
 

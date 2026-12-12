@@ -15,7 +15,9 @@ We ask Allah to protect us from evilness and falsehood and help us lay a foundat
 
 The Holy Quran says in Surah 5 (al-Maa’ida), Ayah 3:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الإِسْلاَمَ دِينًا</p><p>“…Today have I perfected your religion for you,</p></div>
+<p lang="ar" dir="rtl">الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الإِسْلاَمَ دِينًا</p>
+
+“…Today have I perfected your religion for you,
 
 and have completed my favor unto you, and have chosen for you Islam \[as your\] Religion …”
 
@@ -33,7 +35,9 @@ From another point of view, Islam is the final religion. Prophet Muhammad (pbuh)
 
 By expressing the doctrine of unity (Tawhid) in the most complete, total, and perfect manner, and by applying the doctrine of unity to all facets of human life, Islam is, in a real sense, the very perfection of the Message of Unity. That is why in the last verse of the Quran it says in Surah 5 (al-Maa’ida), Ayah 3:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الإِسْلاَمَ دِينًا</p><p>“…Today have I perfected your religion for you,</p></div>
+<p lang="ar" dir="rtl">الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الإِسْلاَمَ دِينًا</p>
+
+“…Today have I perfected your religion for you,
 
 and have completed my favor unto you, and have chosen for you Islam \[as your\] Religion …”
 
@@ -93,7 +97,9 @@ This verse, together with the one that follows it, guides us toward the way to p
 
 It is well known about the Messenger of Allah and the honorable members of his household had fully implemented this principle. They all stressed justice, peace, and integrity in their teachings and behavior. For example, when Imam Ali (a.s.) dispatched Malik ibn al-Ashtar as his Waali (provincial governor) over Egypt, he wrote him a covenant, which clearly reflects the Imam’s attitude towards significant issues relevant to the way a Muslim Waali, treats his subjects even if they are non-Muslims, for the Imam (a.s.) said:[^3]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فانهم صنفان: إمّا اخ لک فی الدین او نظیر لک فی الخلق</p><p>“They [the subjects of the Waali] are of two kinds:</p></div>
+<p lang="ar" dir="rtl">فانهم صنفان: إمّا اخ لک فی الدین او نظیر لک فی الخلق</p>
+
+“They \[the subjects of the Waali\] are of two kinds:
 
 either a brother-in-faith, or an equal in creation”.
 

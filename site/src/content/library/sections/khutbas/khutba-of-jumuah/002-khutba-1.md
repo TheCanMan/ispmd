@@ -64,7 +64,9 @@ In Surah 7 (al-A’raaf), Ayah 96 Allah emphasizes the practice of Taq’wa. He 
 
 <p lang="ar" dir="rtl">وَلَوْ أَنَّ أَهْلَ الْقُرَى آمَنُواْ وَاتَّقَواْ لَفَتَحْنَا عَلَيْهِم بَرَكَاتٍ مِّنَ السَّمَاء وَالأَرْضِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَلَـكِن كَذَّبُواْ فَأَخَذْنَاهُم بِمَا كَانُواْ يَكْسِبُونَ</p><p>“And if the people had believed and safeguarded themselves against evil, We would have opened for them blessings from the heavens and the earth; but they belied, so We [took them to task] seized them according to what they had done.”</p></div>
+<p lang="ar" dir="rtl">وَلَـكِن كَذَّبُواْ فَأَخَذْنَاهُم بِمَا كَانُواْ يَكْسِبُونَ</p>
+
+“And if the people had believed and safeguarded themselves against evil, We would have opened for them blessings from the heavens and the earth; but they belied, so We \[took them to task\] seized them according to what they had done.”
 
 Piety dictates establishing justice and combating of oppression. All the Prophets, be it Ibrahim, Musa, Isa (Jesus) and the Prophet of Islam, put great emphasize on justice in social life. Combating oppression and bringing about justice is the main pearl of the Divine Message in the life of the society. Combating oppression and avoidance of corruption do not belong to any specific time or duration, or to a specific place. At all times, whether at the present or in the future, and in any location, mankind must avoid oppression, fight against it and try to apply justice as best as they can.
 

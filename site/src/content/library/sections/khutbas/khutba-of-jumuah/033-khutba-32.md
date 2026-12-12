@@ -17,7 +17,9 @@ Such value of equality is not to be mistaken for or confused with identity howev
 
 <p lang="ar" dir="rtl">يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَى وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ</p><p>“O mankind! Behold, We have created you from a male and a female and made you into nations and tribes, so that you may come to know one another. Verily the most honored of you with Allah is the greatest of you in piety. God is all-knowing all-Aware.”</p></div>
+<p lang="ar" dir="rtl">إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ</p>
+
+“O mankind! Behold, We have created you from a male and a female and made you into nations and tribes, so that you may come to know one another. Verily the most honored of you with Allah is the greatest of you in piety. God is all-knowing all-Aware.”
 
 The difference in rights on the basis of race, color, tribal attachment and social status is totally denied by Islam, though they exist among most nations in the present age.
 
@@ -31,7 +33,9 @@ This Ayah leaves no room for nationalistic divisions. And differences in skin an
 
 <p lang="ar" dir="rtl">وَمِنْ آيَاتِهِ خَلْقُ السَّمَاوَاتِ وَالأَرْضِ وَاخْتِلافُ أَلْسِنَتِكُمْ وَأَلْوَانِكُمْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ فِي ذَلِكَ لآيَاتٍ لِّلْعَالِمِينَ</p><p>"And among His Signs is the creation of the heavens and the earth, and the varieties of your tongues and complexions. Verily there are signs in this for those who hearken"</p></div>
+<p lang="ar" dir="rtl">إِنَّ فِي ذَلِكَ لآيَاتٍ لِّلْعَالِمِينَ</p>
+
+"And among His Signs is the creation of the heavens and the earth, and the varieties of your tongues and complexions. Verily there are signs in this for those who hearken"
 
 Accordingly, the foundation of the view-of-equality in Islam is deeply rooted in the structure of Islam itself. It stems from basic principles such as:
 

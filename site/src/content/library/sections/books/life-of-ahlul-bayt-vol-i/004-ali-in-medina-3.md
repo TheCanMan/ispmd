@@ -71,25 +71,33 @@ Most of the Holy Quran was revealed by this time and a great deal of the Sunnah 
 
 Here are sample Hadiths the Prophet (pbuh) said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">عليٌ مِنّي وأنا مِنْ علي، ولا يؤدي عنِّي إلاّ أنا وعلي</p><p>ALI IS OF ME AND I AM OF ALI</p></div>
+<p lang="ar" dir="rtl">عليٌ مِنّي وأنا مِنْ علي، ولا يؤدي عنِّي إلاّ أنا وعلي</p>
+
+ALI IS OF ME AND I AM OF ALI
 
 AND NONE DELIVERS EXCEPT I AND ALI
 
 (Sunan Ibn Maajeh, Vol. 1, Page 44. Also Tirmidhi, Vol. 5, Page 300)
 
-<div class="lib-pair"><p lang="ar" dir="rtl">حُبُّ عليٍّ إيمانٌ، وبُغْضُهُ نِفاقٌ</p><p>THE LOVE OF ALI IS FAITH</p></div>
+<p lang="ar" dir="rtl">حُبُّ عليٍّ إيمانٌ، وبُغْضُهُ نِفاقٌ</p>
+
+THE LOVE OF ALI IS FAITH
 
 AND THE AVERSION FROM HIM IS HYPOCRISY
 
 (Sahih Muslim, Vol. 1, Page 61. Also Sunan Al-Nisaa'i, Vol. 6, Page 117)
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أنتَ يا علي تُبيِّنُ لامَّـتي ما اختلفوا فيه من بعدي</p><p>OH ALI, YOU WILL CLARIFY TO MY UMMAH</p></div>
+<p lang="ar" dir="rtl">أنتَ يا علي تُبيِّنُ لامَّـتي ما اختلفوا فيه من بعدي</p>
+
+OH ALI, YOU WILL CLARIFY TO MY UMMAH
 
 WHAT THEY HAD DIFFERED IN, AFTER ME
 
 (Al-Sayooti, Al-Jami Al-Kabeer, Vol. 2, Page 56. Also Al-Riyaadh Al-Nadhirah, Vol. 2, Page 229)
 
-<div class="lib-pair"><p lang="ar" dir="rtl">عليٌ وليُ كلَّ مؤمنٍ من بعدي</p><p>ALI IS IN CHARGE OF EVERY</p></div>
+<p lang="ar" dir="rtl">عليٌ وليُ كلَّ مؤمنٍ من بعدي</p>
+
+ALI IS IN CHARGE OF EVERY
 
 MU'MIN, AFTER ME
 
@@ -111,7 +119,9 @@ The Christians were baffled, amazed and even bewildered. They were impressed wit
 
 Since an Ayah for Mubaahala was revealed, i.e., a challenge with a Du'aa, the Prophet (pbuh) suggested to do so. A Mubaahala meant that each of the two groups would pray to Allah asking Allah to put His damnation on those who are telling lies. If Mubaahala were done, and Prophet Muhammad was saying the truth, then Allah would doom the Christian group and whatever Allah chooses to do to them would come to be! The Patriarch agreed to the Mubaahala, to be done at a certain place and time. The Ayah for Mubaahala said (Surah 3: Ayah 61):
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فَمَنْ حَآجَّكَ فِيهِ مِن بَعْدِ مَا جَاءكَ مِنَ الْعِلْمِ فَقُلْ تَعَالَوْاْ نَدْعُ أَبْنَاءنَا وَأَبْنَاءكُمْ وَنِسَاءنَا وَنِسَاءكُمْ وَأَنفُسَنَا وأَنفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَل لَّعْنَةُ اللّهِ عَلَى الْكَاذِبِينَ</p><p>"THEN SAY: LET US CALL UPON</p></div>
+<p lang="ar" dir="rtl">فَمَنْ حَآجَّكَ فِيهِ مِن بَعْدِ مَا جَاءكَ مِنَ الْعِلْمِ فَقُلْ تَعَالَوْاْ نَدْعُ أَبْنَاءنَا وَأَبْنَاءكُمْ وَنِسَاءنَا وَنِسَاءكُمْ وَأَنفُسَنَا وأَنفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَل لَّعْنَةُ اللّهِ عَلَى الْكَاذِبِينَ</p>
+
+"THEN SAY: LET US CALL UPON
 
 OUR CHILDREN AND YOUR CHILDREN
 
@@ -157,7 +167,9 @@ This, however, was the only time in which a confrontation of Muslims versus the 
 
 A very moving answer with deep implications came from the Prophet (pbuh). He said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أنتَ مني بمَنْزلَةِ هارونَ مِنْ موسى إلاّ أنَّه لا نبيَّ مِنْ بعدي</p><p>"O' ALI, AS AARON WAS TO MOSES</p></div>
+<p lang="ar" dir="rtl">أنتَ مني بمَنْزلَةِ هارونَ مِنْ موسى إلاّ أنَّه لا نبيَّ مِنْ بعدي</p>
+
+"O' ALI, AS AARON WAS TO MOSES
 
 SO ARE YOU TO ME
 
@@ -187,7 +199,9 @@ AND ALLAH WILL SAFEGUARD YOU FROM PEOPLE"
 
 This Ayah meant that an exceptional matter had not been declared to the people as of yet, and it was urgent to do so. The place was *Ghadeer Khum**,* (Ghadeer Khum was 3 miles north of Juh'fa, the midway point between Mecca and Medina. It was a very busy highway intersection in those days. Ghadeer Khum was a dry pond with two acacia trees at the time.) in which the Prophet (pbuh) delivered a very profound speech. The Prophet stood on an elevation so that the multitude of thousands of people could see and hear him well. There was a tone of urgency, a tone of emphasis. He held Ali (a.s.) in such a way that the people could see them both. With everyone silent, the Prophet (pbuh) declared:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">مَنْ كُنتُ مولاه فهذا عليٌ مولاه، اللهم والِ مَن والاه وعادِ مَن عاداه، وانصُر مَن نَصَرَه واخْذُل مَن خَذَلَه، وأدِر الحقَّ معَهُ حيثما دار</p><p>"O' PEOPLE, WHOSOEVER I AM HIS LEADER</p></div>
+<p lang="ar" dir="rtl">مَنْ كُنتُ مولاه فهذا عليٌ مولاه، اللهم والِ مَن والاه وعادِ مَن عاداه، وانصُر مَن نَصَرَه واخْذُل مَن خَذَلَه، وأدِر الحقَّ معَهُ حيثما دار</p>
+
+"O' PEOPLE, WHOSOEVER I AM HIS LEADER
 
 SO IS ALI TO BE HIS LEADER
 
@@ -269,7 +283,9 @@ Muhammad (pbuh) was noticed to say it day in and day out, constantly and without
 
 The two young brothers also heard their grandfather referring to them repeatedly:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الحسـن والحسـين سـيدا شـباب اهل الجنه</p><p>"VERILY, AL-HASAN AND AL-HUSAIN ARE</p></div>
+<p lang="ar" dir="rtl">الحسـن والحسـين سـيدا شـباب اهل الجنه</p>
+
+"VERILY, AL-HASAN AND AL-HUSAIN ARE
 
 EACH A PRINCE OVER THE YOUTHFUL IN HEAVEN".
 
@@ -279,7 +295,9 @@ People repeated these Hadiths over and over, since the Hadiths were profound and
 
 They heard people repeating what Prophet Muhammad (pbuh) had said about them:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أنا سِلمٌ لِمَن سالمـتم، وحربٌُ لِمَن حاربتُم</p><p>"IN PEACE I AM WITH HIM</p></div>
+<p lang="ar" dir="rtl">أنا سِلمٌ لِمَن سالمـتم، وحربٌُ لِمَن حاربتُم</p>
+
+"IN PEACE I AM WITH HIM
 
 WHOM YOU ARE IN PEACE WITH
 
@@ -289,7 +307,9 @@ WHOM YOU ARE IN BATTLE WITH
 
 (Sunan Ibn Maajeh, Vol. 1, Hadith 145.)
 
-<div class="lib-pair"><p lang="ar" dir="rtl">ألا أنَّ مثَلَ أهْلَ بَيتِي فيكم مثْلَ سفينةِ نوح: مَنْ ركَبَها نَجى ومَنٍ تَخلَّفَ عنها غَرق</p><p>"VERILY THE SIMILITUDE OF AHLUL BAYT</p></div>
+<p lang="ar" dir="rtl">ألا أنَّ مثَلَ أهْلَ بَيتِي فيكم مثْلَ سفينةِ نوح: مَنْ ركَبَها نَجى ومَنٍ تَخلَّفَ عنها غَرق</p>
+
+"VERILY THE SIMILITUDE OF AHLUL BAYT
 
 IS LIKE THAT OF NOAH'S ARK
 
@@ -307,7 +327,9 @@ AND SANCTIFY YOU IN A PERFECT WAY
 
 (Quran Surah 33: Ayah 33)
 
-<div class="lib-pair"><p lang="ar" dir="rtl">مََنٍ أحبَّ الحسـنَ والحسـين فقد أحبَّنِي، ومَنٍ أبغَضَـهُما فقد أبغَضَني</p><p>"THE ONE WHO LOVES AL-HASAN AND AL-HUSAIN</p></div>
+<p lang="ar" dir="rtl">مََنٍ أحبَّ الحسـنَ والحسـين فقد أحبَّنِي، ومَنٍ أبغَضَـهُما فقد أبغَضَني</p>
+
+"THE ONE WHO LOVES AL-HASAN AND AL-HUSAIN
 
 WILL ALSO HAVE LOVED ME
 
@@ -323,7 +345,9 @@ IS THE FORERUNNER OF ALL LADIES."
 
 (Al-Bukhari, Beginning of Creation)
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أنتَ مني بمَنْزلَةِ هارونَ مِنْ موسى إلاّ أنَّه لا نبيَّ مِنْ بعدي</p><p>"O' ALI, YOU ARE TO ME,</p></div>
+<p lang="ar" dir="rtl">أنتَ مني بمَنْزلَةِ هارونَ مِنْ موسى إلاّ أنَّه لا نبيَّ مِنْ بعدي</p>
+
+"O' ALI, YOU ARE TO ME,
 
 AS AARON WAS TO MOSES
 
@@ -331,7 +355,9 @@ EXCEPT THAT NO PROPHET WILL BE AFTER ME."
 
 (Sahih Muslim, Vol. 15, page 175. Also, Sahih Al-Bukhari, Vol. 6, Page 3. Also Al-Haakim, Mustadrak, Vol. 3, Page 109.)
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أنا مدينة العِلْم وعليٌّ بابها، فمنْ أراد المدينه فاليدخل مِنَ الباب</p><p>"I AM THE LOCALITY OF KNOWLEDGE AND</p></div>
+<p lang="ar" dir="rtl">أنا مدينة العِلْم وعليٌّ بابها، فمنْ أراد المدينه فاليدخل مِنَ الباب</p>
+
+"I AM THE LOCALITY OF KNOWLEDGE AND
 
 ALI IS ITS GATEWAY,
 
@@ -341,7 +367,9 @@ COME THROUGH ITS GATEWAY."
 
 (AL-Haakim, Mustadrak. Vol. 3, Page 226. Also Ibn Jareer, Kanzul Ummal, Vol. 15, Page 13. Also Sahih Al-Tirmidhi, Vol. 5, page 210.)
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إني تاركٌ فيكم الثقـلين، ما إنْ تَمَسَّــكتم بهما لَن تََضِلُّوا بعدي أبدا: كتابُ الله وعِتْرَتي أهلَ بيتي</p><p>"I AM LEAVING TO YOU TWO PRECIOUS MATTERS,</p></div>
+<p lang="ar" dir="rtl">إني تاركٌ فيكم الثقـلين، ما إنْ تَمَسَّــكتم بهما لَن تََضِلُّوا بعدي أبدا: كتابُ الله وعِتْرَتي أهلَ بيتي</p>
+
+"I AM LEAVING TO YOU TWO PRECIOUS MATTERS,
 
 BY CONFORMING TO THEM
 
@@ -353,7 +381,9 @@ MY FAMILY, AHLUL BAYT
 
 \* Sahih Muslim, Vol. 15, Page 176. Also Kanzul Ummal, Vol. 1, Page 44. Also Masnad Imam Ahmad, Vol. 5, Page 182)
 
-<div class="lib-pair"><p lang="ar" dir="rtl">مَنْ كُنتُ مولاه فهذا عليٌ مولاه، اللهم والِ مَن والاه وعادِ مَن عاداه، وانصُر مَن نَصَرَه واخْذُل مَن خَذَلَه، وأدِر الحقَّ معَهُ حيثما دار</p><p>"O' PEOPLE, WHOSOEVER I AM HIS LEADER,</p></div>
+<p lang="ar" dir="rtl">مَنْ كُنتُ مولاه فهذا عليٌ مولاه، اللهم والِ مَن والاه وعادِ مَن عاداه، وانصُر مَن نَصَرَه واخْذُل مَن خَذَلَه، وأدِر الحقَّ معَهُ حيثما دار</p>
+
+"O' PEOPLE, WHOSOEVER I AM HIS LEADER,
 
 SO IS ALI TO BE HIS LEADER
 
@@ -379,7 +409,9 @@ Not only that, but every once in a while Al-Hasan and Al-Husain heard some other
 
 They often heard:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فَمَنْ حَآجَّكَ فِيهِ مِن بَعْدِ مَا جَاءكَ مِنَ الْعِلْمِ فَقُلْ تَعَالَوْاْ نَدْعُ أَبْنَاءنَا وَأَبْنَاءكُمْ وَنِسَاءنَا وَنِسَاءكُمْ وَأَنفُسَنَا وأَنفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَل لَّعْنَةُ اللّهِ عَلَى الْكَاذِبِين</p><p>"THEN SAY: LET US CALL UPON</p></div>
+<p lang="ar" dir="rtl">فَمَنْ حَآجَّكَ فِيهِ مِن بَعْدِ مَا جَاءكَ مِنَ الْعِلْمِ فَقُلْ تَعَالَوْاْ نَدْعُ أَبْنَاءنَا وَأَبْنَاءكُمْ وَنِسَاءنَا وَنِسَاءكُمْ وَأَنفُسَنَا وأَنفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَل لَّعْنَةُ اللّهِ عَلَى الْكَاذِبِين</p>
+
+"THEN SAY: LET US CALL UPON
 
 OUR CHILDREN AND YOUR CHILDREN
 
@@ -411,7 +443,9 @@ AND THE ONES IN CHARGE OF YOU"
 
 The Quran also attested that Ali and Ahlul Bayt were the seas of knowledge who knew the deep meaning of the Quran as no one else. The Quran attests to them as the ones with deep and encyclopedic knowledge by saying:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">...وَمَا يَعْلَمُ تَأْوِيلَهُ إِلاَّ اللّهُ وَالرَّاسِخُونَ فِي الْعِلْمِ...</p><p>"...AND NO ONE KNOWS ITS MEANING</p></div>
+<p lang="ar" dir="rtl">...وَمَا يَعْلَمُ تَأْوِيلَهُ إِلاَّ اللّهُ وَالرَّاسِخُونَ فِي الْعِلْمِ...</p>
+
+"...AND NO ONE KNOWS ITS MEANING
 
 EXCEPT ALLAH AND THOSE FIRM IN KNOWLEDGE"
 
@@ -423,7 +457,9 @@ A few Predicting Hadiths were also said by Muhammad (pbuh) now that he was 63 ye
 
 ► For instance, to the highly esteemed Companion Ammar Prophet Muhammad said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أبشِرْ يا عمّار تقتـلكَ الفِئـَةُ الباغيه</p><p>"REJOICE, O' AMMAR, SINCE IT IS THE</p></div>
+<p lang="ar" dir="rtl">أبشِرْ يا عمّار تقتـلكَ الفِئـَةُ الباغيه</p>
+
+"REJOICE, O' AMMAR, SINCE IT IS THE
 
 WICKED CAMP WHICH WILL KILL YOU
 
@@ -433,7 +469,9 @@ WICKED CAMP WHICH WILL KILL YOU
 
 <p lang="ar" dir="rtl">إنَّ الأُمة ستغدِر بك بعدي، وأنت تعيشُ على سنتي، مَن أحبكَ أحبني ومن أبغضك أبغضني</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">(وأنَّ هذه (وأشار إلى لحية الإمام) ستُخَضَّب مِن هذا (وأشار إلى رأس الإمام)</p><p>"(O' ALI), THE MUSLIM UMMAH WILL VICTIMIZE YOU</p></div>
+<p lang="ar" dir="rtl">(وأنَّ هذه (وأشار إلى لحية الإمام) ستُخَضَّب مِن هذا (وأشار إلى رأس الإمام)</p>
+
+"(O' ALI), THE MUSLIM UMMAH WILL VICTIMIZE YOU
 
 THOUGH YOU WILL KEEP ALONG MY COURSE
 
@@ -465,7 +503,9 @@ Surprised, Zubair objected disapprovingly: How can I ever do that as I love him 
 
 <p lang="ar" dir="rtl">يا ليت شِعري أيتكُم صاحبةُ الجمل الأذنب، تنبحها كلابُ الحَوأبْ، فتكـونَ ناكثةً عن الصراط،</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">يا حُمَيرا أمّا أنا فقد أنذرتكِ</p><p>"I WONDER WHO OF YOU WILL BE</p></div>
+<p lang="ar" dir="rtl">يا حُمَيرا أمّا أنا فقد أنذرتكِ</p>
+
+"I WONDER WHO OF YOU WILL BE
 
 THE INSTIGATOR OF THE JAMAL AFFAIR
 
@@ -483,7 +523,9 @@ I HAVE WARNED YOU IN THAT REGARD."
 
 ► and many times the Prophet said to Ali:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">سَوْف تقاتل على تأويله كما قاتلت على تنزيله</p><p>"(O' ALI) YOU WILL FIGHT AGAINST MATTERS OF</p></div>
+<p lang="ar" dir="rtl">سَوْف تقاتل على تأويله كما قاتلت على تنزيله</p>
+
+"(O' ALI) YOU WILL FIGHT AGAINST MATTERS OF
 
 ITS MISINTERPRETATION (THE QURAN)
 
@@ -521,7 +563,9 @@ The people in the room became confused, they couldn't make up their minds, some 
 
 The Prophet (pbuh) came out of his faint and learned that some questions or doubts were raised about his judgment, i.e., *the would be will.* (Sahih Muslim, Vol. 5, Page 75. Also Sahih Al-Bukhari, Vol. 2, Section: Qawl Al-Mareedh. Also Mus'nad Ahmad, Vol. 1, Page 355. Also Taareekh Al-Tibari, Vol. 5, Page 117.) This of course contradicts what Allah says about the Prophet.
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَمَا يَنطِقُ عَنِ الْهَوَى إِنْ هُوَ إِلا وَحْيٌ يُوحَى</p><p>"VERILY VERILY, HE SPEAKS NOT OF HIS OWN, BUT</p></div>
+<p lang="ar" dir="rtl">وَمَا يَنطِقُ عَنِ الْهَوَى إِنْ هُوَ إِلا وَحْيٌ يُوحَى</p>
+
+"VERILY VERILY, HE SPEAKS NOT OF HIS OWN, BUT
 
 HE IS DIRECTED BY WAY OF REVELATIONS."
 

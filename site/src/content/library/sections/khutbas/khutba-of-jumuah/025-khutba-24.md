@@ -59,7 +59,9 @@ As it is the book of man, the Quran is also the ***Book of Allah.*** From the vi
 
 **Man as described by science** exists only between two pivotal points: from his birth to his death, and darkness (or the unknown) surrounds all what is before and after these two points. But the **Man of the Quran** is not so limited as that described by science. Man of the Quran has come from a certain world and his future lies in that world. The Quran says in Surah 2 (al-Baqarah), Ayah 156:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُواْ إِنَّا لِلّهِ وَإِنَّـا إِلَيْهِ رَاجِعونَ</p><p>“…who say, when afflicted with calamity?</p></div>
+<p lang="ar" dir="rtl">الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُواْ إِنَّا لِلّهِ وَإِنَّـا إِلَيْهِ رَاجِعونَ</p>
+
+“…who say, when afflicted with calamity?
 
 “Verily to Allah we belong, and to Him is our return.”
 
@@ -77,7 +79,9 @@ The Quran is not directed towards any particular nation such as the Arabs, nor t
 
 There are numerous references to non-believers, infidels, idol worshippers, as well as to the People of the Book (namely, the Jews and the Christians). The Quran invites each group to Islam by way of providing proofs. Surah 3 (Aali Imran), Ayah 64 calls upon the Jews and Christians in the following manner:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">قُلْ يَا أَهْلَ الْكِتَابِ تَعَالَوْاْ إِلَى كَلَمَةٍ سَوَاء بَيْنَنَا وَبَيْنَكُمْ أَلاَّ نَعْبُدَ إِلاَّ اللّهَ وَلاَ نُشْرِكَ بِهِ شَيْئًا وَلاَ يَتَّخِذَ بَعْضُنَا بَعْضاً أَرْبَابًا مِّن دُونِ اللّهِ فَإِن تَوَلَّوْاْ فَقُولُواْ اشْهَدُواْ بِأَنَّا مُسْلِمُونَ</p><p>“Say: Oh people of the Book! Come unto that tenet which we and you hold in common: that we shall worship none but Allah [God], and that we shall not ascribe divinity to none beside Him,</p></div>
+<p lang="ar" dir="rtl">قُلْ يَا أَهْلَ الْكِتَابِ تَعَالَوْاْ إِلَى كَلَمَةٍ سَوَاء بَيْنَنَا وَبَيْنَكُمْ أَلاَّ نَعْبُدَ إِلاَّ اللّهَ وَلاَ نُشْرِكَ بِهِ شَيْئًا وَلاَ يَتَّخِذَ بَعْضُنَا بَعْضاً أَرْبَابًا مِّن دُونِ اللّهِ فَإِن تَوَلَّوْاْ فَقُولُواْ اشْهَدُواْ بِأَنَّا مُسْلِمُونَ</p>
+
+“Say: Oh people of the Book! Come unto that tenet which we and you hold in common: that we shall worship none but Allah \[God\], and that we shall not ascribe divinity to none beside Him,
 
 and that we shall not take humans for our Lords beside Allah. And if they turn away, then say: “Bear witness that we are Muslims”
 
@@ -113,7 +117,9 @@ Imam Ali refers to the Holy Quran in such a remarkable eloquence:[^1]
 
 <p lang="ar" dir="rtl">واستعینوا به علی لأوائکم ، فإن فیه شفاء من أکبر الدّاء: وهو الکفر والنفاق والغیّ والضّلال</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فاسألواالله به وتوجّهوا الیه بحبه.</p><p>“And let you know that this Quran is:</p></div>
+<p lang="ar" dir="rtl">فاسألواالله به وتوجّهوا الیه بحبه.</p>
+
+“And let you know that this Quran is:
 
 1. An adviser that never deceives,
 2. A leader that never misleads, and
@@ -131,7 +137,9 @@ The Holy Prophet said: [^2]
 
 <p lang="ar" dir="rtl">من أصبح لا یهتم بامور المسلمین فلیس منهم،</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">ومن یسمع رجلا ینادی یا للمسلمین فلم یجبه فلیس بمسلم</p><p>“He who starts a morning not caring about affairs of the Muslims</p></div>
+<p lang="ar" dir="rtl">ومن یسمع رجلا ینادی یا للمسلمین فلم یجبه فلیس بمسلم</p>
+
+“He who starts a morning not caring about affairs of the Muslims
 
 is hardly one of the Muslims;
 

@@ -67,7 +67,9 @@ In a Hadith upon whose authenticity everyone agrees, the Holy Prophet has said:[
 
 <p lang="ar" dir="rtl">لو لم یبق من الدنیا الا یوم واحد لطول الله ذلک الیوم حتّی یبعث فیه رجلاً من امّتی ومن اهل بیتی، یواطی إسمه اسمی</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">یملأ الأرض قسطاً وعدلاً کما ملئت جوراً وظلماً.</p><p>"If there were to remain in the life of the world but one day, God would prolong that day until He sends in it a man from my community and my household. His name will be the same as my name.</p></div>
+<p lang="ar" dir="rtl">یملأ الأرض قسطاً وعدلاً کما ملئت جوراً وظلماً.</p>
+
+"If there were to remain in the life of the world but one day, God would prolong that day until He sends in it a man from my community and my household. His name will be the same as my name.
 
 He will fill the earth with equity and justice as it would have been filled with oppression and tyranny."
 
@@ -79,7 +81,9 @@ Musa ibn Ja'far Baghdadi said:[^2]
 
 <p lang="ar" dir="rtl">کأنی بکم وقد اختلفتم بعدی فی الخلف منی أما إنّ المقرّ بالائمة بعد رسول الله المنکر لولدی کمن أقرّ بجمیع أنبیاءالله ورسله ثم انکر نبوّة محمّد رسول الله والمنکر لرسول الله کمن أنکر جمیع الأنبیاء لان طاعة اخرنا کطاعة اوّلنا والمنکر لآخرنا کالمنکرلأوّلنا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أما ان لولدی غیبة یرتاب فیها الناس إلاّ من عصمه الله.</p><p>"I heard from the Imam Abu Muhammad al-Hasan ibn Ali [the eleventh Imam] who said:</p></div>
+<p lang="ar" dir="rtl">أما ان لولدی غیبة یرتاب فیها الناس إلاّ من عصمه الله.</p>
+
+"I heard from the Imam Abu Muhammad al-Hasan ibn Ali \[the eleventh Imam\] who said:
 
 - 'I see that after me differences will appear among you concerning the Imam after me.
 

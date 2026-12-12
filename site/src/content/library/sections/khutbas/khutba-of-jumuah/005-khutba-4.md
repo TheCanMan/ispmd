@@ -97,7 +97,9 @@ In Nahjul Balaaghah, Sermon 104, Imam Ali says:
 
 <p lang="ar" dir="rtl">التصدیق منهاجه، والصالحات مناره، والموت غایته</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">والدنیا مضماره، والقیامة حلبته، والجنة سبقته</p><p>“Let the Praise be to Allah, who established Islam and made it undemanding for those interested, who gave it strength against anyone who tries to overpower it.</p></div>
+<p lang="ar" dir="rtl">والدنیا مضماره، والقیامة حلبته، والجنة سبقته</p>
+
+“Let the Praise be to Allah, who established Islam and made it undemanding for those interested, who gave it strength against anyone who tries to overpower it.
 
 Then Ali continues:
 
@@ -149,7 +151,9 @@ A related subject to be discussed is: **Unity among the Muslim Community.** Sura
 
 <p lang="ar" dir="rtl">يَا أَيُّهَا الَّذِينَ آمَنُواْ اتَّقُواْ اللّهَ حَقَّ تُقَاتِهِ وَلاَ تَمُوتُنَّ إِلاَّ وَأَنتُم مُّسْلِمُونَ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَاعْتَصِمُواْ بِحَبْلِ اللّهِ جَمِيعًا وَلاَ تَفَرَّقُواْ وَاذْكُرُواْ نِعْمَتَ اللّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَاء فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِ إِخْوَانًا وَكُنتُمْ عَلَىَ شَفَا حُفْرَةٍ مِّنَ النَّارِ فَأَنقَذَكُم مِّنْهَا كَذَلِكَ يُبَيِّنُ اللّهُ لَكُمْ آيَاتِهِ لَعَلَّكُمْ تَهْتَدُونَ</p><p>“Oh you who believe be heedful of Allah as He should be heeded, and die not unless you are Muslims. And hold firmly to the Rope of Allah, altogether, and be not divided. And remember Allah’s favor on you, when you were enemies but He joined your hearts together so by His Grace you became brethren, and you were on the brink of a pit of fire, then He saved you from it…”</p></div>
+<p lang="ar" dir="rtl">وَاعْتَصِمُواْ بِحَبْلِ اللّهِ جَمِيعًا وَلاَ تَفَرَّقُواْ وَاذْكُرُواْ نِعْمَتَ اللّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَاء فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِ إِخْوَانًا وَكُنتُمْ عَلَىَ شَفَا حُفْرَةٍ مِّنَ النَّارِ فَأَنقَذَكُم مِّنْهَا كَذَلِكَ يُبَيِّنُ اللّهُ لَكُمْ آيَاتِهِ لَعَلَّكُمْ تَهْتَدُونَ</p>
+
+“Oh you who believe be heedful of Allah as He should be heeded, and die not unless you are Muslims. And hold firmly to the Rope of Allah, altogether, and be not divided. And remember Allah’s favor on you, when you were enemies but He joined your hearts together so by His Grace you became brethren, and you were on the brink of a pit of fire, then He saved you from it…”
 
 The Muslim community is founded on a number of sublime principles. A very basic principle is **unity**, this unity is not just an association with people on the basis of color, race, or tribal affiliation, but it is a revolutionary concept. The unity in Islam is an **association in faith**. Persons who believe in Allah, the hereafter, the angels and the chain of Prophets are in the Ummah of Islam, no matter their nationalities, color, or other parameters, since the criteria consist of faith and doing good deeds.
 
@@ -175,7 +179,9 @@ Bilal al-Habashi can be taken as a big example for even-handedness in Islam with
 
 <p lang="ar" dir="rtl">مُّحَمَّدٌ رَّسُولُ اللَّهِ وَالَّذِينَ مَعَهُ أَشِدَّاء عَلَى الْكُفَّارِ رُحَمَاء بَيْنَهُمْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">تَرَاهُمْ رُكَّعًا سُجَّدًا يَبْتَغُونَ فَضْلاً مِّنَ اللَّهِ وَرِضْوَانًا</p><p>“Mohammad is the Messenger of Allah, and the ones with him, are severe against the disbelievers, compassionate amongst themselves.</p></div>
+<p lang="ar" dir="rtl">تَرَاهُمْ رُكَّعًا سُجَّدًا يَبْتَغُونَ فَضْلاً مِّنَ اللَّهِ وَرِضْوَانًا</p>
+
+“Mohammad is the Messenger of Allah, and the ones with him, are severe against the disbelievers, compassionate amongst themselves.
 
 You see them in Rukoo and Sujood, seeking the favor of Allah and His Good Pleasure…”
 

@@ -63,7 +63,9 @@ Once a person asked Imam Ali if he asserted that God was One. In answer, Imam Al
 
 <p lang="ar" dir="rtl">وقول القائل انه عز و جل احدی المعنی؛ یعنی به انه لا ینقسم فی وجود ولا عقل ولا وهم؛</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">کذلک ربّنا عز و جل.</p><p>“To say that God is One has four meanings: Two of those meanings are incorrect and two are correct. The incorrect meanings are:</p></div>
+<p lang="ar" dir="rtl">کذلک ربّنا عز و جل.</p>
+
+“To say that God is One has four meanings: Two of those meanings are incorrect and two are correct. The incorrect meanings are:
 
 1. The first incorrect meaning is that when a person says: “God is One” he thinks in terms of numbers. He is therefore at error, because the Being of God has no second, thus it cannot enter into the category of numbers. Don’t you see that those who say God is the third of a Trinity \[i.e., the Christians\] fell into infidelity?
 2. The second incorrect meaning is to say that an entity belongs to a species or a member of a species. This does not apply to God, for it implies something is similar to God: But God is above all similarities, for He is unique.
@@ -83,7 +85,9 @@ This means that to prove that the Being of God is unlimited and infinite suffice
 
 <p lang="ar" dir="rtl">قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ</p><p>“Say: He is God the One: God the eternally besought of all. He begets not, neither is He begotten. And there is none that can be compared with Him”</p></div>
+<p lang="ar" dir="rtl">وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ</p>
+
+“Say: He is God the One: God the eternally besought of all. He begets not, neither is He begotten. And there is none that can be compared with Him”
 
 The theological science of the Holy Quran is the oneness of God. It simply declares by saying: **“There is no divinity except Allah”** This motto has been repeated in the Quran more than sixty times in different words and expressions. Most of the monotheistic verses of the Quran rest on the concept of “the Oneness (Unity) of God, meaning: Tawhid be it in Commandment and Direction” or “Tawhid in Worship and Obedience” to one God.
 
@@ -101,7 +105,9 @@ The Quran addresses the disbelievers over the weakness of their “man–made”
 
 <p lang="ar" dir="rtl">قُلْ مَن رَّبُّ السَّمَاوَاتِ وَالأَرْضِ قُلِ اللّهُ قُلْ أَفَاتَّخَذْتُم مِّن دُونِهِ أَوْلِيَاء لاَ يَمْلِكُونَ لأَنفُسِهِمْ نَفْعًا وَلاَ ضَرًّا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">قُلْ هَلْ يَسْتَوِي الأَعْمَى وَالْبَصِيرُ أَمْ هَلْ تَسْتَوِي الظُّلُمَاتُ وَالنُّورُ أَمْ جَعَلُواْ لِلّهِ شُرَكَاء خَلَقُواْ كَخَلْقِهِ فَتَشَابَهَ الْخَلْقُ عَلَيْهِمْ قُلِ اللّهُ خَالِقُ كُلِّ شَيْءٍ وَهُوَ الْوَاحِدُ الْقَهَّارُ</p><p>“Say: who is the Lord of the heavens and the earth?</p></div>
+<p lang="ar" dir="rtl">قُلْ هَلْ يَسْتَوِي الأَعْمَى وَالْبَصِيرُ أَمْ هَلْ تَسْتَوِي الظُّلُمَاتُ وَالنُّورُ أَمْ جَعَلُواْ لِلّهِ شُرَكَاء خَلَقُواْ كَخَلْقِهِ فَتَشَابَهَ الْخَلْقُ عَلَيْهِمْ قُلِ اللّهُ خَالِقُ كُلِّ شَيْءٍ وَهُوَ الْوَاحِدُ الْقَهَّارُ</p>
+
+“Say: who is the Lord of the heavens and the earth?
 
 Say: \[It is\] Allah.
 
@@ -127,7 +133,9 @@ These agents perform their duties obediently. They operate under their Lord’s 
 
 Imam Ali has once said:[^3]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">انّ الله تعالی بعث محمداً صلّی الله علیه واله وسلم بالحق لیخرج عباده من عبادة عباده الی عبادته ومن عهود عباده الی عهوده ومن طاعة عباده الی طاعته ومن ولایة عباده الی ولایته</p><p>“Allah has sent Muhammad (pbuh) in Truth to shift people from worshipping individuals to worshipping Him (glory be to Him),</p></div>
+<p lang="ar" dir="rtl">انّ الله تعالی بعث محمداً صلّی الله علیه واله وسلم بالحق لیخرج عباده من عبادة عباده الی عبادته ومن عهود عباده الی عهوده ومن طاعة عباده الی طاعته ومن ولایة عباده الی ولایته</p>
+
+“Allah has sent Muhammad (pbuh) in Truth to shift people from worshipping individuals to worshipping Him (glory be to Him),
 
 to commit themselves to Him, to obey Him, and to be in His Guardianship and none else.”
 
@@ -153,7 +161,9 @@ The question is: How can we unite the Muslim’s Ummah nowadays. As you know one
 
 At the advent of Islam the entire Arabia presented a scene of battle fields and was literally in a quagmire of mischief of the utmost degree. People of that peninsula had always been at loggerheads with one another and their hearts were filled with rancor. However, Islam taught them the value of mutual love as a part of its basic program. The Holy Prophet quoted the Quran Surah 48 (al-Hujuraat, Ayah 10.)
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُرْحَمُونَ</p><p>"The believers are but a single brotherhood,</p></div>
+<p lang="ar" dir="rtl">إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُرْحَمُونَ</p>
+
+"The believers are but a single brotherhood,
 
 so make reconciliation and peace between your contending brothers and fear Allah,
 

@@ -21,7 +21,9 @@ And all who obey Allah and His Messenger \[Muhammad\], are with those upon whom 
 
 This is a reminder about the belief in and obedience to Allah and His messenger as the essence of Islam. Those who truly believe and obey Allah and His Messenger are truly strong in their servitude and submission, not only in words but also in deeds, and not only in public but also within their selves. Such superb believers shall be placed in the rank of those upon whom Allah has bestowed favors —*the straight path.* The Straight Path is the Path Muslims implore the Almighty to grant them, be it in their daily prayers or in their supplications. This is affirmed in Surah 1 (al-Fatiha), Ayah 6-7:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">اهدِنَــــا الصِّرَاطَ المُستَقِيمَ صِرَاطَ الَّذِينَ أَنعَمتَ عَلَيهِمْ غَيرِ المَغضُوبِ عَلَيهِمْ وَلاَ الضَّالِّينَ</p><p>“Guide us to the Straight Path,</p></div>
+<p lang="ar" dir="rtl">اهدِنَــــا الصِّرَاطَ المُستَقِيمَ صِرَاطَ الَّذِينَ أَنعَمتَ عَلَيهِمْ غَيرِ المَغضُوبِ عَلَيهِمْ وَلاَ الضَّالِّينَ</p>
+
+“Guide us to the Straight Path,
 
 the path of those upon whom thou hast bestowed favors, not of those inflicted by thy wrath, nor of those gone astray.”
 
@@ -47,7 +49,9 @@ Imam al-Saadiq (a.s.) said:[^1]
 
 <p lang="ar" dir="rtl">هی الطریق الی معرفة الله وهما صراطان: صراط فی الدنیا وصراط فی الاخرة</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فامّاالصراط فی الدنیا فهو الامام المفترض الطاعة من عرفه فی الدنیا واقتدا بهداه مرّ علی الصراط ( الذى فىالاخره) الذی هو جسر جهنم فی الاخرة، ومن لم یعرفه فی الدنیا زلـّت قدمه فی الاخرة، فتردی فی نار جهنم.</p><p>"The Straight Path is the path to the knowledge of Allah.</p></div>
+<p lang="ar" dir="rtl">فامّاالصراط فی الدنیا فهو الامام المفترض الطاعة من عرفه فی الدنیا واقتدا بهداه مرّ علی الصراط ( الذى فىالاخره) الذی هو جسر جهنم فی الاخرة، ومن لم یعرفه فی الدنیا زلـّت قدمه فی الاخرة، فتردی فی نار جهنم.</p>
+
+"The Straight Path is the path to the knowledge of Allah.
 
 There are two paths however, one in this world and the other in the next.
 

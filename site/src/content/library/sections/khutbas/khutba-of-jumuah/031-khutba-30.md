@@ -40,7 +40,9 @@ The unity of mankind is conceived in the light of the common parentage of Adam a
 
 This is to eliminate racial pride, claims to national or ethnic superiority, and to pave the way for genuine brotherhood. Allah says in the Holy Quran in Surah 49 (al-Hujuraat), Ayah 13:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَى وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ</p><p>“O mankind! Behold, We have created you from a male and a female and made you into nations and tribes, so that you may come to know one</p></div>
+<p lang="ar" dir="rtl">يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَى وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ</p>
+
+“O mankind! Behold, We have created you from a male and a female and made you into nations and tribes, so that you may come to know one
 
 another. Verily the most honored of you with Allah is the greatest of you in piety. God is all-knowing all-Aware.”
 
@@ -56,7 +58,9 @@ I have not created the Jin and mankind except to worship Me \[Allah\]. No susten
 
 The relations between the individual and society are based on the unity of origin and ultimate goal of humanity. This forms the background of social life in Islam. The structure of social life in Islam is very lofty, sound, and comprehensive. Among these elements are a) sincere love for one’s fellow man, b) mercy for the young ones, c) respect for elders, d) providing comfort and consolation for the distressed, e) visiting the sick, f) relieving the grieved, g) genuine feelings of brotherhood and social solidarity; h) respect for the rights of others to life, property, and honor, and i) mutual responsibility between the individual and society. In the Quran one finds numerous Divine instructions on the theme like this in Surah 3 (Aali Imran), Ayah 102-104:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">يَا أَيُّهَا الَّذِينَ آمَنُواْ اتَّقُواْ اللّهَ حَقَّ تُقَاتِهِ وَلاَ تَمُوتُنَّ إِلاَّ وَأَنتُم مُّسْلِمُونَ وَاعْتَصِمُواْ بِحَبْلِ اللّهِ جَمِيعًا وَلاَ تَفَرَّقُواْ وَاذْكُرُواْ نِعْمَتَ اللّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَاء فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِ إِخْوَانًا وَكُنتُمْ عَلَىَ شَفَا حُفْرَةٍ مِّنَ النَّارِ فَأَنقَذَكُم مِّنْهَا</p><p>“Oh you who believe! Pay heed to Allah with the degree due Him, and do not die but as Muslims.</p></div>
+<p lang="ar" dir="rtl">يَا أَيُّهَا الَّذِينَ آمَنُواْ اتَّقُواْ اللّهَ حَقَّ تُقَاتِهِ وَلاَ تَمُوتُنَّ إِلاَّ وَأَنتُم مُّسْلِمُونَ وَاعْتَصِمُواْ بِحَبْلِ اللّهِ جَمِيعًا وَلاَ تَفَرَّقُواْ وَاذْكُرُواْ نِعْمَتَ اللّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَاء فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِ إِخْوَانًا وَكُنتُمْ عَلَىَ شَفَا حُفْرَةٍ مِّنَ النَّارِ فَأَنقَذَكُم مِّنْهَا</p>
+
+“Oh you who believe! Pay heed to Allah with the degree due Him, and do not die but as Muslims.
 
 “Hold firmly to the Rope of Allah, altogether, and be not divided.” “And remember Allah’s favor on you, when you were enemies but He joined your hearts together so by His Grace you became brethren, and you were on the brink of a pit of fire, then He saved you from it…”
 
@@ -104,7 +108,9 @@ But there is no piety or virtue higher than being killed in the way of God.”
 
 The enemies of both Islam and Muslims imagine that by assaulting Muslims and shedding their blood, they will demoralize the Muslims and weaken their spirit. Little do they know that a Muslim is one for whom it is the greatest reward to be killed by the enemies of God. Hence we read in one of the prayers of Al-Imam Al-Sajjad (a.s.):[^4]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">ثمّ له الحمد مکان کل نعمة له علینا وعلی جمیع عباد الماضین والباقین عدد ما احاط به علمه من جمیع الاشیاء ومکان کل واحدة منها عددها أضعافاً مضاعفة أبداً سرمداً إلی یوم القیامة، حمداً نسعد به فی السعداء من أولیائه ونصیر به فی نظم الشهداء بسیوف أعدائه إنّه ولیّ حمید.</p><p>“… We praise God with the highest degree, to reach the felicity of His Awliya’ [Devotees]</p></div>
+<p lang="ar" dir="rtl">ثمّ له الحمد مکان کل نعمة له علینا وعلی جمیع عباد الماضین والباقین عدد ما احاط به علمه من جمیع الاشیاء ومکان کل واحدة منها عددها أضعافاً مضاعفة أبداً سرمداً إلی یوم القیامة، حمداً نسعد به فی السعداء من أولیائه ونصیر به فی نظم الشهداء بسیوف أعدائه إنّه ولیّ حمید.</p>
+
+“… We praise God with the highest degree, to reach the felicity of His Awliya’ \[Devotees\]
 
 and be in the ranks of the martyrs killed by His enemies.
 

@@ -19,13 +19,17 @@ Surah 7 (al-A’raaf), Ayah 157 says:
 
 <p lang="ar" dir="rtl">يَأْمُرُهُم بِالْمَعْرُوفِ وَيَنْهَاهُمْ عَنِ الْمُنكَرِ وَيُحِلُّ لَهُمُ الطَّيِّبَاتِ وَيُحَرِّمُ عَلَيْهِمُ الْخَبَآئِثَ وَيَضَعُ عَنْهُمْ إِصْرَهُمْ وَالأَغْلاَلَ الَّتِي كَانَتْ عَلَيْهِمْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فَالَّذِينَ آمَنُواْ بِهِ وَعَزَّرُوهُ وَنَصَرُوهُ وَاتَّبَعُواْ النُّورَ الَّذِيَ أُنزِلَ مَعَهُ أُوْلَـئِكَ هُمُ الْمُفْلِحُونَ</p><p>“Those who follow the Messenger, the unlettered Prophet, whom they find mentioned in their own scriptures —In the Law and the Gospel— For he will command them to what is Good and forbid them of what is wrong. He allows them as Lawful what is Good, and prohibit from what is bad.</p></div>
+<p lang="ar" dir="rtl">فَالَّذِينَ آمَنُواْ بِهِ وَعَزَّرُوهُ وَنَصَرُوهُ وَاتَّبَعُواْ النُّورَ الَّذِيَ أُنزِلَ مَعَهُ أُوْلَـئِكَ هُمُ الْمُفْلِحُونَ</p>
+
+“Those who follow the Messenger, the unlettered Prophet, whom they find mentioned in their own scriptures —In the Law and the Gospel— For he will command them to what is Good and forbid them of what is wrong. He allows them as Lawful what is Good, and prohibit from what is bad.
 
 He will lift from them their burdens and the shackles upon them. Those, therefore, who shall believe in him, honor him, help him, and follow the Light, which is sent down with him: It is they who will attain Happy State.”
 
 Also in Surah 57 (al-Hadeed), Ayah 25 we read:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">لَقَدْ أَرْسَلْنَا رُسُلَنَا بِالْبَيِّنَاتِ وَأَنزَلْنَا مَعَهُمُ الْكِتَابَ وَالْمِيزَانَ لِيَقُومَ النَّاسُ بِالْقِسْطِ</p><p>“We sent forth Our Messengers with clear Proofs;</p></div>
+<p lang="ar" dir="rtl">لَقَدْ أَرْسَلْنَا رُسُلَنَا بِالْبَيِّنَاتِ وَأَنزَلْنَا مَعَهُمُ الْكِتَابَ وَالْمِيزَانَ لِيَقُومَ النَّاسُ بِالْقِسْطِ</p>
+
+“We sent forth Our Messengers with clear Proofs;
 
 and sent with them the Book and the standard \[Quran\], that people may conduct themselves with equity…”
 
@@ -92,7 +96,9 @@ The authority to rule and make decisions in the political system of Islam belong
 
 <p lang="ar" dir="rtl">إِنِ الْحُكْمُ إِلاَّ لِلّهِ أَمَرَ أَلاَّ تَعْبُدُواْ إِلاَّ إِيَّاهُ ذَلِكَ الدِّينُ الْقَيِّمُ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَلَـكِنَّ أَكْثَرَ النَّاسِ لاَ يَعْلَمُونَ</p><p>"...The Command is for none but Allah: He ordained you worship none but Him;</p></div>
+<p lang="ar" dir="rtl">وَلَـكِنَّ أَكْثَرَ النَّاسِ لاَ يَعْلَمُونَ</p>
+
+"...The Command is for none but Allah: He ordained you worship none but Him;
 
 this is the ever-true faith, but most people know it not."
 

@@ -242,7 +242,9 @@ For Muhammad (pbuh) to declare that Ali was his a) brother, b) deputy and c) the
 
 The Holy Quran says of Muhammad (Surah 53: Ayah 3):
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَمَا يَنطِقُ عَنِ الْهَوَى إِنْ هُوَ إِلاّ وَحْيٌ يُوحَى</p><p>VERILY (MUHAMMAD) SAYS NOT OF HIMSELF</p></div>
+<p lang="ar" dir="rtl">وَمَا يَنطِقُ عَنِ الْهَوَى إِنْ هُوَ إِلاّ وَحْيٌ يُوحَى</p>
+
+VERILY (MUHAMMAD) SAYS NOT OF HIMSELF
 
 HE IS DIRECTED BY WAY OF REVELATIONS
 
@@ -324,7 +326,9 @@ THE REVEALED AYAH
 
 While Prophet Muhammad (pbuh) and Abu Bakr (r) were escaping from the hostile hordes of Mecca to a new area whose future was unknown, a special Ayah was revealed to Muhammad (pbuh). The Ayah (Surah 28: Ayah 85) said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ الَّذِي فَرَضَ عَلَيْكَ الْقُرْآنَ لَرَادُّكَ إِلَى مَعَادٍ قُل رَّبِّي أَعْلَمُ مَن جَاء بِالْهُدَى وَمَنْ هُوَ فِيٍ ضَلالٍ مُّبِينٍ</p><p>HE WHO OBLIGED YOU WITH THE QURAN</p></div>
+<p lang="ar" dir="rtl">إِنَّ الَّذِي فَرَضَ عَلَيْكَ الْقُرْآنَ لَرَادُّكَ إِلَى مَعَادٍ قُل رَّبِّي أَعْلَمُ مَن جَاء بِالْهُدَى وَمَنْ هُوَ فِيٍ ضَلالٍ مُّبِينٍ</p>
+
+HE WHO OBLIGED YOU WITH THE QURAN
 
 VERILY HE WILL RETURN YOU BACK
 

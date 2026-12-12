@@ -40,7 +40,9 @@ In **Rasool Allah** (Allah’s messenger) we have the unsurpassed model and the 
 
 <p lang="ar" dir="rtl">لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">لِّمَن كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيراً</p><p>“Verily in the Messenger of Allah [Muhammad] you have the good model for those who look forward to God [Allah] and the Last Day, and remember Allah much.”</p></div>
+<p lang="ar" dir="rtl">لِّمَن كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيراً</p>
+
+“Verily in the Messenger of Allah \[Muhammad\] you have the good model for those who look forward to God \[Allah\] and the Last Day, and remember Allah much.”
 
 Even the Prophet’s worst enemies acknowledged Muhammad as the most honest, just, truthful and trustworthy person. They knew fully that he maintained the highest standard of integrity and dealt with everyone on equal footing. Many Jews of Medina brought their affairs and problems to him, knowing that he would always be fair. Since the Prophet (pbuh) is our luminous example, a Muslim should follow this example as best as he can, thus he would be the example to others, especially in matters of fairness and justice.
 

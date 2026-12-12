@@ -17,7 +17,9 @@ Though both groups consider themselves Muslims, the fact is they are not wholly 
 
 <p lang="ar" dir="rtl">إِنَّ الَّذِينَ يَكْفُرُونَ بِاللّهِ وَرُسُلِهِ وَيُرِيدُونَ أَن يُفَرِّقُواْ بَيْنَ اللّهِ وَرُسُلِهِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَيقُولُونَ نُؤْمِنُ بِبَعْضٍ وَنَكْفُرُ بِبَعْضٍ وَيُرِيدُونَ أَن يَتَّخِذُواْ بَيْنَ ذَلِكَ سَبِيلاً</p><p>“…We believe in some and disbelieve in others?”</p></div>
+<p lang="ar" dir="rtl">وَيقُولُونَ نُؤْمِنُ بِبَعْضٍ وَنَكْفُرُ بِبَعْضٍ وَيُرِيدُونَ أَن يَتَّخِذُواْ بَيْنَ ذَلِكَ سَبِيلاً</p>
+
+“…We believe in some and disbelieve in others?”
 
 Islam does not accept only ritual worship to the exclusion of its moral issues and duties, nor does Islam accept the moral and social issues but with ignoring the rituals of worship. Notice the Quran in Surah 2 al-Baqarah, Ayahs 43 saying:
 
@@ -56,7 +58,9 @@ Islam can never approve of a half-hearted acceptance of its injunctions; meaning
 
 <p lang="ar" dir="rtl">مُّحَمَّدٌ رَّسُولُ اللَّهِ وَالَّذِينَ مَعَهُ أَشِدَّاء عَلَى الْكُفَّارِ رُحَمَاء بَيْنَهُمْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">تَرَاهُمْ رُكَّعًا سُجَّدًا يَبْتَغُونَ فَضْلاً مِّنَ اللَّهِ وَرِضْوَانًا</p><p>“Mohammad is the Messenger of God and the ones with him are severe against the disbelievers, compassionate amongst themselves.</p></div>
+<p lang="ar" dir="rtl">تَرَاهُمْ رُكَّعًا سُجَّدًا يَبْتَغُونَ فَضْلاً مِّنَ اللَّهِ وَرِضْوَانًا</p>
+
+“Mohammad is the Messenger of God and the ones with him are severe against the disbelievers, compassionate amongst themselves.
 
 You see them in Rukoo and Sujood, seeking the favor of Allah and His Good Pleasure…”
 
@@ -64,7 +68,9 @@ An Islamic community is well portrayed in this Ayah. It expresses the loving bon
 
 According to the Holy Quran an important quality of a Muslim is to show firmness and strength against a disbeliever. The Quran says in Surah 3, Ayah 139:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَلاَ تَهِنُوا وَلاَ تَحْزَنُوا وَأَنتُمُ الأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ</p><p>“And do not lose heart nor be grieved</p></div>
+<p lang="ar" dir="rtl">وَلاَ تَهِنُوا وَلاَ تَحْزَنُوا وَأَنتُمُ الأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ</p>
+
+“And do not lose heart nor be grieved
 
 for you shall have the upper hand; if indeed you are believers”
 
@@ -118,7 +124,9 @@ During the ten years of his Imamah, al-Hasan lived in conditions of severe hards
 
 Both Sunni and Shiite sources have transmitted the Hadith concerning al-Hasan and al-Husain:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الحسن والحسین إمامان، قاما او قعدا</p><p>“[These two children of mine] Al-Hasan and Al-Husain are Imams</p></div>
+<p lang="ar" dir="rtl">الحسن والحسین إمامان، قاما او قعدا</p>
+
+“\[These two children of mine\] Al-Hasan and Al-Husain are Imams
 
 be they standing or sitting”
 

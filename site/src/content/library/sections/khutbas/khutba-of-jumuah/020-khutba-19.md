@@ -13,7 +13,9 @@ Let us practice Taq’wa (piety and righteousness), and be in awe of Allah by re
 
 Allah says in Surah 8 (al-Anfaal), Ayah 29:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">يِا أَيُّهَا الَّذِينَ آمَنُواْ إَن تَتَّقُواْ اللّهَ يَجْعَل لَّكُمْ فُرْقَاناً وَيُكَفِّرْ عَنكُمْ سَيِّئَاتِكُمْ وَيَغْفِرْ لَكُمْ وَاللّهُ ذُو الْفَضْلِ الْعَظِيمِ</p><p>“Oh you who believe! If you remain conscious of God, He will grant you a Criterion,</p></div>
+<p lang="ar" dir="rtl">يِا أَيُّهَا الَّذِينَ آمَنُواْ إَن تَتَّقُواْ اللّهَ يَجْعَل لَّكُمْ فُرْقَاناً وَيُكَفِّرْ عَنكُمْ سَيِّئَاتِكُمْ وَيَغْفِرْ لَكُمْ وَاللّهُ ذُو الْفَضْلِ الْعَظِيمِ</p>
+
+“Oh you who believe! If you remain conscious of God, He will grant you a Criterion,
 
 and will efface your bad deeds,
 
@@ -99,7 +101,9 @@ According to this Ayah, the mission entrusted to the Prophet of Islam is univers
 
 <p lang="ar" dir="rtl">وَأَنَّ هَـذَا صِرَاطِي مُسْتَقِيمًا فَاتَّبِعُوهُ وَلاَ تَتَّبِعُواْ السُّبُلَ فَتَفَرَّقَ بِكُمْ عَن سَبِيلِهِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">ذَلِكُمْ وَصَّاكُم بِهِ لَعَلَّكُمْ تَتَّقُونَ</p><p>“(Allah Commands): Verily this is My Path, straight, so follow it, and do not follow other ways; for they will deviate you from His path”</p></div>
+<p lang="ar" dir="rtl">ذَلِكُمْ وَصَّاكُم بِهِ لَعَلَّكُمْ تَتَّقُونَ</p>
+
+“(Allah Commands): Verily this is My Path, straight, so follow it, and do not follow other ways; for they will deviate you from His path”
 
 The Quran enjoins the believers to invite others to the faith and salvation, and it cautions against pointlessly disputing with them. The literal meaning of Islam is surrendering one’s will to Allah i.e. losing oneself for the sake of God and surrendering one’s own pleasure for the pleasure of God.
 
@@ -144,7 +148,9 @@ We believe the future of the Muslim World is dependent upon educating and traini
 
 We quote a saying from Imam Husain, the 3rd Imam. Imam al-Husain has said:[^4]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أیّها الناس ان رسول الله قال من رأی سلطاناً جائراً مستحلا لحرام الله ناکثا عهده مخالفا لسنة رسول الله یعمل فی عبادالله بالاثم والعدوان فلم یغیر علیه بفعل ولا قول کان حقا علی الله ان یدخله مدخله.</p><p>“O people, the Prophet of God said,</p></div>
+<p lang="ar" dir="rtl">أیّها الناس ان رسول الله قال من رأی سلطاناً جائراً مستحلا لحرام الله ناکثا عهده مخالفا لسنة رسول الله یعمل فی عبادالله بالاثم والعدوان فلم یغیر علیه بفعل ولا قول کان حقا علی الله ان یدخله مدخله.</p>
+
+“O people, the Prophet of God said,
 
 “A person seeing a belligerent ruler who is a tyrant,
 

@@ -15,7 +15,9 @@ Allah (swt) says in Surah 2 (al-Baqarah), Ayah 218:
 
 <p lang="ar" dir="rtl">إِنَّ الَّذِينَ آمَنُواْ وَالَّذِينَ هَاجَرُواْ وَجَاهَدُواْ فِي سَبِيلِ اللّهِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أُوْلَـئِكَ يَرْجُونَ رَحْمَتَ اللّهِ وَاللّهُ غَفُورٌ رَّحِيمٌ</p><p>“Surely the ones who believe and the ones who emigrate and strive hard in the way of Allah, they hope for Allah’s mercy. Allah is Most Forgiving, Most Merciful”.</p></div>
+<p lang="ar" dir="rtl">أُوْلَـئِكَ يَرْجُونَ رَحْمَتَ اللّهِ وَاللّهُ غَفُورٌ رَّحِيمٌ</p>
+
+“Surely the ones who believe and the ones who emigrate and strive hard in the way of Allah, they hope for Allah’s mercy. Allah is Most Forgiving, Most Merciful”.
 
 Allah, glory be to Him, also says in Surah 4 (al-Nisaa), Ayah 100:
 
@@ -25,7 +27,9 @@ Allah also says in Surah 1<span lang="ar" dir="rtl">6</span> (al-Nah’l), Ayah 
 
 <p lang="ar" dir="rtl">وَالَّذِينَ هَاجَرُواْ فِي اللّهِ مِن بَعْدِ مَا ظُلِمُواْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">لَنُبَوِّئَنَّهُمْ فِي الدُّنْيَا حَسَنَةً وَلأَجْرُ الآخِرَةِ أَكْبَرُ لَوْ كَانُواْ يَعْلَمُونَ</p><p>“As for those who emigrate for the cause of Allah, after suffering oppression, We will enhance them with a goodly residence in this world, but the reward for the Hereafter is higher, if they but know”</p></div>
+<p lang="ar" dir="rtl">لَنُبَوِّئَنَّهُمْ فِي الدُّنْيَا حَسَنَةً وَلأَجْرُ الآخِرَةِ أَكْبَرُ لَوْ كَانُواْ يَعْلَمُونَ</p>
+
+“As for those who emigrate for the cause of Allah, after suffering oppression, We will enhance them with a goodly residence in this world, but the reward for the Hereafter is higher, if they but know”
 
 Islam gives weight to two bases as the mainstays:
 
@@ -85,7 +89,9 @@ Allah said: Surah 4 (al-Nisaa), Ayah 95:
 
 <p lang="ar" dir="rtl">فَضَّلَ اللّهُ الْمُجَاهِدِينَ بِأَمْوَالِهِمْ وَأَنفُسِهِمْ عَلَى الْقَاعِدِينَ دَرَجَةً</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَكُـلاًّ وَعَدَ اللّهُ الْحُسْنَى وَفَضَّلَ اللّهُ الْمُجَاهِدِينَ عَلَى الْقَاعِدِينَ أَجْرًا عَظِيمًا</p><p>“Allah has preferred in grades those who strive hard and struggle with their wealth and their lives [for the sake of Allah] above those who stay at home …”</p></div>
+<p lang="ar" dir="rtl">وَكُـلاًّ وَعَدَ اللّهُ الْحُسْنَى وَفَضَّلَ اللّهُ الْمُجَاهِدِينَ عَلَى الْقَاعِدِينَ أَجْرًا عَظِيمًا</p>
+
+“Allah has preferred in grades those who strive hard and struggle with their wealth and their lives \[for the sake of Allah\] above those who stay at home …”
 
 When Imam Ali returned from the battle of Siffin someone came to him and said, “I wish my brother was with you in the battle”. Ali asked: “What was his intention? Did he or did he not have an excuse?” Then Ali continued explaining, “If he had no excuse for not joining us, then all the better that he did not come. But if his heart was with us, and even though he couldn’t join us, he may be considered to have been with us”. The man answered, “He certainly did intend to join you.” The Imam then explained, “Not only was your brother with us but even those who are still in the womb of their mothers or in the lions of their fathers may be considered as to have joined us.”
 
@@ -95,7 +101,9 @@ Islam invites Muslims to be responsible about the rights of Muslims and others. 
 
 <p lang="ar" dir="rtl">وَمَا لَكُمْ لاَ تُقَاتِلُونَ فِي سَبِيلِ اللّهِ وَالْمُسْتَضْعَفِينَ مِنَ الرِّجَالِ وَالنِّسَاء وَالْوِلْدَانِ الَّذِينَ يَقُولُونَ رَبَّنَا أَخْرِجْنَا مِنْ هَـذِهِ الْقَرْيَةِ الظَّالِمِ أَهْلُهَا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَاجْعَل لَّنَا مِن لَّدُنكَ وَلِيًّا وَاجْعَل لَّنَا مِن لَّدُنكَ نَصِيرًا</p><p>“And why don't you fight in the cause of Allah, and for the weak and ill-treated among men, women, and children, whose cry is: “Our Lord! Rescue us from this town whose people are oppressors, and raise for us [from You] a guardian to protect us, and one who will help.”</p></div>
+<p lang="ar" dir="rtl">وَاجْعَل لَّنَا مِن لَّدُنكَ وَلِيًّا وَاجْعَل لَّنَا مِن لَّدُنكَ نَصِيرًا</p>
+
+“And why don't you fight in the cause of Allah, and for the weak and ill-treated among men, women, and children, whose cry is: “Our Lord! Rescue us from this town whose people are oppressors, and raise for us \[from You\] a guardian to protect us, and one who will help.”
 
 There is no doubt that defamation of Islam is committed by the enemies of Islam and will not continue so. The history of the Prophets and the Imams has proved this reality. Allah says in the Quran Surah 17 (al-Israa), Ayah 81:
 

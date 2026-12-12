@@ -63,15 +63,23 @@ Often surrounded by students of different ages, many of them scholars already, M
 
 EDUCATIONAL WORK OF AL-BAAQIR
 
-**Missing: Microsoft Office Web Components**\
-This page requires the Microsoft Office Web Components. Click here to install Microsoft Office Web Components..This page also requires Microsoft Internet Explorer 4.01 (SP-1) or higher.[ Click here to install the latest Internet Explorer](http://www.microsoft.com/windows/ie/default.htm).
+<table>
+<tbody>
+<tr><td></td><td>Missing: Microsoft Office Web Components</td></tr>
+<tr><td></td><td><p>This page requires the Microsoft Office Web Components.</p><p>Click here to install Microsoft Office Web Components..</p><p>This page also requires Microsoft Internet Explorer 4.01 (SP-1) or higher.</p><p><a href="http://www.microsoft.com/windows/ie/default.htm"> Click here to install the latest Internet Explorer</a>.</p></td></tr>
+</tbody>
+</table>
 
 See the progressive work throughout the life time of Imam Al-Baaqir. The total number was taken from the book: Al-Saadiq and the four Madh'habs, by Asad Haidar.
 
 EDUCATIONAL WORK OF ZAINUL ABIDEEN AND AL-BAAQIR
 
-**Missing: Microsoft Office Web Components**\
-This page requires the Microsoft Office Web Components. Click here to install Microsoft Office Web Components..This page also requires Microsoft Internet Explorer 4.01 (SP-1) or higher.[ Click here to install the latest Internet Explorer](http://www.microsoft.com/windows/ie/default.htm).
+<table>
+<tbody>
+<tr><td></td><td>Missing: Microsoft Office Web Components</td></tr>
+<tr><td></td><td><p>This page requires the Microsoft Office Web Components.</p><p>Click here to install Microsoft Office Web Components..</p><p>This page also requires Microsoft Internet Explorer 4.01 (SP-1) or higher.</p><p><a href="http://www.microsoft.com/windows/ie/default.htm"> Click here to install the latest Internet Explorer</a>.</p></td></tr>
+</tbody>
+</table>
 
 See the comparative work of both Imams Zainul Abideen and Al-Baaqir. This progressive work was despite the difficulties posed by the rulers of their times to them and their followers. The total number was taken from the book: Al-Saadiq and the four Madh'habs, by Asad Haidar.
 
@@ -253,7 +261,9 @@ Muhammad Al‑Baaqir said to Jabir Ju'fi:
 
 <p lang="ar" dir="rtl">والله ما شيعتنا إلاّ من إتقى الله وأطاعه</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وما كانوا يُعرَفون إلاّ بالتواضع والتخشع وأداء ألأمانة وكثرةِ ذِكر الله والصوم والصلاة والبرِّ بالوالدين وتعهُّد الجيران منَ الفقراء وذوي المَسْكنةِ والغارمين والأيتام وصِدق الحديث وتلاوة القرآن وكفِّ الألسن عن الناس إلا من خير</p><p>"By Allah one is not our Shi'a (Devotee) unless: he obeys Allah, is pious, and upright.</p></div>
+<p lang="ar" dir="rtl">وما كانوا يُعرَفون إلاّ بالتواضع والتخشع وأداء ألأمانة وكثرةِ ذِكر الله والصوم والصلاة والبرِّ بالوالدين وتعهُّد الجيران منَ الفقراء وذوي المَسْكنةِ والغارمين والأيتام وصِدق الحديث وتلاوة القرآن وكفِّ الألسن عن الناس إلا من خير</p>
+
+"By Allah one is not our Shi'a (Devotee) unless: he obeys Allah, is pious, and upright.
 
 1. he obeys Allah, is pious, and upright.
 2. Our Shi'a are recognized for their modesty, humility, excessive worship, frequent offering of Salat, observance of fast, and they honor their parents.

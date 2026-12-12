@@ -17,7 +17,9 @@ The Holy Quran says in Surah 2 (al-Baqarah), Ayah 127-128:
 
 <p lang="ar" dir="rtl">رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ</p><p>“And remember when Ibrahim and Ismail raised the foundation of the house: [praying]</p></div>
+<p lang="ar" dir="rtl">رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ</p>
+
+“And remember when Ibrahim and Ismail raised the foundation of the house: \[praying\]
 
 Our Lord! Accept this service from us: Verily, thou art All‑hearing, All-knowing.”
 
@@ -35,7 +37,9 @@ Prophet Ibrahim made several requests from Allah, as told in the Holy Quran, Sur
 
 <p lang="ar" dir="rtl">رَبَّنَا لِيُقِيمُواْ الصَّلاَةَ فَاجْعَلْ أَفْئِدَةً مِّنَ النَّاسِ تَهْوِي إِلَيْهِمْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَارْزُقْهُم مِّنَ الثَّمَرَاتِ لَعَلَّهُمْ يَشْكُرُونَ</p><p>“O Lord! I have settled part of my offspring in a barren valley near Thy sacred site;</p></div>
+<p lang="ar" dir="rtl">وَارْزُقْهُم مِّنَ الثَّمَرَاتِ لَعَلَّهُمْ يَشْكُرُونَ</p>
+
+“O Lord! I have settled part of my offspring in a barren valley near Thy sacred site;
 
 Our Lord! That they keep up prayer;
 
@@ -97,13 +101,17 @@ No discrimination is made on the basis of race, sex, or social status and everyo
 
 <p lang="ar" dir="rtl">يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَى وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ</p><p>“O’ mankind! We have created you from a male and a female and made you into nations and tribes, so that you may come to know one another. Verily the most honored of you with Allah is the greatest of you in piety. God is all-knowing all-Aware.”</p></div>
+<p lang="ar" dir="rtl">إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ</p>
+
+“O’ mankind! We have created you from a male and a female and made you into nations and tribes, so that you may come to know one another. Verily the most honored of you with Allah is the greatest of you in piety. God is all-knowing all-Aware.”
 
 We pray Allah to help us obey Him and we pray for the acceptance of the Haj as preformed by Muslims, and for Allah to facilitate for all. The Quran says in Surah 3 (Aali Imraan), Ayah 193:
 
 <p lang="ar" dir="rtl">رَّبَّنَا إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِي لِلإِيمَانِ أَنْ آمِنُواْ بِرَبِّكُمْ فَآمَنَّا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الأبْرَارِ</p><p>“Our lord! We have heard the voice of the Messenger calling to faith saying: “Believe in your lord!” So we believed. Our lord! Forgive us then our sins, and remove from us our evil deeds, and cause us to die with the virtuous.”</p></div>
+<p lang="ar" dir="rtl">رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الأبْرَارِ</p>
+
+“Our lord! We have heard the voice of the Messenger calling to faith saying: “Believe in your lord!” So we believed. Our lord! Forgive us then our sins, and remove from us our evil deeds, and cause us to die with the virtuous.”
 
 Imam Zainul Abideen has expressed his feelings toward the Almighty on the day before Haj (Arafat) by praising the Almighty, and we quote the first section of his Du’aa. He says:[^1]
 
@@ -147,7 +155,9 @@ Also al-Dhahabi says about him:[^2]
 
 <p lang="ar" dir="rtl">و له من الرسوخ فی مقامات العارفین ما یکل عنه ألسنة الواصفین</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وله کلمات کثیرة فی السلوک والمعارف</p><p>“Imam Muhammad Al-Baaqir was of the deepest knowledge with the greatest command.</p></div>
+<p lang="ar" dir="rtl">وله کلمات کثیرة فی السلوک والمعارف</p>
+
+“Imam Muhammad Al-Baaqir was of the deepest knowledge with the greatest command.
 
 He had a clean, pure heart.
 

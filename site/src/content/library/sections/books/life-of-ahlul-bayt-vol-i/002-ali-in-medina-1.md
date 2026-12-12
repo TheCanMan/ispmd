@@ -141,7 +141,9 @@ THE LION OF ALLAH
 
 This is why the Prophet (pbuh) said of him with admiration<span lang="ar" dir="rtl">:</span>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">لا فتى إلا علي ولا سيف إلا ذوالفقار</p><p>YET FOR A MAN TO EQUAL ALI</p></div>
+<p lang="ar" dir="rtl">لا فتى إلا علي ولا سيف إلا ذوالفقار</p>
+
+YET FOR A MAN TO EQUAL ALI
 
 AND YET FOR A SWORD TO EQUAL ALI'S SWORD
 

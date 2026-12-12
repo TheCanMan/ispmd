@@ -162,15 +162,23 @@ Disputations and arguments often arose between the learned men representing the 
 
 EDUCATIONAL WORK OF AL-Saadiq
 
-**Missing: Microsoft Office Web Components**\
-This page requires the Microsoft Office Web Components. Click here to install Microsoft Office Web Components..This page also requires Microsoft Internet Explorer 4.01 (SP-1) or higher.[ Click here to install the latest Internet Explorer](http://www.microsoft.com/windows/ie/default.htm).
+<table>
+<tbody>
+<tr><td></td><td>Missing: Microsoft Office Web Components</td></tr>
+<tr><td></td><td><p>This page requires the Microsoft Office Web Components.</p><p>Click here to install Microsoft Office Web Components..</p><p>This page also requires Microsoft Internet Explorer 4.01 (SP-1) or higher.</p><p><a href="http://www.microsoft.com/windows/ie/default.htm"> Click here to install the latest Internet Explorer</a>.</p></td></tr>
+</tbody>
+</table>
 
 See the progressive work throughout the life time of Imam Al-Saadiq. The total number (4000) was quoted from Al-Mu'tabar by Ibn Uqdah, as quoted by Al-Saadiq and the four Madh'habs, by Asad Haidar.
 
 EDUCATIONAL WORK OF ZAINUL ABIDEEN, AL-BAAQIR AND AL-SAADIQ
 
-**Missing: Microsoft Office Web Components**\
-This page requires the Microsoft Office Web Components. Click here to install Microsoft Office Web Components..This page also requires Microsoft Internet Explorer 4.01 (SP-1) or higher.[ Click here to install the latest Internet Explorer](http://www.microsoft.com/windows/ie/default.htm).
+<table>
+<tbody>
+<tr><td></td><td>Missing: Microsoft Office Web Components</td></tr>
+<tr><td></td><td><p>This page requires the Microsoft Office Web Components.</p><p>Click here to install Microsoft Office Web Components..</p><p>This page also requires Microsoft Internet Explorer 4.01 (SP-1) or higher.</p><p><a href="http://www.microsoft.com/windows/ie/default.htm"> Click here to install the latest Internet Explorer</a>.</p></td></tr>
+</tbody>
+</table>
 
 See the comparative work of Imams Zainul Abideen, Al-Baaqir and Al-Saadiq. This progressive work was despite the difficulties posed by the rulers of their times to them and their followers. The total number was taken from the book: Al-Saadiq and the four Madh'habs, by Asad Haidar.
 

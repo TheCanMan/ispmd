@@ -24,7 +24,9 @@ In general the word **freedom** is abused in the present age. Nations fight for 
 
 <p lang="ar" dir="rtl">وَلاَ نُشْرِكَ بِهِ شَيْئًا وَلاَ يَتَّخِذَ بَعْضُنَا بَعْضاً أَرْبَابًا مِّن دُونِ اللّهِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فَإِن تَوَلَّوْاْ فَقُولُواْ اشْهَدُواْ بِأَنَّا مُسْلِمُونَ</p><p>“Say: Oh people of the Book! Come unto that tenet which we and you hold in common:</p></div>
+<p lang="ar" dir="rtl">فَإِن تَوَلَّوْاْ فَقُولُواْ اشْهَدُواْ بِأَنَّا مُسْلِمُونَ</p>
+
+“Say: Oh people of the Book! Come unto that tenet which we and you hold in common:
 
 that we shall worship none but Allah \[God\],
 
@@ -70,7 +72,9 @@ The Quran is a wonderful book. Normally, some ideas flourish in a particular per
 
 <p lang="ar" dir="rtl">قُلْ يَا أَهْلَ الْكِتَابِ تَعَالَوْاْ إِلَى كَلَمَةٍ سَوَاء بَيْنَنَا وَبَيْنَكُمْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أَلاَّ نَعْبُدَ إِلاَّ اللّهَ وَلاَ نُشْرِكَ بِهِ شَيْئًا وَلاَ يَتَّخِذَ بَعْضُنَا بَعْضاً أَرْبَابًا مِّن دُونِ اللّهِ فَإِن تَوَلَّوْاْ فَقُولُواْ اشْهَدُواْ بِأَنَّا مُسْلِمُونَ</p><p>“Say: Oh people of the Book! Come unto that tenet which we and you hold in common:</p></div>
+<p lang="ar" dir="rtl">أَلاَّ نَعْبُدَ إِلاَّ اللّهَ وَلاَ نُشْرِكَ بِهِ شَيْئًا وَلاَ يَتَّخِذَ بَعْضُنَا بَعْضاً أَرْبَابًا مِّن دُونِ اللّهِ فَإِن تَوَلَّوْاْ فَقُولُواْ اشْهَدُواْ بِأَنَّا مُسْلِمُونَ</p>
+
+“Say: Oh people of the Book! Come unto that tenet which we and you hold in common:
 
 that we shall worship none but Allah \[God\],
 

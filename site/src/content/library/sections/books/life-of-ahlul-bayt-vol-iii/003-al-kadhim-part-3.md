@@ -373,7 +373,9 @@ Sample counsel Imam Al-Kadhim gave to his adherents:
 
 Sample counsel Imam Al-Kadhim gave to his adherents:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">تفقهوا في الدين فإ ن الفقه مفتاح البصيرة وتمام العباده والسبب إلى المنازل الرفيعه والرتب الجليلة في الدين والدنيا، وفضل الفقيه على العابد كفضل الشمس على الكواكب، ومن لم يتفقه في دينه لم يرض الله له عملاُ</p><p>“Acquire deep understanding of the Deen [Islamic religion] for by that is the key to Baseera [Inner Insight], the perfection of worship, the means to high station and to exalted ranks in both this world and the eternal one. The superiority of a Faqeeh [Scholar in Fiqh] over a ritual worshipper is like the sun outshining the stars. It is less likely that Allah accepts good deeds from a person negligent to know his belief.</p></div>
+<p lang="ar" dir="rtl">تفقهوا في الدين فإ ن الفقه مفتاح البصيرة وتمام العباده والسبب إلى المنازل الرفيعه والرتب الجليلة في الدين والدنيا، وفضل الفقيه على العابد كفضل الشمس على الكواكب، ومن لم يتفقه في دينه لم يرض الله له عملاُ</p>
+
+“Acquire deep understanding of the Deen \[Islamic religion\] for by that is the key to Baseera \[Inner Insight\], the perfection of worship, the means to high station and to exalted ranks in both this world and the eternal one. The superiority of a Faqeeh \[Scholar in Fiqh\] over a ritual worshipper is like the sun outshining the stars. It is less likely that Allah accepts good deeds from a person negligent to know his belief.
 
 SAMPLE DIALOGUE
 

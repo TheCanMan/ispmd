@@ -33,7 +33,9 @@ Imam Ali says in Nahjul Balaaghah:[^1]
 
 <p lang="ar" dir="rtl">ولم یخل الله سبحانه خلقه من نبی مرسل او کتاب منزل او حجة لازمه او محجة قائمه</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">رسل لا تقصر بهم قلة عددهم ولا کثرة المکذبین لهم من سابق سمی له من بعده او غابر عرفه من قبله علی ذلک نسلت (ذهبت) القرون ومضت الدهور وسلفت الآباء وخلقت الأبناء</p><p>“Allah has not allowed His creation without::</p></div>
+<p lang="ar" dir="rtl">رسل لا تقصر بهم قلة عددهم ولا کثرة المکذبین لهم من سابق سمی له من بعده او غابر عرفه من قبله علی ذلک نسلت (ذهبت) القرون ومضت الدهور وسلفت الآباء وخلقت الأبناء</p>
+
+“Allah has not allowed His creation without::
 
 a) a Prophet deputed by Him, or
 
@@ -95,7 +97,9 @@ Allah says in the Holy Quran, Surah 17 (Israa), Ayah 9:
 
 He also says: Surah 16 (al-Nah’l), Ayah 89:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَيَوْمَ نَبْعَثُ فِي كُلِّ أُمَّةٍ شَهِيدًا عَلَيْهِم مِّنْ أَنفُسِهِمْ وَجِئْنَا بِكَ شَهِيدًا عَلَى هَـؤُلاء وَنَزَّلْنَا عَلَيْكَ الْكِتَابَ تِبْيَانًا لِّكُلِّ شَيْءٍ وَهُدًى وَرَحْمَةً وَبُشْرَى لِلْمُسْلِمِينَ</p><p>“…We have sent down to thee [O’ Muhammad],</p></div>
+<p lang="ar" dir="rtl">وَيَوْمَ نَبْعَثُ فِي كُلِّ أُمَّةٍ شَهِيدًا عَلَيْهِم مِّنْ أَنفُسِهِمْ وَجِئْنَا بِكَ شَهِيدًا عَلَى هَـؤُلاء وَنَزَّلْنَا عَلَيْكَ الْكِتَابَ تِبْيَانًا لِّكُلِّ شَيْءٍ وَهُدًى وَرَحْمَةً وَبُشْرَى لِلْمُسْلِمِينَ</p>
+
+“…We have sent down to thee \[O’ Muhammad\],
 
 this Divine Writ explaining everything, and as a guidance, and a glad tidings unto all who submit themselves to God.”
 

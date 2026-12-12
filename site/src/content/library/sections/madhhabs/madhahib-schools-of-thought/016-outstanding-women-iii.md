@@ -45,7 +45,9 @@ It is commonly agreed that it was after the Prophet had married Maymuna that the
 
 <p lang="ar" dir="rtl">لاَ يَحِلُّ لَكَ النِّسَاء مِن بَعْدُ وَلا أَن تَبَدَّلَ بِهِنَّ مِنْ أَزْوَاجٍ وَلَوْ أَعْجَبَكَ حُسْنُهُنَّ إِلا مَا مَلَكَتْ يَمِينُكَ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَكَانَ اللَّهُ عَلَى كُلِّ شَيْءٍ رَّقِيبًا</p><p>“It is not lawful for you (O Muhammad, to marry more) women after this, nor to exchange them for other wives, even though their beauty is pleasing to you, except those whom your right hand possesses (as maid servants); and Allah is always watching over everything.”</p></div>
+<p lang="ar" dir="rtl">وَكَانَ اللَّهُ عَلَى كُلِّ شَيْءٍ رَّقِيبًا</p>
+
+“It is not lawful for you (O Muhammad, to marry more) women after this, nor to exchange them for other wives, even though their beauty is pleasing to you, except those whom your right hand possesses (as maid servants); and Allah is always watching over everything.”
 
 After this, the Prophet (pbuh) did not marry again.
 

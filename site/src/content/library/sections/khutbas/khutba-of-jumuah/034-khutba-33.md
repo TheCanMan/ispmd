@@ -25,7 +25,9 @@ Every person is entitled to enjoy the peace of Islam and the kindness of peacefu
 
 If non-Muslims are peaceful with the Muslims or even indifferent to Islam, there can be no ground or justification to declare war on them. There is no such thing as religious war to force Islam on non-Muslims, because if Islam does not emerge from deep convictions, from within, it is not acceptable to God. If there is any religion or constitution to guarantee peaceful freedom of religion and forbid compulsion in religion, it is Islam and Islam alone. To this point the Quran refers as follows in Surah 2 (al-Baqarah), Ayah 256:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">لاَ إِكْرَاهَ فِي الدِّينِ قَد تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ فَمَنْ يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِن بِاللّهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَىَ لاَ انفِصَامَ لَهَا وَاللّهُ سَمِيعٌ عَلِيمٌ</p><p>“There shall be no compulsion in matters of Faith;</p></div>
+<p lang="ar" dir="rtl">لاَ إِكْرَاهَ فِي الدِّينِ قَد تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ فَمَنْ يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِن بِاللّهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَىَ لاَ انفِصَامَ لَهَا وَاللّهُ سَمِيعٌ عَلِيمٌ</p>
+
+“There shall be no compulsion in matters of Faith;
 
 distinct has now become the Truth from the way of error; therefore he who rejects Taghoot \[powers of evil\] and believes in Allah, then he has grasped the rope of God, whose support is never failing, for Allah is All-hearing, All-knowing.”
 
@@ -33,7 +35,9 @@ Even in the propagation of Islam a Muslim is not only forbidden to employ force 
 
 <p lang="ar" dir="rtl">ادْعُ إِلِى سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ وَجَادِلْهُم بِالَّتِي هِيَ أَحْسَنُ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِ وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ</p><p>“[O Muhammad] Invite to the way of your Lord with wisdom and goodly discussion, and argue with them in a manner that is best: Verily your Lord knows best who has gone astray from His Path and He knows best those who are guided aright.”</p></div>
+<p lang="ar" dir="rtl">إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِ وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ</p>
+
+“\[O Muhammad\] Invite to the way of your Lord with wisdom and goodly discussion, and argue with them in a manner that is best: Verily your Lord knows best who has gone astray from His Path and He knows best those who are guided aright.”
 
 If Islam is so designated for peace, and if the Quran is favorable to peace, why then did Prophet Muhammad launch wars and command battles? Why does the Quran say \`slay them and fight them'? To seek some answers to this inquiry we have to refer to some historical facts that accompanied and preceded the Muslim wars against the infidels.
 

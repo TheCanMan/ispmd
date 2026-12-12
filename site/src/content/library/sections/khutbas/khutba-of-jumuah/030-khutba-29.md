@@ -31,7 +31,9 @@ The Holy Quran in Surah 4 (al-Nisaa), Ayah 58 states:
 
 Nahjul Balaaghah captures the essence of this principle in one of the sermons of Imam Ali. It says:[^1]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">اللهم انک تعلم انه لم یکن الذی کان منا منافسة فی سلطان ولا التماس شی من فضول الحطام</p><p>“O God! You know that our struggle, moves, protests, and campaigns are not, neither had been for the sake of rivalry or for obtaining power,</p></div>
+<p lang="ar" dir="rtl">اللهم انک تعلم انه لم یکن الذی کان منا منافسة فی سلطان ولا التماس شی من فضول الحطام</p>
+
+“O God! You know that our struggle, moves, protests, and campaigns are not, neither had been for the sake of rivalry or for obtaining power,
 
 nor are they for the sake of personal ambitions or for worldly ends, or for the purpose of accumulating wealth or acquiring worldly advantages”
 
@@ -59,7 +61,9 @@ In the letter to Malik ibn al-Ashtar, Imam Ali is cited to have written:[^2]
 
 <p lang="ar" dir="rtl">حتی یکلمک متکلمهم غیر متتعتع</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فانّی سمعت رسول الله - صلی الله علیه وآله وسلـّم – یقول فی غیر موطن: " لن تقدس امة لا یؤخذ للضعیف فیها حقه من القوی غیر متتعتع"</p><p>“O’ Malik! Govern in such a manner that the public considers you as the one who provides them with security,</p></div>
+<p lang="ar" dir="rtl">فانّی سمعت رسول الله - صلی الله علیه وآله وسلـّم – یقول فی غیر موطن: " لن تقدس امة لا یؤخذ للضعیف فیها حقه من القوی غیر متتعتع"</p>
+
+“O’ Malik! Govern in such a manner that the public considers you as the one who provides them with security,
 
 who defends their lives and property,
 

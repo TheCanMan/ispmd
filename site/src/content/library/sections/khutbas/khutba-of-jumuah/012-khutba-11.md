@@ -31,13 +31,17 @@ The memory of the enjoyment of warmth and love that parents have given lingers i
 
 <p lang="ar" dir="rtl">وَوَصَّيْنَا الإِنسَانَ بِوَالِدَيْهِ حَمَلَتْهُ أُمُّهُ وَهْنًا عَلَى وَهْنٍ وَفِصَالُهُ فِي عَامَيْنِ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أَنِ اشْكُرْ لِي وَلِوَالِدَيْكَ إِلَيَّ الْمَصِيرُ</p><p>“[God says] And We have enjoined on man to be good to his parents—In weakness his mother bears him and in two years is his weaning. Be grateful to Me and to your parents. To Me is the ultimate return.”</p></div>
+<p lang="ar" dir="rtl">أَنِ اشْكُرْ لِي وَلِوَالِدَيْكَ إِلَيَّ الْمَصِيرُ</p>
+
+“\[God says\] And We have enjoined on man to be good to his parents—In weakness his mother bears him and in two years is his weaning. Be grateful to Me and to your parents. To Me is the ultimate return.”
 
 He also says in Surah 17 (Israa), Ayah 23:
 
 <p lang="ar" dir="rtl">وَقَضَى رَبُّكَ أَلاَّ تَعْبُدُواْ إِلاَّ إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا إِمَّا يَبْلُغَنَّ عِندَكَ الْكِبَرَ أَحَدُهُمَا أَوْ كِلاَهُمَا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فَلاَ تَقُل لَّهُمَا أُفٍّ وَلاَ تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلاً كَرِيمًا</p><p>“And your Lord has decreed that you worship none but Him,</p></div>
+<p lang="ar" dir="rtl">فَلاَ تَقُل لَّهُمَا أُفٍّ وَلاَ تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلاً كَرِيمًا</p>
+
+“And your Lord has decreed that you worship none but Him,
 
 and that you be dutiful to your parents.
 
@@ -51,7 +55,9 @@ We are aware that humanity is in need of such notable wisdom and tradition of Is
 
 The Quran continues to say in the same Ayah, meaning Surah 17 (Israa), Ayah 24:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ وَقُل رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا</p><p>“and lower to them the wing of humility with compassion,</p></div>
+<p lang="ar" dir="rtl">وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ وَقُل رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا</p>
+
+“and lower to them the wing of humility with compassion,
 
 and say: “O Lord! Have mercy on them just as they had raised me up when I was a child.”
 

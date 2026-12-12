@@ -27,13 +27,17 @@ The Holy Quran, the Prophet (pbuh), and Ahlul Bayt (the 12 Imams) emphasized the
 
 Hisham bin Salem quotes Imam al-Saadiq (a.s.) as saying:[^1]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">علینا إلقاء الأصول وعلیکم التفریع</p><p>“ [As Imams] Our duty is to provide you, O’ people, with primary principles;</p></div>
+<p lang="ar" dir="rtl">علینا إلقاء الأصول وعلیکم التفریع</p>
+
+“ \[As Imams\] Our duty is to provide you, O’ people, with primary principles;
 
 and your duty \[O people\] is to derive the deductions from these principles.”
 
 Imam al-Ridha (a.s.) also states:[^2]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">علینا إلقاء الأصول وعلیکم ان تفرعوا</p><p>“[As Imams] Our duty is to provide you O’ people, with principles,</p></div>
+<p lang="ar" dir="rtl">علینا إلقاء الأصول وعلیکم ان تفرعوا</p>
+
+“\[As Imams\] Our duty is to provide you O’ people, with principles,
 
 and your duty \[O people\] is to deduce the secondary decrees from them”.
 
@@ -49,7 +53,9 @@ Hence, the appointment of Prophets is in line with the tradition of reviving soc
 
 Al-Bukhtari in quoting Imam al-Saadiq (a.s.) says:[^3]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">انّ العلماء ورثة الانبیاء ..... فانظروا علمکم هذا عمّن تأخذونه فانّ فینا أهل البیت فی کلّ خلف عدولاً ینفون عنه تحریف الغالین وإنتحال المبطلین وتأویل الجاهلین</p><p>“Scholars are the inheritors of the Prophets [their successors in knowledge],</p></div>
+<p lang="ar" dir="rtl">انّ العلماء ورثة الانبیاء ..... فانظروا علمکم هذا عمّن تأخذونه فانّ فینا أهل البیت فی کلّ خلف عدولاً ینفون عنه تحریف الغالین وإنتحال المبطلین وتأویل الجاهلین</p>
+
+“Scholars are the inheritors of the Prophets \[their successors in knowledge\],
 
 therefore be vigilant of the person from whom you receive your knowledge.
 
@@ -57,7 +63,9 @@ No doubt, among us Ahlul Bayt, there are those who protect the religion from dis
 
 The Prophet (pbuh) said:[^4]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">اذا ظهرت البدع فی امتی فلیظهر العالم علمه فمن لم یفعل فعلیه لعنة الله</p><p>“When heresy appears [in my Ummah], then the scholars must stress their knowledge,</p></div>
+<p lang="ar" dir="rtl">اذا ظهرت البدع فی امتی فلیظهر العالم علمه فمن لم یفعل فعلیه لعنة الله</p>
+
+“When heresy appears \[in my Ummah\], then the scholars must stress their knowledge,
 
 otherwise God would chastise them”.
 
@@ -107,7 +115,9 @@ A person cannot claim to be Aalim or Muj'tahid and to proceed to do reforms with
 
 The third point about the Aalim or Muj’tahid is that they are not only theoreticians but also insightful persons, who try to purify themselves from sinfulness, malice, wickedness, and mischief making. They try to perpetually be doers of good in their life. Imam al-Hasan al-Askari says:[^7]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">فأمّا من کان من الفقهاء صائناً لنفسه حافظاّ لدینه مخالفاً لهواه مطیعاً لامر مولاه فللعوام أن یقلـِّدوه</p><p>“Of the jurisprudents the one who is protector of his soul [against the sinful],</p></div>
+<p lang="ar" dir="rtl">فأمّا من کان من الفقهاء صائناً لنفسه حافظاّ لدینه مخالفاً لهواه مطیعاً لامر مولاه فللعوام أن یقلـِّدوه</p>
+
+“Of the jurisprudents the one who is protector of his soul \[against the sinful\],
 
 who applies his religion well,
 

@@ -21,13 +21,17 @@ Allah mentions in Surah 35 (Faatir), Ayah 10 about the relationship between sinc
 
 <p lang="ar" dir="rtl">مَن كَانَ يُرِيدُ الْعِزَّةَ فَلِلَّهِ الْعِزَّةُ جَمِيعًا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">إِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ وَالْعَمَلُ الصَّالِحُ يَرْفَعُهُ</p><p>“…Unto God ascend All Good Words, and the righteous deeds does He exalt...”</p></div>
+<p lang="ar" dir="rtl">إِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ وَالْعَمَلُ الصَّالِحُ يَرْفَعُهُ</p>
+
+“…Unto God ascend All Good Words, and the righteous deeds does He exalt...”
 
 And in Surah 30 (al-Room), Ayah 10 we learn again of this relationship between belief and deeds:
 
 <p lang="ar" dir="rtl">ثُمَّ كَانَ عَاقِبَةَ الَّذِينَ أَسَاؤُوا السُّوأَى</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">أَن كَذَّبُوا بِآيَاتِ اللَّهِ وَكَانُوا بِهَا يَسْتَهْزِئُون</p><p>“...And evil is bound to be the end of those who do evil, because they deny the signs of Allah and they make mockery out of them.”</p></div>
+<p lang="ar" dir="rtl">أَن كَذَّبُوا بِآيَاتِ اللَّهِ وَكَانُوا بِهَا يَسْتَهْزِئُون</p>
+
+“...And evil is bound to be the end of those who do evil, because they deny the signs of Allah and they make mockery out of them.”
 
 The S*hari'ah*, (namely the Laws and code of behavior explained in the Quran and detailed by the model of the Prophet's life and his sayings), is the means whereby a man is to live out these principles. At this point we should add that after the death of the Prophet the Imams (the Ma’soomeen) were also entrusted with the task of exemplifying and explaining further the Prophet’s Message and the *Shari’ah.* The Prophet (pbuh) has emphasized this matter in Hadith of Thaqalain, which is accepted by all sects of Islam.
 
@@ -35,7 +39,9 @@ Truthfulness as a moral value is greatly emphasized in the Holy Quran. Truthfuln
 
 Imam al-Saadiq (a.s.) says:[^1]
 
-<div class="lib-pair"><p lang="ar" dir="rtl">انّ الله عز وجلّ لم یبعث نبیاً الاّ بصدق الحدیث واداء الامانة الی البرّ والفاجر</p><p>"Allah has not appointed a person to the Prophethood Mission except the one who is truthful and honest.”</p></div>
+<p lang="ar" dir="rtl">انّ الله عز وجلّ لم یبعث نبیاً الاّ بصدق الحدیث واداء الامانة الی البرّ والفاجر</p>
+
+"Allah has not appointed a person to the Prophethood Mission except the one who is truthful and honest.”
 
 "Do not be misled by a person’s excessive praying or fasting, because many persons develop a habit in this behalf and cannot forsake it. On the other hand, weigh people in light of their truthfulness and honesty and test them accordingly.”
 

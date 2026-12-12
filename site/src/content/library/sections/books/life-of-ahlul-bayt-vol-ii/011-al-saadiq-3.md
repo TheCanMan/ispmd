@@ -113,7 +113,9 @@ Malik Ibn Anas (the founder of the Maaliki school of thought) described Imam Al�
 
 <p lang="ar" dir="rtl">وما رأيتهُ يُحدِّثُ عن رسول الله إلا وهو على طهارة ولا يتكلم في ما لا يعنيه،</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وكان من العباد الرهاد الذين يخشون الله</p><p>"I used to attend discourses given by Ja'far Al‑Saadiq, who most of the time had a cheerful look and serene countenance, but whenever the Prophet's (pbuh) name was mentioned his color would immediately change becoming pale [out of awe].</p></div>
+<p lang="ar" dir="rtl">وكان من العباد الرهاد الذين يخشون الله</p>
+
+"I used to attend discourses given by Ja'far Al‑Saadiq, who most of the time had a cheerful look and serene countenance, but whenever the Prophet's (pbuh) name was mentioned his color would immediately change becoming pale \[out of awe\].
 
 I frequently attended his discourses over a long period of time and often saw him either praying, fasting, or reading the Holy Quran. I never saw him talking about Allah's Messenger (pbuh) without him being in a state of Wudu.
 

@@ -55,7 +55,9 @@ In fact Prophet Muhammad had come to finish off, not to destroy, the work of the
 
 <p lang="ar" dir="rtl">قُولُواْ آمَنَّا بِاللّهِ وَمَا أُنزِلَ إِلَيْنَا وَمَا أُنزِلَ إِلَى إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالأسْبَاطِ وَمَا أُوتِيَ مُوسَى وَعِيسَى وَمَا أُوتِيَ النَّبِيُّونَ مِن رَّبِّهِمْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">لاَ نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ وَنَحْنُ لَهُ مُسْلِمُونَ</p><p>“Say [O’ Muslims]: We believe in Allah and that which has been revealed unto us and that which was revealed unto Abraham, and Ismail, and Isaac, and Jacob, and the tribes, and in what Moses and Jesus received, and what was given to the Prophets from their Lord. We make no distinction between any of them, and unto God we do submit.”</p></div>
+<p lang="ar" dir="rtl">لاَ نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ وَنَحْنُ لَهُ مُسْلِمُونَ</p>
+
+“Say \[O’ Muslims\]: We believe in Allah and that which has been revealed unto us and that which was revealed unto Abraham, and Ismail, and Isaac, and Jacob, and the tribes, and in what Moses and Jesus received, and what was given to the Prophets from their Lord. We make no distinction between any of them, and unto God we do submit.”
 
 Third point is that Islam, and not Christianity, gives total guidance for all aspects and conditions of life, individual as well as social, national as well as international. Following Jesus by about five centuries the spirit of Truth appeared in the person of Prophet Muhammad to convey the truth to all mankind. God revealed to Muhammad (pbuh), in Surah 5 (al-Maa’ida), Ayah 3:
 
@@ -79,7 +81,9 @@ Humans by nature glorify power; whether in being a hero, leader, king, champion,
 
 Faith is a part of our innate nature and for this reason we have a feeling of connections with our creator, Almighty God or Allah. As a matter of fact, the Holy Quran says in Surah 13 (al-Ra’ad), Ayah 28:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الَّذِينَ آمَنُواْ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللّهِ أَلاَ بِذِكْرِ اللّهِ تَطْمَئِنُّ الْقُلُوبُ</p><p>“Those who believe and whose hearts find rest in remembrance of Allah,</p></div>
+<p lang="ar" dir="rtl">الَّذِينَ آمَنُواْ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللّهِ أَلاَ بِذِكْرِ اللّهِ تَطْمَئِنُّ الْقُلُوبُ</p>
+
+“Those who believe and whose hearts find rest in remembrance of Allah,
 
 verily, it is in the remembrance of God \[that men’s\] hearts find rest.”
 

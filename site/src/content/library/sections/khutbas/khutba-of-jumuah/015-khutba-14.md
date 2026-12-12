@@ -17,7 +17,9 @@ Allah (swt) emphasized the mutual relation between husband and wife as if of a s
 
 <p lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً إِنَّ فِي ذَلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p><p>“And among His wonders is that He created mates for you, out of your own kind,</p></div>
+<p lang="ar" dir="rtl">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً إِنَّ فِي ذَلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p>
+
+“And among His wonders is that He created mates for you, out of your own kind,
 
 that you may dwell in harmony with them, and He instilled love and tenderness between you.
 
@@ -87,7 +89,9 @@ In Islam the house is a unit in the greater organization of a nation as a whole.
 
 Since we are talking about Muslim family as such, let us discuss the matter of modest dress and Hijab on the one hand, and the matter of intoxicants on the other. Islam tries to maintain high values in societies, though many societies are becoming corrupt, increasingly so. Millions of Muslim women do dress simply and modestly, according to the customs of their particular country. In Islam, in order to preserve the moral life and to safeguard the uprightness of the society, free mingling of the sexes has been prohibited. Islam affects an equitable and a functional distribution between the sexes, and sets different spheres of activity for both of them. When women go out of their homes, they should wear conservative dress and be properly attired with Hijab. In this regard Allah says in the Quran Surah 24 (al-Noor), Ayah 31:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَقُل لِّلْمُؤْمِنَاتِ يَغْضُضْنَ مِنْ أَبْصَارِهِنَّ وَيَحْفَظْنَ فُرُوجَهُنَّ وَلَا يُبْدِينَ زِينَتَهُنَّ إِلَّا مَا ظَهَرَ مِنْهَا</p><p>“[O Muhammad] Tell the believing women to lower their gaze and to be mindful of their chastity, and not to display their charms [in public] beyond what [decently] appears</p></div>
+<p lang="ar" dir="rtl">وَقُل لِّلْمُؤْمِنَاتِ يَغْضُضْنَ مِنْ أَبْصَارِهِنَّ وَيَحْفَظْنَ فُرُوجَهُنَّ وَلَا يُبْدِينَ زِينَتَهُنَّ إِلَّا مَا ظَهَرَ مِنْهَا</p>
+
+“\[O Muhammad\] Tell the believing women to lower their gaze and to be mindful of their chastity, and not to display their charms \[in public\] beyond what \[decently\] appears
 
 outwardly…”
 
@@ -115,13 +119,17 @@ In Islam every intoxicant is forbidden. We must talk about this matter to our ch
 
 <p lang="ar" dir="rtl">تِجَارَةً عَن تَرَاضٍ مِّنكُمْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَلاَ تَقْتُلُواْ أَنفُسَكُمْ إِنَّ اللّهَ كَانَ بِكُمْ رَحِيمًا</p><p>“O you who believe! Do not devour each other’s property unlawfully, but trade by mutual consent; and do not destroy yourselves; behold, Allah is the dispenser of Grace unto you!”</p></div>
+<p lang="ar" dir="rtl">وَلاَ تَقْتُلُواْ أَنفُسَكُمْ إِنَّ اللّهَ كَانَ بِكُمْ رَحِيمًا</p>
+
+“O you who believe! Do not devour each other’s property unlawfully, but trade by mutual consent; and do not destroy yourselves; behold, Allah is the dispenser of Grace unto you!”
 
 As to emotional harm by using drugs, they not only comprise the senses but also harm the mind and willpower, making the person a slave to the drugs. Explain to them that Allah wants them to be wholesome and capable of controlling their desires. Drug use will mess up their lives, inhibit their ability to learn, or to remember the Quran, let alone remember to perform their prayers. Allah says in the Quran Surah 4 (al-Nisaa), Ayah 27:
 
 <p lang="ar" dir="rtl">وَاللّهُ يُرِيدُ أَن يَتُوبَ عَلَيْكُمْ</p>
 
-<div class="lib-pair"><p lang="ar" dir="rtl">وَيُرِيدُ الَّذِينَ يَتَّبِعُونَ الشَّهَوَاتِ أَن تَمِيلُواْ مَيْلاً عَظِيمًا</p><p>“Verily Allah desires to turn unto you in Mercy; whereas those who follow their lusts would like you to deviate from the right path.”</p></div>
+<p lang="ar" dir="rtl">وَيُرِيدُ الَّذِينَ يَتَّبِعُونَ الشَّهَوَاتِ أَن تَمِيلُواْ مَيْلاً عَظِيمًا</p>
+
+“Verily Allah desires to turn unto you in Mercy; whereas those who follow their lusts would like you to deviate from the right path.”
 
 Let us ask ourselves about our family relationship and its structure: Say to yourself:
 

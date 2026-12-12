@@ -93,7 +93,9 @@ At an early age Zainul Abideen was seen participating in the circles of Islamic 
 
 It was very bewildering to the 14 year old Zainul Abideen to see his beloved uncle poisoned! Why! Why do they do it? Wasn't Al‑Hasan such a wonderful man?! Wasn't he the supreme leader of righteousness?! Wasn't he the Foremost of the Youth in Heaven?! It was a puzzlement. Yes, it was Mu'awiya who arranged to kill this man, one whom the Prophet loved dearly and about whom he said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">مََنٍ أحبَّ الحسـنَ والحسـين فقد أحبَّنِي، ومَنٍ أبغَضَـهُما فقد أبغَضَني</p><p>"THE ONE WHO LOVES AL-HASAN AND AL-HUSAIN</p></div>
+<p lang="ar" dir="rtl">مََنٍ أحبَّ الحسـنَ والحسـين فقد أحبَّنِي، ومَنٍ أبغَضَـهُما فقد أبغَضَني</p>
+
+"THE ONE WHO LOVES AL-HASAN AND AL-HUSAIN
 
 WILL ALSO HAVE LOVED ME
 
@@ -103,7 +105,9 @@ AND HE WHO DETESTS THEM, DETESTS ME."
 
 And about whom Muhammad (pbuh) also said:
 
-<div class="lib-pair"><p lang="ar" dir="rtl">الحسـن والحسـين سـيدا شـباب اهل الجنه</p><p>"VERILY, AL-HASAN AND AL-HUSAIN ARE</p></div>
+<p lang="ar" dir="rtl">الحسـن والحسـين سـيدا شـباب اهل الجنه</p>
+
+"VERILY, AL-HASAN AND AL-HUSAIN ARE
 
 EACH A PRINCE OVER THE YOUTHFUL IN HEAVEN".
 
@@ -297,4 +301,35 @@ Zainul Abideen once said in a speech, "Verily the Deen of Allah \[religion\] can
 24. How did Yazid try to shift the blame on Ibn Ziyad?
 25. How old was Zainul Abideen when the events of Karbala took place?
 
-AGE EVENTS AND HAPPENINGS 0 Zainul Abideen is born, father Al-Husain, mother Shahr Banu. up to 13 Zainul Abideen is tutored by Al-Hasan and Al-Husain. 14 Al-Hasan, Zainul Abideen's uncle, is poisoned by Mu'awiya. 23 Zainul Abideen accompanies his father, Al-Husain, to Karbala. 23 Falls sick during Karbala’s grave events, is conferred the Imamah. 23 Bravely faces Ibn Ziyad who tried to intimidate him. 23 Courageously faces Yazid, and explains to the people about himself and Karbala. 23 Zainul Abideen returns to Medina and initially takes up seclusion. 23-30 At first, his uncle Ibn Hanafiyah acts on Zainul Abideen's behalf. 23 Zainul Abideen draws the design \[blueprint\] for future Islamic works. 23‑up Application of his design \[plan\] was to persist through his progeny, the Imams. 23-57 Zainul Abideen concentrates on Du'aas, Salats, and crying about Karbala. 25 Zainul Abideen gives refuge to Marwan's family and relatives, \[400\] members. 25 Zainul Abideen witnesses the consequences of the failed Medina uprising. 26 Yazid dies while Mecca was being the site of fighting with Ibn Zubair. 27 Abdul Malik follows his father, Marwan, as the Khalifa (Ruler). 27 Zainul Abideen hears of the Tawwaboon uprising against Benu Umayya. 27-28 Hears of the Al-Mukhtar works against the killers of Al-Husain. 23-29 Ibn Zubair's activity (for 7 years) to capture the Khilaafah from Benu Umayya. 29 Al-Hajjaj subdues Ibn Zubair's forces in Mecca and kills Ibn Zubair. 38 Al-Hajjaj becomes governor of Iraq, tyrannical rule for 20 years. 23-57 Zainul Abideen works diligently to focus on Piety as the basis for society. 30-57 Steady growth of the Islamic Institute and tutoring of scholars. 25-57 Zainul Abideen teaches Tafseer, Hadith, Ah'kaam, and Jurisprudence. 50-57 Zainul Abideen's grandson, the boy Al-Saadiq, participates in the Institute. By 57th The Institute of Ahlul Bayt graduates more than 160 scholars. 57 Zainul Abideen dies at age of 57, reportedly poisoned.
+<table>
+<tbody>
+<tr><td>AGE</td><td>EVENTS AND HAPPENINGS</td></tr>
+<tr><td>0</td><td>Zainul Abideen is born, father Al-Husain, mother Shahr Banu.</td></tr>
+<tr><td>up to 13</td><td>Zainul Abideen is tutored by Al-Hasan and Al-Husain.</td></tr>
+<tr><td>14</td><td>Al-Hasan, Zainul Abideen's uncle, is poisoned by Mu'awiya.</td></tr>
+<tr><td>23</td><td>Zainul Abideen accompanies his father, Al-Husain, to Karbala.</td></tr>
+<tr><td>23</td><td>Falls sick during Karbala’s grave events, is conferred the Imamah.</td></tr>
+<tr><td>23</td><td>Bravely faces Ibn Ziyad who tried to intimidate him.</td></tr>
+<tr><td>23</td><td>Courageously faces Yazid, and explains to the people about himself and Karbala.</td></tr>
+<tr><td>23</td><td>Zainul Abideen returns to Medina and initially takes up seclusion.</td></tr>
+<tr><td>23-30</td><td>At first, his uncle Ibn Hanafiyah acts on Zainul Abideen's behalf.</td></tr>
+<tr><td>23</td><td>Zainul Abideen draws the design [blueprint] for future Islamic works.</td></tr>
+<tr><td>23‑up</td><td>Application of his design [plan] was to persist through his progeny, the Imams.</td></tr>
+<tr><td>23-57</td><td>Zainul Abideen concentrates on Du'aas, Salats, and crying about Karbala.</td></tr>
+<tr><td>25</td><td>Zainul Abideen gives refuge to Marwan's family and relatives, [400] members.</td></tr>
+<tr><td>25</td><td>Zainul Abideen witnesses the consequences of the failed Medina uprising.</td></tr>
+<tr><td>26</td><td>Yazid dies while Mecca was being the site of fighting with Ibn Zubair.</td></tr>
+<tr><td>27</td><td>Abdul Malik follows his father, Marwan, as the Khalifa (Ruler).</td></tr>
+<tr><td>27</td><td>Zainul Abideen hears of the Tawwaboon uprising against Benu Umayya.</td></tr>
+<tr><td>27-28</td><td>Hears of the Al-Mukhtar works against the killers of Al-Husain.</td></tr>
+<tr><td>23-29</td><td>Ibn Zubair's activity (for 7 years) to capture the Khilaafah from Benu Umayya.</td></tr>
+<tr><td>29</td><td>Al-Hajjaj subdues Ibn Zubair's forces in Mecca and kills Ibn Zubair.</td></tr>
+<tr><td>38</td><td>Al-Hajjaj becomes governor of Iraq, tyrannical rule for 20 years.</td></tr>
+<tr><td>23-57</td><td>Zainul Abideen works diligently to focus on Piety as the basis for society.</td></tr>
+<tr><td>30-57</td><td>Steady growth of the Islamic Institute and tutoring of scholars.</td></tr>
+<tr><td>25-57</td><td>Zainul Abideen teaches Tafseer, Hadith, Ah'kaam, and Jurisprudence.</td></tr>
+<tr><td>50-57</td><td>Zainul Abideen's grandson, the boy Al-Saadiq, participates in the Institute.</td></tr>
+<tr><td>By 57th</td><td>The Institute of Ahlul Bayt graduates more than 160 scholars.</td></tr>
+<tr><td>57</td><td>Zainul Abideen dies at age of 57, reportedly poisoned.</td></tr>
+</tbody>
+</table>
