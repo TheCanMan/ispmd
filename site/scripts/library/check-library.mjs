@@ -178,7 +178,7 @@ const FORBIDDEN = [
   [/\b20852\b/, 'publisher postcode'],
   [/530[\s).-]*9338/, 'publisher phone or fax number'],
   [/\(?301\)?[\s.-]*530/, 'publisher phone or fax number'],
-  [/[\w.+-]+@[\w-]+\.[\w.-]+/, 'email address'],
+  [/[\w.+-]+\s?@\s?[\w-]+\s*[.,\u060c\u066b\u06d4]\s*[\w.-]{2,}/, 'email address'],
   [/You may order (this|any of the|the)?\s*books?\s+from the author/i, 'order-this-book block'],
 ];
 

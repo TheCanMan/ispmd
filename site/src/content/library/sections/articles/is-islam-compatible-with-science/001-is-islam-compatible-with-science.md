@@ -95,7 +95,7 @@ Danville, CA USA
 
 ![Illustration: citsepa](./img/citsepa.gif)
 
---- On wrote:
+--- On Thu, 11/26/09, ahsan hafeez wrote:
 
 ## Islam's arrested development
 

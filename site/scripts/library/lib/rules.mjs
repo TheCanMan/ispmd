@@ -64,7 +64,13 @@ export function excludedPage(sitePath, $) {
 
 const text = ($, el) => visibleText($, el).replace(/\s+/g, ' ').trim();
 
-const EMAIL = /[\w.+-]+@[\w-]+\.[\w.-]+/;
+/**
+ * An email address, including the forms this source writes by hand. One
+ * Arabic article spells its address "ridhaalattar@yahoo، com", with an Arabic
+ * comma where the dot belongs and a space after it; a dot-only pattern walks
+ * straight past it.
+ */
+const EMAIL = /[\w.+-]+\s?@\s?[\w-]+\s*[.,\u060c\u066b\u06d4]\s*[\w.-]{2,}/;
 
 /** Every text node in the document, for rules that edit text rather than nodes. */
 function textNodes($) {
@@ -255,10 +261,13 @@ export const NODE_RULES = [
         const t = text($, el);
         if (!EMAIL.test(t)) continue;
         if ($(el).find('p, td, div, table, li').length > 0) continue;
-        // A short block carrying an address is contact apparatus, whatever
-        // else is on the line. A long one is prose, and only the address goes
-        // (see email-address-in-text).
-        if (t.length <= 220) out.push(el);
+        // Take the whole block only when the address is all it says, give or
+        // take a label. Several Arabic articles put the writer's byline on the
+        // same line as his address - "د. أحمد صبحي منصور Ahmed Mansour
+        // <address>" - and taking the line would take his name with it. Those
+        // keep the byline and lose the address (see email-address-in-text).
+        const residue = words(t.replace(new RegExp(EMAIL.source, 'g'), ' ')).length;
+        if (residue <= 2) out.push(el);
       }
       return out;
     },

@@ -90,7 +90,9 @@ export function creditedAuthor($) {
     const who = edited.replace(/^Edited( and categorized)? by\s*/i, '').trim();
     parts.push(`edited by ${/^Dr\.?\s*Hashim$/i.test(who) ? 'Dr. A. S. Hashim' : who}`);
   }
-  if (parts.length) return parts.join(', ');
+  // "edited by X" on its own is not an authorship credit, it is the series
+  // author doing what he did for every page.
+  if (parts.length && translation) return parts.join(', ');
   return 'Dr. A. S. Hashim';
 }
 
