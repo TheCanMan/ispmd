@@ -48,7 +48,7 @@ Nahjul Balaaghah refers to the Prophet (pbuh) at least 24 times, said at differe
 
 Part of Sermon 95, page 140, about Prophet Muhammad (pbuh): ***Sermon 94 was about the condition of the society at the time of the Prophet's proclamation of Islam, and the Prophet's works to disseminate the Islamic Message.***
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali describing Rasool Allah, part 1.](./img/page-142-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali describing Rasool Allah, part 1.](./img/page-142.jpg)
 
 .... Allah (swt) has sent Muhammad (pbuh) at a time when:
 
@@ -70,7 +70,7 @@ In sermon 94, page 139, Imam Ali says of the Prophet (pbuh):
 
 ***his status, and his family.***
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali describing Rasool Allah, part 2.](./img/page-143-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali describing Rasool Allah, part 2.](./img/page-143.jpg)
 
 ... until this distinction by Allah (glory be to Him) reached Muhammad (pbuh). Allah brought forth Muhammad from a glorious origin, and honorable seed. It was the honorable lineage from which Allah had brought forth other Prophets; and from which He selected His trustees \[family\].
 
@@ -82,7 +82,7 @@ In sermon #96, page 141, Imam Ali says of the Prophet (pbuh):
 
 ***In sermon 95 Ali continues to eulogize the Prophet (pbuh):***
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali describing Rasool Allah, part 3.](./img/page-144-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali describing Rasool Allah, part 3.](./img/page-144.jpg)
 
 - Muhammad is of the highest station, and
 
@@ -108,7 +108,7 @@ In sermon #96, page 141, Imam Ali says of the Prophet (pbuh):
 
 ## In Sermon 120, page 176, Ali admonishes the audience, refers to Ahlul Bayt, and describes his background:
 
-![Scanned Arabic page of Nahjul Balaaghah, Sermon 120, Ali describing his own background.](./img/page-145-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Sermon 120, Ali describing his own background.](./img/page-145.jpg)
 
 **By Allah**, I have been taught \[by the Prophet (pbuh)\] the knowledge:
 
@@ -132,7 +132,7 @@ We the people of the house \[Ahlul Bayt\] maintain the doors of wisdom and the a
 
 In Sermon 239, page 357, Ali describes the status of Ahlul Bayt:
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali speaking about Ahlul Bayt.](./img/page-146-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali speaking about Ahlul Bayt.](./img/page-146.jpg)
 
 They \[Ahlul Bayt\] are the life for \[Divine\] knowledge and the death keel to ignorance.
 
@@ -156,7 +156,7 @@ They \[Ahlul Bayt\] are the life for \[Divine\] knowledge and the death keel to 
 
 In Sermon 97, page 143, Ali points to Ahlul Bayt:
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali advising to follow Ahlul Bayt's example.](./img/page-147-a-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali advising to follow Ahlul Bayt's example.](./img/page-147-a.jpg)
 
 Lo! Ponder about the Prophet's family \[Ahlul Bayt\].
 
@@ -178,7 +178,7 @@ In sermon 2, page 47 Ali points to Ahlul Bayt:
 
 ***This sermon was delivered on the return from Siffin, in which Ali talked eloquently about the Divine, Muhammad (pbuh), Ahlul Bayt, and spoke about the hypocrites.***
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali extolling the status of Ahlul Bayt.](./img/page-147-b-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali extolling the status of Ahlul Bayt.](./img/page-147-b.jpg)
 
 \[Ahlul Bayt\] are:
 
@@ -208,7 +208,7 @@ In sermon 87, page 120 Imam Ali sheds light on Ahlul Bayt's character:
 
 ***In sermon 86 Ali alludes to the qualities of the faithful, the mannerism of the unfaithful, and the traits of the treacherous. He also refers to Ahlul Bayt, then Benu Umayya. What follows is the translation about Ahlul Bayt:***
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali shedding light on Ahlul Bayt.](./img/page-148-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali shedding light on Ahlul Bayt.](./img/page-148.jpg)
 
 So, whither can you veer or be astray, and how can you fumble while among you are the incomparable family of the Prophet?! While you have among you the descendants of the Prophet? They are the reins of Right, ensigns of Faith and tongues of Truth. Accord to them the same good position as you accord to the Quran, and come to them (for quenching the thirst of guidance) as the thirsty camels approach the water spring.
 
@@ -228,7 +228,7 @@ In sermon 109, page 162 Ali refers to those who love Ahlul Bayt and those who op
 
 ***In this sermon Ali talks about the Might of Allah, the angels, the bounties and guidance of Allah and those who are ungrateful. He also talks about death, Day of Judgment, the Holy Prophet (pbuh) and his family Ahlul Bayt. The segment about Ahlul Bayt is herewith translated:***
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali on love of and spite toward Ahlul Bayt.](./img/page-149-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali on love of and spite toward Ahlul Bayt.](./img/page-149.jpg)
 
 We \[Ahlul Bayt\] are:
 
@@ -256,7 +256,7 @@ In sermon 100, page 146 Imam Ali gives a remarkable similitude about Ahlul Bayt:
 
 ***In this sermon Ali explains about the bounty of Allah, the guidance of Islam, disbelief, the mischief people can lead into, then he refers to the example of the Prophet (pbuh), and instructs us to examine Ahlul Bayt and extols their status. The segment about Ahlul Bayt is herewith translated:***
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali's simile about Ahlul Bayt.](./img/page-150-a-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali's simile about Ahlul Bayt.](./img/page-150-a.jpg)
 
 Lo! The similitude of the descendant (Aali) of Muhammad (pbuh) is like that of the stars in heaven.
 
@@ -270,7 +270,7 @@ In sermon 154, page 215 Imam Ali cites the magnificent status of Ahlul Bayt:
 
 ***In this sermon Ali alluded to the Sunnah of the Prophet (pbuh) and the people who caused disturbances when the liars spoke and the believers remained silent. He talked about faith, man's finality, and mentioned Prophet Muhammad (pbuh) and \[Ahlul Bayt\]. Ahlul Bayt are mentioned as follows:***
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali on the lofty status of Ahlul Bayt.](./img/page-150-b-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali on the lofty status of Ahlul Bayt.](./img/page-150-b.jpg)
 
 The grace of the Holy Quran is about them, \[by virtue of Ahlul‑Bayt’s deeds\].
 
@@ -296,7 +296,7 @@ In sermon 144, page 201 Ali challenges anyone who claims otherwise about Ahlul B
 
 ***In this sermon Ali cited the Prophethood, mentioning deputation of Prophets and the works of Muhammad (pbuh). He then alluded to Ahlul Bayt, the predicament Quraish led to, and challenges anyone who denies the deep knowledge of Ahlul Bayt about Islam. Ali also refers to those who detract, hurt, or speak ill of Ahlul Bayt. Below, the passage about Ahlul Bayt is reproduced:***
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali's challenge on behalf of Ahlul Bayt.](./img/page-152-a-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali's challenge on behalf of Ahlul Bayt.](./img/page-152-a.jpg)
 
 Where are those who falsely claim that they are deeply versed in knowledge, as against us \[Ahlul Bayt\]. In so saying it is a lie and an affront.
 
@@ -318,7 +318,7 @@ Part of sermon 2, page 47 Ali mentions the value of Ahlul Bayt's teachings.
 
 ***This sermon was delivered on the way back from Siffin, whereby Ali glorifies Allah and His favors, extols the Prophet (pbuh), then talks about condition of the society in Jahiliya. He talks about Satan and his evil works in the heart of people. He then hails the Prophet (pbuh) and his family \[Ahlul Bayt\] in the following manner:***
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali on the unparalleled status of Ahlul Bayt.](./img/page-152-b-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali on the unparalleled status of Ahlul Bayt.](./img/page-152-b.jpg)
 
 - None of the Ummah can measure up to the Prophet's progeny \[Ahlul Bayt\], nor considered equivalent to them. One who is under their domain cannot be a match to his superior. For there can be no parallel between the distributor of bounties and the ones who receive them, ever.
 
@@ -332,7 +332,7 @@ Part of sermon 2, page 47 Ali mentions the value of Ahlul Bayt's teachings.
 
 Part of sermon 152, page 212, Ali mentions the greatness of the attributes of Allah and the science of knowledge about the Almighty. As part of this sermon Ali alludes to Ahlul Bayt as follows:
 
-![Scanned Arabic page of Nahjul Balaaghah, Ali on the authority of the Imams.](./img/page-153-small.jpg)
+![Scanned Arabic page of Nahjul Balaaghah, Ali on the authority of the Imams.](./img/page-153.jpg)
 
 Certainly the Imams are the sovereign of Allah over His creatures, and they are the ones to enlighten and inform about the Almighty.
 

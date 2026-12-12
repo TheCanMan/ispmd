@@ -30,9 +30,9 @@ SALAT OF MAGHRIB
 
 EARLY EVENING PRAYER
 
-![First and second Rak'a positions, ending in Tashah-hud, for Maghrib Salat.](./img/shia-maghrib-1-small2.jpg)
+![First and second Rak'a positions, ending in Tashah-hud, for Maghrib Salat.](./img/shia-maghrib-1.jpg)
 
-![Third Rak'a positions ending in Tashah-hud and Tasleem for Maghrib Salat.](./img/shia-maghrib-2-small2.jpg)
+![Third Rak'a positions ending in Tashah-hud and Tasleem for Maghrib Salat.](./img/shia-maghrib-2.jpg)
 
 Salat of Maghrib consists of three Rak'as as follows:
 

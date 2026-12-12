@@ -27,7 +27,7 @@ Sources: Based on information from several sites on the internet in particular A
 </tbody>
 </table>
 
-![Golden dome and blue-tiled courtyard buildings of Imam Al-Ridha's shrine in Mashhad.](./img/ridha-1-small.gif)
+![Golden dome and blue-tiled courtyard buildings of Imam Al-Ridha's shrine in Mashhad.](./img/ridha-1.gif)
 
 The magnificent structures of the sanctuary of Imam al-Ridha (a.s.), comprise one of the oldest and most beautiful religious monuments in the world. The grand complex of the shrine is round in structure. It includes 6 courtyards (Sahan), 21 porches (Rawaaq), the Gowhar Shad Mosque, Radhawi University of Islamic Sciences, Islamic Research Foundation, Museums, the Central Library Complex, Offices, Hospital, Inn and the buildings for performing ablutions. The present surface area of the shrine is 267,079 sq. meters (26,709,000 sq ft).
 
@@ -43,7 +43,7 @@ The sanctuary was ravaged by Saboktakin, a Ghaznawi king. But his son, Sultan Ma
 
 During the invasion of the wild Genghis Khan the shrine was ruined again. Sultan Mohamed Khuda‑Banda, a convert king to Shi'ism and of the Mongol dynasty, who reigned from 703 to 716AH, had the holy sanctuary rebuilt. Since the time of Safawi, Afshars and Qajars up to the present time many of the various buildings have been expanded.
 
-![Close view of the golden dome and minaret of Imam Al-Ridha's shrine.](./img/ridha-2-small.gif)
+![Close view of the golden dome and minaret of Imam Al-Ridha's shrine.](./img/ridha-2.gif)
 
 ## Dharih (Imam al-Ridha's Tomb) <span lang="ar" dir="rtl">ألـضــــريـح</span> :
 
@@ -137,7 +137,7 @@ It was in this part of Samur'raa that Imam Muhammad ibn Hasan al‑Askari disapp
 
 ## Abu Hanifa’s Shrine
 
-![Black-and-white photo of the mosque's minaret above a riverside boat scene.](./img/shrine-abu-hanifa-small.jpg)
+![Black-and-white photo of the mosque's minaret above a riverside boat scene.](./img/shrine-abu-hanifa.jpg)
 
 Two years after Imam Al-Saadiq had died in Medina, his student Abu Hanifa **<span lang="ar" dir="rtl">ألنـعـــمان بن ثـابـت</span>** died in Baghdad at the age of 70. That was in 150H. Abu Hanifa was buried in al-Khaizaran Cemetery, the place where the mother of Khalifa Mahdi son of Al-Mansoor was buried. This place was well known during the Abbasi era. The district around the cemetery became known al-A’dhamiya.
 
@@ -153,7 +153,7 @@ Today after great expansions which the Mosque and the tomb have seen, they have 
 
 ## Abdul Qadir Gaylani
 
-![Side-by-side views: the shrine's green dome, and an old black-and-white street photo.](./img/shrine-gaylani-small.jpg)
+![Side-by-side views: the shrine's green dome, and an old black-and-white street photo.](./img/shrine-gaylani.jpg)
 
 History shows that al-Gaylani shrine was originally a religious school expanded from its original by Sheikh Abdul Qadir al-Gaylani **<span lang="ar" dir="rtl">عـبـدالقـــادر الكـــيلاني</span>** Al-Gaylani lineage goes back to Imam Al-Hasan, son of Imam Ali, and his lineage goes back by 10 generations both from his father’s side and his mother’s side.[^15]
 

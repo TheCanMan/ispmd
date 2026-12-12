@@ -27,7 +27,7 @@ Sources: Based on information from several sites on the internet in particular A
 </tbody>
 </table>
 
-![Golden dome and twin minarets of Imam Ali's shrine in Najaf.](./img/ali-1-small.gif)
+![Golden dome and twin minarets of Imam Ali's shrine in Najaf.](./img/ali-1.gif)
 
 At the Kufa's Grand Mosque, Imam Ali, (while in a state of Sujood of morning Salat), on the 19th of Ramadhan, was attacked and hit with a poisoned sword. He was hit on the head by an assassin. Imam Ali died of the wound after 3 days on Leilatul Qadr, and he was buried at a spot that remained unknown except by his family. For such was the precaution to care for his grave from any would be adversaries, be it the despicable ruling clan Benu Umayya or the Kharijis. It was about ¾ century later, when Imam Al-Saadiq was in the vicinity and in company of a companion that he stopped at the venerated spot, took a full bath, prayed with tears in his eyes, and read a Du'aa. Then he gave money to his companion, Al-Jammal, and asked him to build a structure around the grave. It was only then that the site of burial of Imam Ali was revealed to the public. Al-Jammal built a modest dome over the grave site. The site was at a few miles from Kufa.
 
@@ -79,7 +79,7 @@ Seeing the grave danger of remaining in Baghdad any longer, al‑Toosi left it w
 </tbody>
 </table>
 
-![Golden dome and minarets of Imam Al-Husain's shrine, with visitors in the courtyard.](./img/husain-1-small.gif)
+![Golden dome and minarets of Imam Al-Husain's shrine, with visitors in the courtyard.](./img/husain-1.gif)
 
 Unlike any other city, Karbala**<span lang="ar" dir="rtl">كـربـــلا</span>** (in Iraq) has its name engraved in the memory of numerous generations through the expanse of the Muslim world.
 
@@ -107,7 +107,7 @@ A lot of those who came to visit stayed behind and/or asked their relatives to b
 
 ## Merits of visiting Imam Al-Husain
 
-![Another view of Imam Al-Husain's shrine, golden dome beside a blue-tiled facade.](./img/husain-2-small.gif)
+![Another view of Imam Al-Husain's shrine, golden dome beside a blue-tiled facade.](./img/husain-2.gif)
 
 It is quite meritorious to visit the grave of Imam Al-Husain. His grandfather, Prophet Muhammad, had said about him: “Al‑Husain is of me and I am of him“, and “Al-Husain is the overlord of the youth in Heavens”, and “The one who loves Al‑Hasan and Al-Husain will also have loved me, and he who is against them, is against me.”(Sunan Ibn Maajeh, Hadith 143)
 
@@ -179,7 +179,7 @@ Karbala contains, besides the grave of Imam Al-Husain and his brother, the grave
 </tbody>
 </table>
 
-![Twin golden domes and minarets of the Kadhimayn shrine, housing Imam Al-Kadhim and Imam Al-Jawaad.](./img/kadhmayn-1-small.gif)
+![Twin golden domes and minarets of the Kadhimayn shrine, housing Imam Al-Kadhim and Imam Al-Jawaad.](./img/kadhmayn-1.gif)
 
 Anyone approaching Baghdad (Iraq) from north or west will be stirred and excited by the sight of the four golden minarets at Kadhimain, the shrine of Imam al‑Kadhim and Imam al‑Jawaad. They are respectively the 7th and the 9th of the Twelve Imams, at whose tombs people implore their intercession with Allah on their behalf, for the forgiveness of our sins and the fulfillment of their needs.
 
@@ -217,7 +217,7 @@ It was shortly after the burning of the Shrine in 443H (1051AD) that the Seljuk 
 
 About 100 years later the enormous domes of the shrine had again been destroyed by fire, we find that its repair was regarded as of such a great importance as to be the one and only enterprise that the short lived Khalifa Zahir had been able to undertake! And Ibn Tiktaka who mentions the domes’ repair in his Kitab al‑Fakhri,[^6] is known to have succeeded his father as supervisor of the sacred towns of the Shi’as in the vicinity of Baghdad, so that it is possible that the minority community, while by no means at liberty, may have enjoyed certain prescribed and restricted rights. Their headquarters however, were no longer in Baghdad but in Hilla, and greater importance was given to Najaf and Karbala as places of visitation.
 
-![Another view of the Kadhimayn shrine's twin golden domes and surrounding minarets.](./img/kadhmayn-2-small.gif)
+![Another view of the Kadhimayn shrine's twin golden domes and surrounding minarets.](./img/kadhmayn-2.gif)
 
 ## The Mongol Terror
 

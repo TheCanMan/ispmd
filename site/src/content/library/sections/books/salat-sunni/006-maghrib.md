@@ -28,9 +28,9 @@ SALAT OF MAGHRIB
 
 Early Evening Prayer
 
-![First and second Rak'a positions, ending in Tashah-hud, for a four-Rak'a Salat.](./img/salat0dhuhr-1-small2.jpg)
+![First and second Rak'a positions, ending in Tashah-hud, for a four-Rak'a Salat.](./img/salat0dhuhr-1.jpg)
 
-![Third Rak'a positions ending in Tashah-hud and Tasleem for Maghrib Salat.](./img/salat-maghrib-2-small2.jpg)
+![Third Rak'a positions ending in Tashah-hud and Tasleem for Maghrib Salat.](./img/salat-maghrib-2.jpg)
 
 Salat of Maghrib (Early Evening Prayer) consists of three Rak'as. It is performed in the following steps:
 
