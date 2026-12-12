@@ -131,6 +131,8 @@ const librarySections = defineCollection({
     order: z.number().int().nonnegative(),
     lang: z.enum(['en', 'ar']),
     sourceUrl,
+    /** The author's own one-line theme for this chapter (Title.htm), verbatim. */
+    summary: z.string().optional(),
     audio: audioRef.array().optional(),
   }),
 });
