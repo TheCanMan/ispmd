@@ -238,16 +238,27 @@ for (const width of WIDTHS) {
         });
       }
     }
-    /* The skip link, focused - the only state in which anyone sees it. */
-    await page.focus('.skip-link').catch(() => {});
-    await page.waitForTimeout(250);
+    /* The skip link, focused - the only state in which anyone sees it.
+
+       Measured the way a keyboard user meets it: at the top of the page,
+       first Tab, in a viewport screenshot. It used to be focused by script
+       and measured in a FULL-PAGE screenshot, which on the longest library
+       chapters at 390px is stitched from many captures; the pinned link
+       sometimes failed to land in the stitch and the check reported "NOT
+       PAINTED" on a link that was painted (flaky, 1 run in 4). The rects
+       collected at scrollY 0 are page coordinates and viewport coordinates
+       at once, so the measurement below is unchanged. */
+    await page.evaluate(() => { window.scrollTo(0, 0); document.activeElement?.blur?.(); });
+    await page.keyboard.press('Tab');
+    await page.waitForFunction(() => document.activeElement?.classList.contains('skip-link')).catch(() => {});
+    await page.waitForTimeout(250); /* --dur-fast transform, with margin */
     const focusItems = await page.evaluate(collect);
     const skip = focusItems.find((i) => i.sel.includes('skip-link'));
     if (skip) {
-      const fBefore = PNG.sync.read(await page.screenshot({ fullPage: true }));
+      const fBefore = PNG.sync.read(await page.screenshot({ fullPage: false }));
       const fHandle = await page.addStyleTag({ content: KILL_TEXT_COLOUR });
       await page.waitForTimeout(120);
-      const fAfter = PNG.sync.read(await page.screenshot({ fullPage: true }));
+      const fAfter = PNG.sync.read(await page.screenshot({ fullPage: false }));
       await fHandle.evaluate((el) => el.remove());
 
       let best = null;
