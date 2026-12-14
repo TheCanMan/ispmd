@@ -1,13 +1,16 @@
 ---
 /**
- * The registration form, on one page. Replaces the embedded three-step
- * JotForm while delivering into it: functions/api/enroll.ts posts the family
- * to Step 1 and each child to Step 2 of the school's own JotForm forms, so
- * every registration lands in the same inbox and notifications as before.
+ * The registration form, on one page. Replaces the school's three-step
+ * JotForm, which the school no longer pays for (2026-12-14).
  *
- * Every field the JotForm forms show is here, with the same required and
- * optional status and the same wording for the questions. Fields JotForm
- * keeps permanently hidden (devices, printer, sports) are not asked.
+ * functions/api/enroll.ts stores each registration in Cloudflare D1 first,
+ * then delivers it to the school's Apps Script (apps-script/registrations):
+ * one row per child in the "ISP Registrations 2026-27" Google Sheet in the
+ * ISP Shared Drive, and an email to info@ispmd.org.
+ *
+ * Every field the JotForm forms showed is here, with the same required and
+ * optional status and the same question wording. Fields JotForm kept
+ * permanently hidden (devices, printer, sports) are not asked.
  *
  * Simplified against the original:
  *   - one page instead of three, so no "you cannot go back" warnings;
@@ -18,8 +21,8 @@
  *   - tuition is preselected from the number of children;
  *   - autocomplete hints let a phone fill names, emails, phones, addresses.
  *
- * Payment stays in JotForm's PayPal checkout (the same account as before):
- * when money is due, the last step is one click into it, pre-filled.
+ * Payment is PayPal: when money is due the confirmation offers a PayPal
+ * checkout with the exact amount and the registration number on it.
  */
 import { site } from '../data/site';
 
@@ -32,6 +35,11 @@ const reading = [
   'Can read ayahs in Arabic relatively easily',
 ];
 ---
+
+<div class="ef-paid" id="ef-paid" tabindex="-1" role="status" hidden>
+  <p class="t-label">PAYMENT</p>
+  <p class="t-body">Thank you. PayPal has sent you back here after your payment for registration <strong class="t-num" id="ef-paid-id"></strong>. PayPal emails you a receipt; the school will be in touch about placement.</p>
+</div>
 
 <form class="enroll-form" id="enroll-form" novalidate data-endpoint="/api/enroll">
   <div class="ef-errors" id="ef-errors" tabindex="-1" role="alert" hidden></div>
@@ -302,15 +310,18 @@ const reading = [
 <div class="ef-done" id="ef-done" tabindex="-1" hidden>
   <p class="t-label">REGISTRATION RECEIVED</p>
   <h3 class="t-title" id="ef-done-title">Thank you. Your registration is in.</h3>
+  <p class="t-body">Your registration number is <strong class="t-num" id="ef-done-id"></strong>. Keep it if you need to write to the school about it.</p>
   <div id="ef-pay" hidden>
-    <p class="t-body">One last step: pay <span class="t-num" id="ef-pay-amount"></span> through PayPal or by card. Your answers are filled in; select <strong>Next</strong> on the page that opens.</p>
-    <a class="btn btn-primary" id="ef-pay-link" href="#"><span>Continue to payment</span></a>
+    <p class="t-body" id="ef-pay-preset">One last step: pay <strong class="t-num" data-amount></strong> through PayPal, by PayPal account or by card. The amount and your registration number are already filled in.</p>
+    <p class="t-body" id="ef-pay-manual" hidden>One last step: pay through PayPal, by PayPal account or by card. On the PayPal page, enter <strong class="t-num" data-amount></strong> and add your registration number in the note.</p>
+    <a class="btn btn-primary" id="ef-pay-link" href="#" rel="noopener"><span>Continue to PayPal</span></a>
+    <p class="ef-hint">If paying is a difficulty, you can skip this step. The school will be in touch about placement.</p>
   </div>
   <p class="t-body" id="ef-done-free" hidden>Nothing more to do. The school will be in touch about placement.</p>
 </div>
 
 <noscript>
-  <p class="t-body">This form needs JavaScript. You can also <a class="link" href={site.enrollFormUrl}>register on the school's original form</a>.</p>
+  <p class="t-body">This form needs JavaScript. To register another way, write to <a class="link" href={site.email.href}>{site.email.display}</a> or call <a class="link" href={site.phone.href}>{site.phone.display}</a>.</p>
 </noscript>
 
 <script>
@@ -319,6 +330,15 @@ const reading = [
   const tpl = document.getElementById('ef-child-tpl') as HTMLTemplateElement;
   const errorsBox = document.getElementById('ef-errors')!;
   const startedAt = Date.now();
+
+  /* Back from PayPal: return=/enroll/?paid=ISP26-XXXXXX */
+  const paid = new URLSearchParams(location.search).get('paid');
+  if (paid && /^ISP26-[A-Z2-9]{6}$/.test(paid)) {
+    const box = document.getElementById('ef-paid')!;
+    document.getElementById('ef-paid-id')!.textContent = paid;
+    box.hidden = false;
+    requestAnimationFrame(() => { box.scrollIntoView({ block: 'start' }); box.focus(); });
+  }
   let feeTouched = false;
 
   /* ---- phones: format as (301) 555-0100 while typing ---- */
@@ -560,9 +580,13 @@ const reading = [
       form.hidden = true;
       const done = document.getElementById('ef-done')!;
       done.hidden = false;
+      document.getElementById('ef-done-id')!.textContent = out.id;
       if (out.payUrl) {
+        const amount = `$${out.amount % 1 ? out.amount.toFixed(2) : out.amount}`;
         document.getElementById('ef-pay')!.hidden = false;
-        document.getElementById('ef-pay-amount')!.textContent = `$${out.amount}`;
+        document.getElementById('ef-pay-preset')!.hidden = !out.amountPreset;
+        document.getElementById('ef-pay-manual')!.hidden = !!out.amountPreset;
+        document.querySelectorAll('#ef-pay [data-amount]').forEach((el) => (el.textContent = amount));
         (document.getElementById('ef-pay-link') as HTMLAnchorElement).href = out.payUrl;
       } else {
         document.getElementById('ef-done-free')!.hidden = false;
@@ -575,11 +599,11 @@ const reading = [
       errorsBox.innerHTML = '';
       const p = document.createElement('p');
       p.className = 'ef-errors__title';
-      p.textContent = 'Your registration could not be sent just now. Nothing was charged. Please try again in a minute, or use the original form: ';
+      p.textContent = 'Your registration could not be sent just now, and nothing was charged. Please try again in a minute. If it keeps happening, write to ';
       const a = document.createElement('a');
-      a.href = 'https://form.jotform.com/261994492004057';
-      a.textContent = 'ISP registration form';
-      p.append(a);
+      a.href = 'mailto:info@ispmd.org';
+      a.textContent = 'info@ispmd.org';
+      p.append(a, '.');
       errorsBox.append(p);
       errorsBox.hidden = false;
       errorsBox.focus();
@@ -1015,6 +1039,31 @@ const reading = [
   :global(.ef-errors a) {
     color: var(--text-link);
     text-decoration: underline;
+  }
+
+.ef-paid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-2);
+    margin-block-end: var(--s-6);
+    padding: var(--s-5);
+    background: var(--paper);
+    border: var(--border-hair) solid var(--rule-accent);
+    border-inline-start: var(--border-thick) solid var(--state-ok);
+    border-radius: var(--radius-md);
+    scroll-margin-block-start: calc(76px + var(--s-5));
+  }
+
+  .ef-paid[hidden] {
+    display: none;
+  }
+
+  .ef-paid p {
+    margin: 0;
+  }
+
+  .ef-paid:focus {
+    outline: none;
   }
 
   .ef-done {

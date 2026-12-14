@@ -1,46 +1,54 @@
 /**
- * POST /api/enroll - the school's registration, from the one-page form on
- * /enroll, delivered into the school's existing JotForm forms.
+ * POST /api/enroll - registrations from the one-page form on /enroll.
  *
- * The school registers families through three chained JotForm forms:
+ * Replaces JotForm entirely (the school stopped paying for it, 2026-12-14):
  *
- *   Step 1  261994492004057  family, second parent, emergency contact
- *   Step 2  261993824867072  one submission PER CHILD ("Register another
- *                            student? Yes" loops back to Step 2)
- *   Step 3  261993824009060  agreements, tuition, donation, PayPal checkout
+ *   1. Validate (the same required and optional fields JotForm had).
+ *   2. Store in D1 (REGISTRATIONS) FIRST. Once that write succeeds the
+ *      registration cannot be lost, whatever happens next.
+ *   3. Deliver to the school's Apps Script web app (apps-script/registrations),
+ *      which appends a row per child to the "ISP Registrations 2026-27" Google
+ *      Sheet in the ISP Shared Drive and emails info@ispmd.org. Delivery is
+ *      idempotent per registration id, so failed deliveries are retried on
+ *      later requests (see flushPending) without duplicating rows or emails.
+ *   4. Return the registration number and, when money is due, a PayPal
+ *      checkout link with the exact amount and the registration number on it.
  *
- * Their notifications, inbox and any connected sheets are configured inside
- * the school's JotForm account. Posting into the same three forms means every
- * registration lands exactly where it always has, and staff change nothing.
- *
- * JotForm answers an accepted submission with a redirect to the form's next
- * step (Step 1 -> Step 2, Step 2 -> Step 2 or Step 3). That redirect is
- * checked for every post, so the parent is only told "received" when JotForm
- * has actually taken each record; anything else returns an error and the
- * page offers the original JotForm form instead.
- *
- * Payment stays inside JotForm: its PayPal field computes a checksum in the
- * browser, so this function does not submit Step 3 when money is due. It
- * returns a Step 3 link with every answer pre-filled (verified: JotForm
- * totals it and its PayPal field carries the amount), and the parent makes
- * one click into the same PayPal checkout as before. With "Prefer not to
- * pay", Step 3 is submitted here and the registration is complete.
+ * Environment (Pages secrets / vars):
+ *   APPS_SCRIPT_URL    the Apps Script web app /exec URL
+ *   APPS_SCRIPT_TOKEN  shared secret, also in the script's Config.gs
+ *   PAYPAL_BUSINESS    the school's PayPal account email. Without it the
+ *                      parent is sent to the school's PayPal donate button
+ *                      and enters the amount themselves.
  */
 
+interface D1Result<T> {
+  results?: T[];
+}
+interface D1Prepared {
+  bind(...v: unknown[]): D1Prepared;
+  run(): Promise<unknown>;
+  all<T>(): Promise<D1Result<T>>;
+}
+interface D1Database {
+  prepare(sql: string): D1Prepared;
+}
+interface Env {
+  REGISTRATIONS: D1Database;
+  APPS_SCRIPT_URL?: string;
+  APPS_SCRIPT_TOKEN?: string;
+  PAYPAL_BUSINESS?: string;
+}
 interface Context {
   request: Request;
+  env: Env;
+  waitUntil(p: Promise<unknown>): void;
 }
 
-const FORMS = {
-  family: '261994492004057',
-  child: '261993824867072',
-  completion: '261993824009060',
-} as const;
+const SITE = 'https://www.ispmd.org';
+const DONATE_URL = 'https://www.paypal.com/donate/?hosted_button_id=24GHPP5NMDF74';
 
-const SUBMIT = (id: string) => `https://submit.jotform.com/submit/${id}`;
-const FORM_URL = (id: string) => `https://form.jotform.com/${id}`;
-
-/* Option texts, verbatim from the JotForm forms (they are what JotForm stores). */
+/* Option texts, verbatim from the school's original JotForm questions. */
 const GENDERS = ['Male', 'Female'] as const;
 const PROGRAMS = ['Both', 'Quranic Arabic only', 'Islamic Studies only'] as const;
 const READING = [
@@ -50,14 +58,8 @@ const READING = [
   'Can read ayahs in Arabic with difficulty',
   'Can read ayahs in Arabic relatively easily',
 ] as const;
-const FEES = {
-  one: 'For one student ($60)',
-  family: 'For 2 or more students ($100)',
-  none: 'Prefer not to pay',
-} as const;
+const FEE_LABEL = { one: 'one student', family: '2 or more students', none: '' } as const;
 const AMOUNTS = { one: 60, family: 100, none: 0 } as const;
-const MISSION = 'I agree to uphold the above provisions';
-const INSURANCE = 'I understand and acknowledge this statement.';
 
 interface Person {
   first?: string;
@@ -77,28 +79,25 @@ interface Child {
   first: string;
   last: string;
   gender: string;
-  dob: string; // YYYY-MM-DD
+  dob: string;
   program: string;
   reading?: string;
   health: string;
 }
-interface Enrollment {
-  parent: Person & Required<Pick<Person, 'first' | 'last' | 'email' | 'mobile'>>;
-  address: Required<Address>;
+interface Registration {
+  parent: Person;
+  address: Address;
   parent2?: Person & { address?: Address };
   emergency: { name: string; phone: string; email: string };
   talents?: string;
   children: Child[];
   mission: boolean;
   insurance: boolean;
-  fee: keyof typeof FEES;
+  fee: keyof typeof AMOUNTS;
   donation?: number;
-  /* spam guards */
   website?: string;
   startedAt?: number;
 }
-
-/* ------------------------------------------------------------------ */
 
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), {
@@ -109,13 +108,12 @@ const json = (body: unknown, status = 200) =>
 const s = (v: unknown, max = 2000) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-/** JotForm's phone mask: (000) 000-0000. */
 function phone(v: unknown): string {
   const d = s(v, 40).replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '');
   return d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : '';
 }
 
-function validate(e: Enrollment): string[] {
+function validate(e: Registration): string[] {
   const errors: string[] = [];
   const need = (ok: unknown, msg: string) => {
     if (!ok) errors.push(msg);
@@ -131,181 +129,187 @@ function validate(e: Enrollment): string[] {
   need(s(e.emergency?.name), 'Emergency contact name');
   need(phone(e.emergency?.phone), 'Emergency contact phone');
   need(EMAIL.test(s(e.emergency?.email)), 'Emergency contact email');
-  if (e.parent2?.email) need(EMAIL.test(s(e.parent2.email)), 'Second parent email');
+  if (s(e.parent2?.email)) need(EMAIL.test(s(e.parent2?.email)), 'Second parent email');
   need(Array.isArray(e.children) && e.children.length >= 1 && e.children.length <= 12, 'At least one child');
-  (e.children ?? []).forEach((c, i) => {
+  (Array.isArray(e.children) ? e.children : []).forEach((c, i) => {
     const n = `Child ${i + 1}`;
     need(s(c.first), `${n}: first name`);
     need(s(c.last), `${n}: last name`);
     need((GENDERS as readonly string[]).includes(c.gender), `${n}: gender`);
     need(/^\d{4}-\d{2}-\d{2}$/.test(s(c.dob)), `${n}: date of birth`);
     need((PROGRAMS as readonly string[]).includes(c.program), `${n}: program`);
-    if (c.program !== 'Islamic Studies only') {
-      need((READING as readonly string[]).includes(s(c.reading)), `${n}: Arabic reading`);
-    }
+    if (c.program !== 'Islamic Studies only') need((READING as readonly string[]).includes(s(c.reading)), `${n}: Quran reading`);
     need(s(c.health), `${n}: health and learning needs`);
   });
   need(e.insurance === true, 'Insurance acknowledgment');
-  need(e.fee in FEES, 'Tuition choice');
-  if (e.donation !== undefined) need(Number.isFinite(e.donation) && e.donation >= 0 && e.donation <= 100000, 'Donation amount');
+  need(e.fee in AMOUNTS, 'Tuition choice');
+  if (e.donation !== undefined && e.donation !== null) {
+    need(typeof e.donation === 'number' && Number.isFinite(e.donation) && e.donation >= 0 && e.donation <= 100000, 'Donation amount');
+  }
   return errors;
 }
 
-/** The hidden fields every JotForm submission carries. */
-function base(formId: string): FormData {
-  const f = new FormData();
-  const now = Date.now();
-  f.set('formID', formId);
-  f.set('simple_spc', `${formId}-${formId}`);
-  f.set('submitSource', 'form');
-  f.set('buildDate', String(now));
-  f.set('jsExecutionTracker', `build-date-${now}`);
-  f.set('eventObserver', '1');
-  f.set('event_id', `${now}_${formId}_ispmd`);
-  f.set('timeToSubmit', '60');
-  f.set('website', '');
-  return f;
-}
-
-/**
- * Post one submission. JotForm accepts with a redirect to the next step (or,
- * for the last form, a 200 thank-you page). `expect` is a fragment of the
- * URL the redirect must reach.
- */
-async function post(formId: string, data: FormData, expect: string | null): Promise<{ ok: boolean; detail: string }> {
-  const res = await fetch(SUBMIT(formId), {
-    method: 'POST',
-    body: data,
-    redirect: 'manual',
-    headers: { referer: FORM_URL(formId), origin: 'https://form.jotform.com' },
+/** Only the fields the form defines, trimmed and normalised: what gets stored. */
+function clean(e: Registration): Registration {
+  const person = (p?: Person): Person => ({
+    first: s(p?.first, 120),
+    last: s(p?.last, 120),
+    email: s(p?.email, 200).toLowerCase(),
+    mobile: phone(p?.mobile),
+    whatsapp: !!p?.whatsapp && !!phone(p?.mobile),
+    home: phone(p?.home),
   });
-  const location = res.headers.get('location') ?? '';
-  if (res.status >= 300 && res.status < 400) {
-    const ok = expect === null || location.includes(expect);
-    return { ok, detail: `${res.status} -> ${location}` };
-  }
-  const text = await res.text();
-  // JotForm also answers with a 200 page that redirects by script or shows
-  // the thank-you text. Look for the expected next form, or for the
-  // thank-you page when nothing follows.
-  if (res.ok && expect && text.includes(expect)) return { ok: true, detail: `200 contains ${expect}` };
-  if (res.ok && expect === null && !/error|could not be|invalid/i.test(text.slice(0, 4000))) return { ok: true, detail: '200 thank-you' };
-  return { ok: false, detail: `${res.status} ${text.slice(0, 300).replace(/\s+/g, ' ')}` };
+  const addr = (a?: Address): Address => ({ street: s(a?.street, 200), city: s(a?.city, 120), state: s(a?.state, 40), zip: s(a?.zip, 10) });
+  const p2 = e.parent2 ? { ...person(e.parent2), address: e.parent2.address && s(e.parent2.address.street) ? addr(e.parent2.address) : undefined } : undefined;
+  return {
+    parent: person(e.parent),
+    address: addr(e.address),
+    parent2: p2 && (p2.first || p2.last || p2.email || p2.mobile) ? p2 : undefined,
+    emergency: { name: s(e.emergency.name, 200), phone: phone(e.emergency.phone), email: s(e.emergency.email, 200).toLowerCase() },
+    talents: s(e.talents, 4000),
+    children: e.children.map((c) => ({
+      first: s(c.first, 120),
+      last: s(c.last, 120),
+      gender: c.gender,
+      dob: s(c.dob, 10),
+      program: c.program,
+      reading: c.program === 'Islamic Studies only' ? undefined : s(c.reading, 200),
+      health: s(c.health, 4000),
+    })),
+    mission: e.mission === true,
+    insurance: true,
+    fee: e.fee,
+    donation: e.donation ? Math.round(e.donation * 100) / 100 : 0,
+  };
 }
 
-function familySubmission(e: Enrollment): FormData {
-  const f = base(FORMS.family);
-  const p = e.parent;
-  f.set('q8_parentName', s(p.first, 120));
-  f.set('q9_input9', s(p.last, 120));
-  f.set('q4_parentEmail', s(p.email, 200));
-  f.set('q6_parentMobile[full]', phone(p.mobile));
-  f.set('q40_addThis', p.whatsapp ? 'Yes' : 'Not now');
-  if (phone(p.home)) f.set('q36_parentHome[full]', phone(p.home));
-  f.set('q10_parentAddress10', s(e.address.street, 200));
-  f.set('q11_input11', s(e.address.city, 120));
-  f.set('q12_input12', s(e.address.state, 40));
-  f.set('q13_input13', s(e.address.zip, 10));
-  const q = e.parent2;
-  if (q && (s(q.first) || s(q.last) || s(q.email) || phone(q.mobile))) {
-    f.set('q15_parent2', s(q.first, 120));
-    f.set('q16_input16', s(q.last, 120));
-    if (s(q.email)) f.set('q17_parent217', s(q.email, 200));
-    if (phone(q.mobile)) {
-      f.set('q18_parent218[full]', phone(q.mobile));
-      f.set('q41_addMobile', q.whatsapp ? 'Yes' : 'Not now');
-    }
-    if (phone(q.home)) f.set('q37_parent237[full]', phone(q.home));
-    if (q.address && s(q.address.street)) {
-      f.set('q19_parent219', s(q.address.street, 200));
-      f.set('q20_input20', s(q.address.city, 120));
-      f.set('q21_input21', s(q.address.state, 40));
-      f.set('q22_input22', s(q.address.zip, 10));
-    }
-  }
-  f.set('q23_emergencyContact23', s(e.emergency.name, 200));
-  f.set('q24_emergencyContact[full]', phone(e.emergency.phone));
-  f.set('q26_emergencyContact26', s(e.emergency.email, 200));
-  if (s(e.talents)) f.set('q27_weWelcome', s(e.talents, 4000));
-  f.set('q38_startcount', '1');
-  return f;
+/** ISP26-XXXXXX: short enough to read over the phone, no 0/O/1/I. */
+function newId(): string {
+  const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const bytes = crypto.getRandomValues(new Uint8Array(6));
+  return 'ISP26-' + [...bytes].map((b) => alphabet[b % alphabet.length]).join('');
 }
 
-function childSubmission(e: Enrollment, c: Child, n: number, more: boolean): FormData {
-  const f = base(FORMS.child);
-  const [y, m, d] = s(c.dob).split('-');
-  f.set('q30_student30', String(n));
-  f.set('q11_studentName', s(c.first, 120));
-  f.set('q12_studentLastName', s(c.last, 120));
-  f.set('q34_studentsGender', c.gender);
-  f.set('q4_studentsDate[month]', m);
-  f.set('q4_studentsDate[day]', d);
-  f.set('q4_studentsDate[year]', y);
-  f.set('q33_areYou', c.program);
-  if (c.program !== 'Islamic Studies only' && c.reading) f.set('q14_whichOf', c.reading);
-  f.set('q15_pleaseDescribe', s(c.health, 4000));
-  f.set('q7_registerAnother', more ? 'Yes' : 'No');
-  f.set('q13_parentEmail', s(e.parent.email, 200));
-  f.set('q32_adder', String(n + 1));
-  return f;
-}
-
-function completionSubmission(e: Enrollment): FormData {
-  const f = base(FORMS.completion);
-  if (e.mission) f.set('q21_theIslamic21', MISSION);
-  f.set('q3_theIslamic', INSURANCE);
-  f.set('q16_registration16', FEES[e.fee]);
-  f.set('q18_donation18', '0');
-  f.set('q19_totalAmount', '0');
-  f.set('q15_parentEmail', s(e.parent.email, 200));
-  return f;
-}
-
-/** Step 3 with every answer pre-filled; JotForm totals it for PayPal. */
-function paymentUrl(e: Enrollment): string {
-  const q = new URLSearchParams({ parentEmail: s(e.parent.email, 200) });
-  if (e.mission) q.set('theIslamic21', MISSION);
-  q.set('theIslamic', INSURANCE);
-  q.set('registration16', FEES[e.fee]);
-  if (e.donation) q.set('donation18', String(Math.round(e.donation * 100) / 100));
-  return `${FORM_URL(FORMS.completion)}?${q.toString()}`;
-}
-
-export async function onRequestPost({ request }: Context): Promise<Response> {
-  let e: Enrollment;
+/** Hand one registration to the Apps Script inbox. Idempotent on its side. */
+async function deliver(env: Env, id: string, createdAt: string, r: Registration): Promise<{ ok: boolean; error?: string }> {
+  if (!env.APPS_SCRIPT_URL || !env.APPS_SCRIPT_TOKEN) return { ok: false, error: 'apps-script-not-configured' };
   try {
-    e = (await request.json()) as Enrollment;
+    // Apps Script answers a POST with a 302 to a googleusercontent URL that
+    // serves the result; fetch follows it.
+    const res = await fetch(env.APPS_SCRIPT_URL, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ token: env.APPS_SCRIPT_TOKEN, id, createdAt, registration: r }),
+      redirect: 'follow',
+      signal: AbortSignal.timeout(25000),
+    });
+    const text = await res.text();
+    let out: { ok?: boolean; error?: string } = {};
+    try {
+      out = JSON.parse(text);
+    } catch {
+      return { ok: false, error: `non-json ${res.status}: ${text.slice(0, 160)}` };
+    }
+    return out.ok ? { ok: true } : { ok: false, error: out.error ?? `status ${res.status}` };
+  } catch (err) {
+    return { ok: false, error: String((err as Error)?.message ?? err) };
+  }
+}
+
+async function markDelivery(env: Env, id: string, result: { ok: boolean; error?: string }) {
+  if (result.ok) {
+    await env.REGISTRATIONS.prepare('UPDATE registrations SET delivered_at = ?, attempts = attempts + 1, last_error = NULL WHERE id = ?')
+      .bind(new Date().toISOString(), id)
+      .run();
+  } else {
+    await env.REGISTRATIONS.prepare('UPDATE registrations SET attempts = attempts + 1, last_error = ? WHERE id = ?')
+      .bind((result.error ?? 'unknown').slice(0, 500), id)
+      .run();
+  }
+}
+
+/** Retry up to three older registrations the sheet has not accepted yet. */
+async function flushPending(env: Env, skipId: string) {
+  const { results = [] } = await env.REGISTRATIONS.prepare(
+    'SELECT id, created_at, payload FROM registrations WHERE delivered_at IS NULL AND id != ? AND attempts < 50 ORDER BY created_at LIMIT 3'
+  )
+    .bind(skipId)
+    .all<{ id: string; created_at: string; payload: string }>();
+  for (const row of results) {
+    const r = await deliver(env, row.id, row.created_at, JSON.parse(row.payload));
+    await markDelivery(env, row.id, r);
+  }
+}
+
+/** PayPal checkout with the exact amount and the registration number on it. */
+function paymentUrl(env: Env, id: string, r: Registration): string {
+  if (!env.PAYPAL_BUSINESS) return DONATE_URL;
+  const q = new URLSearchParams({
+    cmd: '_cart',
+    upload: '1',
+    business: env.PAYPAL_BUSINESS,
+    currency_code: 'USD',
+    invoice: id,
+    custom: id,
+    no_shipping: '1',
+    return: `${SITE}/enroll/?paid=${id}`,
+    cancel_return: `${SITE}/enroll/`,
+  });
+  let i = 1;
+  if (AMOUNTS[r.fee] > 0) {
+    q.set(`item_name_${i}`, `ISP registration 2026-27, ${FEE_LABEL[r.fee]} (${id})`);
+    q.set(`amount_${i}`, AMOUNTS[r.fee].toFixed(2));
+    i++;
+  }
+  if (r.donation && r.donation > 0) {
+    q.set(`item_name_${i}`, `Donation to the Islamic School of Potomac (${id})`);
+    q.set(`amount_${i}`, r.donation.toFixed(2));
+  }
+  return `https://www.paypal.com/cgi-bin/webscr?${q.toString()}`;
+}
+
+export async function onRequestPost({ request, env, waitUntil }: Context): Promise<Response> {
+  let raw: Registration;
+  try {
+    raw = (await request.json()) as Registration;
   } catch {
     return json({ ok: false, error: 'bad-request' }, 400);
   }
-
-  // Honeypot and a minimum fill time: a person cannot complete this in 4s.
-  if (s(e.website) || (e.startedAt && Date.now() - e.startedAt < 4000)) {
+  // Honeypot and a minimum fill time: nobody completes this form in 4s.
+  if (s(raw.website) || (raw.startedAt && Date.now() - raw.startedAt < 4000)) {
     return json({ ok: false, error: 'rejected' }, 400);
   }
-
-  const errors = validate(e);
+  const errors = validate(raw);
   if (errors.length) return json({ ok: false, error: 'invalid', fields: errors }, 422);
 
-  const log: string[] = [];
-  const family = await post(FORMS.family, familySubmission(e), FORMS.child);
-  log.push(`family ${family.detail}`);
-  if (!family.ok) return json({ ok: false, error: 'delivery', step: 'family', log }, 502);
+  const r = clean(raw);
+  const id = newId();
+  const createdAt = new Date().toISOString();
+  const due = AMOUNTS[r.fee] + (r.donation ?? 0);
 
-  for (let i = 0; i < e.children.length; i++) {
-    const more = i < e.children.length - 1;
-    const r = await post(FORMS.child, childSubmission(e, e.children[i], i + 1, more), more ? FORMS.child : FORMS.completion);
-    log.push(`child ${i + 1} ${r.detail}`);
-    if (!r.ok) return json({ ok: false, error: 'delivery', step: `child-${i + 1}`, log }, 502);
+  // 1. The durable copy. If this fails, nothing has been accepted: say so.
+  try {
+    await env.REGISTRATIONS.prepare('INSERT INTO registrations (id, created_at, payload, total_due) VALUES (?, ?, ?, ?)')
+      .bind(id, createdAt, JSON.stringify(r), due)
+      .run();
+  } catch (err) {
+    return json({ ok: false, error: 'storage', detail: String((err as Error)?.message ?? err) }, 503);
   }
 
-  const due = AMOUNTS[e.fee] + (e.donation && e.donation > 0 ? e.donation : 0);
-  if (due > 0) return json({ ok: true, payUrl: paymentUrl(e), amount: due, log });
+  // 2. The school's sheet and email. A failure here is retried later; the
+  //    registration is already safe, so the parent is told it was received.
+  const delivered = await deliver(env, id, createdAt, r);
+  await markDelivery(env, id, delivered).catch(() => {});
+  waitUntil(flushPending(env, id).catch(() => {}));
 
-  const done = await post(FORMS.completion, completionSubmission(e), null);
-  log.push(`completion ${done.detail}`);
-  if (!done.ok) return json({ ok: false, error: 'delivery', step: 'completion', log }, 502);
-  return json({ ok: true, amount: 0, log });
+  return json({
+    ok: true,
+    id,
+    amount: due,
+    payUrl: due > 0 ? paymentUrl(env, id, r) : undefined,
+    amountPreset: due > 0 ? !!env.PAYPAL_BUSINESS : undefined,
+    delivered: delivered.ok,
+  });
 }
 
 export function onRequest(): Response {

@@ -9,3 +9,11 @@ compatibility_date = "2026-08-03"
 [[r2_buckets]]
 binding = "LIBRARY_MEDIA"
 bucket_name = "ispmd-library"
+
+# Registrations from /enroll (functions/api/enroll.ts). Stored here first,
+# then delivered to the school's Google Sheet + email via Apps Script.
+[[d1_databases]]
+binding = "REGISTRATIONS"
+database_name = "ispmd-registrations"
+database_id = "568959f1-dfae-41f9-97cd-487a70a02de0"
+migrations_dir = "migrations"

@@ -299,7 +299,7 @@ The risk with an all-green site is mud, so the range is deliberately wide - a ve
   --radius-xs:    2px;
   --radius-sm:    4px;    /* buttons, inputs, photo frames */
   --radius-md:   10px;    /* cards, panels */
-  --radius-lg:   16px;    /* only the JotForm frame */
+  --radius-lg:   16px;    /* large surfaces only (was the JotForm frame) */
   --radius-full: 999px;   /* ONLY the calendar "today" dot and status pips */
 
   --border-hair:  1px;
@@ -916,7 +916,7 @@ Ramadan classes carry a `.t-label` annotation `RAMADAN` at the cell's bottom edg
 
 ### 7.8 Form controls
 
-Only the Enroll page's JotForm frame and `mailto:` links exist. There is no site-owned form.
+The Enroll page's registration form (`src/components/EnrollForm.astro`) is the site's one form; it replaced the JotForm embed on 2026-12-14. Everything else is `mailto:` links.
 If any input is ever added, it uses: `--font-text`, `--fs-body`, `padding: 12px 14px`, `border: 1px solid var(--rule-strong)`, `--radius-sm`, `background: var(--paper)`, focus ring per section 10, `--state-error` for invalid with a text message, never colour alone.
 
 ### 7.9 Icons

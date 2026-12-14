@@ -422,7 +422,7 @@
   --radius-xs:    2px;
   --radius-sm:    4px;    /* buttons, inputs, photo frames */
   --radius-md:   10px;    /* cards, panels */
-  --radius-lg:   16px;    /* only the JotForm frame */
+  --radius-lg:   16px;    /* large surfaces only (was the JotForm frame) */
   --radius-full: 999px;   /* ONLY the calendar "today" dot and status pips */
 
   --border-hair:  1px;

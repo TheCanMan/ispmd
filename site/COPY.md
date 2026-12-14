@@ -160,7 +160,6 @@ Use these exact labels wherever the element recurs. Shorten only if space genuin
 | To contact | `Get in touch` |
 | Phone link label | `(301) 929-1441` - `href="tel:+13019291441"` |
 | Email link label | `info@ispmd.org` |
-| Direct JotForm link | `Open the enrollment form in a new tab` |
 | Back home from 404 | `Go to the homepage` |
 
 ## Page titles and meta descriptions
@@ -844,7 +843,7 @@ Having trouble with the form? Open the enrollment form in a new tab.
 ```
 
 Link label: `Open the enrollment form in a new tab`
-Destination: the JotForm URL for form `261994492004057`.
+Destination: the registration form on /enroll (`EnrollForm.astro`). JotForm form `261994492004057` was retired on 2026-12-14.
 
 ## 7. Questions
 

@@ -84,8 +84,6 @@ export const site = {
   },
 
   /** Third-party destinations. No SDKs, no script tags. */
-  enrollFormUrl: 'https://form.jotform.com/261994492004057',
-  enrollFormId: '261994492004057',
   donateUrl: 'https://www.paypal.com/donate/?hosted_button_id=24GHPP5NMDF74',
 
   /** The .ics route, so the download link is never hand-typed. */
@@ -144,7 +142,6 @@ export const labels = {
   give: 'Support the school',
   paypal: 'Give through PayPal',
   contact: 'Get in touch',
-  jotformDirect: 'Open the enrollment form in a new tab',
   home404: 'Go to the homepage',
   skip: 'Skip to main content',
   menuOpen: 'Menu',

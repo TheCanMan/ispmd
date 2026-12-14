@@ -3,8 +3,9 @@
  * Enroll - DESIGN.md 14.5. Copy from COPY.md, Enroll, verbatim.
  *
  * The registration form is our own (components/EnrollForm.astro), on one
- * page, and posts into the school's three JotForm forms through
- * functions/api/enroll.ts. Payment is JotForm's PayPal checkout, as before.
+ * page. functions/api/enroll.ts stores each registration (Cloudflare D1) and
+ * delivers it to the school's Google Sheet and inbox (apps-script/
+ * registrations). Payment is a PayPal checkout. JotForm is no longer used.
  */
 import Base from '../layouts/Base.astro';
 import Masthead from '../components/Masthead.astro';
@@ -121,8 +122,7 @@ import { site } from '../data/site';
     </div>
   </Section>
 
-  {/* 6. The form. One page; delivered into the school's JotForm forms by
-       functions/api/enroll.ts, so registrations land where they always have. */}
+  {/* 6. The form. One page; stored and delivered by functions/api/enroll.ts. */}
   <Section ground="cool" container="narrow">
     <p class="t-label form__label" data-motion="body-rise">ENROLLMENT FORM</p>
     <EnrollForm />

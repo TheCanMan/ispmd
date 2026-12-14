@@ -127,10 +127,9 @@ const bodyClasses = [bodyClass, transparentHeader ? 'has-transparent-header' : '
     <Header transparent={transparentHeader} path={path} />
 
     {/*
-      Labelled because /enroll embeds the JotForm iframe, and JotForm's own
-      page carries a <main> too. Two unnamed landmarks of the same role are
-      indistinguishable when cycling landmarks, and the one we can name is
-      ours. Cheap everywhere, correct on the page that needs it.
+      Labelled so the landmark has a name when cycling landmarks. It was added
+      when /enroll embedded the JotForm iframe (whose page carried its own
+      <main>); the form is ours now, and the label costs nothing.
     */}
     <main id="main" tabindex="-1" aria-label="Main content">
       <slot />
