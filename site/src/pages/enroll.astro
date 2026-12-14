@@ -2,9 +2,9 @@
 /**
  * Enroll - DESIGN.md 14.5. Copy from COPY.md, Enroll, verbatim.
  *
- * The live JotForm is multi-step and long. JotForm's official embed handler
- * grows the iframe to each step's natural height, so enrollment stays in the
- * page's normal scroll rather than inside a nested scrolling porthole.
+ * The registration form is our own (components/EnrollForm.astro), on one
+ * page, and posts into the school's three JotForm forms through
+ * functions/api/enroll.ts. Payment is JotForm's PayPal checkout, as before.
  */
 import Base from '../layouts/Base.astro';
 import Masthead from '../components/Masthead.astro';
@@ -16,11 +16,9 @@ import Button from '../components/Button.astro';
 import HairlineList from '../components/HairlineList.astro';
 import HairlineRow from '../components/HairlineRow.astro';
 
-import { labels, site } from '../data/site';
+import EnrollForm from '../components/EnrollForm.astro';
+import { site } from '../data/site';
 
-const jotformIframeId = `JotFormIFrame-${site.enrollFormId}`;
-const jotformSelector = `iframe[id='${jotformIframeId}']`;
-const jotformOrigin = `${new URL(site.enrollFormUrl).origin}/`;
 ---
 
 <Base
@@ -113,7 +111,7 @@ const jotformOrigin = `${new URL(site.enrollFormUrl).origin}/`;
         </HairlineRow>
         <HairlineRow marker="03" title="Tuition">
           <p class="t-body">
-            $60 for one student, $100 for a family. If that is a difficulty, say so in your reply.
+            $60 for one student, $100 for a family, paid at the end of the form through PayPal or by card. If that is a difficulty, choose "Prefer not to pay".
           </p>
         </HairlineRow>
         <HairlineRow marker="04" title="The first Sunday">
@@ -123,39 +121,11 @@ const jotformOrigin = `${new URL(site.enrollFormUrl).origin}/`;
     </div>
   </Section>
 
-  {/* 6. The form. JotForm's handler owns the height across step changes. */}
+  {/* 6. The form. One page; delivered into the school's JotForm forms by
+       functions/api/enroll.ts, so registrations land where they always have. */}
   <Section ground="cool" container="narrow">
     <p class="t-label form__label" data-motion="body-rise">ENROLLMENT FORM</p>
-
-    <div class="jotform-frame" data-motion="body-rise">
-      <iframe
-        id={jotformIframeId}
-        class="jotform-frame__iframe"
-        src={site.enrollFormUrl}
-        title="ISP Registration 2026-27 - Step 1"
-        loading="lazy"
-        scrolling="no"
-        allow="geolocation; microphone; camera; fullscreen; payment"
-        referrerpolicy="strict-origin-when-cross-origin"
-      ></iframe>
-    </div>
-
-    <script is:inline src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
-    <script is:inline define:vars={{ jotformSelector, jotformOrigin }}>
-      window.jotformEmbedHandler(jotformSelector, jotformOrigin);
-    </script>
-
-    <div class="jotform-fallback" data-motion="body-rise">
-      <p class="t-small">Having trouble with the form?</p>
-      <Button
-        href={site.enrollFormUrl}
-        variant="quiet"
-        icon="external"
-        external
-      >
-        {labels.jotformDirect}
-      </Button>
-    </div>
+    <EnrollForm />
   </Section>
 
   {/* 7. Questions */}
@@ -224,38 +194,12 @@ const jotformOrigin = `${new URL(site.enrollFormUrl).origin}/`;
     gap: var(--s-5);
   }
 
-  .enroll-list__label,
-  .form__label {
+  .enroll-list__label {
     margin-block-end: var(--s-2);
   }
 
-  .jotform-frame {
-    width: 100%;
-    max-width: var(--container-narrow);
-    margin-block-start: var(--s-5);
-    padding: var(--s-5);
-    overflow: hidden;
-    background: var(--paper);
-    border: var(--border-hair) solid var(--rule-strong);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-md);
-  }
-
-  .jotform-frame__iframe {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    min-height: var(--container-narrow);
-    border: 0;
-    background: var(--paper);
-  }
-
-  .jotform-fallback {
-    display: flex;
-    flex-direction: column;
-    align-items: start;
-    gap: var(--s-2);
-    margin-block-start: var(--s-4);
+  .form__label {
+    margin-block-end: var(--s-6);
   }
 
   .questions {

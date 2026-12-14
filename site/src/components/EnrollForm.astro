@@ -1,0 +1,1045 @@
+---
+/**
+ * The registration form, on one page. Replaces the embedded three-step
+ * JotForm while delivering into it: functions/api/enroll.ts posts the family
+ * to Step 1 and each child to Step 2 of the school's own JotForm forms, so
+ * every registration lands in the same inbox and notifications as before.
+ *
+ * Every field the JotForm forms show is here, with the same required and
+ * optional status and the same wording for the questions. Fields JotForm
+ * keeps permanently hidden (devices, printer, sports) are not asked.
+ *
+ * Simplified against the original:
+ *   - one page instead of three, so no "you cannot go back" warnings;
+ *   - children are added in place instead of resubmitting a form per child;
+ *   - each email is typed once (checked for a typing slip instead of twice);
+ *   - the second parent is one switch, their address another;
+ *   - WhatsApp opt-in is a checkbox beside the number it applies to;
+ *   - tuition is preselected from the number of children;
+ *   - autocomplete hints let a phone fill names, emails, phones, addresses.
+ *
+ * Payment stays in JotForm's PayPal checkout (the same account as before):
+ * when money is due, the last step is one click into it, pre-filled.
+ */
+import { site } from '../data/site';
+
+const states = ['AL','AK','AZ','AR','CA','CO','CT','DE','DC','FL','GA','HI','ID','IL','IN','IA','KS','KY','LA','ME','MD','MA','MI','MN','MS','MO','MT','NE','NV','NH','NJ','NM','NY','NC','ND','OH','OK','OR','PA','RI','SC','SD','TN','TX','UT','VT','VA','WA','WV','WI','WY'];
+const reading = [
+  'Can recognize no or few Arabic letters',
+  'Can recognize some or most Arabic letters',
+  'Can read short Arabic words',
+  'Can read ayahs in Arabic with difficulty',
+  'Can read ayahs in Arabic relatively easily',
+];
+---
+
+<form class="enroll-form" id="enroll-form" novalidate data-endpoint="/api/enroll">
+  <div class="ef-errors" id="ef-errors" tabindex="-1" role="alert" hidden></div>
+
+  <!-- 1. Family -->
+  <fieldset class="ef-group">
+    <legend class="ef-legend"><span class="ef-step">1</span>Your family</legend>
+
+    <div class="ef-row ef-row--2">
+      <div class="ef-field">
+        <label for="p1-first">Parent first name <span class="ef-req">required</span></label>
+        <input id="p1-first" name="p1-first" autocomplete="given-name" required />
+      </div>
+      <div class="ef-field">
+        <label for="p1-last">Last name <span class="ef-req">required</span></label>
+        <input id="p1-last" name="p1-last" autocomplete="family-name" required />
+      </div>
+    </div>
+    <div class="ef-row ef-row--2">
+      <div class="ef-field">
+        <label for="p1-email">Email <span class="ef-req">required</span></label>
+        <input id="p1-email" name="p1-email" type="email" autocomplete="email" inputmode="email" required />
+        <p class="ef-hint" data-typo-for="p1-email" hidden></p>
+      </div>
+      <div class="ef-field">
+        <label for="p1-mobile">Mobile phone <span class="ef-req">required</span></label>
+        <input id="p1-mobile" name="p1-mobile" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="(301) 555-0100" required data-phone />
+      </div>
+    </div>
+    <label class="ef-check">
+      <input type="checkbox" name="p1-whatsapp" />
+      <span>Add this mobile number to the ISP Parents WhatsApp group
+        <span class="ef-hint">A parent-run group. Joining it, and anything organized through it, is voluntary.</span>
+      </span>
+    </label>
+    <div class="ef-field ef-field--narrow">
+      <label for="p1-home">Home phone</label>
+      <input id="p1-home" name="p1-home" type="tel" autocomplete="off" inputmode="tel" data-phone />
+    </div>
+
+    <div class="ef-field">
+      <label for="addr-street">Street address <span class="ef-req">required</span></label>
+      <input id="addr-street" name="addr-street" autocomplete="address-line1" required />
+    </div>
+    <div class="ef-row ef-row--city">
+      <div class="ef-field">
+        <label for="addr-city">City <span class="ef-req">required</span></label>
+        <input id="addr-city" name="addr-city" autocomplete="address-level2" required />
+      </div>
+      <div class="ef-field">
+        <label for="addr-state">State <span class="ef-req">required</span></label>
+        <select id="addr-state" name="addr-state" autocomplete="address-level1" required>
+          {states.map((st) => <option value={st} selected={st === 'MD'}>{st}</option>)}
+        </select>
+      </div>
+      <div class="ef-field">
+        <label for="addr-zip">ZIP <span class="ef-req">required</span></label>
+        <input id="addr-zip" name="addr-zip" autocomplete="postal-code" inputmode="numeric" pattern="\d{5}(-\d{4})?" maxlength="10" required />
+      </div>
+    </div>
+
+    <label class="ef-switch">
+      <input type="checkbox" id="p2-toggle" aria-controls="p2" aria-expanded="false" />
+      <span>Add a second parent or guardian</span>
+    </label>
+    <div id="p2" class="ef-sub" hidden>
+      <div class="ef-row ef-row--2">
+        <div class="ef-field">
+          <label for="p2-first">First name</label>
+          <input id="p2-first" name="p2-first" autocomplete="off" />
+        </div>
+        <div class="ef-field">
+          <label for="p2-last">Last name</label>
+          <input id="p2-last" name="p2-last" autocomplete="off" />
+        </div>
+      </div>
+      <div class="ef-row ef-row--2">
+        <div class="ef-field">
+          <label for="p2-email">Email</label>
+          <input id="p2-email" name="p2-email" type="email" autocomplete="off" inputmode="email" />
+          <p class="ef-hint" data-typo-for="p2-email" hidden></p>
+        </div>
+        <div class="ef-field">
+          <label for="p2-mobile">Mobile phone</label>
+          <input id="p2-mobile" name="p2-mobile" type="tel" autocomplete="off" inputmode="tel" data-phone />
+        </div>
+      </div>
+      <label class="ef-check">
+        <input type="checkbox" name="p2-whatsapp" />
+        <span>Add this number to the ISP Parents WhatsApp group</span>
+      </label>
+      <div class="ef-field ef-field--narrow">
+        <label for="p2-home">Home phone, if different</label>
+        <input id="p2-home" name="p2-home" type="tel" autocomplete="off" inputmode="tel" data-phone />
+      </div>
+      <label class="ef-switch">
+        <input type="checkbox" id="p2-addr-toggle" aria-controls="p2-addr" aria-expanded="false" />
+        <span>Lives at a different address</span>
+      </label>
+      <div id="p2-addr" hidden>
+        <div class="ef-field">
+          <label for="p2-street">Street address</label>
+          <input id="p2-street" name="p2-street" autocomplete="off" />
+        </div>
+        <div class="ef-row ef-row--city">
+          <div class="ef-field">
+            <label for="p2-city">City</label>
+            <input id="p2-city" name="p2-city" autocomplete="off" />
+          </div>
+          <div class="ef-field">
+            <label for="p2-state">State</label>
+            <select id="p2-state" name="p2-state">
+              {states.map((st) => <option value={st} selected={st === 'MD'}>{st}</option>)}
+            </select>
+          </div>
+          <div class="ef-field">
+            <label for="p2-zip">ZIP</label>
+            <input id="p2-zip" name="p2-zip" inputmode="numeric" maxlength="10" autocomplete="off" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </fieldset>
+
+  <!-- 2. Emergency contact -->
+  <fieldset class="ef-group">
+    <legend class="ef-legend"><span class="ef-step">2</span>Emergency contact</legend>
+    <p class="ef-lead">Someone other than you we can reach on a Sunday.</p>
+    <div class="ef-field">
+      <label for="ec-name">First and last name <span class="ef-req">required</span></label>
+      <input id="ec-name" name="ec-name" autocomplete="off" required />
+    </div>
+    <div class="ef-row ef-row--2">
+      <div class="ef-field">
+        <label for="ec-phone">Phone <span class="ef-req">required</span></label>
+        <input id="ec-phone" name="ec-phone" type="tel" autocomplete="off" inputmode="tel" required data-phone />
+      </div>
+      <div class="ef-field">
+        <label for="ec-email">Email <span class="ef-req">required</span></label>
+        <input id="ec-email" name="ec-email" type="email" autocomplete="off" inputmode="email" required />
+        <p class="ef-hint" data-typo-for="ec-email" hidden></p>
+      </div>
+    </div>
+  </fieldset>
+
+  <!-- 3. Children -->
+  <fieldset class="ef-group">
+    <legend class="ef-legend"><span class="ef-step">3</span>Your children</legend>
+    <div id="ef-children"></div>
+    <button type="button" class="ef-add" id="ef-add-child">+ Add another child</button>
+  </fieldset>
+
+  <template id="ef-child-tpl">
+    <section class="ef-child" aria-labelledby="">
+      <div class="ef-child__head">
+        <h3 class="ef-child__title"></h3>
+        <button type="button" class="ef-remove" data-remove>Remove</button>
+      </div>
+      <div class="ef-row ef-row--2">
+        <div class="ef-field">
+          <label data-for="first">First name <span class="ef-req">required</span></label>
+          <input data-name="first" autocomplete="off" required />
+        </div>
+        <div class="ef-field">
+          <label data-for="last">Last name <span class="ef-req">required</span></label>
+          <input data-name="last" autocomplete="off" required />
+        </div>
+      </div>
+      <div class="ef-row ef-row--2">
+        <fieldset class="ef-field ef-choice" data-group="gender">
+          <legend>Gender <span class="ef-req">required</span></legend>
+          <div class="ef-pills">
+            <label><input type="radio" data-name="gender" value="Male" required /><span>Male</span></label>
+            <label><input type="radio" data-name="gender" value="Female" /><span>Female</span></label>
+          </div>
+        </fieldset>
+        <div class="ef-field">
+          <label data-for="dob">Date of birth <span class="ef-req">required</span></label>
+          <input type="date" data-name="dob" required min="2004-01-01" />
+        </div>
+      </div>
+      <fieldset class="ef-field ef-choice" data-group="program">
+        <legend>Are you registering this student for Quranic Arabic, Islamic Studies, or both? <span class="ef-req">required</span></legend>
+        <div class="ef-pills">
+          <label><input type="radio" data-name="program" value="Both" required /><span>Both</span></label>
+          <label><input type="radio" data-name="program" value="Quranic Arabic only" /><span>Quranic Arabic only</span></label>
+          <label><input type="radio" data-name="program" value="Islamic Studies only" /><span>Islamic Studies only</span></label>
+        </div>
+      </fieldset>
+      <div class="ef-field" data-reading>
+        <label data-for="reading">Which of the following best describes this student's ability to read the Quran in Arabic? <span class="ef-req">required</span></label>
+        <select data-name="reading" required>
+          <option value="">Choose one</option>
+          {reading.map((r) => <option value={r}>{r}</option>)}
+        </select>
+      </div>
+      <div class="ef-field">
+        <label data-for="health">Please describe any health condition, allergy, learning disability, or other special consideration for this student. If no special considerations, write "None". <span class="ef-req">required</span></label>
+        <textarea data-name="health" rows="3" required></textarea>
+      </div>
+    </section>
+  </template>
+
+  <!-- 4. Getting involved -->
+  <fieldset class="ef-group">
+    <legend class="ef-legend"><span class="ef-step">4</span>Getting involved</legend>
+    <div class="ef-field">
+      <label for="talents">We welcome parent participation. What talents, skills, or gifts would you like to share with the ISP community?</label>
+      <textarea id="talents" name="talents" rows="3"></textarea>
+    </div>
+  </fieldset>
+
+  <!-- 5. Agreements -->
+  <fieldset class="ef-group">
+    <legend class="ef-legend"><span class="ef-step">5</span>Agreements</legend>
+    <div class="ef-terms">
+      <p>The Islamic School of Potomac's ("ISP") dual mission is to provide a basic Islamic education and to reinforce Muslim identity for our students in the spirit of developing a vibrant Muslim community. We cannot accomplish this mission alone. You - the parent(s) - play a crucial role in helping ISP achieve its goal for your child(ren). Registering your child(ren) for ISP entails your agreement with the following:</p>
+      <ul>
+        <li>I will ensure my child comes to school on time and leaves on time</li>
+        <li>I will ensure that my child participates in group salat at school</li>
+        <li>I will ensure that my child has the necessary support at home to complete homework assignments successfully</li>
+        <li>I will communicate with my child(ren)'s teachers in cases of absence or needs for support</li>
+      </ul>
+    </div>
+    <label class="ef-check">
+      <input type="checkbox" name="mission" />
+      <span>I agree to uphold the above provisions</span>
+    </label>
+    <div class="ef-terms">
+      <p>The Islamic School of Potomac (ISP) has no insurance, and I indemnify the ISP and its staff for any mishap or injury occurring to anyone included in this registration. I also understand that the ISP is not responsible for students who remain on school grounds after school hours or who leave the school grounds without written permission from the ISP office.</p>
+    </div>
+    <label class="ef-check">
+      <input type="checkbox" name="insurance" id="insurance" required />
+      <span>I understand and acknowledge this statement. <span class="ef-req">required</span></span>
+    </label>
+  </fieldset>
+
+  <!-- 6. Tuition -->
+  <fieldset class="ef-group">
+    <legend class="ef-legend"><span class="ef-step">6</span>Tuition</legend>
+    <p class="ef-lead">
+      $60 for families with one student and $100 for families with more than one. If the fee is a hardship, choose "Prefer not to pay" or write to{' '}
+      <a class="link" href={site.email.href}>{site.email.display}</a>. Donations help with the school's operating costs.
+    </p>
+    <div class="ef-pills ef-pills--stack" role="radiogroup" aria-label="Registration fee">
+      <label><input type="radio" name="fee" value="one" /><span>One student, $60</span></label>
+      <label><input type="radio" name="fee" value="family" /><span>Two or more students, $100</span></label>
+      <label><input type="radio" name="fee" value="none" /><span>Prefer not to pay</span></label>
+    </div>
+    <div class="ef-field ef-field--narrow">
+      <label for="donation">Additional donation (optional)</label>
+      <div class="ef-money"><span aria-hidden="true">$</span><input id="donation" name="donation" inputmode="decimal" autocomplete="off" placeholder="0" /></div>
+    </div>
+    <p class="ef-total" aria-live="polite">Total <span class="t-num" id="ef-total">$0</span></p>
+  </fieldset>
+
+  <!-- honeypot: invisible to people, filled by bots -->
+  <div class="ef-hp" aria-hidden="true">
+    <label>Leave this empty <input name="website" tabindex="-1" autocomplete="off" /></label>
+  </div>
+
+  <div class="ef-submit">
+    <button type="submit" class="btn btn-primary ef-submit__btn" id="ef-submit"><span id="ef-submit-label">Submit registration</span></button>
+    <p class="ef-hint" id="ef-submit-note">When money is due, the next screen takes you to PayPal, where you can pay by PayPal or by card.</p>
+  </div>
+</form>
+
+<div class="ef-done" id="ef-done" tabindex="-1" hidden>
+  <p class="t-label">REGISTRATION RECEIVED</p>
+  <h3 class="t-title" id="ef-done-title">Thank you. Your registration is in.</h3>
+  <div id="ef-pay" hidden>
+    <p class="t-body">One last step: pay <span class="t-num" id="ef-pay-amount"></span> through PayPal or by card. Your answers are filled in; select <strong>Next</strong> on the page that opens.</p>
+    <a class="btn btn-primary" id="ef-pay-link" href="#"><span>Continue to payment</span></a>
+  </div>
+  <p class="t-body" id="ef-done-free" hidden>Nothing more to do. The school will be in touch about placement.</p>
+</div>
+
+<noscript>
+  <p class="t-body">This form needs JavaScript. You can also <a class="link" href={site.enrollFormUrl}>register on the school's original form</a>.</p>
+</noscript>
+
+<script>
+  const form = document.getElementById('enroll-form') as HTMLFormElement;
+  const list = document.getElementById('ef-children')!;
+  const tpl = document.getElementById('ef-child-tpl') as HTMLTemplateElement;
+  const errorsBox = document.getElementById('ef-errors')!;
+  const startedAt = Date.now();
+  let feeTouched = false;
+
+  /* ---- phones: format as (301) 555-0100 while typing ---- */
+  const fmtPhone = (v: string) => {
+    const d = v.replace(/\D/g, '').replace(/^1(?=\d{10})/, '').slice(0, 10);
+    if (d.length < 4) return d;
+    if (d.length < 7) return `(${d.slice(0, 3)}) ${d.slice(3)}`;
+    return `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}`;
+  };
+  form.addEventListener('input', (e) => {
+    const t = e.target as HTMLInputElement;
+    if (t.matches('[data-phone]')) t.value = fmtPhone(t.value);
+    if (t.closest('.ef-field.is-invalid')) t.closest('.ef-field')!.classList.remove('is-invalid');
+  });
+
+  /* ---- email typo hint (gmial.com and friends) instead of typing it twice ---- */
+  const DOMAINS = ['gmail.com', 'yahoo.com', 'hotmail.com', 'outlook.com', 'icloud.com', 'aol.com', 'comcast.net', 'verizon.net', 'live.com', 'msn.com'];
+  const dist = (a: string, b: string) => {
+    const m = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+    for (let j = 1; j <= b.length; j++) m[0][j] = j;
+    for (let i = 1; i <= a.length; i++)
+      for (let j = 1; j <= b.length; j++)
+        m[i][j] = Math.min(m[i - 1][j] + 1, m[i][j - 1] + 1, m[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    return m[a.length][b.length];
+  };
+  form.querySelectorAll<HTMLInputElement>('input[type=email]').forEach((inp) => {
+    inp.addEventListener('blur', () => {
+      const hint = form.querySelector<HTMLElement>(`[data-typo-for="${inp.id}"]`);
+      if (!hint) return;
+      const [user, domain] = inp.value.trim().toLowerCase().split('@');
+      const near = domain && !DOMAINS.includes(domain) ? DOMAINS.find((d) => dist(domain, d) <= 2) : undefined;
+      hint.hidden = !near;
+      if (near) {
+        hint.innerHTML = '';
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'ef-linkbtn';
+        b.textContent = `${user}@${near}`;
+        b.addEventListener('click', () => { inp.value = `${user}@${near}`; hint.hidden = true; inp.focus(); });
+        hint.append('Did you mean ', b, '?');
+      }
+    });
+  });
+
+  /* ---- switches ---- */
+  const bindSwitch = (id: string, panelId: string) => {
+    const sw = document.getElementById(id) as HTMLInputElement;
+    const panel = document.getElementById(panelId)!;
+    sw.addEventListener('change', () => {
+      panel.hidden = !sw.checked;
+      sw.setAttribute('aria-expanded', String(sw.checked));
+    });
+  };
+  bindSwitch('p2-toggle', 'p2');
+  bindSwitch('p2-addr-toggle', 'p2-addr');
+
+  /* ---- children ---- */
+  let seq = 0;
+  const renumber = () => {
+    const cards = [...list.querySelectorAll<HTMLElement>('.ef-child')];
+    cards.forEach((c, i) => {
+      const t = c.querySelector('.ef-child__title')!;
+      t.textContent = `Child ${i + 1}`;
+      (c.querySelector('[data-remove]') as HTMLElement).hidden = cards.length === 1;
+    });
+    if (!feeTouched) {
+      const fee = cards.length > 1 ? 'family' : 'one';
+      (form.querySelector(`input[name=fee][value=${fee}]`) as HTMLInputElement).checked = true;
+    }
+    updateTotal();
+  };
+  const addChild = (focus = false) => {
+    const n = ++seq;
+    const node = tpl.content.firstElementChild!.cloneNode(true) as HTMLElement;
+    const titleId = `child-${n}-title`;
+    node.setAttribute('aria-labelledby', titleId);
+    node.querySelector('.ef-child__title')!.id = titleId;
+    node.querySelectorAll<HTMLInputElement>('[data-name]').forEach((el) => {
+      const key = el.dataset.name!;
+      if (el.type === 'radio') {
+        el.name = `child-${n}-${key}`;
+        el.id = `child-${n}-${key}-${el.value.replace(/\W+/g, '-').toLowerCase()}`;
+      } else {
+        el.name = el.id = `child-${n}-${key}`;
+      }
+    });
+    node.querySelectorAll<HTMLLabelElement>('label[data-for]').forEach((l) => (l.htmlFor = `child-${n}-${l.dataset.for}`));
+    const reading = node.querySelector<HTMLElement>('[data-reading]')!;
+    node.querySelectorAll<HTMLInputElement>('input[data-name=program]').forEach((r) =>
+      r.addEventListener('change', () => {
+        const hide = r.checked && r.value === 'Islamic Studies only';
+        if (r.checked) reading.hidden = hide;
+      })
+    );
+    node.querySelector('[data-remove]')!.addEventListener('click', () => {
+      node.remove();
+      renumber();
+      (list.querySelector('.ef-child:last-child input') as HTMLElement | null)?.focus();
+    });
+    list.append(node);
+    renumber();
+    if (focus) (node.querySelector('input') as HTMLElement).focus();
+  };
+  document.getElementById('ef-add-child')!.addEventListener('click', () => addChild(true));
+
+  /* ---- tuition ---- */
+  const AMOUNT: Record<string, number> = { one: 60, family: 100, none: 0 };
+  const donation = () => {
+    const v = parseFloat((form.querySelector('#donation') as HTMLInputElement).value.replace(/[^\d.]/g, ''));
+    return Number.isFinite(v) && v > 0 ? Math.round(v * 100) / 100 : 0;
+  };
+  function updateTotal() {
+    const fee = (form.querySelector('input[name=fee]:checked') as HTMLInputElement | null)?.value ?? 'one';
+    const total = AMOUNT[fee] + donation();
+    document.getElementById('ef-total')!.textContent = `$${total % 1 ? total.toFixed(2) : total}`;
+    document.getElementById('ef-submit-label')!.textContent = total > 0 ? `Submit and continue to payment ($${total % 1 ? total.toFixed(2) : total})` : 'Submit registration';
+    document.getElementById('ef-submit-note')!.hidden = total === 0;
+  }
+  form.querySelectorAll('input[name=fee]').forEach((r) => r.addEventListener('change', () => { feeTouched = true; updateTotal(); }));
+  form.querySelector('#donation')!.addEventListener('input', updateTotal);
+
+  /* The first child card is added only now: adding a card recomputes the
+     tuition, which needs the tuition code above to exist. */
+  addChild();
+
+  /* ---- validation ---- */
+  const val = (id: string) => (form.querySelector(`[name="${id}"]`) as HTMLInputElement | null)?.value.trim() ?? '';
+  const checked = (name: string) => (form.querySelector(`[name="${name}"]:checked`) as HTMLInputElement | null)?.value;
+  const phoneOk = (v: string) => v.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '').length === 10;
+  const emailOk = (v: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+
+  function validate(): { el: HTMLElement; msg: string }[] {
+    const out: { el: HTMLElement; msg: string }[] = [];
+    const req = (name: string, msg: string, ok?: (v: string) => boolean) => {
+      const el = form.querySelector<HTMLElement>(`[name="${name}"]`)!;
+      const v = val(name);
+      if (!v || (ok && !ok(v))) out.push({ el, msg });
+    };
+    req('p1-first', 'Enter the parent first name.');
+    req('p1-last', 'Enter the parent last name.');
+    req('p1-email', 'Enter a valid email address.', emailOk);
+    req('p1-mobile', 'Enter a 10-digit mobile number.', phoneOk);
+    req('addr-street', 'Enter your street address.');
+    req('addr-city', 'Enter your city.');
+    req('addr-zip', 'Enter a 5-digit ZIP code.', (v) => /^\d{5}(-\d{4})?$/.test(v));
+    if (val('p1-home') && !phoneOk(val('p1-home'))) out.push({ el: form.querySelector('[name="p1-home"]')!, msg: 'Home phone needs 10 digits, or leave it empty.' });
+    if ((document.getElementById('p2-toggle') as HTMLInputElement).checked) {
+      if (val('p2-email') && !emailOk(val('p2-email'))) out.push({ el: form.querySelector('[name="p2-email"]')!, msg: 'Second parent email looks incomplete.' });
+      if (val('p2-mobile') && !phoneOk(val('p2-mobile'))) out.push({ el: form.querySelector('[name="p2-mobile"]')!, msg: 'Second parent mobile needs 10 digits.' });
+    }
+    req('ec-name', 'Enter the emergency contact name.');
+    req('ec-phone', 'Enter a 10-digit emergency contact phone.', phoneOk);
+    req('ec-email', 'Enter a valid emergency contact email.', emailOk);
+    list.querySelectorAll<HTMLElement>('.ef-child').forEach((card, i) => {
+      const n = `Child ${i + 1}`;
+      const q = (k: string) => card.querySelector<HTMLInputElement>(`[data-name="${k}"]`)!;
+      const radio = (k: string) => card.querySelector<HTMLInputElement>(`[data-name="${k}"]:checked`);
+      if (!q('first').value.trim()) out.push({ el: q('first'), msg: `${n}: enter a first name.` });
+      if (!q('last').value.trim()) out.push({ el: q('last'), msg: `${n}: enter a last name.` });
+      if (!radio('gender')) out.push({ el: q('gender'), msg: `${n}: choose a gender.` });
+      if (!q('dob').value) out.push({ el: q('dob'), msg: `${n}: enter a date of birth.` });
+      const prog = radio('program');
+      if (!prog) out.push({ el: q('program'), msg: `${n}: choose Quranic Arabic, Islamic Studies, or both.` });
+      if (prog && prog.value !== 'Islamic Studies only' && !q('reading').value) out.push({ el: q('reading'), msg: `${n}: choose a Quran reading level.` });
+      if (!q('health').value.trim()) out.push({ el: q('health'), msg: `${n}: describe any health or learning needs, or write "None".` });
+    });
+    const ins = form.querySelector<HTMLInputElement>('#insurance')!;
+    if (!ins.checked) out.push({ el: ins, msg: 'Acknowledge the insurance statement to register.' });
+    return out;
+  }
+
+  function showErrors(errs: { el: HTMLElement; msg: string }[]) {
+    form.querySelectorAll('.is-invalid').forEach((f) => f.classList.remove('is-invalid'));
+    errs.forEach(({ el }) => (el.closest('.ef-field, .ef-check') ?? el).classList.add('is-invalid'));
+    errorsBox.innerHTML = '';
+    const h = document.createElement('p');
+    h.className = 'ef-errors__title';
+    h.textContent = errs.length === 1 ? 'One thing needs attention:' : `${errs.length} things need attention:`;
+    const ul = document.createElement('ul');
+    for (const { el, msg } of errs) {
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.href = '#' + el.id;
+      a.textContent = msg;
+      a.addEventListener('click', (ev) => { ev.preventDefault(); el.scrollIntoView({ block: 'center' }); el.focus(); });
+      li.append(a);
+      ul.append(li);
+    }
+    errorsBox.append(h, ul);
+    errorsBox.hidden = false;
+    errorsBox.scrollIntoView({ block: 'start' });
+    errorsBox.focus();
+  }
+
+  /* ---- submit ---- */
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const errs = validate();
+    if (errs.length) return showErrors(errs);
+    errorsBox.hidden = true;
+
+    const p2On = (document.getElementById('p2-toggle') as HTMLInputElement).checked;
+    const p2AddrOn = (document.getElementById('p2-addr-toggle') as HTMLInputElement).checked;
+    const children = [...list.querySelectorAll<HTMLElement>('.ef-child')].map((card) => {
+      const q = (k: string) => card.querySelector<HTMLInputElement>(`[data-name="${k}"]`)!.value.trim();
+      const r = (k: string) => card.querySelector<HTMLInputElement>(`[data-name="${k}"]:checked`)?.value ?? '';
+      const program = r('program');
+      return { first: q('first'), last: q('last'), gender: r('gender'), dob: q('dob'), program, reading: program === 'Islamic Studies only' ? undefined : q('reading'), health: q('health') };
+    });
+    const payload = {
+      parent: { first: val('p1-first'), last: val('p1-last'), email: val('p1-email'), mobile: val('p1-mobile'), whatsapp: !!checked('p1-whatsapp'), home: val('p1-home') },
+      address: { street: val('addr-street'), city: val('addr-city'), state: val('addr-state'), zip: val('addr-zip') },
+      parent2: p2On
+        ? {
+            first: val('p2-first'), last: val('p2-last'), email: val('p2-email'), mobile: val('p2-mobile'), whatsapp: !!checked('p2-whatsapp'), home: val('p2-home'),
+            address: p2AddrOn ? { street: val('p2-street'), city: val('p2-city'), state: val('p2-state'), zip: val('p2-zip') } : undefined,
+          }
+        : undefined,
+      emergency: { name: val('ec-name'), phone: val('ec-phone'), email: val('ec-email') },
+      talents: val('talents'),
+      children,
+      mission: !!checked('mission'),
+      insurance: !!checked('insurance'),
+      fee: checked('fee') ?? 'one',
+      donation: donation(),
+      website: val('website'),
+      startedAt,
+    };
+
+    const btn = document.getElementById('ef-submit') as HTMLButtonElement;
+    const btnLabel = document.getElementById('ef-submit-label')!;
+    const label = btnLabel.textContent;
+    btn.disabled = true;
+    btnLabel.textContent = 'Sending...';
+    try {
+      const res = await fetch(form.dataset.endpoint!, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });
+      const out = await res.json().catch(() => ({ ok: false }));
+      if (!out.ok) throw new Error(out.error ?? 'failed');
+      form.hidden = true;
+      const done = document.getElementById('ef-done')!;
+      done.hidden = false;
+      if (out.payUrl) {
+        document.getElementById('ef-pay')!.hidden = false;
+        document.getElementById('ef-pay-amount')!.textContent = `$${out.amount}`;
+        (document.getElementById('ef-pay-link') as HTMLAnchorElement).href = out.payUrl;
+      } else {
+        document.getElementById('ef-done-free')!.hidden = false;
+      }
+      done.scrollIntoView({ block: 'start' });
+      done.focus();
+    } catch {
+      btn.disabled = false;
+      btnLabel.textContent = label;
+      errorsBox.innerHTML = '';
+      const p = document.createElement('p');
+      p.className = 'ef-errors__title';
+      p.textContent = 'Your registration could not be sent just now. Nothing was charged. Please try again in a minute, or use the original form: ';
+      const a = document.createElement('a');
+      a.href = 'https://form.jotform.com/261994492004057';
+      a.textContent = 'ISP registration form';
+      p.append(a);
+      errorsBox.append(p);
+      errorsBox.hidden = false;
+      errorsBox.focus();
+    }
+  });
+</script>
+
+<style>
+  .enroll-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-8);
+  }
+
+  .ef-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-5);
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-inline-size: 0;
+  }
+
+  .ef-legend {
+    display: flex;
+    align-items: center;
+    gap: var(--s-3);
+    margin-block-end: var(--s-2);
+    padding: 0;
+    font-family: var(--font-display);
+    font-size: var(--fs-subtitle);
+    font-variation-settings: var(--vf-subtitle);
+    color: var(--text);
+  }
+
+  .ef-step {
+    display: inline-grid;
+    place-items: center;
+    inline-size: 1.75em;
+    block-size: 1.75em;
+    border-radius: var(--radius-full);
+    background: var(--sienna);
+    color: var(--text-on-dark);
+    font-family: var(--font-mono);
+    font-size: var(--fs-small);
+  }
+
+  .ef-lead {
+    margin: 0;
+    font-size: var(--fs-small);
+    line-height: var(--lh-small);
+    color: var(--text-soft);
+    max-inline-size: var(--measure);
+  }
+
+  .ef-row {
+    display: grid;
+    gap: var(--s-5);
+  }
+
+  @media (min-width: 640px) {
+    .ef-row--2 { grid-template-columns: 1fr 1fr; }
+    .ef-row--city { grid-template-columns: 2fr 1fr 1fr; }
+  }
+
+  .ef-field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-2);
+    min-inline-size: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .ef-field--narrow {
+    max-inline-size: 20rem;
+  }
+
+  .ef-field > label,
+  .ef-field > legend,
+  .ef-check,
+  .ef-switch {
+    font-family: var(--font-text);
+    font-size: var(--fs-small);
+    line-height: var(--lh-small);
+    color: var(--text);
+  }
+
+  .ef-field > legend {
+    padding: 0;
+    margin-block-end: var(--s-2);
+  }
+
+  .ef-req {
+    font-family: var(--font-mono);
+    font-size: var(--fs-label);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+    margin-inline-start: var(--s-1);
+  }
+
+  .ef-field input,
+  .ef-field select,
+  .ef-field textarea,
+  .ef-money {
+    inline-size: 100%;
+    min-block-size: 48px;
+    padding: 12px 14px;
+    font-family: var(--font-text);
+    font-size: var(--fs-body);
+    color: var(--text);
+    background: var(--paper);
+    border: var(--border-hair) solid var(--rule-strong);
+    border-radius: var(--radius-sm);
+  }
+
+  .ef-field textarea {
+    resize: vertical;
+    line-height: var(--lh-body);
+  }
+
+  .ef-field input:focus-visible,
+  .ef-field select:focus-visible,
+  .ef-field textarea:focus-visible,
+  .ef-check input:focus-visible,
+  .ef-switch input:focus-visible,
+  .ef-pills input:focus-visible + span,
+  .ef-add:focus-visible,
+  .ef-remove:focus-visible,
+  .ef-linkbtn:focus-visible {
+    outline: var(--focus-width) solid var(--focus-color);
+    outline-offset: var(--focus-offset);
+  }
+
+  .ef-money {
+    display: flex;
+    align-items: center;
+    gap: var(--s-2);
+    padding-block: 0;
+  }
+
+  .ef-money input {
+    border: 0;
+    padding-inline: 0;
+    min-block-size: 46px;
+    background: transparent;
+  }
+
+  .ef-money input:focus-visible {
+    outline: none;
+  }
+
+  .ef-money:focus-within {
+    outline: var(--focus-width) solid var(--focus-color);
+    outline-offset: var(--focus-offset);
+  }
+
+  .is-invalid input,
+  .is-invalid select,
+  .is-invalid textarea {
+    border-color: var(--state-error);
+    box-shadow: inset 0 0 0 1px var(--state-error);
+  }
+
+  .ef-check.is-invalid span {
+    color: var(--state-error);
+  }
+
+  .ef-hint {
+    margin: 0;
+    font-size: var(--fs-small);
+    line-height: var(--lh-small);
+    color: var(--text-soft);
+  }
+
+  .ef-check .ef-hint {
+    display: block;
+    margin-block-start: var(--s-1);
+  }
+
+  .ef-check,
+  .ef-switch {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--s-3);
+    min-block-size: 44px;
+    cursor: pointer;
+  }
+
+  .ef-check input,
+  .ef-switch input {
+    flex: none;
+    inline-size: 22px;
+    block-size: 22px;
+    margin: 1px 0 0;
+    accent-color: var(--sienna);
+  }
+
+  .ef-switch {
+    align-items: center;
+    padding: var(--s-3) var(--s-4);
+    border: var(--border-hair) dashed var(--rule-strong);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-display);
+    font-variation-settings: var(--vf-ui-strong);
+  }
+
+  .ef-sub {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-5);
+    padding-inline-start: var(--s-5);
+    border-inline-start: var(--border-thick) solid var(--rule-accent);
+  }
+
+  .ef-sub > div[id] {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-5);
+  }
+
+  .ef-sub > div[hidden] {
+    display: none;
+  }
+
+  /* Choices as large tappable pills: radios a thumb can hit. */
+  .ef-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-2);
+  }
+
+  .ef-pills--stack {
+    flex-direction: column;
+    align-items: stretch;
+    max-inline-size: 26rem;
+  }
+
+  .ef-pills label {
+    position: relative;
+    cursor: pointer;
+  }
+
+  .ef-pills input {
+    position: absolute;
+    opacity: 0;
+    inset: 0;
+    margin: 0;
+    cursor: pointer;
+  }
+
+  .ef-pills span {
+    display: flex;
+    align-items: center;
+    min-block-size: 44px;
+    padding: var(--s-2) var(--s-4);
+    font-family: var(--font-display);
+    font-size: var(--fs-small);
+    font-variation-settings: var(--vf-ui);
+    color: var(--text);
+    background: var(--paper);
+    border: var(--border-hair) solid var(--rule-strong);
+    border-radius: var(--radius-sm);
+  }
+
+  .ef-pills input:checked + span {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--text-on-dark);
+  }
+
+  .is-invalid .ef-pills span {
+    border-color: var(--state-error);
+  }
+
+  .ef-child {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-5);
+    padding: var(--s-5);
+    background: var(--paper);
+    border: var(--border-hair) solid var(--rule);
+    border-radius: var(--radius-md);
+  }
+
+  .ef-child + .ef-child {
+    margin-block-start: var(--s-5);
+  }
+
+  .ef-child__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--s-3);
+  }
+
+  .ef-child__title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: var(--fs-lead);
+    font-variation-settings: var(--vf-subtitle);
+  }
+
+  .ef-child [data-reading][hidden] {
+    display: none;
+  }
+
+  .ef-remove,
+  .ef-add,
+  .ef-linkbtn {
+    font: inherit;
+    cursor: pointer;
+    background: none;
+    border: 0;
+  }
+
+  .ef-remove {
+    min-block-size: 44px;
+    padding: 0 var(--s-2);
+    font-family: var(--font-display);
+    font-size: var(--fs-small);
+    color: var(--text-link);
+    text-decoration: underline;
+  }
+
+  .ef-add {
+    align-self: flex-start;
+    min-block-size: 48px;
+    padding: var(--s-3) var(--s-5);
+    font-family: var(--font-display);
+    font-variation-settings: var(--vf-ui-strong);
+    color: var(--text-link);
+    border: var(--border-hair) dashed var(--rule-accent);
+    border-radius: var(--radius-sm);
+  }
+
+  .ef-linkbtn {
+    padding: 0;
+    color: var(--text-link);
+    text-decoration: underline;
+    font-weight: 600;
+  }
+
+  .ef-terms {
+    padding: var(--s-4) var(--s-5);
+    background: var(--paper);
+    border-inline-start: var(--border-thick) solid var(--rule-strong);
+    font-size: var(--fs-small);
+    line-height: var(--lh-small);
+    color: var(--text-soft);
+  }
+
+  .ef-terms p {
+    margin: 0;
+  }
+
+  .ef-terms ul {
+    margin: var(--s-3) 0 0;
+    padding-inline-start: 1.25em;
+    list-style: disc;
+  }
+
+  .ef-terms li + li {
+    margin-block-start: var(--s-1);
+  }
+
+  .ef-total {
+    margin: 0;
+    display: flex;
+    align-items: baseline;
+    gap: var(--s-3);
+    font-family: var(--font-display);
+    font-size: var(--fs-lead);
+    color: var(--text);
+  }
+
+  .ef-hp {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .ef-submit {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-3);
+    align-items: flex-start;
+  }
+
+  .ef-submit__btn[disabled] {
+    opacity: 0.7;
+    cursor: progress;
+  }
+
+  /* Both are scrolled to after submit; clear the sticky header (Header.astro,
+     76px at its tallest) so their first line is not hidden under it. */
+  .ef-errors,
+  .ef-done {
+    scroll-margin-block-start: calc(76px + var(--s-5));
+  }
+
+  .ef-errors {
+    padding: var(--s-4) var(--s-5);
+    border: var(--border-thin) solid var(--state-error);
+    border-radius: var(--radius-sm);
+    background: var(--paper);
+    color: var(--text);
+  }
+
+  .ef-errors:focus {
+    outline: var(--focus-width) solid var(--focus-color);
+    outline-offset: var(--focus-offset);
+  }
+
+  :global(.ef-errors__title) {
+    margin: 0 0 var(--s-2);
+    font-family: var(--font-display);
+    font-variation-settings: var(--vf-ui-strong);
+    color: var(--state-error);
+  }
+
+  :global(.ef-errors ul) {
+    margin: 0;
+    padding-inline-start: 1.25em;
+    list-style: disc;
+  }
+
+  :global(.ef-errors a) {
+    color: var(--text-link);
+    text-decoration: underline;
+  }
+
+  .ef-done {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-4);
+    padding: var(--s-6);
+    background: var(--paper);
+    border: var(--border-hair) solid var(--rule);
+    border-radius: var(--radius-md);
+  }
+
+  .ef-done[hidden],
+  .ef-done [hidden] {
+    display: none;
+  }
+
+  .ef-done > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--s-4);
+  }
+
+  .ef-done:focus {
+    outline: none;
+  }
+</style>
