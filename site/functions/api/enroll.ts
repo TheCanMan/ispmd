@@ -8,7 +8,7 @@
  *      registration cannot be lost, whatever happens next.
  *   3. Deliver to the school's Apps Script web app (apps-script/registrations),
  *      which appends a row per child to the "ISP Registrations 2026-27" Google
- *      Sheet in the ISP Shared Drive and emails info@ispmd.org. Delivery is
+ *      Sheet (shared with info@ispmd.org) and emails info@ispmd.org. Delivery is
  *      idempotent per registration id, so failed deliveries are retried on
  *      later requests (see flushPending) without duplicating rows or emails.
  *   4. Return the registration number and, when money is due, a PayPal

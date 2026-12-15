@@ -6,8 +6,8 @@
  * registration here as JSON with a shared token. This script:
  *
  *   1. appends one row per child to the "Registrations" tab of the Google
- *      Sheet "ISP Registrations 2026-27" in the ISP Shared Drive (created on
- *      first use; its id is kept in Script Properties);
+ *      Sheet "ISP Registrations 2026-27" (created on first use in FOLDER_ID,
+ *      its id is kept in Script Properties);
  *   2. emails the registration to the school (NOTIFY_TO), reply-to the parent.
  *
  * Idempotent per registration id: a retried delivery of an id already in the
@@ -15,7 +15,8 @@
  * Pages Function can safely retry.
  *
  * Configuration lives in Config.gs (not committed): TOKEN, NOTIFY_TO,
- * SHARED_DRIVE_ID.
+ * FOLDER_ID. The Sheet lives in the deploying account's Drive and is shared
+ * with info@ispmd.org as editor.
  */
 
 var SHEET_TITLE = 'ISP Registrations 2026-27';
@@ -60,16 +61,20 @@ function doPost(e) {
   }
 }
 
-/** Health check for the Pages Function and for a person: GET returns ok. */
+/**
+ * Health check: GET returns ok, plus how many emails the account may still
+ * send today (MailApp keeps no Sent copy, so this is how to see that the
+ * notifications are going out: each registration uses one).
+ */
 function doGet() {
-  return reply_({ ok: true, service: 'isp-registrations' });
+  return reply_({ ok: true, service: 'isp-registrations', emailQuotaRemaining: MailApp.getRemainingDailyQuota() });
 }
 
 function reply_(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
 }
 
-/** The Registrations tab, creating the spreadsheet in the Shared Drive on first use. */
+/** The Registrations tab, creating the spreadsheet in FOLDER_ID on first use. */
 function sheet_() {
   var props = PropertiesService.getScriptProperties();
   var id = props.getProperty('SHEET_ID');
@@ -78,7 +83,7 @@ function sheet_() {
     ss = SpreadsheetApp.openById(id);
   } else {
     ss = SpreadsheetApp.create(SHEET_TITLE);
-    DriveApp.getFileById(ss.getId()).moveTo(DriveApp.getFolderById(SHARED_DRIVE_ID));
+    DriveApp.getFileById(ss.getId()).moveTo(DriveApp.getFolderById(FOLDER_ID));
     props.setProperty('SHEET_ID', ss.getId());
   }
   var sh = ss.getSheetByName(TAB);
