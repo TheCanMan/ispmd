@@ -62,12 +62,20 @@ function doPost(e) {
 }
 
 /**
- * Health check: GET returns ok, plus how many emails the account may still
- * send today (MailApp keeps no Sent copy, so this is how to see that the
- * notifications are going out: each registration uses one).
+ * Health check: GET returns ok, how many notification emails this script has
+ * sent (MailApp keeps no Sent copy, so this counter is the record that they
+ * go out), and the account's remaining MailApp quota. The quota is a rolling
+ * 24-hour window shared with anything else the account sends through Apps
+ * Script, so it is a ceiling to watch, not a count of registrations.
  */
 function doGet() {
-  return reply_({ ok: true, service: 'isp-registrations', emailQuotaRemaining: MailApp.getRemainingDailyQuota() });
+  var props = PropertiesService.getScriptProperties();
+  return reply_({
+    ok: true,
+    service: 'isp-registrations',
+    emailQuotaRemaining: MailApp.getRemainingDailyQuota(),
+    notificationsSent: Number(props.getProperty('NOTIFICATIONS_SENT') || 0),
+  });
 }
 
 function reply_(obj) {
@@ -160,6 +168,8 @@ function notify_(body, r, sheetUrl) {
     '<p style="margin-top:16px">All registrations: <a href="' + sheetUrl + '">' + SHEET_TITLE + '</a>. ' +
     (total > 0 ? 'The parent was sent to PayPal for $' + total + '; check PayPal for the payment marked ' + esc_(body.id) + '.' : 'No payment is due.') + '</p></div>';
 
+  var props = PropertiesService.getScriptProperties();
+  props.setProperty('NOTIFICATIONS_SENT', String(Number(props.getProperty('NOTIFICATIONS_SENT') || 0) + 1));
   MailApp.sendEmail({
     to: NOTIFY_TO,
     replyTo: s_(p.email),
